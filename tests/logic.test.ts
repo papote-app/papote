@@ -139,3 +139,18 @@ describe('filters', () => {
     expect(buildPool([topic], all, progress)).toHaveLength(1)
   })
 })
+
+import { exercisesByTopic, exerciseNotes, gapHint } from '../src/lib/content'
+
+describe('tense labels', () => {
+  it('appends the tense group to the hint and adds the past note once', () => {
+    const ex = exercisesByTopic.conjugation.find((e) => e.id === 'conj-116')!
+    expect(ex.gaps.map((_, i) => gapHint(ex, i))).toEqual(['ankommen · passé', 'machen · passé', 'aufbauen · présent'])
+    expect(exerciseNotes(ex)).toEqual(['Passé\u00a0: choisis entre passé composé et imparfait.'])
+  })
+  it('shows no note for present-only exercises and nothing for topics without labels', () => {
+    expect(exerciseNotes(exercisesByTopic.conjugation.find((e) => e.id === 'conj-001')!)).toEqual([])
+    const prep = exercisesByTopic.prepositions[0]
+    expect(gapHint(prep, 0)).toBe(prep.gaps[0].hint ?? '')
+  })
+})

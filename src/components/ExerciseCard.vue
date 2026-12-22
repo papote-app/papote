@@ -1,7 +1,7 @@
 <script setup lang="ts">
 import { computed, nextTick, onMounted, ref } from 'vue'
 import type { GapCheck, LoadedExercise } from '../types'
-import { findRule, parseText } from '../lib/content'
+import { exerciseNotes, findRule, gapHint, parseText } from '../lib/content'
 import { checkGap } from '../lib/checker'
 import { ruleText } from '../lib/store'
 import AccentBar from './AccentBar.vue'
@@ -11,6 +11,8 @@ const props = defineProps<{ exercise: LoadedExercise }>()
 const emit = defineEmits<{ answered: [checks: GapCheck[]]; next: [] }>()
 
 const segments = computed(() => parseText(props.exercise.text))
+const hints = computed(() => props.exercise.gaps.map((_, i) => gapHint(props.exercise, i)))
+const notes = computed(() => exerciseNotes(props.exercise))
 const values = ref<string[]>(props.exercise.gaps.map(() => ''))
 const checks = ref<GapCheck[] | null>(null)
 const results = computed(() => checks.value?.map((c) => c.result) ?? null)
@@ -103,11 +105,10 @@ const hasTrap = computed(() => results.value?.includes('trap') ?? false)
             {{ exercise.gaps[seg.index].answers.join(' / ') }}
           </span>
         </span>
-        <span v-if="seg.kind === 'gap' && exercise.gaps[seg.index].hint" class="hint">
-          ({{ exercise.gaps[seg.index].hint }})
-        </span>
+        <span v-if="seg.kind === 'gap' && hints[seg.index]" class="hint">({{ hints[seg.index] }})</span>
       </template>
     </p>
+    <p v-for="n in notes" :key="n" class="tense-note">{{ n }}</p>
 
     <AccentBar v-if="!results" @insert="insert" />
 

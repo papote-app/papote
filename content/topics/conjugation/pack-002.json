@@ -1,0 +1,1210 @@
+{
+  "topic": "conjugation",
+  "exercises": [
+    {
+      "id": "conj-101",
+      "text": "Aujourd'hui, mon fils {0} crevé parce qu'il {1} à trois heures du matin.",
+      "gaps": [
+        {
+          "answers": [
+            "est"
+          ],
+          "rule": "present-base",
+          "hint": "sein",
+          "tags": {
+            "tense": "present",
+            "verbType": "irregular"
+          }
+        },
+        {
+          "answers": [
+            "s'est réveillé"
+          ],
+          "rule": "pc-pronominal",
+          "hint": "aufwachen",
+          "tags": {
+            "tense": "passe-compose",
+            "verbType": "regular"
+          },
+          "traps": [
+            {
+              "answers": [
+                "se réveillait"
+              ],
+              "rule": "choix-pc-imparfait"
+            }
+          ]
+        }
+      ],
+      "translation": "Heute ist mein Sohn total erledigt, weil er um drei Uhr morgens aufgewacht ist.",
+      "vocab": [
+        "se réveiller"
+      ]
+    },
+    {
+      "id": "conj-102",
+      "text": "Aujourd'hui, Léa {0} au travail en voiture, mais quand elle était petite, elle {1} tous les jours à l'école à vélo.",
+      "gaps": [
+        {
+          "answers": [
+            "va"
+          ],
+          "rule": "present-base",
+          "hint": "gehen",
+          "tags": {
+            "tense": "present",
+            "verbType": "irregular"
+          }
+        },
+        {
+          "answers": [
+            "allait"
+          ],
+          "rule": "imparfait",
+          "hint": "gehen",
+          "tags": {
+            "tense": "imparfait",
+            "verbType": "irregular"
+          },
+          "traps": [
+            {
+              "answers": [
+                "est allée"
+              ],
+              "rule": "choix-pc-imparfait"
+            }
+          ]
+        }
+      ],
+      "translation": "Heute fährt Léa mit dem Auto zur Arbeit, aber als sie klein war, fuhr sie jeden Tag mit dem Fahrrad zur Schule."
+    },
+    {
+      "id": "conj-103",
+      "text": "Tu {0} tes clés ? Hier soir, tu {1} ton sac et tes clés sur l'étagère de l'entrée.",
+      "gaps": [
+        {
+          "answers": [
+            "cherches"
+          ],
+          "rule": "present-er",
+          "hint": "suchen",
+          "tags": {
+            "tense": "present",
+            "verbType": "regular"
+          }
+        },
+        {
+          "answers": [
+            "as mis"
+          ],
+          "rule": "pc-participe-irr",
+          "hint": "legen",
+          "tags": {
+            "tense": "passe-compose",
+            "verbType": "irregular"
+          },
+          "traps": [
+            {
+              "answers": [
+                "mettais"
+              ],
+              "rule": "choix-pc-imparfait"
+            }
+          ]
+        }
+      ],
+      "translation": "Suchst du deine Schlüssel? Gestern Abend hast du deine Tasche und deine Schlüssel auf das Regal im Flur gelegt.",
+      "vocab": [
+        "l'étagère"
+      ]
+    },
+    {
+      "id": "conj-104",
+      "text": "Depuis qu'il {0} à Marseille l'année dernière, Paul {1} tous les jours dans la mer.",
+      "gaps": [
+        {
+          "answers": [
+            "a déménagé"
+          ],
+          "rule": "pc-avoir",
+          "hint": "umziehen",
+          "tags": {
+            "tense": "passe-compose",
+            "verbType": "irregular"
+          },
+          "traps": [
+            {
+              "answers": [
+                "déménageait"
+              ],
+              "rule": "choix-pc-imparfait"
+            }
+          ]
+        },
+        {
+          "answers": [
+            "nage"
+          ],
+          "rule": "present-er",
+          "hint": "schwimmen",
+          "tags": {
+            "tense": "present",
+            "verbType": "irregular"
+          }
+        }
+      ],
+      "translation": "Seit er letztes Jahr nach Marseille gezogen ist, schwimmt Paul jeden Tag im Meer.",
+      "vocab": [
+        "déménager",
+        "nager"
+      ]
+    },
+    {
+      "id": "conj-105",
+      "text": "Ce matin, il {0} des cordes quand je suis sorti, et maintenant je {1} malade.",
+      "gaps": [
+        {
+          "answers": [
+            "pleuvait"
+          ],
+          "rule": "imparfait",
+          "hint": "regnen",
+          "tags": {
+            "tense": "imparfait",
+            "verbType": "irregular"
+          },
+          "traps": [
+            {
+              "answers": [
+                "a plu"
+              ],
+              "rule": "choix-pc-imparfait"
+            }
+          ]
+        },
+        {
+          "answers": [
+            "suis"
+          ],
+          "rule": "present-base",
+          "hint": "sein",
+          "tags": {
+            "tense": "present",
+            "verbType": "irregular"
+          }
+        }
+      ],
+      "translation": "Heute Morgen regnete es in Strömen, als ich hinausging, und jetzt bin ich krank."
+    },
+    {
+      "id": "conj-106",
+      "text": "Nous {0} encore de cette soirée : la maison {1} pleine de monde et on a dansé jusqu'à l'aube.",
+      "gaps": [
+        {
+          "answers": [
+            "nous souvenons"
+          ],
+          "rule": "present-irr",
+          "hint": "sich erinnern",
+          "tags": {
+            "tense": "present",
+            "verbType": "irregular"
+          }
+        },
+        {
+          "answers": [
+            "était"
+          ],
+          "rule": "imparfait",
+          "hint": "sein",
+          "tags": {
+            "tense": "imparfait",
+            "verbType": "irregular"
+          },
+          "traps": [
+            {
+              "answers": [
+                "a été"
+              ],
+              "rule": "choix-pc-imparfait"
+            }
+          ]
+        }
+      ],
+      "translation": "Wir erinnern uns noch an diesen Abend: Das Haus war voller Leute, und wir haben bis zum Morgengrauen getanzt.",
+      "vocab": [
+        "se souvenir"
+      ]
+    },
+    {
+      "id": "conj-107",
+      "text": "Ma fille {0} enfin à nager : l'été dernier, elle {1} encore peur de l'eau.",
+      "gaps": [
+        {
+          "answers": [
+            "apprend"
+          ],
+          "rule": "present-irr",
+          "hint": "lernen",
+          "tags": {
+            "tense": "present",
+            "verbType": "irregular"
+          }
+        },
+        {
+          "answers": [
+            "avait"
+          ],
+          "rule": "imparfait",
+          "hint": "haben",
+          "tags": {
+            "tense": "imparfait",
+            "verbType": "irregular"
+          },
+          "traps": [
+            {
+              "answers": [
+                "a eu"
+              ],
+              "rule": "choix-pc-imparfait"
+            }
+          ]
+        }
+      ],
+      "translation": "Meine Tochter lernt endlich schwimmen: Letzten Sommer hatte sie noch Angst vor dem Wasser.",
+      "vocab": [
+        "apprendre",
+        "nager"
+      ]
+    },
+    {
+      "id": "conj-108",
+      "text": "Tu {0} toujours à Berlin ? La dernière fois qu'on s'est vus, tu {1} un nouveau travail.",
+      "gaps": [
+        {
+          "answers": [
+            "habites"
+          ],
+          "rule": "present-er",
+          "hint": "wohnen",
+          "tags": {
+            "tense": "present",
+            "verbType": "regular"
+          }
+        },
+        {
+          "answers": [
+            "cherchais"
+          ],
+          "rule": "imparfait",
+          "hint": "suchen",
+          "tags": {
+            "tense": "imparfait",
+            "verbType": "regular"
+          },
+          "traps": [
+            {
+              "answers": [
+                "as cherché"
+              ],
+              "rule": "choix-pc-imparfait"
+            }
+          ]
+        }
+      ],
+      "translation": "Wohnst du immer noch in Berlin? Als wir uns das letzte Mal gesehen haben, hast du eine neue Stelle gesucht."
+    },
+    {
+      "id": "conj-109",
+      "text": "D'habitude, je {0} le bus, mais ce matin, je {1} à pied parce qu'il y avait une grève.",
+      "gaps": [
+        {
+          "answers": [
+            "prends"
+          ],
+          "rule": "present-irr",
+          "hint": "nehmen",
+          "tags": {
+            "tense": "present",
+            "verbType": "irregular"
+          }
+        },
+        {
+          "answers": [
+            "suis venu",
+            "suis venue"
+          ],
+          "rule": "pc-etre",
+          "hint": "kommen",
+          "tags": {
+            "tense": "passe-compose",
+            "verbType": "irregular"
+          },
+          "traps": [
+            {
+              "answers": [
+                "venais"
+              ],
+              "rule": "choix-pc-imparfait"
+            }
+          ]
+        }
+      ],
+      "translation": "Normalerweise nehme ich den Bus, aber heute Morgen bin ich zu Fuß gekommen, weil es einen Streik gab."
+    },
+    {
+      "id": "conj-110",
+      "text": "Ce restaurant {0} complet tous les soirs, alors qu'il y a deux ans, personne ne le {1}.",
+      "gaps": [
+        {
+          "answers": [
+            "est"
+          ],
+          "rule": "present-base",
+          "hint": "sein",
+          "tags": {
+            "tense": "present",
+            "verbType": "irregular"
+          }
+        },
+        {
+          "answers": [
+            "connaissait"
+          ],
+          "rule": "imparfait",
+          "hint": "kennen",
+          "tags": {
+            "tense": "imparfait",
+            "verbType": "irregular"
+          },
+          "traps": [
+            {
+              "answers": [
+                "a connu"
+              ],
+              "rule": "choix-pc-imparfait"
+            }
+          ]
+        }
+      ],
+      "translation": "Dieses Restaurant ist jeden Abend ausgebucht, während es vor zwei Jahren noch niemand kannte."
+    },
+    {
+      "id": "conj-111",
+      "text": "Je ne {0} plus à mon frère : il y a trois ans, il m'{1} une grosse somme et il ne me l'a jamais rendue.",
+      "gaps": [
+        {
+          "answers": [
+            "me fie"
+          ],
+          "rule": "present-er",
+          "hint": "vertrauen",
+          "tags": {
+            "tense": "present",
+            "verbType": "regular"
+          }
+        },
+        {
+          "answers": [
+            "a emprunté"
+          ],
+          "rule": "pc-avoir",
+          "hint": "sich leihen",
+          "tags": {
+            "tense": "passe-compose",
+            "verbType": "regular"
+          },
+          "traps": [
+            {
+              "answers": [
+                "empruntait"
+              ],
+              "rule": "choix-pc-imparfait"
+            }
+          ]
+        }
+      ],
+      "translation": "Ich verlasse mich nicht mehr auf meinen Bruder: Vor drei Jahren hat er sich eine große Summe von mir geliehen und sie mir nie zurückgegeben.",
+      "vocab": [
+        "se fier à qn./qc."
+      ]
+    },
+    {
+      "id": "conj-112",
+      "text": "Ces temps-ci, les trains {0} souvent du retard : hier, nous {1} une heure en pleine campagne.",
+      "gaps": [
+        {
+          "answers": [
+            "ont"
+          ],
+          "rule": "present-base",
+          "hint": "haben",
+          "tags": {
+            "tense": "present",
+            "verbType": "irregular"
+          }
+        },
+        {
+          "answers": [
+            "avons attendu"
+          ],
+          "rule": "pc-avoir",
+          "hint": "warten",
+          "tags": {
+            "tense": "passe-compose",
+            "verbType": "irregular"
+          },
+          "traps": [
+            {
+              "answers": [
+                "attendions"
+              ],
+              "rule": "choix-pc-imparfait"
+            }
+          ]
+        }
+      ],
+      "translation": "Zurzeit haben die Züge oft Verspätung: Gestern haben wir mitten auf dem Land eine Stunde gewartet.",
+      "vocab": [
+        "la campagne"
+      ]
+    },
+    {
+      "id": "conj-113",
+      "text": "Tu {0} du souci pour rien : quand j'avais ton âge, je {1} exactement comme toi.",
+      "gaps": [
+        {
+          "answers": [
+            "te fais"
+          ],
+          "rule": "present-base",
+          "hint": "sich Sorgen machen",
+          "tags": {
+            "tense": "present",
+            "verbType": "irregular"
+          }
+        },
+        {
+          "answers": [
+            "réagissais"
+          ],
+          "rule": "imparfait",
+          "hint": "reagieren",
+          "tags": {
+            "tense": "imparfait",
+            "verbType": "regular"
+          },
+          "traps": [
+            {
+              "answers": [
+                "ai réagi"
+              ],
+              "rule": "choix-pc-imparfait"
+            }
+          ]
+        }
+      ],
+      "translation": "Du machst dir umsonst Sorgen: Als ich in deinem Alter war, habe ich genau wie du reagiert.",
+      "vocab": [
+        "se faire du souci"
+      ]
+    },
+    {
+      "id": "conj-114",
+      "text": "Regarde, le chat {0} sur l'armoire ! Il {1} dessus pendant que tu dormais.",
+      "gaps": [
+        {
+          "answers": [
+            "dort"
+          ],
+          "rule": "present-irr",
+          "hint": "schlafen",
+          "tags": {
+            "tense": "present",
+            "verbType": "irregular"
+          }
+        },
+        {
+          "answers": [
+            "est monté"
+          ],
+          "rule": "pc-etre",
+          "hint": "hinaufsteigen",
+          "tags": {
+            "tense": "passe-compose",
+            "verbType": "regular"
+          },
+          "traps": [
+            {
+              "answers": [
+                "montait"
+              ],
+              "rule": "choix-pc-imparfait"
+            }
+          ]
+        }
+      ],
+      "translation": "Schau, die Katze schläft auf dem Schrank! Sie ist hinaufgeklettert, während du geschlafen hast.",
+      "vocab": [
+        "l'armoire"
+      ]
+    },
+    {
+      "id": "conj-115",
+      "text": "Mon grand-père {0} encore tous les jours : autrefois, il {1} deux marathons par an.",
+      "gaps": [
+        {
+          "answers": [
+            "court"
+          ],
+          "rule": "present-irr",
+          "hint": "laufen",
+          "tags": {
+            "tense": "present",
+            "verbType": "irregular"
+          }
+        },
+        {
+          "answers": [
+            "courait"
+          ],
+          "rule": "imparfait",
+          "hint": "laufen",
+          "tags": {
+            "tense": "imparfait",
+            "verbType": "irregular"
+          },
+          "traps": [
+            {
+              "answers": [
+                "a couru"
+              ],
+              "rule": "choix-pc-imparfait"
+            }
+          ]
+        }
+      ],
+      "translation": "Mein Großvater läuft immer noch jeden Tag: Früher lief er zwei Marathons pro Jahr."
+    },
+    {
+      "id": "conj-116",
+      "text": "Hier soir, quand nous {0} au camping, il {1} déjà nuit. Maintenant, nous {2} enfin la tente.",
+      "gaps": [
+        {
+          "answers": [
+            "sommes arrivés",
+            "sommes arrivées"
+          ],
+          "rule": "pc-etre",
+          "hint": "ankommen",
+          "tags": {
+            "tense": "passe-compose",
+            "verbType": "regular"
+          },
+          "traps": [
+            {
+              "answers": [
+                "arrivions"
+              ],
+              "rule": "choix-pc-imparfait"
+            }
+          ]
+        },
+        {
+          "answers": [
+            "faisait"
+          ],
+          "rule": "imparfait",
+          "hint": "machen",
+          "tags": {
+            "tense": "imparfait",
+            "verbType": "irregular"
+          },
+          "traps": [
+            {
+              "answers": [
+                "a fait"
+              ],
+              "rule": "choix-pc-imparfait"
+            }
+          ]
+        },
+        {
+          "answers": [
+            "montons"
+          ],
+          "rule": "present-er",
+          "hint": "aufbauen",
+          "tags": {
+            "tense": "present",
+            "verbType": "regular"
+          }
+        }
+      ],
+      "translation": "Als wir gestern Abend auf dem Campingplatz ankamen, war es schon dunkel. Jetzt bauen wir endlich das Zelt auf."
+    },
+    {
+      "id": "conj-117",
+      "text": "Je {0} que tu as raison : hier, je {1} trop vite.",
+      "gaps": [
+        {
+          "answers": [
+            "crois"
+          ],
+          "rule": "present-irr",
+          "hint": "glauben",
+          "tags": {
+            "tense": "present",
+            "verbType": "irregular"
+          }
+        },
+        {
+          "answers": [
+            "me suis énervé",
+            "me suis énervée"
+          ],
+          "rule": "pc-pronominal",
+          "hint": "sich aufregen",
+          "tags": {
+            "tense": "passe-compose",
+            "verbType": "regular"
+          },
+          "traps": [
+            {
+              "answers": [
+                "m'énervais"
+              ],
+              "rule": "choix-pc-imparfait"
+            }
+          ]
+        }
+      ],
+      "translation": "Ich glaube, du hast recht: Gestern habe ich mich zu schnell aufgeregt."
+    },
+    {
+      "id": "conj-118",
+      "text": "Les enfants {0} dans le jardin pendant que nous préparons le repas ; l'année dernière, ils {1} encore trop petits pour jouer seuls dehors.",
+      "gaps": [
+        {
+          "answers": [
+            "jouent"
+          ],
+          "rule": "present-er",
+          "hint": "spielen",
+          "tags": {
+            "tense": "present",
+            "verbType": "regular"
+          }
+        },
+        {
+          "answers": [
+            "étaient"
+          ],
+          "rule": "imparfait",
+          "hint": "sein",
+          "tags": {
+            "tense": "imparfait",
+            "verbType": "irregular"
+          },
+          "traps": [
+            {
+              "answers": [
+                "ont été"
+              ],
+              "rule": "choix-pc-imparfait"
+            }
+          ]
+        }
+      ],
+      "translation": "Die Kinder spielen im Garten, während wir das Essen vorbereiten; letztes Jahr waren sie noch zu klein, um allein draußen zu spielen."
+    },
+    {
+      "id": "conj-119",
+      "text": "Depuis que Marc {0} de boulot, il {1} beaucoup moins.",
+      "gaps": [
+        {
+          "answers": [
+            "a changé"
+          ],
+          "rule": "pc-avoir",
+          "hint": "wechseln",
+          "tags": {
+            "tense": "passe-compose",
+            "verbType": "irregular"
+          },
+          "traps": [
+            {
+              "answers": [
+                "changeait"
+              ],
+              "rule": "choix-pc-imparfait"
+            }
+          ]
+        },
+        {
+          "answers": [
+            "se plaint"
+          ],
+          "rule": "present-irr",
+          "hint": "sich beschweren",
+          "tags": {
+            "tense": "present",
+            "verbType": "irregular"
+          }
+        }
+      ],
+      "translation": "Seit Marc den Job gewechselt hat, beschwert er sich viel weniger.",
+      "vocab": [
+        "se plaindre"
+      ]
+    },
+    {
+      "id": "conj-120",
+      "text": "Je {0} ce roman en ce moment : c'est mon frère qui me l'{1} pour mon anniversaire.",
+      "gaps": [
+        {
+          "answers": [
+            "lis"
+          ],
+          "rule": "present-irr",
+          "hint": "lesen",
+          "tags": {
+            "tense": "present",
+            "verbType": "irregular"
+          }
+        },
+        {
+          "answers": [
+            "a offert"
+          ],
+          "rule": "pc-participe-irr",
+          "hint": "schenken",
+          "tags": {
+            "tense": "passe-compose",
+            "verbType": "irregular"
+          },
+          "traps": [
+            {
+              "answers": [
+                "offrait"
+              ],
+              "rule": "choix-pc-imparfait"
+            }
+          ]
+        }
+      ],
+      "translation": "Ich lese gerade diesen Roman: Mein Bruder hat ihn mir zum Geburtstag geschenkt.",
+      "vocab": [
+        "lire"
+      ]
+    },
+    {
+      "id": "conj-121",
+      "text": "Quand nous habitions à la campagne, nous {0} notre pain nous-mêmes ; maintenant, nous l'{1} à la boulangerie.",
+      "gaps": [
+        {
+          "answers": [
+            "faisions"
+          ],
+          "rule": "imparfait",
+          "hint": "machen",
+          "tags": {
+            "tense": "imparfait",
+            "verbType": "irregular"
+          },
+          "traps": [
+            {
+              "answers": [
+                "avons fait"
+              ],
+              "rule": "choix-pc-imparfait"
+            }
+          ]
+        },
+        {
+          "answers": [
+            "achetons"
+          ],
+          "rule": "present-er",
+          "hint": "kaufen",
+          "tags": {
+            "tense": "present",
+            "verbType": "irregular"
+          }
+        }
+      ],
+      "translation": "Als wir auf dem Land wohnten, backten wir unser Brot selbst; jetzt kaufen wir es in der Bäckerei.",
+      "vocab": [
+        "la campagne"
+      ]
+    },
+    {
+      "id": "conj-122",
+      "text": "Quelqu'un {0} à la porte ! Tu {1} une pizza tout à l'heure ?",
+      "gaps": [
+        {
+          "answers": [
+            "frappe"
+          ],
+          "rule": "present-er",
+          "hint": "klopfen",
+          "tags": {
+            "tense": "present",
+            "verbType": "regular"
+          }
+        },
+        {
+          "answers": [
+            "as commandé"
+          ],
+          "rule": "pc-avoir",
+          "hint": "bestellen",
+          "tags": {
+            "tense": "passe-compose",
+            "verbType": "regular"
+          },
+          "traps": [
+            {
+              "answers": [
+                "commandais"
+              ],
+              "rule": "choix-pc-imparfait"
+            }
+          ]
+        }
+      ],
+      "translation": "Jemand klopft an die Tür! Hast du vorhin eine Pizza bestellt?",
+      "vocab": [
+        "commander"
+      ]
+    },
+    {
+      "id": "conj-123",
+      "text": "Nous {0} enfin notre appartement : quand nous l'avons visité, le toit {1} de partout.",
+      "gaps": [
+        {
+          "answers": [
+            "rénovons"
+          ],
+          "rule": "present-er",
+          "hint": "renovieren",
+          "tags": {
+            "tense": "present",
+            "verbType": "regular"
+          }
+        },
+        {
+          "answers": [
+            "fuyait"
+          ],
+          "rule": "imparfait",
+          "hint": "undicht sein",
+          "tags": {
+            "tense": "imparfait",
+            "verbType": "irregular"
+          },
+          "traps": [
+            {
+              "answers": [
+                "a fui"
+              ],
+              "rule": "choix-pc-imparfait"
+            }
+          ]
+        }
+      ],
+      "translation": "Wir renovieren endlich unsere Wohnung: Als wir sie besichtigt haben, war das Dach überall undicht."
+    },
+    {
+      "id": "conj-124",
+      "text": "Elle {0} toujours la même erreur : la semaine dernière, elle {1} de bus, encore une fois.",
+      "gaps": [
+        {
+          "answers": [
+            "fait"
+          ],
+          "rule": "present-base",
+          "hint": "machen",
+          "tags": {
+            "tense": "present",
+            "verbType": "irregular"
+          }
+        },
+        {
+          "answers": [
+            "s'est trompée"
+          ],
+          "rule": "pc-pronominal",
+          "hint": "sich irren",
+          "tags": {
+            "tense": "passe-compose",
+            "verbType": "regular"
+          },
+          "traps": [
+            {
+              "answers": [
+                "se trompait"
+              ],
+              "rule": "choix-pc-imparfait"
+            }
+          ]
+        }
+      ],
+      "translation": "Sie macht immer denselben Fehler: Letzte Woche hat sie wieder den falschen Bus genommen.",
+      "vocab": [
+        "se tromper de qc"
+      ]
+    },
+    {
+      "id": "conj-125",
+      "text": "Si tu {0} faim, il reste de la soupe : ta sœur en {1} une grande casserole hier soir.",
+      "gaps": [
+        {
+          "answers": [
+            "as"
+          ],
+          "rule": "present-base",
+          "hint": "haben",
+          "tags": {
+            "tense": "present",
+            "verbType": "irregular"
+          }
+        },
+        {
+          "answers": [
+            "a fait"
+          ],
+          "rule": "pc-participe-irr",
+          "hint": "machen",
+          "tags": {
+            "tense": "passe-compose",
+            "verbType": "irregular"
+          },
+          "traps": [
+            {
+              "answers": [
+                "faisait"
+              ],
+              "rule": "choix-pc-imparfait"
+            }
+          ]
+        }
+      ],
+      "translation": "Wenn du Hunger hast, ist noch Suppe da: Deine Schwester hat gestern Abend einen großen Topf davon gekocht."
+    },
+    {
+      "id": "conj-126",
+      "text": "Les pompiers {0} toujours sur place : l'incendie {1} vers minuit dans un entrepôt.",
+      "gaps": [
+        {
+          "answers": [
+            "sont"
+          ],
+          "rule": "present-base",
+          "hint": "sein",
+          "tags": {
+            "tense": "present",
+            "verbType": "irregular"
+          }
+        },
+        {
+          "answers": [
+            "a éclaté"
+          ],
+          "rule": "pc-avoir",
+          "hint": "ausbrechen",
+          "tags": {
+            "tense": "passe-compose",
+            "verbType": "regular"
+          },
+          "traps": [
+            {
+              "answers": [
+                "éclatait"
+              ],
+              "rule": "choix-pc-imparfait"
+            }
+          ]
+        }
+      ],
+      "translation": "Die Feuerwehr ist immer noch vor Ort: Der Brand ist gegen Mitternacht in einem Lagerhaus ausgebrochen.",
+      "vocab": [
+        "les pompiers"
+      ]
+    },
+    {
+      "id": "conj-127",
+      "text": "Quand Sophie {0} petite, elle {1} peur des chiens ; aujourd'hui, elle en {2} trois.",
+      "gaps": [
+        {
+          "answers": [
+            "était"
+          ],
+          "rule": "imparfait",
+          "hint": "sein",
+          "tags": {
+            "tense": "imparfait",
+            "verbType": "irregular"
+          },
+          "traps": [
+            {
+              "answers": [
+                "a été"
+              ],
+              "rule": "choix-pc-imparfait"
+            }
+          ]
+        },
+        {
+          "answers": [
+            "avait"
+          ],
+          "rule": "imparfait",
+          "hint": "haben",
+          "tags": {
+            "tense": "imparfait",
+            "verbType": "irregular"
+          },
+          "traps": [
+            {
+              "answers": [
+                "a eu"
+              ],
+              "rule": "choix-pc-imparfait"
+            }
+          ]
+        },
+        {
+          "answers": [
+            "a"
+          ],
+          "rule": "present-base",
+          "hint": "haben",
+          "tags": {
+            "tense": "present",
+            "verbType": "irregular"
+          }
+        }
+      ],
+      "translation": "Als Sophie klein war, hatte sie Angst vor Hunden; heute hat sie drei."
+    },
+    {
+      "id": "conj-128",
+      "text": "Ce matin, Léo {0} en retard parce que son réveil n'a pas sonné, et maintenant il {1} de rattraper le cours.",
+      "gaps": [
+        {
+          "answers": [
+            "est arrivé"
+          ],
+          "rule": "pc-etre",
+          "hint": "ankommen",
+          "tags": {
+            "tense": "passe-compose",
+            "verbType": "regular"
+          },
+          "traps": [
+            {
+              "answers": [
+                "arrivait"
+              ],
+              "rule": "choix-pc-imparfait"
+            }
+          ]
+        },
+        {
+          "answers": [
+            "essaie",
+            "essaye"
+          ],
+          "rule": "present-er-orth",
+          "hint": "versuchen",
+          "tags": {
+            "tense": "present",
+            "verbType": "irregular"
+          }
+        }
+      ],
+      "translation": "Heute Morgen ist Léo zu spät gekommen, weil sein Wecker nicht geklingelt hat, und jetzt versucht er, den Stoff nachzuholen."
+    },
+    {
+      "id": "conj-129",
+      "text": "Je ne {0} pas la fin du film : finalement, est-ce que le héros {1} sa fille ?",
+      "gaps": [
+        {
+          "answers": [
+            "connais"
+          ],
+          "rule": "present-irr",
+          "hint": "kennen",
+          "tags": {
+            "tense": "present",
+            "verbType": "irregular"
+          }
+        },
+        {
+          "answers": [
+            "a retrouvé"
+          ],
+          "rule": "pc-avoir",
+          "hint": "wiederfinden",
+          "tags": {
+            "tense": "passe-compose",
+            "verbType": "regular"
+          },
+          "traps": [
+            {
+              "answers": [
+                "retrouvait"
+              ],
+              "rule": "choix-pc-imparfait"
+            }
+          ]
+        }
+      ],
+      "translation": "Ich kenne das Ende des Films nicht: Hat der Held am Ende seine Tochter wiedergefunden?",
+      "vocab": [
+        "retrouver"
+      ]
+    },
+    {
+      "id": "conj-130",
+      "text": "Mon voisin {0} sa voiture tous les samedis ; hier, il {1} les jantes avec une brosse à dents !",
+      "gaps": [
+        {
+          "answers": [
+            "lave"
+          ],
+          "rule": "present-er",
+          "hint": "waschen",
+          "tags": {
+            "tense": "present",
+            "verbType": "regular"
+          }
+        },
+        {
+          "answers": [
+            "a nettoyé"
+          ],
+          "rule": "pc-avoir",
+          "hint": "putzen",
+          "tags": {
+            "tense": "passe-compose",
+            "verbType": "irregular"
+          },
+          "traps": [
+            {
+              "answers": [
+                "nettoyait"
+              ],
+              "rule": "choix-pc-imparfait"
+            }
+          ]
+        }
+      ],
+      "translation": "Mein Nachbar wäscht jeden Samstag sein Auto; gestern hat er die Felgen mit einer Zahnbürste geputzt!",
+      "vocab": [
+        "nettoyer"
+      ]
+    }
+  ]
+}

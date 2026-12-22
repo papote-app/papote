@@ -105,7 +105,7 @@ button.primary.big { width: 100%; padding: 0.9rem; font-size: 1.1rem; margin-top
 .gap.correct { border-color: var(--ok); background: var(--ok-bg); }
 .gap.wrong { border-color: var(--bad); background: var(--bad-bg); text-decoration: line-through; }
 .gap.accent, .gap.trap { border-color: var(--warn); background: var(--warn-bg); }
-.hint { font-family: system-ui, sans-serif; font-size: 0.8rem; color: var(--muted); font-style: italic; margin: 0 0.2rem; }
+.hint { white-space: nowrap; font-family: system-ui, sans-serif; font-size: 0.8rem; color: var(--muted); font-style: italic; margin: 0 0.2rem; }
 .solution { color: var(--ok); font-weight: 700; margin-left: 0.2rem; font-size: 1.05rem; }
 
 .accents { margin: 0.6rem 0; }
@@ -123,6 +123,8 @@ button.primary.big { width: 100%; padding: 0.9rem; font-size: 1.1rem; margin-top
   -webkit-tap-highlight-color: transparent;
 }
 .accent-bar button:active { background: var(--line); }
+
+.tense-note { color: var(--muted); font-size: 0.9rem; margin: 0.25rem 0 0; }
 
 .translation { color: var(--muted); font-style: italic; margin: 0.5rem 0; }
 

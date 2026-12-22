@@ -16,6 +16,22 @@ export function findRule(topicId: string, ruleId: string) {
   return topics.find((t) => t.id === topicId)?.rules.find((r) => r.id === ruleId)
 }
 
+function gapOptions(ex: LoadedExercise, gapIndex: number) {
+  const tags = ex.gaps[gapIndex]?.tags ?? {}
+  const filters = topics.find((t) => t.id === ex.topic)?.filters ?? []
+  return filters.flatMap((f) => f.options.filter((o) => tags[f.id] === o.id))
+}
+
+export function gapHint(ex: LoadedExercise, gapIndex: number): string {
+  const labels = gapOptions(ex, gapIndex).flatMap((o) => (o.gapLabel ? [o.gapLabel] : []))
+  return [ex.gaps[gapIndex]?.hint, ...labels].filter(Boolean).join(' · ')
+}
+
+export function exerciseNotes(ex: LoadedExercise): string[] {
+  const notes = ex.gaps.flatMap((_, i) => gapOptions(ex, i).flatMap((o) => (o.gapNote ? [frenchSpacing(o.gapNote)] : [])))
+  return [...new Set(notes)]
+}
+
 export type Segment = { kind: 'text'; value: string } | { kind: 'gap'; index: number }
 
 export function parseText(text: string): Segment[] {

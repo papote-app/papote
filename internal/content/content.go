@@ -31,8 +31,10 @@ type Rule struct {
 }
 
 type FilterOption struct {
-	ID    string `json:"id"`
-	Label string `json:"label"`
+	ID       string `json:"id"`
+	Label    string `json:"label"`
+	GapLabel string `json:"gapLabel,omitempty"`
+	GapNote  string `json:"gapNote,omitempty"`
 }
 
 type Filter struct {

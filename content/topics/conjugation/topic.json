@@ -9,15 +9,15 @@
       "options": [
         {
           "id": "present",
-          "label": "Présent"
+          "label": "Présent", "gapLabel": "présent"
         },
         {
           "id": "passe-compose",
-          "label": "Passé composé"
+          "label": "Passé composé", "gapLabel": "passé", "gapNote": "Passé : choisis entre passé composé et imparfait."
         },
         {
           "id": "imparfait",
-          "label": "Imparfait"
+          "label": "Imparfait", "gapLabel": "passé", "gapNote": "Passé : choisis entre passé composé et imparfait."
         }
       ]
     },

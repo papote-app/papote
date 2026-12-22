@@ -11,6 +11,8 @@ export interface Rule {
 export interface FilterOption {
   id: string
   label: string
+  gapLabel?: string
+  gapNote?: string
 }
 
 export interface Filter {
