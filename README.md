@@ -2,7 +2,9 @@
 
 French grammar practice as a PWA for desktop and mobile. Learning progress is kept in the browser and synced to the server per user name, so it follows you across devices.
 
-There are no passwords: anyone who knows a user name can use that profile.
+Syncing requires an access code shared by all users of an instance (`PAPOTE_ACCESS_CODE`). It is entered once per device; the server then sets a cookie valid for a year, renewed on every sync. The app itself stays public, only `/api` is protected.
+There are no personal passwords: anyone with the access code who knows a user name can use that profile. Without `PAPOTE_ACCESS_CODE`, syncing is open to everyone (the server logs a warning).
+Changing the code logs out every device.
 
 Requirements: Node 24, Go 1.24.
 
@@ -12,12 +14,13 @@ npm run dev                                              # development server, r
 npm run build                                            # validate content, type-check, build to dist/
 npm test                                                 # vitest + go test
 npm run import-vocab -- --dry-run import/export.csv      # import vocabulary (writes only without --dry-run)
-npm run serve                                            # serve dist/ and the API on :8080, user data in ./data
+npm run serve                                            # serve dist/ and the API on :8080, user data in ./data (no access code)
 ```
 
 ## Container
 
 The image contains only the Go binary and the built app (based on `scratch`, runs as `nobody` on port 8080).
+Put the access code into a `.env` file next to `compose.yaml` (gitignored), e.g. `PAPOTE_ACCESS_CODE=several random words`. It is typed once per device, so prefer a long phrase over cryptic characters; wrong codes are limited to 5 per minute.
 User progress is stored in `/data`, which `compose.yaml` keeps in the named volume `papote-data`, so it survives rebuilds.
 For a bind mount instead, the host directory must be writable by UID 65534. At most 50 users can be created by default (`--max-users`).
 The `Containerfile` and `compose.yaml` are meant for both Podman and Docker (both read `.dockerignore`).
@@ -51,6 +54,8 @@ To run it without the source code, use this `compose.yaml`:
 services:
   papote:
     image: ghcr.io/papote-app/papote:latest
+    environment:
+      PAPOTE_ACCESS_CODE: ${PAPOTE_ACCESS_CODE:?set PAPOTE_ACCESS_CODE in .env}
     ports:
       - "8080:8080"
     volumes:

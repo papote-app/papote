@@ -16,7 +16,7 @@ func TestStatic(t *testing.T) {
 		"index.html":           {Data: []byte("<!DOCTYPE html>")},
 		"manifest.webmanifest": {Data: []byte("{}")},
 		"assets/app-abc.js":    {Data: []byte("x")},
-	}, st)
+	}, st, "")
 	cases := []struct {
 		method, path string
 		status       int
@@ -52,7 +52,7 @@ func TestStatic(t *testing.T) {
 
 func TestSync(t *testing.T) {
 	st, _ := store.New(t.TempDir(), 1)
-	h := New(fstest.MapFS{}, st)
+	h := New(fstest.MapFS{}, st, "")
 	post := func(body, ctype string) *httptest.ResponseRecorder {
 		rec := httptest.NewRecorder()
 		req := httptest.NewRequest("POST", "/api/sync", strings.NewReader(body))

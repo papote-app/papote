@@ -69,9 +69,13 @@ func serve(args []string) error {
 	if err != nil {
 		return fmt.Errorf("datenverzeichnis %s: %w", *data, err)
 	}
+	code := strings.TrimSpace(os.Getenv("PAPOTE_ACCESS_CODE"))
+	if code == "" {
+		log.Printf("warnung: PAPOTE_ACCESS_CODE ist nicht gesetzt, jeder kann lernstände lesen und schreiben")
+	}
 	srv := &http.Server{
 		Addr:              *addr,
-		Handler:           server.New(os.DirFS(*dir), st),
+		Handler:           server.New(os.DirFS(*dir), st, code),
 		ReadHeaderTimeout: 10 * time.Second,
 		ReadTimeout:       30 * time.Second,
 		WriteTimeout:      60 * time.Second,

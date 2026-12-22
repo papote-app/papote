@@ -7,6 +7,7 @@ export type SyncStatus = 'idle' | 'syncing' | 'ok' | 'offline' | 'error'
 
 export const user = reactive({ name: loadUserName() })
 export const syncState = reactive({ status: 'idle' as SyncStatus, message: '', lastSync: 0 })
+export const access = reactive({ needed: false })
 const syncedRevision = ref(-1)
 
 export const hasPendingChanges = () => revision.value !== syncedRevision.value
@@ -16,7 +17,40 @@ let timer: ReturnType<typeof setTimeout> | undefined
 let inflight = false
 let again = false
 
+export type CodeResult = 'ok' | 'wrong' | 'limited' | 'offline' | 'error'
+
+export async function submitCode(code: string): Promise<CodeResult> {
+  try {
+    const res = await fetch('/api/access', {
+      method: 'POST',
+      headers: { 'Content-Type': 'application/json' },
+      body: JSON.stringify({ code }),
+    })
+    if (res.ok) {
+      access.needed = false
+      return 'ok'
+    }
+    if (res.status === 401) return 'wrong'
+    if (res.status === 429) return 'limited'
+    return 'error'
+  } catch {
+    return 'offline'
+  }
+}
+
+async function checkAccess(): Promise<void> {
+  try {
+    const res = await fetch('/api/access')
+    if (!res.ok) return
+    const data = (await res.json()) as { required: boolean; granted: boolean }
+    access.needed = data.required && !data.granted
+  } catch {
+    // offline: the next sync will tell
+  }
+}
+
 function errorMessage(status: number): string {
+  if (status === 401) return "Code d'accès requis."
   if (status === 403) return "Ce serveur n'accepte plus de nouveaux utilisateurs."
   if (status === 400) return 'Le serveur a refusé les données.'
   return 'Erreur du serveur.'
@@ -24,7 +58,7 @@ function errorMessage(status: number): string {
 
 export async function syncNow(): Promise<void> {
   clearTimeout(timer)
-  if (!user.name) return
+  if (!user.name || access.needed) return
   if (inflight) {
     again = true
     return
@@ -39,6 +73,7 @@ export async function syncNow(): Promise<void> {
       body: JSON.stringify({ name: user.name, progress: syncedPart() }),
     })
     if (!res.ok) {
+      if (res.status === 401) access.needed = true
       syncState.status = 'error'
       syncState.message = errorMessage(res.status)
       return
@@ -94,5 +129,5 @@ export function startSync(): void {
   watch(revision, scheduleSync)
   window.addEventListener('online', () => void syncNow())
   document.addEventListener('visibilitychange', () => void syncNow())
-  void syncNow()
+  void checkAccess().then(syncNow)
 }

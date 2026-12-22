@@ -180,3 +180,4 @@ button.primary.big { width: 100%; padding: 0.9rem; font-size: 1.1rem; margin-top
 .account .error { color: var(--bad); }
 .account .offline { color: var(--warn); }
 .account-actions { display: flex; flex-wrap: wrap; gap: 0.5rem; }
+.form-error { color: var(--bad); margin: 0; }

@@ -5,6 +5,7 @@ Personal French grammar trainer (PWA, Vite + Vue 3 + TS) with a small Go backend
 ## Users and sync
 
 - The only "authentication" is a name the user types (user's explicit decision; the UI says so). Names are matched case-insensitively after whitespace trimming; stored as `data/<sha256(lowercase name)>.json`. `--max-users` (default 50) caps account creation.
+- `PAPOTE_ACCESS_CODE` (env) gates `/api/sync`: `POST /api/access {code}` sets an HttpOnly, SameSite=Strict cookie (`papote_access`, path `/api`, HMAC of the code, never the code itself, 1 year, renewed on every sync; Secure when TLS or `X-Forwarded-Proto: https`). `GET /api/access` → `{required, granted}`. Wrong codes: global limit of 5/min. Static files stay public. Unset = open API.
 - The browser stays offline-first: progress lives in localStorage and is synced via `POST /api/sync` (`{name, progress}` → merged `{name, progress}`), debounced 2 s after each answer, on start, on `online` and on `visibilitychange`.
 - Synced: `rules`, `exercises`, `days`, `resetAt`. Per device only: `settings`, `selectedTopics`, `recent`.
 - Merge (`internal/store/progress.go`): per rule the newest `updated` wins; exercise counters and per-device day counters (`days[date][deviceId]`) take the max; `resetAt` hides older rules/exercises but keeps days (streak). Never replace server state wholesale.

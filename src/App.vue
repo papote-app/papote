@@ -2,7 +2,7 @@
 import { ref } from 'vue'
 import { topics } from './lib/content'
 import { syncTopics } from './lib/store'
-import { startSync, user } from './lib/sync'
+import { access, startSync, user } from './lib/sync'
 import NameView from './components/NameView.vue'
 import HomeView from './components/HomeView.vue'
 import PracticeView from './components/PracticeView.vue'
@@ -17,13 +17,13 @@ startSync()
 <template>
   <header class="topbar">
     <button class="brand" @click="view = 'home'">papote</button>
-    <nav v-if="user.name">
+    <nav v-if="user.name && !access.needed">
       <button :class="{ active: view === 'home' }" @click="view = 'home'">Thèmes</button>
       <button :class="{ active: view === 'progress' }" @click="view = 'progress'">Progrès</button>
     </nav>
   </header>
   <main>
-    <NameView v-if="!user.name" />
+    <NameView v-if="!user.name || access.needed" />
     <HomeView v-else-if="view === 'home'" @start="view = 'practice'" />
     <PracticeView v-else-if="view === 'practice'" @exit="view = 'home'" />
     <ProgressView v-else />

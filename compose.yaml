@@ -4,6 +4,8 @@ services:
       context: .
       dockerfile: Containerfile
     image: papote
+    environment:
+      PAPOTE_ACCESS_CODE: ${PAPOTE_ACCESS_CODE:-}
     ports:
       - "8080:8080"
     volumes:

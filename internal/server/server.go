@@ -22,9 +22,12 @@ func init() {
 	_ = mime.AddExtensionType(".webmanifest", "application/manifest+json")
 }
 
-func New(root fs.FS, st *store.Store) http.Handler {
+func New(root fs.FS, st *store.Store, accessCode string) http.Handler {
+	a := newAccess(accessCode)
 	mux := http.NewServeMux()
-	mux.Handle("POST /api/sync", syncHandler(st))
+	mux.HandleFunc("GET /api/access", a.statusHandler)
+	mux.HandleFunc("POST /api/access", a.loginHandler)
+	mux.Handle("POST /api/sync", a.require(syncHandler(st)))
 	mux.HandleFunc("/api/", func(w http.ResponseWriter, r *http.Request) {
 		writeError(w, http.StatusNotFound, "not found")
 	})
@@ -70,20 +73,8 @@ type syncRequest struct {
 
 func syncHandler(st *store.Store) http.Handler {
 	return http.HandlerFunc(func(w http.ResponseWriter, r *http.Request) {
-		if ct, _, _ := mime.ParseMediaType(r.Header.Get("Content-Type")); ct != "application/json" {
-			writeError(w, http.StatusUnsupportedMediaType, "expected application/json")
-			return
-		}
-		dec := json.NewDecoder(http.MaxBytesReader(w, r.Body, maxBody))
-		dec.DisallowUnknownFields()
 		var req syncRequest
-		if err := dec.Decode(&req); err != nil {
-			var tooBig *http.MaxBytesError
-			if errors.As(err, &tooBig) {
-				writeError(w, http.StatusRequestEntityTooLarge, "request too large")
-			} else {
-				writeError(w, http.StatusBadRequest, "invalid json")
-			}
+		if !decodeJSON(w, r, maxBody, &req) {
 			return
 		}
 		user, err := st.Sync(req.Name, req.Progress, time.Now())
@@ -101,6 +92,25 @@ func syncHandler(st *store.Store) http.Handler {
 			writeJSON(w, http.StatusOK, user)
 		}
 	})
+}
+
+func decodeJSON(w http.ResponseWriter, r *http.Request, limit int64, v any) bool {
+	if ct, _, _ := mime.ParseMediaType(r.Header.Get("Content-Type")); ct != "application/json" {
+		writeError(w, http.StatusUnsupportedMediaType, "expected application/json")
+		return false
+	}
+	dec := json.NewDecoder(http.MaxBytesReader(w, r.Body, limit))
+	dec.DisallowUnknownFields()
+	if err := dec.Decode(v); err != nil {
+		var tooBig *http.MaxBytesError
+		if errors.As(err, &tooBig) {
+			writeError(w, http.StatusRequestEntityTooLarge, "request too large")
+		} else {
+			writeError(w, http.StatusBadRequest, "invalid json")
+		}
+		return false
+	}
+	return true
 }
 
 func writeJSON(w http.ResponseWriter, status int, v any) {
