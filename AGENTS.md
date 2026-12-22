@@ -25,6 +25,7 @@ UI language is French throughout. Exceptions on purpose: the German sentence `tr
 - `cmd/papote` + `internal/`: Go 1.24 binary with `serve` (static files from `dist/` plus `/api/sync`, CSP + cache headers; `--data` dir for user files), `validate` (content checks, strict JSON) and `import-vocab`. Keep dependencies at versions that support Go 1.24 (installed via Debian); run Go with `GOTOOLCHAIN=local` so no newer toolchain gets downloaded.
 - `Containerfile`: node build → go build/test → scratch image, runs as nobody on :8080. HTTPS must come from a reverse proxy (needed for the PWA on phones).
 - `.github/workflows/container.yml` builds the image on every push and PR and publishes it to `ghcr.io/papote-app/papote` from `main` (`latest`) and `v*` tags (amd64 only).
+- `.github/dependabot.yml`: weekly updates (Sunday, 7-day cooldown) for npm, gomod, Docker and Actions; Go-1.24-incompatible versions (golang image ≥ 1.25, x/text ≥ 0.35) are ignored, adjust when moving to a newer Go.
 
 ## Generating content (main recurring task)
 
