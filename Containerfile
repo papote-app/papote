@@ -8,7 +8,7 @@ COPY src src
 COPY content content
 RUN npm run build:web
 
-FROM docker.io/library/golang:1.24-alpine AS bin
+FROM docker.io/library/golang:1.25-alpine AS bin
 WORKDIR /src
 COPY go.mod go.sum ./
 RUN go mod download
