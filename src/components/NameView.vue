@@ -42,7 +42,7 @@ async function submit() {
   <section class="card name-view">
     <h1>Bonjour&nbsp;!</h1>
     <p v-if="askName">Comment tu t'appelles&nbsp;? Avec le même nom, tu retrouves tes progrès sur tous tes appareils.</p>
-    <p v-else>Pour synchroniser tes progrès sur cet appareil, saisis le code d'accès.</p>
+    <p v-else>Saisis à nouveau le code d'accès pour synchroniser tes progrès.</p>
     <form @submit.prevent="submit">
       <input
         v-if="askName"

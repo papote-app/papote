@@ -14,7 +14,7 @@ import (
 	"papote/internal/store"
 )
 
-const csp = "default-src 'self'; img-src 'self' data:; object-src 'none'; base-uri 'none'; frame-ancestors 'none'; form-action 'none'"
+const csp = "default-src 'self'; img-src 'self' data:; object-src 'none'; base-uri 'none'; frame-ancestors 'none'; form-action 'self'"
 
 const maxBody = 2 << 20
 
@@ -28,10 +28,11 @@ func New(root fs.FS, st *store.Store, accessCode string) http.Handler {
 	mux.HandleFunc("GET /api/access", a.statusHandler)
 	mux.HandleFunc("POST /api/access", a.loginHandler)
 	mux.Handle("POST /api/sync", a.require(syncHandler(st)))
+	mux.HandleFunc("POST /access", a.formHandler)
 	mux.HandleFunc("/api/", func(w http.ResponseWriter, r *http.Request) {
 		writeError(w, http.StatusNotFound, "not found")
 	})
-	mux.Handle("/", Static(root))
+	mux.Handle("/", a.gate(Static(root)))
 	return http.HandlerFunc(func(w http.ResponseWriter, r *http.Request) {
 		h := w.Header()
 		h.Set("X-Content-Type-Options", "nosniff")

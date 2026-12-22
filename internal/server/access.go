@@ -1,14 +1,31 @@
 package server
 
 import (
+	"bytes"
 	"crypto/hmac"
 	"crypto/sha256"
+	"embed"
 	"encoding/hex"
+	"html/template"
+	"io/fs"
 	"net/http"
 	"strings"
 	"sync"
 	"time"
 )
+
+//go:embed gate
+var gateFiles embed.FS
+
+var loginPage = template.Must(template.ParseFS(gateFiles, "gate/login.html"))
+
+var publicPaths = map[string]bool{
+	"/access.css":           true,
+	"/manifest.webmanifest": true,
+	"/icon.svg":             true,
+	"/icon-192.png":         true,
+	"/icon-512.png":         true,
+}
 
 const (
 	accessCookie   = "papote_access"
@@ -53,7 +70,7 @@ func (a *access) setCookie(w http.ResponseWriter, r *http.Request) {
 	http.SetCookie(w, &http.Cookie{
 		Name:     accessCookie,
 		Value:    a.token,
-		Path:     "/api",
+		Path:     "/",
 		MaxAge:   int(accessMaxAge.Seconds()),
 		HttpOnly: true,
 		Secure:   r.TLS != nil || r.Header.Get("X-Forwarded-Proto") == "https",
@@ -102,14 +119,79 @@ func (a *access) loginHandler(w http.ResponseWriter, r *http.Request) {
 		writeError(w, http.StatusTooManyRequests, "too many attempts")
 		return
 	}
-	given := newAccess(strings.TrimSpace(req.Code)).token
-	if !hmac.Equal([]byte(given), []byte(a.token)) {
-		a.recordFailure()
+	if !a.check(req.Code) {
 		writeError(w, http.StatusUnauthorized, "wrong access code")
 		return
 	}
 	a.setCookie(w, r)
 	w.WriteHeader(http.StatusNoContent)
+}
+
+func (a *access) check(code string) bool {
+	given := newAccess(strings.TrimSpace(code)).token
+	if !hmac.Equal([]byte(given), []byte(a.token)) {
+		a.recordFailure()
+		return false
+	}
+	return true
+}
+
+func (a *access) formHandler(w http.ResponseWriter, r *http.Request) {
+	if !a.required() {
+		http.Redirect(w, r, "/", http.StatusSeeOther)
+		return
+	}
+	r.Body = http.MaxBytesReader(w, r.Body, 4<<10)
+	if err := r.ParseForm(); err != nil {
+		renderLogin(w, http.StatusBadRequest, "Requête invalide.")
+		return
+	}
+	if !a.allowAttempt() {
+		renderLogin(w, http.StatusTooManyRequests, "Trop d'essais. Réessaie dans une minute.")
+		return
+	}
+	if !a.check(r.PostForm.Get("code")) {
+		renderLogin(w, http.StatusUnauthorized, "Ce code d'accès n'est pas le bon.")
+		return
+	}
+	a.setCookie(w, r)
+	http.Redirect(w, r, "/", http.StatusSeeOther)
+}
+
+func renderLogin(w http.ResponseWriter, status int, msg string) {
+	var buf bytes.Buffer
+	if err := loginPage.Execute(&buf, struct{ Error string }{msg}); err != nil {
+		http.Error(w, "internal error", http.StatusInternalServerError)
+		return
+	}
+	w.Header().Set("Content-Type", "text/html; charset=utf-8")
+	w.Header().Set("Cache-Control", "no-store")
+	w.WriteHeader(status)
+	_, _ = w.Write(buf.Bytes())
+}
+
+// gate keeps the app itself behind the access code. Manifest and icons stay
+// public because browsers fetch them without cookies.
+func (a *access) gate(next http.Handler) http.Handler {
+	css, _ := fs.ReadFile(gateFiles, "gate/access.css")
+	return http.HandlerFunc(func(w http.ResponseWriter, r *http.Request) {
+		if r.URL.Path == "/access.css" {
+			w.Header().Set("Content-Type", "text/css; charset=utf-8")
+			w.Header().Set("Cache-Control", "no-cache")
+			_, _ = w.Write(css)
+			return
+		}
+		if a.granted(r) || publicPaths[r.URL.Path] || (r.Method != http.MethodGet && r.Method != http.MethodHead) {
+			next.ServeHTTP(w, r)
+			return
+		}
+		if r.Header.Get("Sec-Fetch-Mode") == "navigate" || strings.Contains(r.Header.Get("Accept"), "text/html") {
+			renderLogin(w, http.StatusUnauthorized, "")
+			return
+		}
+		w.Header().Set("Cache-Control", "no-store")
+		http.Error(w, "access code required", http.StatusUnauthorized)
+	})
 }
 
 func (a *access) require(next http.Handler) http.Handler {

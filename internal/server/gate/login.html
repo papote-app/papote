@@ -1,0 +1,24 @@
+<!DOCTYPE html>
+<html lang="fr">
+<head>
+<meta charset="utf-8">
+<meta name="viewport" content="width=device-width, initial-scale=1">
+<meta name="theme-color" content="#1d3557">
+<title>papote</title>
+<link rel="icon" href="/icon.svg" type="image/svg+xml">
+<link rel="stylesheet" href="/access.css">
+</head>
+<body>
+<header>papote</header>
+<main>
+<h1>Bonjour&nbsp;!</h1>
+<p>Pour utiliser papote, saisis le code d'accès.</p>
+<form method="post" action="/access">
+<input type="password" name="code" required autofocus autocomplete="current-password" autocapitalize="off" spellcheck="false" enterkeyhint="go" placeholder="Code d'accès" aria-label="Code d'accès">
+{{if .Error}}<p class="error" role="alert">{{.Error}}</p>{{end}}
+<button type="submit">Entrer</button>
+</form>
+<p class="small">Le code est demandé une seule fois par appareil.</p>
+</main>
+</body>
+</html>
