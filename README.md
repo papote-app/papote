@@ -42,7 +42,7 @@ The app is then available at http://localhost:8080.
 
 ## Prebuilt image
 
-GitHub Actions publishes `ghcr.io/mejo-/papote` (linux/amd64): `latest` on every push to `main`, `X.Y.Z` and `X.Y` for version tags like `v1.2.0` (`git tag v1.2.0 && git push origin v1.2.0`).
+GitHub Actions publishes `ghcr.io/papote-app/papote` (linux/amd64): `latest` on every push to `main`, `X.Y.Z` and `X.Y` for version tags like `v1.2.0` (`git tag v1.2.0 && git push origin v1.2.0`).
 Pull requests are only built, not published.
 
 To run it without the source code, use this `compose.yaml`:
@@ -50,7 +50,7 @@ To run it without the source code, use this `compose.yaml`:
 ```yaml
 services:
   papote:
-    image: ghcr.io/mejo-/papote:latest
+    image: ghcr.io/papote-app/papote:latest
     ports:
       - "8080:8080"
     volumes:
