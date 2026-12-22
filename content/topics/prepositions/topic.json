@@ -1,0 +1,205 @@
+{
+  "id": "prepositions",
+  "title": "Prépositions : à, en, au, dans, sur, chez",
+  "description": "Lieux, pays, temps, transports et expressions figées",
+  "rules": [
+    {
+      "id": "a-ville",
+      "label": {
+        "fr": "à + ville",
+        "de": "à + Stadt"
+      },
+      "explanation": {
+        "fr": "Devant un nom de ville, on utilise à, qu'on y soit ou qu'on y aille : à Paris, à Berlin. Pour l'origine : de Paris, d'Amsterdam.",
+        "de": "Vor Städten steht à, egal ob man dort ist oder hinfährt: à Paris, à Berlin. Herkunft: de Paris, d'Amsterdam."
+      }
+    },
+    {
+      "id": "en-pays-fem",
+      "label": {
+        "fr": "en + pays féminin / région / continent",
+        "de": "en + weibliches Land / Region / Kontinent"
+      },
+      "explanation": {
+        "fr": "Les pays et les régions féminins (souvent terminés par -e) ainsi que les continents prennent en : en France, en Bretagne, en Asie. Les pays masculins qui commencent par une voyelle aussi : en Iran, en Israël.",
+        "de": "Weibliche Länder und Regionen (meist auf -e) sowie Kontinente stehen mit en: en France, en Bretagne, en Asie. Auch männliche Länder mit Vokal am Anfang: en Iran, en Israël."
+      }
+    },
+    {
+      "id": "au-pays-masc",
+      "label": {
+        "fr": "au + pays masculin",
+        "de": "au + männliches Land"
+      },
+      "explanation": {
+        "fr": "Les pays masculins qui commencent par une consonne prennent au (= à + le) : au Japon, au Canada, au Portugal. Attention : le Mexique, le Cambodge et le Mozambique sont masculins, même s'ils se terminent par -e.",
+        "de": "Männliche Länder, die mit Konsonant beginnen, stehen mit au (= à + le): au Japon, au Canada, au Portugal. Vorsicht: le Mexique, le Cambodge, le Mozambique sind männlich, obwohl sie auf -e enden."
+      }
+    },
+    {
+      "id": "aux-pays-pl",
+      "label": {
+        "fr": "aux + pays au pluriel",
+        "de": "aux + Land im Plural"
+      },
+      "explanation": {
+        "fr": "Les pays au pluriel prennent aux (= à + les) : aux États-Unis, aux Pays-Bas, aux Philippines.",
+        "de": "Länder im Plural stehen mit aux (= à + les): aux États-Unis, aux Pays-Bas, aux Philippines."
+      }
+    },
+    {
+      "id": "de-origine",
+      "label": {
+        "fr": "de / d' / du / des : l'origine",
+        "de": "de / d' / du / des: Herkunft"
+      },
+      "explanation": {
+        "fr": "L'origine suit la même logique que à/en/au/aux : à Paris → de Paris, en France → de France, en Italie → d'Italie, au Japon → du Japon, aux États-Unis → des États-Unis.",
+        "de": "Die Herkunft spiegelt à/en/au/aux: à Paris → de Paris, en France → de France, en Italie → d'Italie, au Japon → du Japon, aux États-Unis → des États-Unis."
+      }
+    },
+    {
+      "id": "en-transport",
+      "label": {
+        "fr": "en + véhicule (on est dedans)",
+        "de": "en + Fahrzeug (man sitzt drin)"
+      },
+      "explanation": {
+        "fr": "Pour les moyens de transport dans lesquels on est assis : en voiture, en train, en bus, en avion, en métro, en taxi, en bateau. Quand on parle du véhicule concret (avec un article), on dit dans : dans le train.",
+        "de": "Verkehrsmittel, in denen man sitzt: en voiture, en train, en bus, en avion, en métro, en taxi, en bateau. Ist das konkrete Fahrzeug gemeint (mit Artikel), heißt es dans: dans le train."
+      }
+    },
+    {
+      "id": "a-transport",
+      "label": {
+        "fr": "à + sans habitacle",
+        "de": "à + Fortbewegung ohne Kabine"
+      },
+      "explanation": {
+        "fr": "Quand on est assis sur quelque chose ou qu'on marche : à pied, à vélo, à cheval. On entend souvent « en vélo », mais c'est considéré comme familier.",
+        "de": "Wenn man auf etwas sitzt oder geht: à pied, à vélo, à cheval. « en vélo » hört man oft, gilt aber als umgangssprachlich."
+      }
+    },
+    {
+      "id": "en-moment",
+      "label": {
+        "fr": "en + mois / année / saison",
+        "de": "en + Monat / Jahr / Jahreszeit"
+      },
+      "explanation": {
+        "fr": "Les mois, les années et les saisons prennent en : en mai, en 2019, en été, en automne, en hiver. Seule exception : au printemps.",
+        "de": "Monate, Jahreszahlen und Jahreszeiten stehen mit en: en mai, en 2019, en été, en automne, en hiver. Einzige Ausnahme: au printemps."
+      }
+    },
+    {
+      "id": "au-printemps-siecle",
+      "label": {
+        "fr": "au + printemps / siècle",
+        "de": "au + printemps / Jahrhundert"
+      },
+      "explanation": {
+        "fr": "au printemps (l'exception parmi les saisons), au XIXe siècle, au Moyen Âge.",
+        "de": "au printemps (Ausnahme unter den Jahreszeiten), au XIXe siècle, au Moyen Âge."
+      }
+    },
+    {
+      "id": "dans-annees",
+      "label": {
+        "fr": "dans les années + décennie",
+        "de": "dans les années + Jahrzehnt"
+      },
+      "explanation": {
+        "fr": "Pour les décennies : dans les années 80, dans les années 2000.",
+        "de": "Für Jahrzehnte: dans les années 80, dans les années 2000."
+      }
+    },
+    {
+      "id": "a-heure",
+      "label": {
+        "fr": "à + heure",
+        "de": "à + Uhrzeit"
+      },
+      "explanation": {
+        "fr": "Devant une heure, on utilise à : à 8 heures, à midi, à minuit.",
+        "de": "Uhrzeiten stehen mit à: à 8 heures, à midi, à minuit."
+      }
+    },
+    {
+      "id": "dans-delai",
+      "label": {
+        "fr": "dans + durée = à partir de maintenant",
+        "de": "dans + Zeitspanne = in (ab jetzt)"
+      },
+      "explanation": {
+        "fr": "dans indique quand quelque chose va se passer dans le futur : Le film commence dans dix minutes (dix minutes à partir de maintenant).",
+        "de": "dans gibt an, wann etwas in der Zukunft passiert: Le film commence dans dix minutes (in zehn Minuten, ab jetzt gerechnet)."
+      }
+    },
+    {
+      "id": "en-duree",
+      "label": {
+        "fr": "en + durée = temps nécessaire",
+        "de": "en + Zeitspanne = innerhalb von"
+      },
+      "explanation": {
+        "fr": "en indique le temps qu'il faut pour faire quelque chose : J'ai lu ce livre en deux jours (il m'a fallu deux jours).",
+        "de": "en gibt an, wie lange man für etwas braucht: J'ai lu ce livre en deux jours (ich habe zwei Tage dafür gebraucht)."
+      }
+    },
+    {
+      "id": "dans-interieur",
+      "label": {
+        "fr": "dans + article = à l'intérieur",
+        "de": "dans + Artikel = in etwas drin"
+      },
+      "explanation": {
+        "fr": "dans s'utilise pour l'intérieur d'un espace délimité, en général avec un article ou un possessif : dans le tiroir, dans mon sac, dans le bus, dans la rue, dans le journal, dans une entreprise.",
+        "de": "dans für das Innere von etwas Begrenztem, meist mit Artikel oder Possessiv: dans le tiroir, dans mon sac, dans le bus, dans la rue, dans le journal, dans une entreprise."
+      }
+    },
+    {
+      "id": "a-lieu",
+      "label": {
+        "fr": "à la / à l' / au / aux + lieu",
+        "de": "à la / à l' / au / aux + Ort"
+      },
+      "explanation": {
+        "fr": "Pour les lieux et les établissements où l'on est ou où l'on va : à la gare, à l'école, au cinéma, aux toilettes. à + le = au, à + les = aux, devant une voyelle : à l'.",
+        "de": "Orte und Einrichtungen, an denen man ist oder zu denen man geht: à la gare, à l'école, au cinéma, aux toilettes. à + le = au, à + les = aux, vor Vokal à l'."
+      }
+    },
+    {
+      "id": "sur-surface",
+      "label": {
+        "fr": "sur = surface / en ligne / sujet",
+        "de": "sur = auf / im Netz / über (Thema)"
+      },
+      "explanation": {
+        "fr": "sur s'utilise pour une surface (sur la table), les places, les ponts et les routes sans murs (sur la place, sur le pont, sur l'autoroute), Internet et les sites (sur Internet, sur le site) et les sujets (un livre sur l'histoire). Mais : dans la rue.",
+        "de": "sur für Oberflächen (sur la table), Plätze, Brücken und Straßen ohne Häuserwände (sur la place, sur le pont, sur l'autoroute), Internet und Websites (sur Internet, sur le site) und Themen (un livre sur l'histoire). Aber: dans la rue."
+      }
+    },
+    {
+      "id": "chez-personne",
+      "label": {
+        "fr": "chez + personne",
+        "de": "chez + Person"
+      },
+      "explanation": {
+        "fr": "Pour aller ou être chez une personne ou un professionnel, on utilise chez : chez moi, chez Marie, chez le médecin. Pour le lieu lui-même, on utilise à : chez le boulanger, mais à la boulangerie. On entend souvent « au coiffeur, au médecin », mais c'est familier.",
+        "de": "Bei oder zu Personen steht chez: chez moi, chez Marie, chez le médecin. Beim Ort selbst steht à: chez le boulanger, aber à la boulangerie. « au coiffeur, au médecin » hört man oft, gilt aber als umgangssprachlich."
+      }
+    },
+    {
+      "id": "en-expression",
+      "label": {
+        "fr": "en dans les expressions figées",
+        "de": "en in festen Wendungen"
+      },
+      "explanation": {
+        "fr": "Expressions figées avec en (sans article) : en vacances, en retard, en avance, en panne, en colère, en réunion, en travaux, en grève, en terrasse, en français.",
+        "de": "Feste Ausdrücke mit en (ohne Artikel): en vacances, en retard, en avance, en panne, en colère, en réunion, en travaux, en grève, en terrasse, en français."
+      }
+    }
+  ]
+}

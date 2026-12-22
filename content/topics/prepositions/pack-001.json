@@ -1,0 +1,1336 @@
+{
+  "topic": "prepositions",
+  "exercises": [
+    {
+      "id": "prep-001",
+      "text": "L'été prochain, nous partons {0} Portugal, puis nous passerons quelques jours {1} Lisbonne {2} des amis.",
+      "gaps": [
+        {
+          "answers": [
+            "au"
+          ],
+          "rule": "au-pays-masc"
+        },
+        {
+          "answers": [
+            "à"
+          ],
+          "rule": "a-ville"
+        },
+        {
+          "answers": [
+            "chez"
+          ],
+          "rule": "chez-personne"
+        }
+      ],
+      "translation": "Nächsten Sommer fahren wir nach Portugal, dann verbringen wir ein paar Tage bei Freunden in Lissabon."
+    },
+    {
+      "id": "prep-002",
+      "text": "Ma sœur habite {0} Suisse depuis trois ans, mais elle travaille souvent {1} Allemagne.",
+      "gaps": [
+        {
+          "answers": [
+            "en"
+          ],
+          "rule": "en-pays-fem"
+        },
+        {
+          "answers": [
+            "en"
+          ],
+          "rule": "en-pays-fem"
+        }
+      ],
+      "translation": "Meine Schwester wohnt seit drei Jahren in der Schweiz, arbeitet aber oft in Deutschland."
+    },
+    {
+      "id": "prep-003",
+      "text": "Il a fait ses études {0} États-Unis avant de s'installer {1} Canada.",
+      "gaps": [
+        {
+          "answers": [
+            "aux"
+          ],
+          "rule": "aux-pays-pl"
+        },
+        {
+          "answers": [
+            "au"
+          ],
+          "rule": "au-pays-masc"
+        }
+      ],
+      "translation": "Er hat in den USA studiert, bevor er sich in Kanada niedergelassen hat."
+    },
+    {
+      "id": "prep-004",
+      "text": "Tu viens {0} Mexique ou {1}Espagne ?",
+      "gaps": [
+        {
+          "answers": [
+            "du"
+          ],
+          "rule": "de-origine"
+        },
+        {
+          "answers": [
+            "d'"
+          ],
+          "rule": "de-origine"
+        }
+      ],
+      "translation": "Kommst du aus Mexiko oder aus Spanien?"
+    },
+    {
+      "id": "prep-005",
+      "text": "On va {0} cinéma ce soir ? Le film commence {1} vingt minutes.",
+      "gaps": [
+        {
+          "answers": [
+            "au"
+          ],
+          "rule": "a-lieu"
+        },
+        {
+          "answers": [
+            "dans"
+          ],
+          "rule": "dans-delai"
+        }
+      ],
+      "translation": "Gehen wir heute Abend ins Kino? Der Film fängt in zwanzig Minuten an."
+    },
+    {
+      "id": "prep-006",
+      "text": "J'ai lu tout le roman {0} un week-end, tellement l'histoire était captivante.",
+      "gaps": [
+        {
+          "answers": [
+            "en"
+          ],
+          "rule": "en-duree"
+        }
+      ],
+      "translation": "Ich habe den ganzen Roman an einem Wochenende gelesen, so fesselnd war die Geschichte."
+    },
+    {
+      "id": "prep-007",
+      "text": "Le médecin m'a dit de revenir {0} deux semaines pour un contrôle.",
+      "gaps": [
+        {
+          "answers": [
+            "dans"
+          ],
+          "rule": "dans-delai"
+        }
+      ],
+      "translation": "Der Arzt hat mir gesagt, ich solle in zwei Wochen zur Kontrolle wiederkommen."
+    },
+    {
+      "id": "prep-008",
+      "text": "Je vais {0} travail {1} vélo quand il ne pleut pas.",
+      "gaps": [
+        {
+          "answers": [
+            "au"
+          ],
+          "rule": "a-lieu"
+        },
+        {
+          "answers": [
+            "à"
+          ],
+          "rule": "a-transport"
+        }
+      ],
+      "translation": "Ich fahre mit dem Fahrrad zur Arbeit, wenn es nicht regnet."
+    },
+    {
+      "id": "prep-009",
+      "text": "Quand il pleut, je préfère aller au bureau {0} métro.",
+      "gaps": [
+        {
+          "answers": [
+            "en"
+          ],
+          "rule": "en-transport"
+        }
+      ],
+      "translation": "Wenn es regnet, fahre ich lieber mit der U-Bahn ins Büro."
+    },
+    {
+      "id": "prep-010",
+      "text": "Ils ont traversé toute la ville {0} pied, ça leur a pris une heure.",
+      "gaps": [
+        {
+          "answers": [
+            "à"
+          ],
+          "rule": "a-transport"
+        }
+      ],
+      "translation": "Sie haben die ganze Stadt zu Fuß durchquert, das hat eine Stunde gedauert."
+    },
+    {
+      "id": "prep-011",
+      "text": "Je crois que j'ai laissé mes clés {0} la voiture.",
+      "gaps": [
+        {
+          "answers": [
+            "dans"
+          ],
+          "rule": "dans-interieur"
+        }
+      ],
+      "translation": "Ich glaube, ich habe meine Schlüssel im Auto gelassen."
+    },
+    {
+      "id": "prep-012",
+      "text": "Pose les assiettes {0} la table, s'il te plaît.",
+      "gaps": [
+        {
+          "answers": [
+            "sur"
+          ],
+          "rule": "sur-surface"
+        }
+      ],
+      "translation": "Stell bitte die Teller auf den Tisch."
+    },
+    {
+      "id": "prep-013",
+      "text": "J'ai trouvé cette recette {0} Internet, elle est super facile.",
+      "gaps": [
+        {
+          "answers": [
+            "sur"
+          ],
+          "rule": "sur-surface"
+        }
+      ],
+      "translation": "Ich habe dieses Rezept im Internet gefunden, es ist super einfach."
+    },
+    {
+      "id": "prep-014",
+      "text": "Ce soir, je dors {0} mes parents : mon appartement est {1} travaux.",
+      "gaps": [
+        {
+          "answers": [
+            "chez"
+          ],
+          "rule": "chez-personne"
+        },
+        {
+          "answers": [
+            "en"
+          ],
+          "rule": "en-expression"
+        }
+      ],
+      "translation": "Heute Nacht schlafe ich bei meinen Eltern: In meiner Wohnung wird renoviert."
+    },
+    {
+      "id": "prep-015",
+      "text": "Je dois passer {0} pharmacie avant d'aller {1} médecin.",
+      "gaps": [
+        {
+          "answers": [
+            "à la"
+          ],
+          "rule": "a-lieu"
+        },
+        {
+          "answers": [
+            "chez le"
+          ],
+          "rule": "chez-personne"
+        }
+      ],
+      "translation": "Ich muss bei der Apotheke vorbei, bevor ich zum Arzt gehe."
+    },
+    {
+      "id": "prep-016",
+      "text": "Mon grand-père est né {0} 1948, {1} Bretagne.",
+      "gaps": [
+        {
+          "answers": [
+            "en"
+          ],
+          "rule": "en-moment"
+        },
+        {
+          "answers": [
+            "en"
+          ],
+          "rule": "en-pays-fem"
+        }
+      ],
+      "translation": "Mein Großvater wurde 1948 in der Bretagne geboren."
+    },
+    {
+      "id": "prep-017",
+      "text": "{0} printemps, les parcs de Paris sont magnifiques.",
+      "gaps": [
+        {
+          "answers": [
+            "Au"
+          ],
+          "rule": "au-printemps-siecle"
+        }
+      ],
+      "translation": "Im Frühling sind die Pariser Parks wunderschön."
+    },
+    {
+      "id": "prep-018",
+      "text": "Nous prenons toujours nos congés {0} août.",
+      "gaps": [
+        {
+          "answers": [
+            "en"
+          ],
+          "rule": "en-moment"
+        }
+      ],
+      "translation": "Wir nehmen unseren Urlaub immer im August."
+    },
+    {
+      "id": "prep-019",
+      "text": "{0} hiver, il fait nuit très tôt {1} Norvège.",
+      "gaps": [
+        {
+          "answers": [
+            "En"
+          ],
+          "rule": "en-moment"
+        },
+        {
+          "answers": [
+            "en"
+          ],
+          "rule": "en-pays-fem"
+        }
+      ],
+      "translation": "Im Winter wird es in Norwegen sehr früh dunkel."
+    },
+    {
+      "id": "prep-020",
+      "text": "Cette cathédrale a été construite {0} XIIIe siècle.",
+      "gaps": [
+        {
+          "answers": [
+            "au"
+          ],
+          "rule": "au-printemps-siecle"
+        }
+      ],
+      "translation": "Diese Kathedrale wurde im 13. Jahrhundert erbaut."
+    },
+    {
+      "id": "prep-021",
+      "text": "Mes parents se sont rencontrés {0} années 70, {1} Marseille.",
+      "gaps": [
+        {
+          "answers": [
+            "dans les"
+          ],
+          "rule": "dans-annees"
+        },
+        {
+          "answers": [
+            "à"
+          ],
+          "rule": "a-ville"
+        }
+      ],
+      "translation": "Meine Eltern haben sich in den 70er-Jahren in Marseille kennengelernt."
+    },
+    {
+      "id": "prep-022",
+      "text": "Le train pour Lyon part {0} 18 h 45, ne sois pas {1} retard !",
+      "gaps": [
+        {
+          "answers": [
+            "à"
+          ],
+          "rule": "a-heure"
+        },
+        {
+          "answers": [
+            "en"
+          ],
+          "rule": "en-expression"
+        }
+      ],
+      "translation": "Der Zug nach Lyon fährt um 18:45 Uhr ab, komm nicht zu spät!"
+    },
+    {
+      "id": "prep-023",
+      "text": "Excuse-moi, je ne parle pas bien anglais. On peut continuer {0} français ?",
+      "gaps": [
+        {
+          "answers": [
+            "en"
+          ],
+          "rule": "en-expression"
+        }
+      ],
+      "translation": "Entschuldige, ich spreche nicht gut Englisch. Können wir auf Französisch weitermachen?"
+    },
+    {
+      "id": "prep-024",
+      "text": "Ma voiture est tombée {0} panne {1}autoroute.",
+      "gaps": [
+        {
+          "answers": [
+            "en"
+          ],
+          "rule": "en-expression"
+        },
+        {
+          "answers": [
+            "sur l'"
+          ],
+          "rule": "sur-surface"
+        }
+      ],
+      "translation": "Mein Auto ist auf der Autobahn liegen geblieben."
+    },
+    {
+      "id": "prep-025",
+      "text": "Hier soir, j'ai regardé un documentaire passionnant {0} les abeilles.",
+      "gaps": [
+        {
+          "answers": [
+            "sur"
+          ],
+          "rule": "sur-surface"
+        }
+      ],
+      "translation": "Gestern Abend habe ich eine spannende Dokumentation über Bienen gesehen."
+    },
+    {
+      "id": "prep-026",
+      "text": "Il y avait beaucoup de monde {0} la rue à cause du marché de Noël.",
+      "gaps": [
+        {
+          "answers": [
+            "dans"
+          ],
+          "rule": "dans-interieur"
+        }
+      ],
+      "translation": "Wegen des Weihnachtsmarkts waren viele Leute auf der Straße."
+    },
+    {
+      "id": "prep-027",
+      "text": "Ma fille aimerait faire un stage {0} Japon ou {1} Corée du Sud.",
+      "gaps": [
+        {
+          "answers": [
+            "au"
+          ],
+          "rule": "au-pays-masc"
+        },
+        {
+          "answers": [
+            "en"
+          ],
+          "rule": "en-pays-fem"
+        }
+      ],
+      "translation": "Meine Tochter würde gern ein Praktikum in Japan oder in Südkorea machen."
+    },
+    {
+      "id": "prep-028",
+      "text": "Nous avons fait du vélo partout {0} Pays-Bas.",
+      "gaps": [
+        {
+          "answers": [
+            "aux"
+          ],
+          "rule": "aux-pays-pl"
+        }
+      ],
+      "translation": "Wir sind in den Niederlanden überall Fahrrad gefahren."
+    },
+    {
+      "id": "prep-029",
+      "text": "Il est rentré {0} Philippines la semaine dernière, complètement épuisé.",
+      "gaps": [
+        {
+          "answers": [
+            "des"
+          ],
+          "rule": "de-origine"
+        }
+      ],
+      "translation": "Er ist letzte Woche völlig erschöpft von den Philippinen zurückgekommen."
+    },
+    {
+      "id": "prep-030",
+      "text": "Ce vin vient directement {0} Bordeaux.",
+      "gaps": [
+        {
+          "answers": [
+            "de"
+          ],
+          "rule": "de-origine"
+        }
+      ],
+      "translation": "Dieser Wein kommt direkt aus Bordeaux."
+    },
+    {
+      "id": "prep-031",
+      "text": "Il a enfin trouvé un appartement {0} Lyon, tout près de la gare.",
+      "gaps": [
+        {
+          "answers": [
+            "à"
+          ],
+          "rule": "a-ville"
+        }
+      ],
+      "translation": "Er hat endlich eine Wohnung in Lyon gefunden, ganz nah am Bahnhof."
+    },
+    {
+      "id": "prep-032",
+      "text": "Elle a rangé toutes ses vieilles photos {0} une boîte en carton.",
+      "gaps": [
+        {
+          "answers": [
+            "dans"
+          ],
+          "rule": "dans-interieur"
+        }
+      ],
+      "translation": "Sie hat all ihre alten Fotos in einen Karton geräumt."
+    },
+    {
+      "id": "prep-033",
+      "text": "Je dois aller {0} gare {1} midi pour chercher ma tante.",
+      "gaps": [
+        {
+          "answers": [
+            "à la"
+          ],
+          "rule": "a-lieu"
+        },
+        {
+          "answers": [
+            "à"
+          ],
+          "rule": "a-heure"
+        }
+      ],
+      "translation": "Ich muss um zwölf zum Bahnhof, um meine Tante abzuholen."
+    },
+    {
+      "id": "prep-034",
+      "text": "Les enfants sont {0}école jusqu'à 16 heures.",
+      "gaps": [
+        {
+          "answers": [
+            "à l'"
+          ],
+          "rule": "a-lieu"
+        }
+      ],
+      "translation": "Die Kinder sind bis 16 Uhr in der Schule."
+    },
+    {
+      "id": "prep-035",
+      "text": "Le dimanche matin, on va {0} marché pour acheter des légumes.",
+      "gaps": [
+        {
+          "answers": [
+            "au"
+          ],
+          "rule": "a-lieu"
+        }
+      ],
+      "translation": "Sonntagmorgens gehen wir auf den Markt, um Gemüse zu kaufen."
+    },
+    {
+      "id": "prep-036",
+      "text": "Après son accident, il a passé trois semaines {0}hôpital.",
+      "gaps": [
+        {
+          "answers": [
+            "à l'"
+          ],
+          "rule": "a-lieu"
+        }
+      ],
+      "translation": "Nach seinem Unfall hat er drei Wochen im Krankenhaus verbracht."
+    },
+    {
+      "id": "prep-037",
+      "text": "Tu pourrais acheter du pain {0} boulangerie en rentrant ?",
+      "gaps": [
+        {
+          "answers": [
+            "à la"
+          ],
+          "rule": "a-lieu"
+        }
+      ],
+      "translation": "Könntest du auf dem Heimweg beim Bäcker Brot kaufen?"
+    },
+    {
+      "id": "prep-038",
+      "text": "J'ai rendez-vous {0} coiffeur demain matin.",
+      "gaps": [
+        {
+          "answers": [
+            "chez le"
+          ],
+          "rule": "chez-personne"
+        }
+      ],
+      "translation": "Ich habe morgen früh einen Termin beim Friseur."
+    },
+    {
+      "id": "prep-039",
+      "text": "Ce week-end, on mange {0} Sophie : elle fête ses trente ans.",
+      "gaps": [
+        {
+          "answers": [
+            "chez"
+          ],
+          "rule": "chez-personne"
+        }
+      ],
+      "translation": "Dieses Wochenende essen wir bei Sophie: Sie feiert ihren dreißigsten Geburtstag."
+    },
+    {
+      "id": "prep-040",
+      "text": "Elle est partie {0} Australie pour un an.",
+      "gaps": [
+        {
+          "answers": [
+            "en"
+          ],
+          "rule": "en-pays-fem"
+        }
+      ],
+      "translation": "Sie ist für ein Jahr nach Australien gegangen."
+    },
+    {
+      "id": "prep-041",
+      "text": "Mon collègue revient {0}Iran demain.",
+      "gaps": [
+        {
+          "answers": [
+            "d'"
+          ],
+          "rule": "de-origine"
+        }
+      ],
+      "translation": "Mein Kollege kommt morgen aus dem Iran zurück."
+    },
+    {
+      "id": "prep-042",
+      "text": "Nous avons fait le trajet entre Paris et Marseille {0} train.",
+      "gaps": [
+        {
+          "answers": [
+            "en"
+          ],
+          "rule": "en-transport"
+        }
+      ],
+      "translation": "Wir sind die Strecke zwischen Paris und Marseille mit dem Zug gefahren."
+    },
+    {
+      "id": "prep-043",
+      "text": "Malgré les bouchons, il a fait tout le trajet {0} trois heures.",
+      "gaps": [
+        {
+          "answers": [
+            "en"
+          ],
+          "rule": "en-duree"
+        }
+      ],
+      "translation": "Trotz der Staus hat er die ganze Strecke in drei Stunden geschafft."
+    },
+    {
+      "id": "prep-044",
+      "text": "Je n'aime pas voyager {0} avion, je préfère prendre le bateau.",
+      "gaps": [
+        {
+          "answers": [
+            "en"
+          ],
+          "rule": "en-transport"
+        }
+      ],
+      "translation": "Ich fliege nicht gern, ich nehme lieber das Schiff."
+    },
+    {
+      "id": "prep-045",
+      "text": "Dans ce parc national, les gardes font leur tournée {0} cheval.",
+      "gaps": [
+        {
+          "answers": [
+            "à"
+          ],
+          "rule": "a-transport"
+        }
+      ],
+      "translation": "In diesem Nationalpark machen die Ranger ihre Runde zu Pferd."
+    },
+    {
+      "id": "prep-046",
+      "text": "J'ai oublié mon parapluie {0} le bus ce matin.",
+      "gaps": [
+        {
+          "answers": [
+            "dans"
+          ],
+          "rule": "dans-interieur"
+        }
+      ],
+      "translation": "Ich habe heute Morgen meinen Regenschirm im Bus vergessen."
+    },
+    {
+      "id": "prep-047",
+      "text": "Tu as lu l'article {0} le journal ? Il parle de notre quartier.",
+      "gaps": [
+        {
+          "answers": [
+            "dans"
+          ],
+          "rule": "dans-interieur"
+        }
+      ],
+      "translation": "Hast du den Artikel in der Zeitung gelesen? Er handelt von unserem Viertel."
+    },
+    {
+      "id": "prep-048",
+      "text": "J'ai vu cette annonce {0} le site de la mairie.",
+      "gaps": [
+        {
+          "answers": [
+            "sur"
+          ],
+          "rule": "sur-surface"
+        }
+      ],
+      "translation": "Ich habe diese Anzeige auf der Website des Rathauses gesehen."
+    },
+    {
+      "id": "prep-049",
+      "text": "Attention, le vase {0} l'étagère est très fragile.",
+      "gaps": [
+        {
+          "answers": [
+            "sur"
+          ],
+          "rule": "sur-surface"
+        }
+      ],
+      "translation": "Vorsicht, die Vase auf dem Regal ist sehr zerbrechlich."
+    },
+    {
+      "id": "prep-050",
+      "text": "Les clés sont {0} le tiroir de la commode.",
+      "gaps": [
+        {
+          "answers": [
+            "dans"
+          ],
+          "rule": "dans-interieur"
+        }
+      ],
+      "translation": "Die Schlüssel sind in der Schublade der Kommode."
+    },
+    {
+      "id": "prep-051",
+      "text": "{0} 2015, j'ai vécu six mois {1} Inde.",
+      "gaps": [
+        {
+          "answers": [
+            "En"
+          ],
+          "rule": "en-moment"
+        },
+        {
+          "answers": [
+            "en"
+          ],
+          "rule": "en-pays-fem"
+        }
+      ],
+      "translation": "2015 habe ich sechs Monate in Indien gelebt."
+    },
+    {
+      "id": "prep-052",
+      "text": "Je pars {0} vacances {1} trois jours !",
+      "gaps": [
+        {
+          "answers": [
+            "en"
+          ],
+          "rule": "en-expression"
+        },
+        {
+          "answers": [
+            "dans"
+          ],
+          "rule": "dans-delai"
+        }
+      ],
+      "translation": "In drei Tagen fahre ich in den Urlaub!"
+    },
+    {
+      "id": "prep-053",
+      "text": "Elle a appris l'allemand {0} six mois seulement.",
+      "gaps": [
+        {
+          "answers": [
+            "en"
+          ],
+          "rule": "en-duree"
+        }
+      ],
+      "translation": "Sie hat Deutsch in nur sechs Monaten gelernt."
+    },
+    {
+      "id": "prep-054",
+      "text": "Rappelle-moi {0} une heure, je suis {1} réunion.",
+      "gaps": [
+        {
+          "answers": [
+            "dans"
+          ],
+          "rule": "dans-delai"
+        },
+        {
+          "answers": [
+            "en"
+          ],
+          "rule": "en-expression"
+        }
+      ],
+      "translation": "Ruf mich in einer Stunde zurück, ich bin in einer Besprechung."
+    },
+    {
+      "id": "prep-055",
+      "text": "Mon oncle se met souvent {0} colère quand il conduit.",
+      "gaps": [
+        {
+          "answers": [
+            "en"
+          ],
+          "rule": "en-expression"
+        }
+      ],
+      "translation": "Mein Onkel wird beim Autofahren oft wütend."
+    },
+    {
+      "id": "prep-056",
+      "text": "Ils se sont mariés {0} Maroc, {1} Marrakech, {2} mai dernier.",
+      "gaps": [
+        {
+          "answers": [
+            "au"
+          ],
+          "rule": "au-pays-masc"
+        },
+        {
+          "answers": [
+            "à"
+          ],
+          "rule": "a-ville"
+        },
+        {
+          "answers": [
+            "en"
+          ],
+          "rule": "en-moment"
+        }
+      ],
+      "translation": "Sie haben letzten Mai in Marokko geheiratet, in Marrakesch."
+    },
+    {
+      "id": "prep-057",
+      "text": "Vous êtes {0} avance : la réunion ne commence qu'{1} dix heures.",
+      "gaps": [
+        {
+          "answers": [
+            "en"
+          ],
+          "rule": "en-expression"
+        },
+        {
+          "answers": [
+            "à"
+          ],
+          "rule": "a-heure"
+        }
+      ],
+      "translation": "Sie sind zu früh: Die Besprechung beginnt erst um zehn Uhr."
+    },
+    {
+      "id": "prep-058",
+      "text": "Quand j'étais petit, je passais mes étés {0} mes grands-parents, {1} campagne.",
+      "gaps": [
+        {
+          "answers": [
+            "chez"
+          ],
+          "rule": "chez-personne"
+        },
+        {
+          "answers": [
+            "à la"
+          ],
+          "rule": "a-lieu"
+        }
+      ],
+      "translation": "Als ich klein war, habe ich meine Sommer bei meinen Großeltern auf dem Land verbracht."
+    },
+    {
+      "id": "prep-059",
+      "text": "On se retrouve {0} Paul après le travail ?",
+      "gaps": [
+        {
+          "answers": [
+            "chez"
+          ],
+          "rule": "chez-personne"
+        }
+      ],
+      "translation": "Treffen wir uns nach der Arbeit bei Paul?"
+    },
+    {
+      "id": "prep-060",
+      "text": "Le marché de Noël se trouve {0} la place de la cathédrale.",
+      "gaps": [
+        {
+          "answers": [
+            "sur"
+          ],
+          "rule": "sur-surface"
+        }
+      ],
+      "translation": "Der Weihnachtsmarkt befindet sich auf dem Domplatz."
+    },
+    {
+      "id": "prep-061",
+      "text": "Il travaille {0} une grande entreprise {1} Belgique.",
+      "gaps": [
+        {
+          "answers": [
+            "dans",
+            "pour"
+          ],
+          "rule": "dans-interieur"
+        },
+        {
+          "answers": [
+            "en"
+          ],
+          "rule": "en-pays-fem"
+        }
+      ],
+      "translation": "Er arbeitet bei einer großen Firma in Belgien."
+    },
+    {
+      "id": "prep-062",
+      "text": "{0} Asie, il y a plusieurs pays où l'on roule à gauche.",
+      "gaps": [
+        {
+          "answers": [
+            "En"
+          ],
+          "rule": "en-pays-fem"
+        }
+      ],
+      "translation": "In Asien gibt es mehrere Länder, in denen man links fährt."
+    },
+    {
+      "id": "prep-063",
+      "text": "Elle travaille {0} Danemark, mais elle vient {1} Grèce.",
+      "gaps": [
+        {
+          "answers": [
+            "au"
+          ],
+          "rule": "au-pays-masc"
+        },
+        {
+          "answers": [
+            "de"
+          ],
+          "rule": "de-origine"
+        }
+      ],
+      "translation": "Sie arbeitet in Dänemark, kommt aber aus Griechenland."
+    },
+    {
+      "id": "prep-064",
+      "text": "Dépêche-toi, le bus passe {0} deux minutes !",
+      "gaps": [
+        {
+          "answers": [
+            "dans"
+          ],
+          "rule": "dans-delai"
+        }
+      ],
+      "translation": "Beeil dich, der Bus kommt in zwei Minuten!"
+    },
+    {
+      "id": "prep-065",
+      "text": "J'ai préparé ce gâteau {0} moins d'une heure.",
+      "gaps": [
+        {
+          "answers": [
+            "en"
+          ],
+          "rule": "en-duree"
+        }
+      ],
+      "translation": "Ich habe diesen Kuchen in weniger als einer Stunde gebacken."
+    },
+    {
+      "id": "prep-066",
+      "text": "Tu peux mettre la valise {0} le coffre ?",
+      "gaps": [
+        {
+          "answers": [
+            "dans"
+          ],
+          "rule": "dans-interieur"
+        }
+      ],
+      "translation": "Kannst du den Koffer in den Kofferraum legen?"
+    },
+    {
+      "id": "prep-067",
+      "text": "Ce film est sorti {0} années 90 et il est toujours culte.",
+      "gaps": [
+        {
+          "answers": [
+            "dans les"
+          ],
+          "rule": "dans-annees"
+        }
+      ],
+      "translation": "Dieser Film kam in den 90ern heraus und ist immer noch Kult."
+    },
+    {
+      "id": "prep-068",
+      "text": "Le Louvre est devenu un musée {0} XVIIIe siècle.",
+      "gaps": [
+        {
+          "answers": [
+            "au"
+          ],
+          "rule": "au-printemps-siecle"
+        }
+      ],
+      "translation": "Der Louvre wurde im 18. Jahrhundert zum Museum."
+    },
+    {
+      "id": "prep-069",
+      "text": "Les touristes prennent des photos {0} pont des Arts.",
+      "gaps": [
+        {
+          "answers": [
+            "sur le"
+          ],
+          "rule": "sur-surface"
+        }
+      ],
+      "translation": "Die Touristen machen Fotos auf dem Pont des Arts."
+    },
+    {
+      "id": "prep-070",
+      "text": "Mon frère vit {0} Israël et ma sœur {1} Pérou.",
+      "gaps": [
+        {
+          "answers": [
+            "en"
+          ],
+          "rule": "en-pays-fem"
+        },
+        {
+          "answers": [
+            "au"
+          ],
+          "rule": "au-pays-masc"
+        }
+      ],
+      "translation": "Mein Bruder lebt in Israel und meine Schwester in Peru."
+    },
+    {
+      "id": "prep-071",
+      "text": "{0} automne, on ramasse des champignons dans la forêt.",
+      "gaps": [
+        {
+          "answers": [
+            "En"
+          ],
+          "rule": "en-moment"
+        }
+      ],
+      "translation": "Im Herbst sammelt man im Wald Pilze."
+    },
+    {
+      "id": "prep-072",
+      "text": "La réunion commence {0} 14 heures, mais je serai un peu {1} retard.",
+      "gaps": [
+        {
+          "answers": [
+            "à"
+          ],
+          "rule": "a-heure"
+        },
+        {
+          "answers": [
+            "en"
+          ],
+          "rule": "en-expression"
+        }
+      ],
+      "translation": "Die Besprechung beginnt um 14 Uhr, aber ich werde etwas zu spät kommen."
+    },
+    {
+      "id": "prep-073",
+      "text": "Cet été, on va {0} montagne plutôt qu'{1} mer.",
+      "gaps": [
+        {
+          "answers": [
+            "à la"
+          ],
+          "rule": "a-lieu"
+        },
+        {
+          "answers": [
+            "à la"
+          ],
+          "rule": "a-lieu"
+        }
+      ],
+      "translation": "Diesen Sommer fahren wir in die Berge statt ans Meer."
+    },
+    {
+      "id": "prep-074",
+      "text": "Après les cours, les étudiants vont souvent {0} bibliothèque.",
+      "gaps": [
+        {
+          "answers": [
+            "à la"
+          ],
+          "rule": "a-lieu"
+        }
+      ],
+      "translation": "Nach den Kursen gehen die Studierenden oft in die Bibliothek."
+    },
+    {
+      "id": "prep-075",
+      "text": "Il est {0} toilettes, il revient tout de suite.",
+      "gaps": [
+        {
+          "answers": [
+            "aux"
+          ],
+          "rule": "a-lieu"
+        }
+      ],
+      "translation": "Er ist auf der Toilette, er kommt gleich wieder."
+    },
+    {
+      "id": "prep-076",
+      "text": "Le carnaval le plus célèbre a lieu {0} Brésil, {1} Rio.",
+      "gaps": [
+        {
+          "answers": [
+            "au"
+          ],
+          "rule": "au-pays-masc"
+        },
+        {
+          "answers": [
+            "à"
+          ],
+          "rule": "a-ville"
+        }
+      ],
+      "translation": "Der berühmteste Karneval findet in Brasilien statt, in Rio."
+    },
+    {
+      "id": "prep-077",
+      "text": "Ma voisine vient de rentrer {0} Chine après dix ans d'absence.",
+      "gaps": [
+        {
+          "answers": [
+            "de"
+          ],
+          "rule": "de-origine"
+        }
+      ],
+      "translation": "Meine Nachbarin ist nach zehn Jahren gerade aus China zurückgekommen."
+    },
+    {
+      "id": "prep-078",
+      "text": "L'année dernière, ils ont fait du bénévolat {0} Cambodge.",
+      "gaps": [
+        {
+          "answers": [
+            "au"
+          ],
+          "rule": "au-pays-masc"
+        }
+      ],
+      "translation": "Letztes Jahr haben sie ehrenamtlich in Kambodscha gearbeitet."
+    },
+    {
+      "id": "prep-079",
+      "text": "Il y a beaucoup trop de sel {0} cette soupe.",
+      "gaps": [
+        {
+          "answers": [
+            "dans"
+          ],
+          "rule": "dans-interieur"
+        }
+      ],
+      "translation": "In dieser Suppe ist viel zu viel Salz."
+    },
+    {
+      "id": "prep-080",
+      "text": "Le chat dort tranquillement {0} le canapé.",
+      "gaps": [
+        {
+          "answers": [
+            "sur"
+          ],
+          "rule": "sur-surface"
+        }
+      ],
+      "translation": "Die Katze schläft ruhig auf dem Sofa."
+    },
+    {
+      "id": "prep-081",
+      "text": "Elle a publié les photos de son voyage {0} Instagram.",
+      "gaps": [
+        {
+          "answers": [
+            "sur"
+          ],
+          "rule": "sur-surface"
+        }
+      ],
+      "translation": "Sie hat die Fotos von ihrer Reise auf Instagram gepostet."
+    },
+    {
+      "id": "prep-082",
+      "text": "Nous sommes allés {0} Mexique {1} bateau, puis nous avons visité le pays {2} bus.",
+      "gaps": [
+        {
+          "answers": [
+            "au"
+          ],
+          "rule": "au-pays-masc"
+        },
+        {
+          "answers": [
+            "en"
+          ],
+          "rule": "en-transport"
+        },
+        {
+          "answers": [
+            "en"
+          ],
+          "rule": "en-transport"
+        }
+      ],
+      "translation": "Wir sind mit dem Schiff nach Mexiko gefahren und haben das Land dann mit dem Bus bereist."
+    },
+    {
+      "id": "prep-083",
+      "text": "Il fait trop froid pour aller au travail {0} vélo, je vais prendre un taxi.",
+      "gaps": [
+        {
+          "answers": [
+            "à"
+          ],
+          "rule": "a-transport"
+        }
+      ],
+      "translation": "Es ist zu kalt, um mit dem Fahrrad zur Arbeit zu fahren, ich nehme ein Taxi."
+    },
+    {
+      "id": "prep-084",
+      "text": "Ils passent leur lune de miel {0} Maldives.",
+      "gaps": [
+        {
+          "answers": [
+            "aux"
+          ],
+          "rule": "aux-pays-pl"
+        }
+      ],
+      "translation": "Sie verbringen ihre Flitterwochen auf den Malediven."
+    },
+    {
+      "id": "prep-085",
+      "text": "Mes cousins vivent {0} Émirats arabes unis depuis 2019.",
+      "gaps": [
+        {
+          "answers": [
+            "aux"
+          ],
+          "rule": "aux-pays-pl"
+        }
+      ],
+      "translation": "Meine Cousins leben seit 2019 in den Vereinigten Arabischen Emiraten."
+    },
+    {
+      "id": "prep-086",
+      "text": "{0} années 2000, presque tout le monde avait un lecteur MP3.",
+      "gaps": [
+        {
+          "answers": [
+            "Dans les"
+          ],
+          "rule": "dans-annees"
+        }
+      ],
+      "translation": "In den 2000er-Jahren hatte fast jeder einen MP3-Player."
+    },
+    {
+      "id": "prep-087",
+      "text": "Ce château fort a été construit {0} Moyen Âge.",
+      "gaps": [
+        {
+          "answers": [
+            "au"
+          ],
+          "rule": "au-printemps-siecle"
+        }
+      ],
+      "translation": "Diese Burg wurde im Mittelalter erbaut."
+    },
+    {
+      "id": "prep-088",
+      "text": "Ma tante est revenue {0} États-Unis avec plein de cadeaux.",
+      "gaps": [
+        {
+          "answers": [
+            "des"
+          ],
+          "rule": "de-origine"
+        }
+      ],
+      "translation": "Meine Tante ist mit vielen Geschenken aus den USA zurückgekommen."
+    }
+  ]
+}

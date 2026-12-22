@@ -1,0 +1,139 @@
+<script setup lang="ts">
+import { computed, nextTick, onMounted, ref } from 'vue'
+import type { GapCheck, LoadedExercise } from '../types'
+import { findRule, parseText } from '../lib/content'
+import { checkGap } from '../lib/checker'
+import { ruleText } from '../lib/store'
+import AccentBar from './AccentBar.vue'
+import LangToggle from './LangToggle.vue'
+
+const props = defineProps<{ exercise: LoadedExercise }>()
+const emit = defineEmits<{ answered: [checks: GapCheck[]]; next: [] }>()
+
+const segments = computed(() => parseText(props.exercise.text))
+const values = ref<string[]>(props.exercise.gaps.map(() => ''))
+const checks = ref<GapCheck[] | null>(null)
+const results = computed(() => checks.value?.map((c) => c.result) ?? null)
+const showTranslation = ref(false)
+const inputs = ref<HTMLInputElement[]>([])
+const active = ref(0)
+const nextBtn = ref<HTMLButtonElement>()
+
+function inputFor(index: number) {
+  return inputs.value.find((el) => Number(el.dataset.gap) === index)
+}
+
+function focusGap(index: number) {
+  inputFor(index)?.focus()
+}
+
+onMounted(() => nextTick(() => focusGap(0)))
+
+function check(fromButton = false) {
+  if (checks.value) return
+  checks.value = props.exercise.gaps.map((g, i) => checkGap(values.value[i], g))
+  emit('answered', checks.value)
+  if (fromButton) nextTick(() => nextBtn.value?.focus())
+}
+
+function onEnter(index: number) {
+  if (results.value) return emit('next')
+  if (index < props.exercise.gaps.length - 1) focusGap(index + 1)
+  else check()
+}
+
+function insert(char: string) {
+  if (results.value) return
+  const i = active.value
+  const el = inputFor(i)
+  const v = values.value[i]
+  const start = el?.selectionStart ?? v.length
+  const end = el?.selectionEnd ?? v.length
+  values.value[i] = v.slice(0, start) + char + v.slice(end)
+  nextTick(() => {
+    el?.focus()
+    el?.setSelectionRange(start + char.length, start + char.length)
+  })
+}
+
+const feedback = computed(() => {
+  if (!checks.value) return []
+  const seen = new Set<string>()
+  return checks.value
+    .map((c, i) => ({ result: c.result, rule: c.trap?.rule ?? props.exercise.gaps[i].rule }))
+    .filter(({ result, rule }) => {
+      if (result === 'correct' || seen.has(rule)) return false
+      seen.add(rule)
+      return true
+    })
+    .map(({ result, rule }) => ({ result, rule: findRule(props.exercise.topic, rule) }))
+})
+
+const allCorrect = computed(() => results.value?.every((r) => r === 'correct') ?? false)
+const hasAccentIssue = computed(() => results.value?.includes('accent') ?? false)
+const hasTrap = computed(() => results.value?.includes('trap') ?? false)
+</script>
+
+<template>
+  <article class="card">
+    <p class="sentence">
+      <template v-for="(seg, si) in segments" :key="si">
+        <span v-if="seg.kind === 'text'">{{ seg.value }}</span>
+        <span v-else class="gap-wrap">
+          <input
+            ref="inputs"
+            v-model="values[seg.index]"
+            :data-gap="seg.index"
+            class="gap"
+            :class="results ? results[seg.index] : ''"
+            :style="{ width: Math.max(4, values[seg.index].length + 1.5) + 'ch' }"
+            :readonly="!!results"
+            type="text"
+            inputmode="text"
+            autocomplete="off"
+            autocorrect="off"
+            autocapitalize="off"
+            spellcheck="false"
+            :enterkeyhint="seg.index < exercise.gaps.length - 1 ? 'next' : 'done'"
+            :aria-label="`Trou ${seg.index + 1}`"
+            @focus="active = seg.index"
+            @keydown.enter.prevent="onEnter(seg.index)"
+          />
+          <span v-if="results && results[seg.index] !== 'correct'" class="solution">
+            {{ exercise.gaps[seg.index].answers.join(' / ') }}
+          </span>
+        </span>
+        <span v-if="seg.kind === 'gap' && exercise.gaps[seg.index].hint" class="hint">
+          ({{ exercise.gaps[seg.index].hint }})
+        </span>
+      </template>
+    </p>
+
+    <AccentBar v-if="!results" @insert="insert" />
+
+    <p v-if="showTranslation || results" class="translation">{{ exercise.translation }}</p>
+
+    <div v-if="results" class="feedback">
+      <p v-if="allCorrect" class="ok">Parfait&nbsp;!</p>
+      <p v-if="hasTrap" class="warn">Bonne forme, mais pas le bon temps. Ça compte comme une erreur.</p>
+      <p v-if="hasAccentIssue" class="warn">Presque&nbsp;: seuls les accents sont faux. Ça compte quand même comme une erreur.</p>
+      <template v-if="feedback.length">
+        <LangToggle />
+        <div v-for="(f, i) in feedback" :key="i" class="rule" :class="f.result">
+          <strong>{{ ruleText(f.rule?.label) || '?' }}</strong>
+          <p>{{ ruleText(f.rule?.explanation) }}</p>
+        </div>
+      </template>
+    </div>
+
+    <div class="actions">
+      <template v-if="!results">
+        <button type="button" class="ghost" @click="showTranslation = !showTranslation">
+          {{ showTranslation ? 'Masquer la traduction' : 'Traduction' }}
+        </button>
+        <button type="button" class="primary" @click="check(true)">Vérifier</button>
+      </template>
+      <button v-else ref="nextBtn" type="button" class="primary" @click="emit('next')">Suivant ↵</button>
+    </div>
+  </article>
+</template>

@@ -1,0 +1,162 @@
+{
+  "id": "conjugation",
+  "title": "Conjugaison",
+  "description": "Présent, passé composé et imparfait",
+  "filters": [
+    {
+      "id": "tense",
+      "label": "Temps",
+      "options": [
+        {
+          "id": "present",
+          "label": "Présent"
+        },
+        {
+          "id": "passe-compose",
+          "label": "Passé composé"
+        },
+        {
+          "id": "imparfait",
+          "label": "Imparfait"
+        }
+      ]
+    },
+    {
+      "id": "verbType",
+      "label": "Verbes",
+      "options": [
+        {
+          "id": "regular",
+          "label": "Réguliers"
+        },
+        {
+          "id": "irregular",
+          "label": "Irréguliers"
+        }
+      ]
+    }
+  ],
+  "rules": [
+    {
+      "id": "present-er",
+      "label": {
+        "fr": "Présent : verbes en -er",
+        "de": "Präsens: Verben auf -er"
+      },
+      "explanation": {
+        "fr": "Radical + -e, -es, -e, -ons, -ez, -ent : je parle, tu parles, il parle, nous parlons, vous parlez, ils parlent. Les terminaisons -e, -es et -ent ne s'entendent pas.",
+        "de": "Stamm + -e, -es, -e, -ons, -ez, -ent: je parle, tu parles, il parle, nous parlons, vous parlez, ils parlent. -e, -es und -ent hört man nicht."
+      }
+    },
+    {
+      "id": "present-er-orth",
+      "label": {
+        "fr": "Présent : -er avec changement d'orthographe",
+        "de": "Präsens: -er-Verben mit Schreibänderung"
+      },
+      "explanation": {
+        "fr": "Certains verbes en -er changent d'orthographe : manger → nous mangeons, commencer → nous commençons, acheter → j'achète, préférer → je préfère, appeler → j'appelle, payer → je paie (ou paye), envoyer → j'envoie. Le changement touche je, tu, il et ils, ou seulement nous pour les verbes en -ger et -cer.",
+        "de": "Manche -er-Verben ändern die Schreibung: manger → nous mangeons, commencer → nous commençons, acheter → j'achète, préférer → je préfère, appeler → j'appelle, payer → je paie (oder paye), envoyer → j'envoie. Betroffen sind je, tu, il und ils, bei -ger und -cer nur nous."
+      }
+    },
+    {
+      "id": "present-ir",
+      "label": {
+        "fr": "Présent : verbes en -ir (2e groupe)",
+        "de": "Präsens: Verben auf -ir (2. Gruppe)"
+      },
+      "explanation": {
+        "fr": "-is, -is, -it, -issons, -issez, -issent : je finis, nous finissons, ils finissent. Même modèle : choisir, remplir, ralentir, nourrir, fournir, bâtir.",
+        "de": "-is, -is, -it, -issons, -issez, -issent: je finis, nous finissons, ils finissent. Genauso: choisir, remplir, ralentir, nourrir, fournir, bâtir."
+      }
+    },
+    {
+      "id": "present-base",
+      "label": {
+        "fr": "Présent : être, avoir, aller, faire",
+        "de": "Präsens: être, avoir, aller, faire"
+      },
+      "explanation": {
+        "fr": "À connaître par cœur : je suis, tu es, il est, nous sommes, vous êtes, ils sont – j'ai, tu as, il a, nous avons, vous avez, ils ont – je vais, tu vas, il va, nous allons, vous allez, ils vont – je fais, tu fais, il fait, nous faisons, vous faites, ils font.",
+        "de": "Auswendig lernen: je suis, tu es, il est, nous sommes, vous êtes, ils sont – j'ai, tu as, il a, nous avons, vous avez, ils ont – je vais, tu vas, il va, nous allons, vous allez, ils vont – je fais, tu fais, il fait, nous faisons, vous faites, ils font."
+      }
+    },
+    {
+      "id": "present-irr",
+      "label": {
+        "fr": "Présent : autres verbes irréguliers",
+        "de": "Präsens: andere unregelmäßige Verben"
+      },
+      "explanation": {
+        "fr": "Beaucoup de verbes du 3e groupe ont deux ou trois radicaux : prendre → je prends, nous prenons, ils prennent ; venir → je viens, nous venons, ils viennent ; pouvoir → je peux, ils peuvent ; vouloir → je veux, ils veulent ; devoir → je dois, nous devons. Au singulier, les terminaisons sont souvent -s, -s, -t.",
+        "de": "Viele Verben der 3. Gruppe haben zwei oder drei Stämme: prendre → je prends, nous prenons, ils prennent; venir → je viens, nous venons, ils viennent; pouvoir → je peux, ils peuvent; vouloir → je veux, ils veulent; devoir → je dois, nous devons. Im Singular enden sie oft auf -s, -s, -t."
+      }
+    },
+    {
+      "id": "pc-avoir",
+      "label": {
+        "fr": "Passé composé avec avoir",
+        "de": "Passé composé mit avoir"
+      },
+      "explanation": {
+        "fr": "avoir au présent + participe passé : il a parlé, nous avons fini, ils ont vendu. Participes réguliers : -er → -é, -ir (2e groupe) → -i, -re → -u. Avec avoir, le participe ne s'accorde pas avec le sujet.",
+        "de": "avoir im Präsens + Partizip: il a parlé, nous avons fini, ils ont vendu. Regelmäßige Partizipien: -er → -é, -ir (2. Gruppe) → -i, -re → -u. Mit avoir wird das Partizip nicht an das Subjekt angeglichen."
+      }
+    },
+    {
+      "id": "pc-etre",
+      "label": {
+        "fr": "Passé composé avec être",
+        "de": "Passé composé mit être"
+      },
+      "explanation": {
+        "fr": "Les verbes de mouvement et de changement d'état prennent être : aller, venir, arriver, partir, entrer, sortir, monter, descendre, passer, rester, tomber, naître, mourir, rentrer, retourner, devenir, revenir. Le participe s'accorde avec le sujet : elle est partie, ils sont arrivés.",
+        "de": "Verben der Bewegung und Zustandsänderung bilden das passé composé mit être: aller, venir, arriver, partir, entrer, sortir, monter, descendre, passer, rester, tomber, naître, mourir, rentrer, retourner, devenir, revenir. Das Partizip richtet sich nach dem Subjekt: elle est partie, ils sont arrivés."
+      }
+    },
+    {
+      "id": "pc-pronominal",
+      "label": {
+        "fr": "Passé composé des verbes pronominaux",
+        "de": "Passé composé reflexiver Verben"
+      },
+      "explanation": {
+        "fr": "Les verbes pronominaux prennent toujours être, et le pronom se place devant : elle s'est levée, ils se sont réconciliés, nous nous sommes perdus. En général, le participe s'accorde avec le sujet.",
+        "de": "Reflexive Verben bilden das passé composé immer mit être, das Pronomen steht davor: elle s'est levée, ils se sont réconciliés, nous nous sommes perdus. Meist richtet sich das Partizip nach dem Subjekt."
+      }
+    },
+    {
+      "id": "pc-participe-irr",
+      "label": {
+        "fr": "Participes passés irréguliers",
+        "de": "Unregelmäßige Partizipien"
+      },
+      "explanation": {
+        "fr": "À apprendre : être → été, avoir → eu, faire → fait, prendre → pris, mettre → mis, dire → dit, écrire → écrit, voir → vu, lire → lu, boire → bu, pouvoir → pu, vouloir → voulu, devoir → dû, savoir → su, croire → cru, venir → venu, prévenir → prévenu, ouvrir → ouvert, souffrir → souffert, vivre → vécu, survivre → survécu.",
+        "de": "Zum Lernen: être → été, avoir → eu, faire → fait, prendre → pris, mettre → mis, dire → dit, écrire → écrit, voir → vu, lire → lu, boire → bu, pouvoir → pu, vouloir → voulu, devoir → dû, savoir → su, croire → cru, venir → venu, prévenir → prévenu, ouvrir → ouvert, souffrir → souffert, vivre → vécu, survivre → survécu."
+      }
+    },
+    {
+      "id": "imparfait",
+      "label": {
+        "fr": "Imparfait : formation",
+        "de": "Imparfait: Bildung"
+      },
+      "explanation": {
+        "fr": "Radical du présent à « nous » + -ais, -ais, -ait, -ions, -iez, -aient : nous finissons → je finissais, nous prenons → il prenait, nous faisons → il faisait. Les verbes en -ger et -cer gardent le e ou le ç devant a : il mangeait, elle commençait. Seule exception : être → j'étais.",
+        "de": "Stamm der nous-Form im Präsens + -ais, -ais, -ait, -ions, -iez, -aient: nous finissons → je finissais, nous prenons → il prenait, nous faisons → il faisait. Verben auf -ger und -cer behalten vor a das e bzw. ç: il mangeait, elle commençait. Einzige Ausnahme: être → j'étais."
+      }
+    },
+    {
+      "id": "choix-pc-imparfait",
+      "label": {
+        "fr": "Passé composé ou imparfait ?",
+        "de": "Passé composé oder imparfait?"
+      },
+      "explanation": {
+        "fr": "Le passé composé raconte les événements : une action terminée, ponctuelle ou qui fait avancer l'histoire (hier soir, soudain, un jour, puis, pendant deux heures). L'imparfait décrit le décor : situation, état, description, habitude, ou action en cours interrompue par une autre (quand j'étais petit, autrefois, tous les samedis, pendant que).",
+        "de": "Das passé composé erzählt Ereignisse: abgeschlossene, einmalige Handlungen, die die Geschichte voranbringen (hier soir, soudain, un jour, puis, pendant deux heures). Das imparfait beschreibt den Hintergrund: Situation, Zustand, Beschreibung, Gewohnheit oder eine laufende Handlung, die von einer anderen unterbrochen wird (quand j'étais petit, autrefois, tous les samedis, pendant que)."
+      }
+    }
+  ]
+}

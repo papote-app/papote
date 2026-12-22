@@ -1,0 +1,83 @@
+<script setup lang="ts">
+import { ref } from 'vue'
+import { topics } from '../lib/content'
+import { ruleKey } from '../lib/scheduler'
+import { MAX_BOX } from '../lib/srs'
+import { progress, replaceProgress, resetProgress } from '../lib/store'
+import { parseProgress } from '../lib/storage'
+import { ruleText } from '../lib/store'
+import LangToggle from './LangToggle.vue'
+
+const message = ref('')
+
+function dueLabel(due: number | undefined) {
+  if (due === undefined) return 'nouveau'
+  const diff = due - Date.now()
+  if (diff <= 0) return 'à réviser'
+  const h = Math.round(diff / 3600_000)
+  return h < 48 ? `dans ${h} h` : `dans ${Math.round(h / 24)} jours`
+}
+
+function exportProgress() {
+  const blob = new Blob([JSON.stringify(progress, null, 2)], { type: 'application/json' })
+  const a = document.createElement('a')
+  a.href = URL.createObjectURL(blob)
+  a.download = `papote-progres-${new Date().toISOString().slice(0, 10)}.json`
+  a.click()
+  URL.revokeObjectURL(a.href)
+}
+
+async function importProgress(e: Event) {
+  const file = (e.target as HTMLInputElement).files?.[0]
+  if (!file) return
+  try {
+    replaceProgress(parseProgress(await file.text()))
+    message.value = 'Progrès importés.'
+  } catch (err) {
+    message.value = `Échec de l'import\u00a0: ${(err as Error).message}`
+  }
+}
+
+function reset() {
+  if (confirm('Effacer tous tes progrès\u00a0?')) resetProgress()
+}
+</script>
+
+<template>
+  <section class="progress">
+    <div class="progress-head">
+      <span class="muted small">Langue des explications</span>
+      <LangToggle />
+    </div>
+    <div v-for="t in topics" :key="t.id" class="progress-topic">
+      <h2>{{ t.title }}</h2>
+      <ul>
+        <li v-for="r in t.rules" :key="r.id">
+          <span class="rule-label">{{ ruleText(r.label) }}</span>
+          <span class="boxes" :title="`Boîte ${progress.rules[ruleKey(t.id, r.id)]?.box ?? 0} sur ${MAX_BOX}`">
+            <span
+              v-for="b in MAX_BOX"
+              :key="b"
+              class="box"
+              :class="{ filled: (progress.rules[ruleKey(t.id, r.id)]?.box ?? 0) >= b }"
+            />
+          </span>
+          <span class="muted small">
+            {{ progress.rules[ruleKey(t.id, r.id)]?.correct ?? 0 }}✓
+            {{ progress.rules[ruleKey(t.id, r.id)]?.wrong ?? 0 }}✗ ·
+            {{ dueLabel(progress.rules[ruleKey(t.id, r.id)]?.due) }}
+          </span>
+        </li>
+      </ul>
+    </div>
+    <div class="backup">
+      <button class="ghost" @click="exportProgress">Exporter les progrès</button>
+      <label class="ghost file">
+        Importer
+        <input type="file" accept="application/json" @change="importProgress" />
+      </label>
+      <button class="ghost danger" @click="reset">Réinitialiser</button>
+    </div>
+    <p v-if="message" class="muted">{{ message }}</p>
+  </section>
+</template>

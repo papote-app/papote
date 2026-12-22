@@ -1,0 +1,5054 @@
+{
+  "words": [
+    {
+      "fr": "à couper le souffle",
+      "meaning": "breathtaking",
+      "added": "2025-10-05"
+    },
+    {
+      "fr": "à grande echelle",
+      "meaning": "on a large scale / im großen Stil",
+      "added": "2025-10-11"
+    },
+    {
+      "fr": "a l'aise",
+      "meaning": "at ease",
+      "added": "2025-01-20"
+    },
+    {
+      "fr": "à l'instar de qc.",
+      "meaning": "like something",
+      "added": "2026-04-12"
+    },
+    {
+      "fr": "à l'inverse",
+      "meaning": "andersrum",
+      "added": "2026-11-12"
+    },
+    {
+      "fr": "à la fois",
+      "meaning": "at a time / gleichzeitig",
+      "added": "2025-03-09"
+    },
+    {
+      "fr": "À la nôtre !",
+      "meaning": "Auf uns! (Cheers)",
+      "added": "2026-09-25"
+    },
+    {
+      "fr": "à la suite de",
+      "meaning": "as a result of",
+      "added": "2026-03-02"
+    },
+    {
+      "fr": "à mon avis",
+      "meaning": "in my opinion",
+      "added": "2026-06-07"
+    },
+    {
+      "fr": "à partir de maintenant",
+      "meaning": "from now on",
+      "added": "2025-06-23"
+    },
+    {
+      "fr": "a priori",
+      "meaning": "in erster Linie, von vornherein",
+      "added": "2026-09-01"
+    },
+    {
+      "fr": "à terme",
+      "meaning": "with time / auf Dauer",
+      "added": "2025-06-23"
+    },
+    {
+      "fr": "abîmé",
+      "meaning": "damaged",
+      "added": "2026-07-22"
+    },
+    {
+      "fr": "abordable",
+      "meaning": "affordable",
+      "added": "2025-06-19"
+    },
+    {
+      "fr": "aborder qc./qn.",
+      "meaning": "to approach sth./sb.",
+      "added": "2026-03-24"
+    },
+    {
+      "fr": "absent",
+      "meaning": "absent",
+      "added": "2025-02-14"
+    },
+    {
+      "fr": "accepter",
+      "meaning": "to accept",
+      "example": "J'accepte votre cadeau avec joie.",
+      "added": "2025-01-03"
+    },
+    {
+      "fr": "accro",
+      "meaning": "addicted",
+      "added": "2026-12-16"
+    },
+    {
+      "fr": "adhérer à un groupe",
+      "meaning": "to join a group",
+      "added": "2025-03-18"
+    },
+    {
+      "fr": "affectueux",
+      "meaning": "liebevoll",
+      "added": "2025-10-28"
+    },
+    {
+      "fr": "agréable",
+      "meaning": "pleasant / angenehm",
+      "added": "2026-06-07"
+    },
+    {
+      "fr": "aimable",
+      "meaning": "friendly",
+      "example": "Vous êtes très aimable de nous inviter.",
+      "added": "2025-02-14"
+    },
+    {
+      "fr": "ainsi",
+      "meaning": "so / demnach",
+      "added": "2025-06-19"
+    },
+    {
+      "fr": "ajouter",
+      "meaning": "to add",
+      "example": "Ajouter du sucre à son café.",
+      "added": "2025-01-03"
+    },
+    {
+      "fr": "aller chercher qqn/qqc",
+      "meaning": "fetch sb/qc (etw. holen)",
+      "added": "2025-02-06"
+    },
+    {
+      "fr": "améliorer qc.",
+      "meaning": "to improve qc.",
+      "added": "2025-05-29"
+    },
+    {
+      "fr": "amener quelqu'un",
+      "meaning": "to bring someone (hinbringen)",
+      "added": "2025-01-09"
+    },
+    {
+      "fr": "ancien",
+      "meaning": "former or old",
+      "example": "L'Ancien Testament.",
+      "added": "2025-02-14"
+    },
+    {
+      "fr": "apparaître",
+      "meaning": "to appear",
+      "example": "Elle est apparue soudainement dans la pièce. Je apparais, nous apparaissons Je suis apparu",
+      "added": "2025-02-16"
+    },
+    {
+      "fr": "appartenir",
+      "meaning": "to belong",
+      "example": "Ce vélo appartient à Julie. J'appartiens, il appartient, nous appartenons, vous appartenez, ils appartiennent J'ai appartenu",
+      "added": "2025-01-03"
+    },
+    {
+      "fr": "apporter",
+      "meaning": "to bring (something)",
+      "example": "L'élève apporte ses cahiers à l'école.",
+      "added": "2025-01-03"
+    },
+    {
+      "fr": "apprécier qn./qc.",
+      "meaning": "etw./jmd. schätzen",
+      "added": "2026-09-15"
+    },
+    {
+      "fr": "apprendre",
+      "meaning": "to learn",
+      "example": "Elle apprend l'histoire de l'art aux enfants.",
+      "added": "2025-01-03"
+    },
+    {
+      "fr": "arrêter qqn.",
+      "meaning": "arrest sb.",
+      "added": "2025-01-12"
+    },
+    {
+      "fr": "arroser",
+      "meaning": "to water / bewässern",
+      "added": "2026-07-22"
+    },
+    {
+      "fr": "As-tu faim ?",
+      "meaning": "Are you hungry?",
+      "added": "2025-01-07"
+    },
+    {
+      "fr": "assez",
+      "meaning": "enough",
+      "example": "J'ai assez mangé : c'était vraiment délicieux!",
+      "added": "2025-02-14"
+    },
+    {
+      "fr": "assurer",
+      "meaning": "to ensure / to assure / to secure",
+      "example": "Ce fournisseur assure la livraison du bois.",
+      "added": "2025-01-03"
+    },
+    {
+      "fr": "atteindre",
+      "meaning": "to reach / to achieve",
+      "example": "Peux-tu atteindre ce verre en haut de l'armoire?",
+      "added": "2025-01-03"
+    },
+    {
+      "fr": "attirant",
+      "meaning": "attractive",
+      "example": "Elle a une personnalité attirante.",
+      "added": "2025-10-28"
+    },
+    {
+      "fr": "attraper qqn/qqc",
+      "meaning": "catch sb/qc",
+      "added": "2025-02-07"
+    },
+    {
+      "fr": "au dehors",
+      "meaning": "outside",
+      "added": "2025-06-29"
+    },
+    {
+      "fr": "au fil de...",
+      "meaning": "im Laufe von...",
+      "added": "2026-10-03"
+    },
+    {
+      "fr": "au lieu de",
+      "meaning": "instead of",
+      "added": "2025-01-22"
+    },
+    {
+      "fr": "au moins",
+      "meaning": "at least",
+      "added": "2025-02-20"
+    },
+    {
+      "fr": "au quotidien",
+      "meaning": "on a daily basis",
+      "added": "2025-01-20"
+    },
+    {
+      "fr": "au sein de",
+      "meaning": "within (inmitten)",
+      "added": "2026-06-01"
+    },
+    {
+      "fr": "au-dessous",
+      "meaning": "below",
+      "added": "2025-03-02"
+    },
+    {
+      "fr": "au-dessus",
+      "meaning": "above",
+      "added": "2025-03-02"
+    },
+    {
+      "fr": "aucun",
+      "meaning": "no/none",
+      "example": "Il n'y a aucun problème avec le projet.",
+      "added": "2025-01-21"
+    },
+    {
+      "fr": "auprès de",
+      "meaning": "with / mit / nahe bei",
+      "added": "2025-06-19"
+    },
+    {
+      "fr": "autogerer",
+      "meaning": "to self-organize",
+      "added": "2026-06-14"
+    },
+    {
+      "fr": "Avant que j'oublie...",
+      "meaning": "Before I forget...",
+      "added": "2026-09-27"
+    },
+    {
+      "fr": "avertir qqn.",
+      "meaning": "warn sb. / warnen oder bescheid geben",
+      "example": "Elle a averti son frère qu'il pleuvait dehors.",
+      "added": "2025-06-29"
+    },
+    {
+      "fr": "avoir besoin de qqc",
+      "meaning": "need sth.",
+      "added": "2025-01-15"
+    },
+    {
+      "fr": "avoir cours",
+      "meaning": "have lessons",
+      "added": "2025-02-04"
+    },
+    {
+      "fr": "avoir des nausées",
+      "meaning": "einem übel sein",
+      "added": "2026-12-15"
+    },
+    {
+      "fr": "avoir hâte de faire qqc.",
+      "meaning": "kaum erwartrn können etwas zu tun",
+      "added": "2025-10-30"
+    },
+    {
+      "fr": "avoir l'air de qqc.",
+      "meaning": "to look like sth.",
+      "added": "2025-04-19"
+    },
+    {
+      "fr": "avoir le culot de faire qc",
+      "meaning": "to have the Unverschämtheit to do something",
+      "added": "2026-09-28"
+    },
+    {
+      "fr": "avoir soif",
+      "meaning": "to be thirsty",
+      "added": "2025-08-11"
+    },
+    {
+      "fr": "avoir vingt ans",
+      "meaning": "be twenty / 20 Jahre alt sein",
+      "added": "2025-07-08"
+    },
+    {
+      "fr": "baisser les bras",
+      "meaning": "give up / das Handtuch werfen",
+      "added": "2025-06-29"
+    },
+    {
+      "fr": "baisser qqc.",
+      "meaning": "lower sth. / etwas senken",
+      "added": "2025-06-29"
+    },
+    {
+      "fr": "bâtir qc",
+      "meaning": "to build sth",
+      "added": "2025-08-15"
+    },
+    {
+      "fr": "bavarde",
+      "meaning": "chatty",
+      "added": "2025-01-05"
+    },
+    {
+      "fr": "bête",
+      "meaning": "stupid / dumm",
+      "added": "2025-10-30"
+    },
+    {
+      "fr": "bientôt",
+      "meaning": "soon / bald",
+      "added": "2025-03-02"
+    },
+    {
+      "fr": "blesser",
+      "meaning": "to injure",
+      "added": "2025-02-19"
+    },
+    {
+      "fr": "Bon rétablissement !",
+      "meaning": "Get well soon!",
+      "added": "2025-08-07"
+    },
+    {
+      "fr": "bosser",
+      "meaning": "to work / schuften",
+      "added": "2025-04-19"
+    },
+    {
+      "fr": "boucler la boucle",
+      "meaning": "closing the loop",
+      "added": "2025-04-10"
+    },
+    {
+      "fr": "bouger",
+      "meaning": "to move",
+      "added": "2025-01-20"
+    },
+    {
+      "fr": "brûler qc",
+      "meaning": "burn something",
+      "added": "2026-07-21"
+    },
+    {
+      "fr": "brun",
+      "meaning": "brown",
+      "added": "2025-01-10"
+    },
+    {
+      "fr": "bruyant",
+      "meaning": "noisy",
+      "example": "Paris est une capitale bruyante",
+      "added": "2025-02-28"
+    },
+    {
+      "fr": "C'est le moins qu'on peut faire.",
+      "meaning": "It's the least we can do.",
+      "added": "2025-07-24"
+    },
+    {
+      "fr": "Ça aurait suffi.",
+      "meaning": "That would have been enough.",
+      "added": "2025-02-23"
+    },
+    {
+      "fr": "Ça joue come ça?",
+      "meaning": "Is that how it works? // Passt das so?",
+      "added": "2025-10-26"
+    },
+    {
+      "fr": "cacher",
+      "meaning": "to hide",
+      "added": "2025-01-22"
+    },
+    {
+      "fr": "capter",
+      "meaning": "to capture (etw kapieren)",
+      "added": "2025-01-20"
+    },
+    {
+      "fr": "car",
+      "meaning": "because",
+      "added": "2025-01-17"
+    },
+    {
+      "fr": "cassé",
+      "meaning": "broken",
+      "added": "2025-01-10"
+    },
+    {
+      "fr": "causer qc.",
+      "meaning": "to cause sth.",
+      "added": "2026-07-21"
+    },
+    {
+      "fr": "Ce serait merveilleux !",
+      "meaning": "This would be wonderful!",
+      "added": "2025-01-07"
+    },
+    {
+      "fr": "chaleureux",
+      "meaning": "warm / herzlich",
+      "added": "2025-06-23"
+    },
+    {
+      "fr": "chiant",
+      "meaning": "annoying / beschissen",
+      "added": "2026-06-07"
+    },
+    {
+      "fr": "choisir",
+      "meaning": "to choose",
+      "example": "je/tu choisis, il choisit, nous choisissons j'ai choisi je choisissais",
+      "added": "2025-01-03"
+    },
+    {
+      "fr": "chouette",
+      "meaning": "toll / super / klasse",
+      "added": "2025-03-09"
+    },
+    {
+      "fr": "ci-dessous",
+      "meaning": "below / nachstehend",
+      "added": "2025-06-22"
+    },
+    {
+      "fr": "cinquante-sept",
+      "meaning": "fifty-seven",
+      "added": "2025-01-06"
+    },
+    {
+      "fr": "clandestin",
+      "meaning": "heimlich / illegal",
+      "added": "2025-08-18"
+    },
+    {
+      "fr": "commander",
+      "meaning": "to order",
+      "added": "2025-01-12"
+    },
+    {
+      "fr": "Comment ca roule?",
+      "meaning": "How does it go? / Wie geht's?",
+      "added": "2025-02-17"
+    },
+    {
+      "fr": "compte tenu que",
+      "meaning": "given that / angesichts der Tatsache, dass",
+      "added": "2025-09-09"
+    },
+    {
+      "fr": "compter",
+      "meaning": "to count",
+      "added": "2025-01-18"
+    },
+    {
+      "fr": "compter faire qc",
+      "meaning": "beabsichtigen, etwas zu tun",
+      "added": "2026-10-22"
+    },
+    {
+      "fr": "concerner",
+      "meaning": "to concern / to affect",
+      "example": "Cette question ne vous concerne pas.",
+      "added": "2025-01-03"
+    },
+    {
+      "fr": "condamné",
+      "meaning": "verurteilt",
+      "added": "2025-08-11"
+    },
+    {
+      "fr": "contaminé par des métaux lourds",
+      "meaning": "mit Schwermetallen belastet",
+      "added": "2026-06-05"
+    },
+    {
+      "fr": "convaincre qn.",
+      "meaning": "jmnd. überreden",
+      "added": "2025-10-12"
+    },
+    {
+      "fr": "convenir de faire qc.",
+      "meaning": "agree to do qc.",
+      "example": "Ils ont convenu de partir en vacances ensemble.",
+      "added": "2025-06-23"
+    },
+    {
+      "fr": "convivial",
+      "meaning": "gesellig / gemütlich / einladend",
+      "added": "2026-11-26"
+    },
+    {
+      "fr": "coupable",
+      "meaning": "guilty",
+      "added": "2025-03-19"
+    },
+    {
+      "fr": "couper le micro",
+      "meaning": "to mute the microphone",
+      "added": "2025-10-26"
+    },
+    {
+      "fr": "craindre qqn./qqc.",
+      "meaning": "to fear sb./sth.",
+      "added": "2025-04-19"
+    },
+    {
+      "fr": "créer",
+      "meaning": "to create",
+      "example": "Elle crée des bijoux à la main.",
+      "added": "2025-01-03"
+    },
+    {
+      "fr": "croire",
+      "meaning": "to believe",
+      "example": "je/tu crois, il croit, nous croyons, ils croient j'ai crus je croyais, ...",
+      "added": "2025-01-15"
+    },
+    {
+      "fr": "croissant",
+      "meaning": "growing / zunehmend",
+      "added": "2025-06-19"
+    },
+    {
+      "fr": "d'abord",
+      "meaning": "zuerst, zunächst",
+      "example": "D'abord, nous allons faire nos devoirs.",
+      "added": "2025-07-21"
+    },
+    {
+      "fr": "d'ailleurs",
+      "meaning": "besides / außerdem",
+      "added": "2025-03-09"
+    },
+    {
+      "fr": "D'après / selon ...",
+      "meaning": "According to ...",
+      "example": "Selon le journal, la situation économique s'améliore.",
+      "added": "2025-04-24"
+    },
+    {
+      "fr": "d'occassion",
+      "meaning": "used / second hand",
+      "added": "2025-07-08"
+    },
+    {
+      "fr": "davantage de",
+      "meaning": "more (noch mehr/länger)",
+      "added": "2026-03-24"
+    },
+    {
+      "fr": "de toute façon",
+      "meaning": "anyway / in any case",
+      "added": "2025-01-18"
+    },
+    {
+      "fr": "décoller",
+      "meaning": "to take off (airplane)",
+      "added": "2026-07-24"
+    },
+    {
+      "fr": "défendre",
+      "meaning": "to defend",
+      "added": "2025-01-03"
+    },
+    {
+      "fr": "défrayer qn.",
+      "meaning": "die Kosten von jmd übernehmen",
+      "added": "2026-09-07"
+    },
+    {
+      "fr": "Dégage !",
+      "meaning": "Get out of my way! / Hau ab!",
+      "added": "2025-04-19"
+    },
+    {
+      "fr": "déjà",
+      "meaning": "already",
+      "added": "2025-01-10"
+    },
+    {
+      "fr": "déménager",
+      "meaning": "to move (out)",
+      "added": "2025-03-21"
+    },
+    {
+      "fr": "demi",
+      "meaning": "half",
+      "added": "2025-04-02"
+    },
+    {
+      "fr": "démissionner",
+      "meaning": "to resign / kündigen",
+      "added": "2026-11-16"
+    },
+    {
+      "fr": "démuni",
+      "meaning": "destitute / mittellos",
+      "added": "2026-05-13"
+    },
+    {
+      "fr": "déprimé",
+      "meaning": "depressed",
+      "example": "Le temps était si maussade qu'il rendait tout le monde déprimé.",
+      "added": "2025-10-28"
+    },
+    {
+      "fr": "Depuis quand?",
+      "meaning": "Since when?",
+      "added": "2025-02-08"
+    },
+    {
+      "fr": "dérouler qqc.",
+      "meaning": "roll off sth.",
+      "added": "2025-07-21"
+    },
+    {
+      "fr": "derrière",
+      "meaning": "behind",
+      "added": "2025-01-07"
+    },
+    {
+      "fr": "descendre",
+      "meaning": "to go down / aussteigen",
+      "added": "2025-01-15"
+    },
+    {
+      "fr": "désormais",
+      "meaning": "from now on",
+      "added": "2025-06-19"
+    },
+    {
+      "fr": "dessiner",
+      "meaning": "draw",
+      "example": "Elle dessine des paysages magnifiques.",
+      "added": "2025-03-02"
+    },
+    {
+      "fr": "deuxieme fois de suite",
+      "meaning": "second time in a row",
+      "added": "2026-03-02"
+    },
+    {
+      "fr": "devant",
+      "meaning": "in front of",
+      "added": "2025-01-07"
+    },
+    {
+      "fr": "Devenir",
+      "meaning": "To become",
+      "example": "Il veut devenir médecin.",
+      "added": "2025-03-03"
+    },
+    {
+      "fr": "deviner",
+      "meaning": "to guess / raten",
+      "added": "2026-07-10"
+    },
+    {
+      "fr": "devoir faire",
+      "meaning": "must/should do",
+      "example": "je/tu dois, il doit, nous devons, ils doivent j'ai dû je/tu devais, il devait, nous devions, ils devaient",
+      "added": "2025-01-15"
+    },
+    {
+      "fr": "diligent",
+      "meaning": "fleißig",
+      "example": "L'étudiante diligent termine toujours ses devoirs à temps.",
+      "added": "2025-10-28"
+    },
+    {
+      "fr": "Disparaître",
+      "meaning": "To Disappear",
+      "added": "2025-03-06"
+    },
+    {
+      "fr": "divulguer qc.",
+      "meaning": "to disclose something",
+      "added": "2026-06-08"
+    },
+    {
+      "fr": "donner qqc. à qqn.",
+      "meaning": "to give sth. to sb.",
+      "added": "2025-02-20"
+    },
+    {
+      "fr": "donner un coup de main à qn.",
+      "meaning": "jmd. aushelfen/ helfende Hände geben",
+      "added": "2026-07-14"
+    },
+    {
+      "fr": "doucement",
+      "meaning": "slowly",
+      "added": "2025-01-05"
+    },
+    {
+      "fr": "doux",
+      "meaning": "soft / sweet",
+      "added": "2025-01-05"
+    },
+    {
+      "fr": "drôle",
+      "meaning": "funny",
+      "added": "2025-01-17"
+    },
+    {
+      "fr": "du coup",
+      "meaning": "therefore / daher / infolgedessen",
+      "example": "Il pleut aujourd'hui, du coup nous restons à la maison.",
+      "added": "2025-04-24"
+    },
+    {
+      "fr": "du monde entier",
+      "meaning": "weltweit",
+      "added": "2026-09-01"
+    },
+    {
+      "fr": "durer",
+      "meaning": "to last",
+      "example": "Le film dure deux heures.",
+      "added": "2025-01-27"
+    },
+    {
+      "fr": "ébranler qc.",
+      "meaning": "to shake something / etwas erschüttern",
+      "added": "2026-04-13"
+    },
+    {
+      "fr": "échouer",
+      "meaning": "to fail",
+      "example": "J'échoue",
+      "added": "2025-02-19"
+    },
+    {
+      "fr": "économiser",
+      "meaning": "to save / sparen",
+      "added": "2026-06-28"
+    },
+    {
+      "fr": "écraser qc.",
+      "meaning": "crush sth. / vernichten / zerquetschen",
+      "added": "2025-10-11"
+    },
+    {
+      "fr": "écrire",
+      "meaning": "to write",
+      "added": "2025-01-03"
+    },
+    {
+      "fr": "efficace",
+      "meaning": "effective",
+      "added": "2025-10-21"
+    },
+    {
+      "fr": "embêtant",
+      "meaning": "annoying",
+      "added": "2025-01-05"
+    },
+    {
+      "fr": "emmener qqc./qqn.",
+      "meaning": "take sb./sth. / jdn./etw. mitnehmen",
+      "added": "2025-04-19"
+    },
+    {
+      "fr": "empêcher",
+      "meaning": "to avoid / to stop / to prevent",
+      "example": "Le parapet empêche les chutes.",
+      "added": "2025-01-03"
+    },
+    {
+      "fr": "emplir qc.",
+      "meaning": "etwas füllen",
+      "added": "2026-10-31"
+    },
+    {
+      "fr": "employer qqc.",
+      "meaning": "use sth. / etwas anwenden, gebrauchen",
+      "example": "J'emploie un stylo pour écrire mes notes.",
+      "added": "2025-04-10"
+    },
+    {
+      "fr": "en arrière",
+      "meaning": "backward / nach hinten / zurück",
+      "example": "Regarde en arrière avant de traverser la rue.",
+      "added": "2025-10-11"
+    },
+    {
+      "fr": "en bas",
+      "meaning": "below, down",
+      "example": "Le chat est en bas de l'escalier.",
+      "added": "2025-03-02"
+    },
+    {
+      "fr": "en fait",
+      "meaning": "in fact",
+      "added": "2025-01-12"
+    },
+    {
+      "fr": "en haut",
+      "meaning": "up, upstairs",
+      "added": "2025-03-02"
+    },
+    {
+      "fr": "en termes de ...",
+      "meaning": "in terms of ...",
+      "added": "2025-03-09"
+    },
+    {
+      "fr": "enceinte",
+      "meaning": "pregnant",
+      "added": "2025-01-09"
+    },
+    {
+      "fr": "encore",
+      "meaning": "still",
+      "added": "2025-01-10"
+    },
+    {
+      "fr": "énervant",
+      "meaning": "annoying",
+      "added": "2025-01-05"
+    },
+    {
+      "fr": "ennuyeux",
+      "meaning": "langweilig",
+      "added": "2025-03-02"
+    },
+    {
+      "fr": "enquêter",
+      "meaning": "to investigate / ermitteln",
+      "added": "2026-10-17"
+    },
+    {
+      "fr": "enregistrer un fichier",
+      "meaning": "eine Datei speichern",
+      "added": "2026-11-14"
+    },
+    {
+      "fr": "enseigner",
+      "meaning": "teach",
+      "added": "2025-01-09"
+    },
+    {
+      "fr": "entendre",
+      "meaning": "to hear (s.o. or s.th.)",
+      "added": "2025-01-10"
+    },
+    {
+      "fr": "entraîner qc.",
+      "meaning": "etwas trainieren, antreiben",
+      "added": "2026-09-01"
+    },
+    {
+      "fr": "entretemps",
+      "meaning": "meanwhile",
+      "added": "2025-06-22"
+    },
+    {
+      "fr": "environ",
+      "meaning": "about / ungefähr",
+      "added": "2025-06-19"
+    },
+    {
+      "fr": "envisager",
+      "meaning": "consider",
+      "example": "Considérer un problème sous tous ses aspects.",
+      "added": "2025-01-03"
+    },
+    {
+      "fr": "épars",
+      "meaning": "vereinzelt, verstreut",
+      "added": "2026-09-01"
+    },
+    {
+      "fr": "épuisé",
+      "meaning": "exhausted",
+      "added": "2026-07-12"
+    },
+    {
+      "fr": "équitable",
+      "meaning": "fair / gerecht",
+      "added": "2026-05-14"
+    },
+    {
+      "fr": "Espérer",
+      "meaning": "To Hope",
+      "example": "J'espère que tu vas bien.",
+      "added": "2025-03-03"
+    },
+    {
+      "fr": "éternel",
+      "meaning": "unendlich",
+      "added": "2026-07-21"
+    },
+    {
+      "fr": "étrange",
+      "meaning": "strange",
+      "added": "2025-01-05"
+    },
+    {
+      "fr": "être",
+      "meaning": "to be",
+      "example": "je suis, tu es, il est, nous sommes, vous êtes, ils sont j'ai été j'/tu étais, il était, étions, vous étiez, ils étient.",
+      "added": "2025-01-12"
+    },
+    {
+      "fr": "être bénévole",
+      "meaning": "ehrenamtlich tätig sein",
+      "added": "2026-09-01"
+    },
+    {
+      "fr": "être de mauvaise humeur",
+      "meaning": "be in a bad mood",
+      "added": "2025-02-20"
+    },
+    {
+      "fr": "etre en colère",
+      "meaning": "to be angry",
+      "added": "2026-07-09"
+    },
+    {
+      "fr": "être en train de",
+      "meaning": "be in the process of",
+      "added": "2025-01-22"
+    },
+    {
+      "fr": "être enceinte",
+      "meaning": "schwanger sein",
+      "added": "2026-12-06"
+    },
+    {
+      "fr": "être pris",
+      "meaning": "be taken / busy",
+      "added": "2025-04-14"
+    },
+    {
+      "fr": "être solidaire",
+      "meaning": "solidarisch sein",
+      "added": "2026-08-29"
+    },
+    {
+      "fr": "être vigilant",
+      "meaning": "wachsam sein",
+      "added": "2025-10-12"
+    },
+    {
+      "fr": "éviter",
+      "meaning": "to avoid",
+      "added": "2025-01-22"
+    },
+    {
+      "fr": "évoquer qc.",
+      "meaning": "to mention sth. / etwas erwähnen",
+      "added": "2026-04-12"
+    },
+    {
+      "fr": "exagérer",
+      "meaning": "übertreiben",
+      "added": "2026-10-02"
+    },
+    {
+      "fr": "examiner qqn./qqc.",
+      "meaning": "to examine sb./sth. (untersuchen)",
+      "added": "2025-02-20"
+    },
+    {
+      "fr": "exigeant",
+      "meaning": "demanding",
+      "added": "2025-02-28"
+    },
+    {
+      "fr": "exiger",
+      "meaning": "to require / verlangen / fordern",
+      "added": "2025-10-26"
+    },
+    {
+      "fr": "exiger qqc",
+      "meaning": "enforce/demand sth",
+      "added": "2025-03-18"
+    },
+    {
+      "fr": "expliquer",
+      "meaning": "to explain",
+      "example": "Expliquer un problème de mathématiques, l'accord d'un participe passé.",
+      "added": "2025-01-03"
+    },
+    {
+      "fr": "faible",
+      "meaning": "weak",
+      "example": "Stéphanie a été malade : elle est encore faible.",
+      "added": "2025-02-14"
+    },
+    {
+      "fr": "faire",
+      "meaning": "to make",
+      "example": "je/tu fais, il fait, nous faisons j'ai fait je faisais",
+      "added": "2025-01-18"
+    },
+    {
+      "fr": "faire appel",
+      "meaning": "appeal / Berufung einlegen",
+      "added": "2025-08-11"
+    },
+    {
+      "fr": "faire bon ménage",
+      "meaning": "get on well together",
+      "added": "2025-04-10"
+    },
+    {
+      "fr": "faire bouillir l'eau",
+      "meaning": "boil water",
+      "added": "2025-01-12"
+    },
+    {
+      "fr": "faire confiance",
+      "meaning": "to trust",
+      "added": "2025-01-12"
+    },
+    {
+      "fr": "faire du rangement",
+      "meaning": "to tidy up",
+      "added": "2025-08-10"
+    },
+    {
+      "fr": "faire face à qc.",
+      "meaning": "deal with sth. / einer Sache gegenüberstehen",
+      "added": "2025-10-08"
+    },
+    {
+      "fr": "faire gaffe que...",
+      "meaning": "aufpassen, dass...",
+      "added": "2026-10-09"
+    },
+    {
+      "fr": "faire la vaiselle",
+      "meaning": "doing the dishes",
+      "added": "2025-02-08"
+    },
+    {
+      "fr": "Faire preuve de transparance à ce sujet",
+      "meaning": "Show transparency about this subject",
+      "added": "2026-04-12"
+    },
+    {
+      "fr": "faire suite à qqn./qqc.",
+      "meaning": "to follow sb./sth. / auf jdn./etw. folgen",
+      "added": "2025-04-19"
+    },
+    {
+      "fr": "faire un don",
+      "meaning": "spenden",
+      "added": "2026-09-01"
+    },
+    {
+      "fr": "faisable",
+      "meaning": "doable / machbar",
+      "added": "2025-03-21"
+    },
+    {
+      "fr": "fatigant",
+      "meaning": "tiring",
+      "added": "2025-01-05"
+    },
+    {
+      "fr": "faux",
+      "meaning": "false / falsch",
+      "added": "2026-06-16"
+    },
+    {
+      "fr": "février",
+      "meaning": "february",
+      "added": "2025-01-06"
+    },
+    {
+      "fr": "fiable",
+      "meaning": "reliable",
+      "added": "2025-04-19"
+    },
+    {
+      "fr": "fidèle",
+      "meaning": "faithful / treu",
+      "added": "2025-09-09"
+    },
+    {
+      "fr": "fier",
+      "meaning": "proud",
+      "added": "2025-06-29"
+    },
+    {
+      "fr": "finir qqc",
+      "meaning": "to finish sth.",
+      "example": "je/tu finis, il finit, nous finissons, ils finissent j'ai fini je finissais, ..., nous finissions, ils finissaient",
+      "added": "2025-01-15"
+    },
+    {
+      "fr": "flou",
+      "meaning": "blurry",
+      "added": "2025-08-15"
+    },
+    {
+      "fr": "fou",
+      "meaning": "crazy",
+      "added": "2025-02-14"
+    },
+    {
+      "fr": "fournir qqc",
+      "meaning": "to provide sth.",
+      "added": "2025-07-25"
+    },
+    {
+      "fr": "frais / fraiche",
+      "meaning": "fresh",
+      "added": "2025-08-14"
+    },
+    {
+      "fr": "franchement",
+      "meaning": "frankly / ehrlich gesagt",
+      "added": "2025-08-08"
+    },
+    {
+      "fr": "froid",
+      "meaning": "cold",
+      "added": "2025-08-14"
+    },
+    {
+      "fr": "gagner",
+      "meaning": "to win",
+      "example": "Il a gagné (et non *s'est mérité, *a mérité) le premier prix.",
+      "added": "2025-01-03"
+    },
+    {
+      "fr": "gamin",
+      "meaning": "childish / kid",
+      "added": "2025-04-19"
+    },
+    {
+      "fr": "Garder",
+      "meaning": "To Keep",
+      "example": "Je garde mes souvenirs dans un album.",
+      "added": "2025-03-06"
+    },
+    {
+      "fr": "gaspiller",
+      "meaning": "to waste / verschwenden",
+      "added": "2026-07-22"
+    },
+    {
+      "fr": "gentil",
+      "meaning": "kind",
+      "added": "2025-01-05"
+    },
+    {
+      "fr": "gérer",
+      "meaning": "to manage",
+      "added": "2025-06-22"
+    },
+    {
+      "fr": "grâce à",
+      "meaning": "thanks to",
+      "added": "2025-06-19"
+    },
+    {
+      "fr": "grandir",
+      "meaning": "to grow",
+      "example": "Il a grandi dans une petite ville.",
+      "added": "2025-05-29"
+    },
+    {
+      "fr": "gris",
+      "meaning": "grey",
+      "added": "2025-01-10"
+    },
+    {
+      "fr": "gros",
+      "meaning": "large",
+      "example": "Un gros ballon.",
+      "added": "2025-02-14"
+    },
+    {
+      "fr": "guérir",
+      "meaning": "to cure",
+      "added": "2025-02-20"
+    },
+    {
+      "fr": "haut de gamme",
+      "meaning": "high-end / obere Preisklasse",
+      "added": "2026-11-26"
+    },
+    {
+      "fr": "heureux",
+      "meaning": "glad / happy",
+      "added": "2025-01-10"
+    },
+    {
+      "fr": "honnête",
+      "meaning": "ehrlich/aufrichtig",
+      "added": "2026-08-29"
+    },
+    {
+      "fr": "hors service",
+      "meaning": "out of order",
+      "added": "2026-03-28"
+    },
+    {
+      "fr": "hypocrite",
+      "meaning": "heuchlerisch",
+      "added": "2025-08-14"
+    },
+    {
+      "fr": "Il chante.",
+      "meaning": "He sings.",
+      "example": "Il chante bien.",
+      "added": "2025-01-03"
+    },
+    {
+      "fr": "Il existe une organisation appelée Croix-Rouge.",
+      "meaning": "There is an organisation called the Red Cross.",
+      "added": "2025-07-22"
+    },
+    {
+      "fr": "Il faut se focalliser et être vigilant",
+      "meaning": "You have to focus and be aware.",
+      "added": "2025-10-15"
+    },
+    {
+      "fr": "il se trouve que...",
+      "meaning": "es stellt sich heraus, dass...",
+      "added": "2026-11-10"
+    },
+    {
+      "fr": "il y a quelques instants",
+      "meaning": "a few moments ago // kürzlich",
+      "added": "2026-02-23"
+    },
+    {
+      "fr": "Ils marchent.",
+      "meaning": "They walk.",
+      "example": "ils marchent dans la rue",
+      "added": "2025-01-03"
+    },
+    {
+      "fr": "impoli",
+      "meaning": "rude",
+      "added": "2025-01-05"
+    },
+    {
+      "fr": "incendié",
+      "meaning": "burned down / abgebrannt",
+      "added": "2026-10-03"
+    },
+    {
+      "fr": "inciter qn à qc",
+      "meaning": "encourage someone to do something",
+      "added": "2026-06-01"
+    },
+    {
+      "fr": "incontournable",
+      "meaning": "unmissable / unumgänglich / unvermeidbar",
+      "added": "2025-03-09"
+    },
+    {
+      "fr": "inculper qn.",
+      "meaning": "charge sb. / anklagen",
+      "added": "2025-08-11"
+    },
+    {
+      "fr": "indéterminé",
+      "meaning": "undetermined / unbestimmt",
+      "added": "2026-04-12"
+    },
+    {
+      "fr": "inférieur",
+      "meaning": "lower",
+      "added": "2025-06-17"
+    },
+    {
+      "fr": "inférieur à",
+      "meaning": "below / geringer als",
+      "added": "2025-06-19"
+    },
+    {
+      "fr": "intérieur",
+      "meaning": "innen- / inländisch",
+      "added": "2025-05-29"
+    },
+    {
+      "fr": "interroger qn.",
+      "meaning": "jmd verhören",
+      "added": "2026-12-13"
+    },
+    {
+      "fr": "interrompu",
+      "meaning": "interrupted",
+      "added": "2025-04-24"
+    },
+    {
+      "fr": "inutile",
+      "meaning": "useless",
+      "added": "2025-03-24"
+    },
+    {
+      "fr": "janvier",
+      "meaning": "january",
+      "added": "2025-01-06"
+    },
+    {
+      "fr": "jardinant",
+      "meaning": "gardening / gärtnernd",
+      "added": "2026-06-28"
+    },
+    {
+      "fr": "Je m'ennuie.",
+      "meaning": "I'm bored.",
+      "added": "2025-01-20"
+    },
+    {
+      "fr": "Je me réjouis de ta visite.",
+      "meaning": "I'm looking forward to your visit.",
+      "added": "2026-03-08"
+    },
+    {
+      "fr": "Je n'ai pas encore lu beaucoup.",
+      "meaning": "I have not read much yet.",
+      "added": "2025-01-07"
+    },
+    {
+      "fr": "Je ne mange que des pommes.",
+      "meaning": "I eat only apples.",
+      "added": "2025-01-07"
+    },
+    {
+      "fr": "Je souhaiterais plus d'argent.",
+      "meaning": "I would like more money.",
+      "added": "2026-08-09"
+    },
+    {
+      "fr": "Je travaille en n'en ayont pas envie.",
+      "meaning": "I am working without wanting to.",
+      "added": "2026-06-29"
+    },
+    {
+      "fr": "jeter qn./qc.",
+      "meaning": "jmd. ausstoßen / etw. wegwerfen",
+      "added": "2026-10-03"
+    },
+    {
+      "fr": "joli",
+      "meaning": "pretty",
+      "added": "2025-01-05"
+    },
+    {
+      "fr": "jouer",
+      "meaning": "to play",
+      "example": "Jouer une balle, un pion.",
+      "added": "2025-01-03"
+    },
+    {
+      "fr": "juillet",
+      "meaning": "july",
+      "added": "2025-01-06"
+    },
+    {
+      "fr": "juin",
+      "meaning": "june",
+      "added": "2025-01-06"
+    },
+    {
+      "fr": "Jusqu'à quand?",
+      "meaning": "Until when?",
+      "added": "2025-02-08"
+    },
+    {
+      "fr": "juste",
+      "meaning": "fair/right",
+      "added": "2025-03-02"
+    },
+    {
+      "fr": "l'accouchement",
+      "meaning": "the childbirth / Geburt",
+      "added": "2026-12-06"
+    },
+    {
+      "fr": "l'accueil",
+      "gender": "m",
+      "meaning": "the reception",
+      "added": "2025-02-19"
+    },
+    {
+      "fr": "l'adhérent",
+      "gender": "m",
+      "meaning": "the member",
+      "added": "2026-12-12"
+    },
+    {
+      "fr": "l'agriculteur",
+      "meaning": "the farmer",
+      "added": "2025-01-04"
+    },
+    {
+      "fr": "l'aîné",
+      "gender": "m",
+      "meaning": "the eldest",
+      "added": "2025-03-09"
+    },
+    {
+      "fr": "l'âme",
+      "meaning": "the soul",
+      "example": "Elle a une âme généreuse.",
+      "added": "2025-02-11"
+    },
+    {
+      "fr": "l'amertume",
+      "meaning": "die Verbitterung",
+      "added": "2026-10-03"
+    },
+    {
+      "fr": "l'ami / le copain",
+      "meaning": "the friend",
+      "added": "2025-01-12"
+    },
+    {
+      "fr": "l'amiante",
+      "gender": "m",
+      "meaning": "the asbestos",
+      "added": "2026-12-18"
+    },
+    {
+      "fr": "l'angle mort",
+      "meaning": "the blind spot",
+      "added": "2026-04-12"
+    },
+    {
+      "fr": "l'aperçu (la)",
+      "meaning": "the overview",
+      "example": "Avant de commencer le projet, nous avons fait un aperçu des objectifs.",
+      "added": "2025-02-17"
+    },
+    {
+      "fr": "l'appareil",
+      "meaning": "the device",
+      "example": "L'appareil photo est très pratique pour prendre des photos.",
+      "added": "2025-03-02"
+    },
+    {
+      "fr": "l'approbation",
+      "meaning": "the approval",
+      "example": "La directrice a donné son approbation au projet..",
+      "added": "2025-02-28"
+    },
+    {
+      "fr": "l'araignée",
+      "meaning": "the spider",
+      "added": "2026-08-08"
+    },
+    {
+      "fr": "l'arbitre",
+      "meaning": "the referee",
+      "added": "2026-11-03"
+    },
+    {
+      "fr": "l'arbre",
+      "meaning": "the tree",
+      "added": "2025-01-07"
+    },
+    {
+      "fr": "l'armoire",
+      "gender": "f",
+      "meaning": "der Schrank",
+      "added": "2026-09-02"
+    },
+    {
+      "fr": "l'arnaque",
+      "gender": "f",
+      "meaning": "the scam",
+      "added": "2026-07-21"
+    },
+    {
+      "fr": "l'aspirateur",
+      "gender": "m",
+      "meaning": "the vacuum cleaner",
+      "added": "2026-07-21"
+    },
+    {
+      "fr": "l'assiette",
+      "gender": "f",
+      "meaning": "the plate",
+      "added": "2025-01-05"
+    },
+    {
+      "fr": "l'astuce",
+      "meaning": "the trick",
+      "added": "2025-02-17"
+    },
+    {
+      "fr": "l'autodérision",
+      "gender": "f",
+      "meaning": "die Selbstironie",
+      "added": "2026-12-14"
+    },
+    {
+      "fr": "l'automne",
+      "gender": "m",
+      "meaning": "the autumn",
+      "added": "2025-03-16"
+    },
+    {
+      "fr": "l'autre réunion était reportée.",
+      "meaning": "The other meeting was postponed.",
+      "added": "2026-08-10"
+    },
+    {
+      "fr": "l'avion",
+      "meaning": "the airplane",
+      "added": "2025-01-07"
+    },
+    {
+      "fr": "l'échéance",
+      "gender": "f",
+      "meaning": "the deadline",
+      "added": "2026-09-13"
+    },
+    {
+      "fr": "l'échec",
+      "gender": "m",
+      "meaning": "the failure",
+      "added": "2026-07-03"
+    },
+    {
+      "fr": "l'échelle",
+      "gender": "f",
+      "meaning": "the scale / ladder/ Größenordnung",
+      "added": "2025-06-23"
+    },
+    {
+      "fr": "l'éclairage",
+      "meaning": "die Beleuchtung",
+      "added": "2026-09-01"
+    },
+    {
+      "fr": "l'écran",
+      "meaning": "the screen",
+      "added": "2025-07-21"
+    },
+    {
+      "fr": "l'égout",
+      "meaning": "der Abfluss",
+      "added": "2026-11-14"
+    },
+    {
+      "fr": "l'élan",
+      "meaning": "the momentum",
+      "added": "2025-07-21"
+    },
+    {
+      "fr": "l'élève",
+      "meaning": "the pupil",
+      "added": "2025-01-05"
+    },
+    {
+      "fr": "l'endroit",
+      "meaning": "the place",
+      "added": "2025-03-02"
+    },
+    {
+      "fr": "l'enfant",
+      "meaning": "child",
+      "example": "Une jolie enfant.",
+      "added": "2025-01-06"
+    },
+    {
+      "fr": "l'enjeu",
+      "meaning": "the issue / Herausforderung / Problem",
+      "added": "2025-03-09"
+    },
+    {
+      "fr": "l'entreprise",
+      "gender": "f",
+      "meaning": "the company",
+      "added": "2026-07-16"
+    },
+    {
+      "fr": "l'entretien",
+      "meaning": "Die Wartung/Instandhaltung (zB von Gebäuden)",
+      "added": "2026-08-29"
+    },
+    {
+      "fr": "l'entretien d'embauche",
+      "meaning": "the job interview",
+      "added": "2026-10-08"
+    },
+    {
+      "fr": "l'épicerie",
+      "gender": "f",
+      "meaning": "the grocery shop",
+      "added": "2025-08-15"
+    },
+    {
+      "fr": "l'escalier",
+      "gender": "m",
+      "meaning": "the staircase",
+      "added": "2026-09-02"
+    },
+    {
+      "fr": "l'espoir",
+      "gender": "m",
+      "meaning": "the hope",
+      "added": "2025-10-12"
+    },
+    {
+      "fr": "l'esprit",
+      "meaning": "the mind / sense",
+      "added": "2025-03-24"
+    },
+    {
+      "fr": "l'est",
+      "meaning": "the east",
+      "added": "2025-10-11"
+    },
+    {
+      "fr": "l'étagère",
+      "meaning": "the shelf (Regal)",
+      "added": "2025-02-19"
+    },
+    {
+      "fr": "l'état",
+      "meaning": "state",
+      "example": "Ne pas être dans son état normal.",
+      "added": "2025-02-05"
+    },
+    {
+      "fr": "l'étoile",
+      "meaning": "the star",
+      "added": "2025-01-11"
+    },
+    {
+      "fr": "l'étude",
+      "gender": "f",
+      "meaning": "the study",
+      "added": "2025-10-12"
+    },
+    {
+      "fr": "l'exercice",
+      "gender": "m",
+      "meaning": "die Übung",
+      "added": "2025-03-26"
+    },
+    {
+      "fr": "l'expulsion",
+      "gender": "f",
+      "meaning": "der Rauswurf / die Abschiebung",
+      "added": "2025-10-11"
+    },
+    {
+      "fr": "l'heure",
+      "meaning": "hour",
+      "added": "2025-01-06"
+    },
+    {
+      "fr": "l'impôt",
+      "gender": "m",
+      "meaning": "the tax",
+      "added": "2025-03-18"
+    },
+    {
+      "fr": "l'inconnu",
+      "meaning": "the unknown",
+      "added": "2025-07-21"
+    },
+    {
+      "fr": "l'inquiétude",
+      "gender": "f",
+      "meaning": "the concern / die Sorge/Besorgnis",
+      "added": "2025-06-19"
+    },
+    {
+      "fr": "l'objectif",
+      "meaning": "the objective / das Ziel",
+      "added": "2026-02-16"
+    },
+    {
+      "fr": "l'oeil",
+      "meaning": "eye",
+      "added": "2025-01-06"
+    },
+    {
+      "fr": "l'œuvre",
+      "meaning": "work / das Werk",
+      "added": "2025-02-05"
+    },
+    {
+      "fr": "l'oiseau",
+      "meaning": "the bird",
+      "added": "2025-01-07"
+    },
+    {
+      "fr": "l'ordinateur",
+      "gender": "m",
+      "meaning": "the computer",
+      "added": "2025-07-08"
+    },
+    {
+      "fr": "l'oreille",
+      "gender": "f",
+      "meaning": "the ear",
+      "added": "2025-01-20"
+    },
+    {
+      "fr": "l'orgueil",
+      "meaning": "the pride",
+      "added": "2025-04-19"
+    },
+    {
+      "fr": "l'ouest",
+      "meaning": "the west",
+      "added": "2025-10-11"
+    },
+    {
+      "fr": "la baie",
+      "gender": "f",
+      "meaning": "the bay",
+      "added": "2025-02-20"
+    },
+    {
+      "fr": "la blague",
+      "gender": "f",
+      "meaning": "the joke",
+      "added": "2026-11-16"
+    },
+    {
+      "fr": "la blanchité",
+      "gender": "f",
+      "meaning": "the whiteness",
+      "added": "2026-04-12"
+    },
+    {
+      "fr": "la bobine",
+      "gender": "f",
+      "meaning": "la coil / die Spule",
+      "added": "2026-11-16"
+    },
+    {
+      "fr": "la boîte",
+      "gender": "f",
+      "meaning": "the box",
+      "example": "Il y a une surprise dans la boîte.",
+      "added": "2025-03-02"
+    },
+    {
+      "fr": "la bouffe",
+      "gender": "f",
+      "meaning": "the food (fam.)",
+      "added": "2025-03-24"
+    },
+    {
+      "fr": "la brocante",
+      "gender": "f",
+      "meaning": "the flea market",
+      "added": "2026-05-05"
+    },
+    {
+      "fr": "la buvette",
+      "gender": "f",
+      "meaning": "der Imbisstand / die Trinkhalle",
+      "added": "2026-10-01"
+    },
+    {
+      "fr": "la cadence",
+      "gender": "f",
+      "meaning": "the pace",
+      "added": "2025-01-20"
+    },
+    {
+      "fr": "la cagnotte",
+      "gender": "f",
+      "meaning": "the prize pool / Gemeinschaftskasse",
+      "added": "2026-03-07"
+    },
+    {
+      "fr": "la caisse de bière",
+      "gender": "f",
+      "meaning": "the crate of beer / Bierkasten",
+      "added": "2026-11-06"
+    },
+    {
+      "fr": "la campagne",
+      "gender": "f",
+      "meaning": "the countryside",
+      "added": "2026-09-16"
+    },
+    {
+      "fr": "la canicule",
+      "gender": "f",
+      "meaning": "the heat wave",
+      "added": "2025-08-15"
+    },
+    {
+      "fr": "la carotte",
+      "gender": "f",
+      "meaning": "die Bodenprobe",
+      "added": "2026-11-16"
+    },
+    {
+      "fr": "la cave",
+      "gender": "f",
+      "meaning": "der Keller",
+      "added": "2026-09-08"
+    },
+    {
+      "fr": "la chaîne",
+      "gender": "f",
+      "meaning": "the chain",
+      "added": "2025-10-05"
+    },
+    {
+      "fr": "la chaise",
+      "gender": "f",
+      "meaning": "the chair",
+      "added": "2025-03-19"
+    },
+    {
+      "fr": "la chaleur",
+      "gender": "f",
+      "meaning": "the heat",
+      "example": "La chaleur pendant l'été peut être accablante dans certains pays.",
+      "added": "2025-10-28"
+    },
+    {
+      "fr": "la cheminée",
+      "gender": "f",
+      "meaning": "der Kamin",
+      "added": "2026-11-16"
+    },
+    {
+      "fr": "la chute",
+      "gender": "f",
+      "meaning": "the fall / Sturz",
+      "added": "2025-08-11"
+    },
+    {
+      "fr": "la cible",
+      "gender": "f",
+      "meaning": "the target / Ziel(scheibe)",
+      "added": "2026-07-21"
+    },
+    {
+      "fr": "la coche",
+      "gender": "f",
+      "meaning": "the checkmark",
+      "added": "2026-03-02"
+    },
+    {
+      "fr": "la communauté",
+      "gender": "f",
+      "meaning": "the community",
+      "added": "2025-10-12"
+    },
+    {
+      "fr": "la connaissance",
+      "gender": "f",
+      "meaning": "knowledge",
+      "example": "Il a partagé la connaissance qu'il a acquise pendant ses études.",
+      "added": "2025-10-28"
+    },
+    {
+      "fr": "la connerie",
+      "gender": "f",
+      "meaning": "the bullshit",
+      "added": "2025-04-17"
+    },
+    {
+      "fr": "la couche",
+      "gender": "f",
+      "meaning": "the layer",
+      "added": "2025-03-19"
+    },
+    {
+      "fr": "la cour intérieure",
+      "gender": "f",
+      "meaning": "the inner courtyard / Innenhof",
+      "added": "2026-11-30"
+    },
+    {
+      "fr": "la couture",
+      "gender": "f",
+      "meaning": "the sewing",
+      "added": "2025-02-06"
+    },
+    {
+      "fr": "la crainte",
+      "gender": "f",
+      "meaning": "the fear / die Befürchtung",
+      "added": "2026-06-27"
+    },
+    {
+      "fr": "la cuillère",
+      "gender": "f",
+      "meaning": "the spoon",
+      "added": "2025-03-19"
+    },
+    {
+      "fr": "la datte",
+      "gender": "f",
+      "meaning": "the dates",
+      "added": "2025-01-17"
+    },
+    {
+      "fr": "la défaite",
+      "gender": "f",
+      "meaning": "die Niederlage",
+      "added": "2026-10-31"
+    },
+    {
+      "fr": "la démarche",
+      "gender": "f",
+      "meaning": "the approach / Vorgehensweise",
+      "added": "2026-06-05"
+    },
+    {
+      "fr": "la dette",
+      "gender": "f",
+      "meaning": "the debt",
+      "example": "En 1788, à la fin du règne de Louis XIV, la dette représente quelque 4 milliards de livres.",
+      "added": "2025-02-28"
+    },
+    {
+      "fr": "la devinette",
+      "gender": "f",
+      "meaning": "the riddle",
+      "added": "2025-06-19"
+    },
+    {
+      "fr": "la dispute",
+      "gender": "f",
+      "meaning": "the argument/conflict",
+      "added": "2025-08-15"
+    },
+    {
+      "fr": "la donation",
+      "gender": "f",
+      "meaning": "donation/ Spende / Schenkung",
+      "added": "2025-06-29"
+    },
+    {
+      "fr": "la douleur",
+      "gender": "f",
+      "meaning": "the pain",
+      "added": "2025-02-19"
+    },
+    {
+      "fr": "la façon",
+      "gender": "f",
+      "meaning": "the way / die Art / Weise",
+      "added": "2025-06-29"
+    },
+    {
+      "fr": "la farine",
+      "gender": "f",
+      "meaning": "das Mehl",
+      "added": "2026-11-26"
+    },
+    {
+      "fr": "la fenêtre",
+      "gender": "f",
+      "meaning": "window",
+      "added": "2025-02-05"
+    },
+    {
+      "fr": "la feuille",
+      "gender": "f",
+      "meaning": "the leaf / sheet",
+      "added": "2025-06-12"
+    },
+    {
+      "fr": "la fille",
+      "gender": "f",
+      "meaning": "the girl",
+      "added": "2025-01-08"
+    },
+    {
+      "fr": "la fin",
+      "gender": "f",
+      "meaning": "end",
+      "added": "2025-01-06"
+    },
+    {
+      "fr": "la fissure",
+      "gender": "f",
+      "meaning": "the crack",
+      "added": "2025-10-05"
+    },
+    {
+      "fr": "la formation",
+      "gender": "f",
+      "meaning": "die Ausbildung",
+      "added": "2026-10-01"
+    },
+    {
+      "fr": "la fourchette",
+      "gender": "f",
+      "meaning": "die Gabel / Spanne / Bandbreite",
+      "added": "2025-03-19"
+    },
+    {
+      "fr": "la fracture",
+      "gender": "f",
+      "meaning": "the fracture (Bruch)",
+      "added": "2025-02-20"
+    },
+    {
+      "fr": "la frappe",
+      "gender": "f",
+      "meaning": "der Schlag, Anschlag",
+      "added": "2025-10-30"
+    },
+    {
+      "fr": "la gestion",
+      "gender": "f",
+      "meaning": "the management / die Verwaltung",
+      "added": "2025-05-16"
+    },
+    {
+      "fr": "la graine",
+      "gender": "f",
+      "meaning": "the seed",
+      "added": "2025-03-13"
+    },
+    {
+      "fr": "la grève",
+      "gender": "f",
+      "meaning": "the strike",
+      "added": "2025-07-16"
+    },
+    {
+      "fr": "la hauteur",
+      "gender": "f",
+      "meaning": "die Höhe",
+      "added": "2026-10-01"
+    },
+    {
+      "fr": "la humilité",
+      "gender": "f",
+      "meaning": "the humility / Bescheidenheit",
+      "added": "2025-04-19"
+    },
+    {
+      "fr": "la leçon",
+      "gender": "f",
+      "meaning": "the lesson",
+      "added": "2025-02-04"
+    },
+    {
+      "fr": "la levure",
+      "gender": "f",
+      "meaning": "the yeast",
+      "added": "2026-11-26"
+    },
+    {
+      "fr": "la liaison",
+      "gender": "f",
+      "meaning": "the link / Verbindung",
+      "added": "2025-04-02"
+    },
+    {
+      "fr": "la ligne",
+      "gender": "f",
+      "meaning": "line",
+      "example": "Tracer des lignes.",
+      "added": "2025-01-06"
+    },
+    {
+      "fr": "la loi",
+      "gender": "f",
+      "meaning": "the law",
+      "added": "2025-08-15"
+    },
+    {
+      "fr": "la lumière",
+      "gender": "f",
+      "meaning": "the light",
+      "added": "2025-01-26"
+    },
+    {
+      "fr": "la main",
+      "gender": "f",
+      "meaning": "hand",
+      "added": "2025-01-06"
+    },
+    {
+      "fr": "La maison auquelle j'ai pensé est joli.",
+      "gender": "f",
+      "meaning": "Das Haus, an das ich gedacht habe, ist schön.",
+      "added": "2026-10-12"
+    },
+    {
+      "fr": "la maladie",
+      "gender": "f",
+      "meaning": "the disease",
+      "added": "2026-07-26"
+    },
+    {
+      "fr": "la malchance",
+      "gender": "f",
+      "meaning": "the bad luck / Pech",
+      "added": "2026-07-27"
+    },
+    {
+      "fr": "la marge",
+      "gender": "f",
+      "meaning": "der Rand",
+      "added": "2026-10-05"
+    },
+    {
+      "fr": "la menace",
+      "gender": "f",
+      "meaning": "the threat",
+      "added": "2025-10-11"
+    },
+    {
+      "fr": "la mensonge",
+      "gender": "f",
+      "meaning": "the lie",
+      "added": "2025-10-11"
+    },
+    {
+      "fr": "la menuiserie",
+      "gender": "f",
+      "meaning": "the carpentry (Tischlerei)",
+      "added": "2026-05-05"
+    },
+    {
+      "fr": "la mesure",
+      "gender": "f",
+      "meaning": "the measurement / die Maßnahme",
+      "added": "2025-06-19"
+    },
+    {
+      "fr": "la moitié",
+      "gender": "f",
+      "meaning": "die Hälfte",
+      "added": "2026-09-15"
+    },
+    {
+      "fr": "la mondialisation",
+      "gender": "f",
+      "meaning": "the globalization",
+      "added": "2026-11-26"
+    },
+    {
+      "fr": "la mort",
+      "gender": "f",
+      "meaning": "death",
+      "example": "Son chaton est mort.",
+      "added": "2025-01-06"
+    },
+    {
+      "fr": "la mouche",
+      "gender": "f",
+      "meaning": "the fly",
+      "added": "2026-06-05"
+    },
+    {
+      "fr": "la moyenne",
+      "gender": "f",
+      "meaning": "the average",
+      "added": "2025-03-01"
+    },
+    {
+      "fr": "la navette",
+      "gender": "f",
+      "meaning": "the shuttle",
+      "added": "2025-05-28"
+    },
+    {
+      "fr": "la nourriture",
+      "gender": "f",
+      "meaning": "the food",
+      "added": "2025-03-24"
+    },
+    {
+      "fr": "la pagaille",
+      "gender": "f",
+      "meaning": "the mess",
+      "added": "2025-04-19"
+    },
+    {
+      "fr": "la particularité",
+      "gender": "f",
+      "meaning": "die Besonderheit",
+      "added": "2025-03-09"
+    },
+    {
+      "fr": "la peau",
+      "gender": "f",
+      "meaning": "the skin",
+      "added": "2025-03-13"
+    },
+    {
+      "fr": "la pierre",
+      "gender": "f",
+      "meaning": "stone",
+      "example": "Un bloc de pierre.",
+      "added": "2025-02-05"
+    },
+    {
+      "fr": "la pile",
+      "gender": "f",
+      "meaning": "der Stapel",
+      "added": "2026-09-03"
+    },
+    {
+      "fr": "la plaine",
+      "gender": "f",
+      "meaning": "the plain / Ebene / Flachland",
+      "added": "2025-03-24"
+    },
+    {
+      "fr": "la planche à voile",
+      "gender": "f",
+      "meaning": "windsurfing",
+      "added": "2025-01-30"
+    },
+    {
+      "fr": "la plupart du temps",
+      "gender": "f",
+      "meaning": "most of the time",
+      "added": "2026-06-01"
+    },
+    {
+      "fr": "la porte",
+      "gender": "f",
+      "meaning": "door",
+      "example": "La porte Saint-Jean.",
+      "added": "2025-01-06"
+    },
+    {
+      "fr": "la prévision",
+      "gender": "f",
+      "meaning": "the forecast / Prognose",
+      "added": "2026-04-12"
+    },
+    {
+      "fr": "la profondeur",
+      "gender": "f",
+      "meaning": "the depth",
+      "added": "2026-06-05"
+    },
+    {
+      "fr": "la puissance",
+      "gender": "f",
+      "meaning": "the power",
+      "added": "2025-03-09"
+    },
+    {
+      "fr": "la quinzaine",
+      "gender": "f",
+      "meaning": "zwei Wochen",
+      "added": "2026-09-15"
+    },
+    {
+      "fr": "la racine",
+      "gender": "f",
+      "meaning": "the root",
+      "added": "2026-11-26"
+    },
+    {
+      "fr": "la raison",
+      "gender": "f",
+      "meaning": "reason",
+      "example": "Ce conducteur est très imprudent et roule trop vite : a-t-il perdu la raison?",
+      "added": "2025-01-06"
+    },
+    {
+      "fr": "la randonnée",
+      "gender": "f",
+      "meaning": "the hiking",
+      "added": "2025-03-09"
+    },
+    {
+      "fr": "la refus",
+      "gender": "f",
+      "meaning": "the refusal",
+      "added": "2025-07-21"
+    },
+    {
+      "fr": "la remarque",
+      "gender": "f",
+      "meaning": "the remark/comment",
+      "added": "2025-02-16"
+    },
+    {
+      "fr": "la remise",
+      "gender": "f",
+      "meaning": "the discount / Rabatt",
+      "added": "2026-02-23"
+    },
+    {
+      "fr": "la remise en état",
+      "gender": "f",
+      "meaning": "Die Instandsetzung",
+      "added": "2026-08-29"
+    },
+    {
+      "fr": "la roulotte",
+      "gender": "f",
+      "meaning": "the caravan",
+      "added": "2026-05-05"
+    },
+    {
+      "fr": "la séance",
+      "gender": "f",
+      "meaning": "the session / Sitzung",
+      "added": "2026-04-25"
+    },
+    {
+      "fr": "la serviette",
+      "gender": "f",
+      "meaning": "the towel",
+      "added": "2025-06-03"
+    },
+    {
+      "fr": "la siège social",
+      "gender": "f",
+      "meaning": "the head office // Fimensitz",
+      "added": "2026-02-23"
+    },
+    {
+      "fr": "la station-service",
+      "gender": "f",
+      "meaning": "the gas station",
+      "added": "2025-01-10"
+    },
+    {
+      "fr": "la suite",
+      "gender": "f",
+      "meaning": "the following",
+      "example": "J'ai lu le premier livre, j'attends la suite.",
+      "added": "2025-02-05"
+    },
+    {
+      "fr": "la tempête",
+      "gender": "f",
+      "meaning": "the storm",
+      "added": "2025-08-15"
+    },
+    {
+      "fr": "la tendresse",
+      "gender": "f",
+      "meaning": "die Zärtlichkeit",
+      "added": "2026-08-29"
+    },
+    {
+      "fr": "la tentative",
+      "gender": "f",
+      "meaning": "the attempt",
+      "added": "2025-11-14"
+    },
+    {
+      "fr": "la thune",
+      "gender": "f",
+      "meaning": "die Knete (Geld)",
+      "added": "2026-08-10"
+    },
+    {
+      "fr": "la toile",
+      "gender": "f",
+      "meaning": "das Tuch / der Stoff",
+      "added": "2025-10-11"
+    },
+    {
+      "fr": "la tombe",
+      "gender": "f",
+      "meaning": "the grave",
+      "added": "2026-10-09"
+    },
+    {
+      "fr": "la trace",
+      "gender": "f",
+      "meaning": "the trace / Spur",
+      "added": "2025-06-29"
+    },
+    {
+      "fr": "la trame",
+      "gender": "f",
+      "meaning": "das Raster",
+      "added": "2026-10-31"
+    },
+    {
+      "fr": "la tranche",
+      "gender": "f",
+      "meaning": "the slice / der Abschnitt",
+      "added": "2026-02-16"
+    },
+    {
+      "fr": "la valeur",
+      "gender": "f",
+      "meaning": "the value",
+      "added": "2026-07-03"
+    },
+    {
+      "fr": "la valise",
+      "gender": "f",
+      "meaning": "the suitcase",
+      "added": "2025-01-05"
+    },
+    {
+      "fr": "la vanité",
+      "gender": "f",
+      "meaning": "die Eitelkeit",
+      "added": "2025-04-19"
+    },
+    {
+      "fr": "la veille",
+      "gender": "f",
+      "meaning": "the day before",
+      "added": "2026-09-04"
+    },
+    {
+      "fr": "la vérité",
+      "gender": "f",
+      "meaning": "truth",
+      "example": "La recherche de la vérité.",
+      "added": "2025-02-05"
+    },
+    {
+      "fr": "la virgule",
+      "gender": "f",
+      "meaning": "the comma",
+      "added": "2026-09-02"
+    },
+    {
+      "fr": "la voie",
+      "gender": "f",
+      "meaning": "way (line, track)",
+      "example": "La voie publique, la voie maritime, une voie ferrée.",
+      "added": "2025-01-06"
+    },
+    {
+      "fr": "la voix",
+      "gender": "f",
+      "meaning": "voice",
+      "example": "Une belle voix grave.",
+      "added": "2025-01-06"
+    },
+    {
+      "fr": "la vue",
+      "gender": "f",
+      "meaning": "the view / Aussicht / Blick",
+      "example": "Elle a une bonne vue.",
+      "added": "2025-02-05"
+    },
+    {
+      "fr": "lâcher qc.",
+      "meaning": "to drop qc.",
+      "added": "2025-07-21"
+    },
+    {
+      "fr": "lancer qc.",
+      "meaning": "etwas werfen / anfangen",
+      "added": "2025-05-29"
+    },
+    {
+      "fr": "laver le linge",
+      "meaning": "do the laundry",
+      "added": "2026-07-04"
+    },
+    {
+      "fr": "le bagage",
+      "gender": "m",
+      "meaning": "the luggage",
+      "added": "2025-06-19"
+    },
+    {
+      "fr": "le bancomat",
+      "gender": "m",
+      "meaning": "the ATM",
+      "added": "2025-01-21"
+    },
+    {
+      "fr": "le barrage routier",
+      "gender": "m",
+      "meaning": "the roadblock",
+      "added": "2026-02-26"
+    },
+    {
+      "fr": "le besoin",
+      "gender": "m",
+      "meaning": "need",
+      "example": "Le besoin de boire, de manger.",
+      "added": "2025-02-05"
+    },
+    {
+      "fr": "le biais",
+      "gender": "m",
+      "meaning": "the bias / der Umweg",
+      "added": "2025-06-19"
+    },
+    {
+      "fr": "le blé",
+      "gender": "m",
+      "meaning": "der Weizen / Getreide",
+      "added": "2026-11-26"
+    },
+    {
+      "fr": "le bobo (bourgeois-bohème)",
+      "gender": "m",
+      "meaning": "Person, die bürgerlich ist, eher reich, aber alternativ lebt und links wählt",
+      "added": "2026-11-26"
+    },
+    {
+      "fr": "le bois",
+      "gender": "m",
+      "meaning": "wood",
+      "example": "Les enfants ont fait une excursion dans le bois.",
+      "added": "2025-02-05"
+    },
+    {
+      "fr": "le bonheur",
+      "gender": "m",
+      "meaning": "happiness",
+      "example": "«Tous nos vœux de bonheur!», criait-on aux nouveaux mariés.",
+      "added": "2025-02-05"
+    },
+    {
+      "fr": "le bordel",
+      "gender": "m",
+      "meaning": "the mess",
+      "added": "2026-07-26"
+    },
+    {
+      "fr": "le bouchon",
+      "gender": "m",
+      "meaning": "the traffic jam",
+      "added": "2026-04-11"
+    },
+    {
+      "fr": "le boulot",
+      "gender": "m",
+      "meaning": "the job",
+      "added": "2025-06-11"
+    },
+    {
+      "fr": "le bout",
+      "gender": "m",
+      "meaning": "the end",
+      "added": "2025-10-12"
+    },
+    {
+      "fr": "le bras",
+      "gender": "m",
+      "meaning": "arm",
+      "example": "Ses bras sont musclés.",
+      "added": "2025-01-06"
+    },
+    {
+      "fr": "le bricolage",
+      "gender": "m",
+      "meaning": "DIY / heimwerken",
+      "added": "2025-03-25"
+    },
+    {
+      "fr": "le brouillon",
+      "gender": "m",
+      "meaning": "the draft",
+      "added": "2026-12-14"
+    },
+    {
+      "fr": "le bruit",
+      "gender": "m",
+      "meaning": "noise",
+      "example": "Le bruit du tonnerre, du tambour.",
+      "added": "2025-02-05"
+    },
+    {
+      "fr": "le bureau (le meuble)",
+      "gender": "m",
+      "meaning": "the desk",
+      "added": "2026-06-16"
+    },
+    {
+      "fr": "le but",
+      "gender": "m",
+      "meaning": "goal",
+      "example": "Atteindre son but.",
+      "added": "2025-01-06"
+    },
+    {
+      "fr": "le cadeau",
+      "gender": "m",
+      "meaning": "the gift",
+      "added": "2025-01-06"
+    },
+    {
+      "fr": "le cadre",
+      "gender": "m",
+      "meaning": "the frame",
+      "added": "2025-08-11"
+    },
+    {
+      "fr": "le calendrier",
+      "gender": "m",
+      "meaning": "the calendar",
+      "added": "2026-03-30"
+    },
+    {
+      "fr": "le canapé",
+      "gender": "m",
+      "meaning": "the sofa",
+      "added": "2026-09-10"
+    },
+    {
+      "fr": "le cas",
+      "gender": "m",
+      "meaning": "case",
+      "example": "Un cas étrange.",
+      "added": "2025-02-05"
+    },
+    {
+      "fr": "le cercle",
+      "gender": "m",
+      "meaning": "the circle",
+      "added": "2025-01-11"
+    },
+    {
+      "fr": "le cerveau",
+      "gender": "m",
+      "meaning": "the brain",
+      "added": "2025-02-05"
+    },
+    {
+      "fr": "le champ",
+      "gender": "m",
+      "meaning": "the field",
+      "added": "2025-01-04"
+    },
+    {
+      "fr": "le chandail",
+      "gender": "m",
+      "meaning": "the sweater (Pullover, T-Shirt)",
+      "added": "2026-07-21"
+    },
+    {
+      "fr": "le chantier",
+      "gender": "m",
+      "meaning": "the construction site",
+      "added": "2025-02-05"
+    },
+    {
+      "fr": "Le chat est dedans la boîte.",
+      "gender": "m",
+      "meaning": "The cat is inside the box.",
+      "added": "2025-08-15"
+    },
+    {
+      "fr": "le chef-lieu",
+      "gender": "m",
+      "meaning": "the main town",
+      "added": "2025-03-09"
+    },
+    {
+      "fr": "le chemin",
+      "gender": "m",
+      "meaning": "path",
+      "added": "2025-01-06"
+    },
+    {
+      "fr": "le cheval",
+      "gender": "m",
+      "meaning": "horse",
+      "example": "Le cheval est un bon coureur qui peut nous servir de monture.",
+      "added": "2025-02-05"
+    },
+    {
+      "fr": "le chèvre",
+      "gender": "m",
+      "meaning": "the goat",
+      "added": "2026-07-26"
+    },
+    {
+      "fr": "le clôture",
+      "gender": "m",
+      "meaning": "the fence",
+      "added": "2025-01-12"
+    },
+    {
+      "fr": "le cœur",
+      "gender": "m",
+      "meaning": "heart",
+      "example": "Une opération à cœur ouvert.",
+      "added": "2025-01-06"
+    },
+    {
+      "fr": "le colis",
+      "gender": "m",
+      "meaning": "the package",
+      "added": "2026-10-14"
+    },
+    {
+      "fr": "le comité directeur",
+      "gender": "m",
+      "meaning": "steering committee / Vorstand",
+      "added": "2026-06-07"
+    },
+    {
+      "fr": "le commencement",
+      "gender": "m",
+      "meaning": "the beginning",
+      "added": "2025-01-05"
+    },
+    {
+      "fr": "le commentaire",
+      "gender": "m",
+      "meaning": "the comment",
+      "added": "2026-08-10"
+    },
+    {
+      "fr": "le compte",
+      "gender": "m",
+      "meaning": "the account",
+      "added": "2025-01-05"
+    },
+    {
+      "fr": "le compte-rendu",
+      "gender": "m",
+      "meaning": "the report",
+      "added": "2025-02-16"
+    },
+    {
+      "fr": "le conseil",
+      "gender": "m",
+      "meaning": "the advice",
+      "added": "2025-01-20"
+    },
+    {
+      "fr": "le consensus",
+      "gender": "m",
+      "meaning": "the consensus",
+      "added": "2025-02-16"
+    },
+    {
+      "fr": "le constructeur",
+      "gender": "m",
+      "meaning": "der Hersteller / Bauherr",
+      "added": "2026-11-14"
+    },
+    {
+      "fr": "le contenu",
+      "gender": "m",
+      "meaning": "the content",
+      "added": "2025-02-23"
+    },
+    {
+      "fr": "le corps",
+      "gender": "m",
+      "meaning": "body",
+      "example": "Le corps humain.",
+      "added": "2025-01-06"
+    },
+    {
+      "fr": "le cours",
+      "gender": "m",
+      "meaning": "the lesson / der Unterricht",
+      "added": "2025-02-04"
+    },
+    {
+      "fr": "le court",
+      "gender": "m",
+      "meaning": "das Gericht (juristisch)",
+      "added": "2026-07-18"
+    },
+    {
+      "fr": "le couteau",
+      "gender": "m",
+      "meaning": "the knife",
+      "added": "2025-01-11"
+    },
+    {
+      "fr": "le cri",
+      "gender": "m",
+      "meaning": "the scream",
+      "added": "2026-12-12"
+    },
+    {
+      "fr": "le début",
+      "gender": "m",
+      "meaning": "beginning",
+      "added": "2025-02-05"
+    },
+    {
+      "fr": "le décès",
+      "gender": "m",
+      "meaning": "the death / der Todesfall",
+      "added": "2025-10-26"
+    },
+    {
+      "fr": "le défaut",
+      "gender": "m",
+      "meaning": "the defect / Fehler",
+      "added": "2025-10-08"
+    },
+    {
+      "fr": "le défi",
+      "gender": "m",
+      "meaning": "the challenge",
+      "added": "2025-08-15"
+    },
+    {
+      "fr": "le délai",
+      "gender": "m",
+      "meaning": "die Frist",
+      "added": "2026-09-13"
+    },
+    {
+      "fr": "le dispositif",
+      "gender": "m",
+      "meaning": "the device / das Mittel / die Vorrichtung",
+      "added": "2025-06-19"
+    },
+    {
+      "fr": "le doigt",
+      "gender": "m",
+      "meaning": "the finger",
+      "added": "2025-03-05"
+    },
+    {
+      "fr": "le dos",
+      "gender": "m",
+      "meaning": "the back",
+      "added": "2025-08-15"
+    },
+    {
+      "fr": "le drapeau",
+      "gender": "m",
+      "meaning": "the flag",
+      "added": "2025-10-12"
+    },
+    {
+      "fr": "le droit",
+      "gender": "m",
+      "meaning": "right",
+      "example": "Les droits et libertés.",
+      "added": "2025-01-06"
+    },
+    {
+      "fr": "le fait",
+      "gender": "m",
+      "meaning": "fact",
+      "example": "Des faits et gestes.",
+      "added": "2025-01-06"
+    },
+    {
+      "fr": "le feu rouge",
+      "gender": "m",
+      "meaning": "die rote Ampel",
+      "added": "2026-12-03"
+    },
+    {
+      "fr": "le fil",
+      "gender": "m",
+      "meaning": "der Faden, Draht",
+      "added": "2026-09-01"
+    },
+    {
+      "fr": "le fils",
+      "gender": "m",
+      "meaning": "son",
+      "example": "Son fils s'appelle Étienne.",
+      "added": "2025-01-06"
+    },
+    {
+      "fr": "le fleuve",
+      "gender": "m",
+      "meaning": "the river",
+      "added": "2025-03-28"
+    },
+    {
+      "fr": "le foncier",
+      "gender": "m",
+      "meaning": "der Boden, Grund",
+      "example": "le livre foncier (das Grundbuch)",
+      "added": "2026-11-09"
+    },
+    {
+      "fr": "le fond",
+      "gender": "m",
+      "meaning": "the bottom / Boden / Kern",
+      "added": "2025-04-10"
+    },
+    {
+      "fr": "le four",
+      "gender": "m",
+      "meaning": "the oven",
+      "added": "2026-11-26"
+    },
+    {
+      "fr": "le foyer",
+      "gender": "m",
+      "meaning": "the home / Haushalt",
+      "added": "2025-03-19"
+    },
+    {
+      "fr": "le frigo",
+      "gender": "m",
+      "meaning": "the fridge",
+      "added": "2025-01-26"
+    },
+    {
+      "fr": "le fût",
+      "gender": "m",
+      "meaning": "das Fass / der Stamm",
+      "added": "2026-09-07"
+    },
+    {
+      "fr": "le garde-côtes",
+      "gender": "m",
+      "meaning": "the coast guard",
+      "added": "2025-10-03"
+    },
+    {
+      "fr": "le gâteau",
+      "gender": "m",
+      "meaning": "the cake",
+      "added": "2025-01-12"
+    },
+    {
+      "fr": "le genou",
+      "gender": "m",
+      "meaning": "the knee",
+      "added": "2026-09-02"
+    },
+    {
+      "fr": "le gouffre",
+      "gender": "m",
+      "meaning": "Fass ohne Boden / Abgrund",
+      "added": "2026-10-02"
+    },
+    {
+      "fr": "le goût",
+      "gender": "m",
+      "meaning": "the taste",
+      "added": "2025-02-05"
+    },
+    {
+      "fr": "le grenier",
+      "gender": "m",
+      "meaning": "the attic",
+      "added": "2026-09-02"
+    },
+    {
+      "fr": "le hamac",
+      "gender": "m",
+      "meaning": "die Hängematte",
+      "added": "2026-08-08"
+    },
+    {
+      "fr": "le hameau",
+      "gender": "m",
+      "meaning": "der Weiler (Dorf)",
+      "added": "2026-02-23"
+    },
+    {
+      "fr": "le hasard",
+      "gender": "m",
+      "meaning": "the chance / Zufall",
+      "added": "2025-09-09"
+    },
+    {
+      "fr": "le haut-parleur",
+      "gender": "m",
+      "meaning": "the loud speaker",
+      "added": "2026-12-14"
+    },
+    {
+      "fr": "le jeu",
+      "gender": "m",
+      "meaning": "game",
+      "example": "Des jeux de société, des jeux vidéo, des jeux d'adresse, des jeux d'équipe.",
+      "added": "2025-01-06"
+    },
+    {
+      "fr": "le lendemain",
+      "gender": "m",
+      "meaning": "the next day",
+      "added": "2026-09-04"
+    },
+    {
+      "fr": "le lieu",
+      "gender": "m",
+      "meaning": "the place",
+      "added": "2025-01-07"
+    },
+    {
+      "fr": "le lit",
+      "gender": "m",
+      "meaning": "bed",
+      "added": "2025-02-05"
+    },
+    {
+      "fr": "le littoral",
+      "gender": "m",
+      "meaning": "the coast area",
+      "added": "2025-10-05"
+    },
+    {
+      "fr": "le livre",
+      "gender": "m",
+      "meaning": "book",
+      "added": "2025-01-06"
+    },
+    {
+      "fr": "le locuteur",
+      "gender": "m",
+      "meaning": "the speaker",
+      "added": "2025-03-09"
+    },
+    {
+      "fr": "le logement",
+      "gender": "m",
+      "meaning": "the housing / Unterkunft",
+      "added": "2026-03-07"
+    },
+    {
+      "fr": "le loisir",
+      "gender": "m",
+      "meaning": "das Hobby",
+      "added": "2026-10-08"
+    },
+    {
+      "fr": "le maître",
+      "gender": "m",
+      "meaning": "der Lehrer / Meister",
+      "added": "2026-10-18"
+    },
+    {
+      "fr": "le mal",
+      "gender": "m",
+      "meaning": "evil",
+      "example": "C'est mal de tricher.",
+      "added": "2025-02-05"
+    },
+    {
+      "fr": "le matelas",
+      "gender": "m",
+      "meaning": "the mattress",
+      "added": "2026-12-03"
+    },
+    {
+      "fr": "le mec",
+      "gender": "m",
+      "meaning": "der Typ / Kerl",
+      "added": "2026-12-04"
+    },
+    {
+      "fr": "le mécontentement",
+      "gender": "m",
+      "meaning": "the discontent / die Unzufriedenheit, Unmut",
+      "added": "2025-06-19"
+    },
+    {
+      "fr": "le ménage",
+      "gender": "m",
+      "meaning": "the housework",
+      "added": "2026-07-02"
+    },
+    {
+      "fr": "le mérite",
+      "gender": "m",
+      "meaning": "the value",
+      "added": "2025-03-19"
+    },
+    {
+      "fr": "le modèle",
+      "gender": "m",
+      "meaning": "the template",
+      "added": "2025-04-15"
+    },
+    {
+      "fr": "le mois",
+      "gender": "m",
+      "meaning": "month",
+      "added": "2025-01-06"
+    },
+    {
+      "fr": "le mont",
+      "gender": "m",
+      "meaning": "the mount",
+      "added": "2025-03-09"
+    },
+    {
+      "fr": "le mot-clé",
+      "gender": "m",
+      "meaning": "the keyword",
+      "added": "2025-08-06"
+    },
+    {
+      "fr": "le moustique",
+      "gender": "m",
+      "meaning": "the mosquito",
+      "added": "2026-08-08"
+    },
+    {
+      "fr": "le mouton",
+      "gender": "m",
+      "meaning": "the sheep",
+      "added": "2026-07-26"
+    },
+    {
+      "fr": "le moyen",
+      "gender": "m",
+      "meaning": "the means / Mittel",
+      "added": "2025-01-20"
+    },
+    {
+      "fr": "le mur",
+      "gender": "m",
+      "meaning": "the wall",
+      "added": "2025-01-12"
+    },
+    {
+      "fr": "Le mystère reste entier !",
+      "gender": "m",
+      "meaning": "The mystery remains unsolved!",
+      "added": "2026-09-04"
+    },
+    {
+      "fr": "le naufrage",
+      "gender": "m",
+      "meaning": "the shipwreck",
+      "added": "2025-01-06"
+    },
+    {
+      "fr": "le nez",
+      "gender": "m",
+      "meaning": "the nose",
+      "added": "2025-01-26"
+    },
+    {
+      "fr": "le nuage",
+      "gender": "m",
+      "meaning": "the cloud",
+      "added": "2025-03-02"
+    },
+    {
+      "fr": "le panier",
+      "gender": "m",
+      "meaning": "the cart/basket",
+      "added": "2025-01-05"
+    },
+    {
+      "fr": "le parti",
+      "gender": "m",
+      "meaning": "the party / Partei",
+      "added": "2025-02-05"
+    },
+    {
+      "fr": "le patrimoine",
+      "gender": "m",
+      "meaning": "the heritage",
+      "added": "2025-03-24"
+    },
+    {
+      "fr": "le peuple",
+      "gender": "m",
+      "meaning": "people",
+      "example": "Le peuple québécois.",
+      "added": "2025-01-06"
+    },
+    {
+      "fr": "le pied",
+      "gender": "m",
+      "meaning": "foot",
+      "example": "Nouni a de petits pieds.",
+      "added": "2025-01-06"
+    },
+    {
+      "fr": "le piège",
+      "gender": "m",
+      "meaning": "the trap / Falle",
+      "added": "2026-12-06"
+    },
+    {
+      "fr": "le pillage",
+      "gender": "m",
+      "meaning": "the looting",
+      "added": "2025-03-09"
+    },
+    {
+      "fr": "le poêle à bois",
+      "gender": "m",
+      "meaning": "the wood stove",
+      "added": "2026-12-18"
+    },
+    {
+      "fr": "le poing",
+      "gender": "m",
+      "meaning": "the fist",
+      "added": "2026-06-16"
+    },
+    {
+      "fr": "le pôle",
+      "gender": "m",
+      "meaning": "der Schwerpunkt",
+      "added": "2025-03-18"
+    },
+    {
+      "fr": "le pont",
+      "gender": "m",
+      "meaning": "bridge",
+      "example": "Un pont suspendu.",
+      "added": "2025-02-05"
+    },
+    {
+      "fr": "le pot",
+      "gender": "m",
+      "meaning": "der Topf",
+      "added": "2025-11-05"
+    },
+    {
+      "fr": "le potager",
+      "gender": "m",
+      "meaning": "the vegetable garden",
+      "added": "2026-06-28"
+    },
+    {
+      "fr": "le pouce",
+      "gender": "m",
+      "meaning": "the thumb",
+      "added": "2025-02-07"
+    },
+    {
+      "fr": "le pouvoir",
+      "gender": "m",
+      "meaning": "die Fähigkeit / Macht",
+      "added": "2025-03-18"
+    },
+    {
+      "fr": "le preneur",
+      "gender": "m",
+      "meaning": "der Käufer / Abnehmer",
+      "added": "2026-12-14"
+    },
+    {
+      "fr": "le preuve",
+      "gender": "m",
+      "meaning": "the proof",
+      "added": "2025-01-12"
+    },
+    {
+      "fr": "le printemps",
+      "gender": "m",
+      "meaning": "the spring",
+      "added": "2025-06-20"
+    },
+    {
+      "fr": "le quai",
+      "gender": "m",
+      "meaning": "der Bahnsteig",
+      "added": "2026-07-27"
+    },
+    {
+      "fr": "le récit",
+      "gender": "m",
+      "meaning": "die Erzählung / der Bericht",
+      "added": "2026-10-03"
+    },
+    {
+      "fr": "le recul",
+      "gender": "m",
+      "meaning": "the withdrawal / Rückblick / Abstand",
+      "example": "avec du recul - im Nachhinein/rückblickend",
+      "added": "2025-04-01"
+    },
+    {
+      "fr": "le regard",
+      "gender": "m",
+      "meaning": "the look / der Blick",
+      "added": "2025-01-06"
+    },
+    {
+      "fr": "le renforcement",
+      "gender": "m",
+      "meaning": "die Verstärkung",
+      "added": "2026-09-01"
+    },
+    {
+      "fr": "le repas",
+      "gender": "m",
+      "meaning": "the meal",
+      "added": "2025-01-05"
+    },
+    {
+      "fr": "le répondeur",
+      "gender": "m",
+      "meaning": "the answering machine",
+      "added": "2026-08-09"
+    },
+    {
+      "fr": "le ressortissant",
+      "gender": "m",
+      "meaning": "the national / Staatsangehöriger",
+      "added": "2026-02-24"
+    },
+    {
+      "fr": "le retard",
+      "gender": "m",
+      "meaning": "the delay / die Verspätung",
+      "added": "2026-03-30"
+    },
+    {
+      "fr": "le rêve",
+      "gender": "m",
+      "meaning": "dream",
+      "example": "«Le rêve, dans sa tête, bruissait toujours malgré tout»",
+      "added": "2025-02-05"
+    },
+    {
+      "fr": "le rez-de-chaussée",
+      "gender": "m",
+      "meaning": "the ground floor / Erdgeschoss",
+      "added": "2026-11-08"
+    },
+    {
+      "fr": "le rhume",
+      "gender": "m",
+      "meaning": "the cold / Erkältung",
+      "added": "2026-11-30"
+    },
+    {
+      "fr": "le rideau",
+      "gender": "m",
+      "meaning": "the curtain",
+      "added": "2026-06-23"
+    },
+    {
+      "fr": "le roi",
+      "gender": "m",
+      "meaning": "king",
+      "example": "Charles deviendra-t-il roi d'Angleterre?",
+      "added": "2025-01-06"
+    },
+    {
+      "fr": "le rond-point",
+      "gender": "m",
+      "meaning": "the roundabout",
+      "added": "2026-11-26"
+    },
+    {
+      "fr": "le sable",
+      "gender": "m",
+      "meaning": "the sand",
+      "added": "2025-01-11"
+    },
+    {
+      "fr": "le sac de couchage",
+      "gender": "m",
+      "meaning": "the sleeping bag",
+      "added": "2025-07-27"
+    },
+    {
+      "fr": "le sacre",
+      "gender": "m",
+      "meaning": "the coronation / die Krönung",
+      "added": "2025-06-20"
+    },
+    {
+      "fr": "le salarié",
+      "gender": "m",
+      "meaning": "the employee",
+      "added": "2026-11-16"
+    },
+    {
+      "fr": "le sang",
+      "gender": "m",
+      "meaning": "blood",
+      "example": "Elle a du sang royal.",
+      "added": "2025-02-05"
+    },
+    {
+      "fr": "le saut",
+      "gender": "m",
+      "meaning": "the jump",
+      "added": "2025-07-21"
+    },
+    {
+      "fr": "le sauvetage",
+      "gender": "m",
+      "meaning": "the rescue",
+      "added": "2025-04-24"
+    },
+    {
+      "fr": "le séjour",
+      "gender": "m",
+      "meaning": "the stay / der Aufenthalt",
+      "added": "2026-10-19"
+    },
+    {
+      "fr": "le semblant",
+      "gender": "m",
+      "meaning": "der Anschein",
+      "added": "2026-12-06"
+    },
+    {
+      "fr": "le sens",
+      "gender": "m",
+      "meaning": "meaning, sense",
+      "added": "2025-01-06"
+    },
+    {
+      "fr": "le seuil",
+      "gender": "m",
+      "meaning": "the threshold / Schwellwert, Stufe",
+      "added": "2026-04-12"
+    },
+    {
+      "fr": "le siècle",
+      "gender": "m",
+      "meaning": "the century",
+      "added": "2025-03-09"
+    },
+    {
+      "fr": "le silence",
+      "gender": "m",
+      "meaning": "silence",
+      "example": "Elle a gardé le silence.",
+      "added": "2025-02-05"
+    },
+    {
+      "fr": "le soin",
+      "gender": "m",
+      "meaning": "the care / die Sorgfalt/Sorge",
+      "example": "Les médecins donnent beaucoup de soin à leurs patients.",
+      "added": "2025-09-26"
+    },
+    {
+      "fr": "le sommaire",
+      "gender": "m",
+      "meaning": "the table of contents",
+      "added": "2026-07-09"
+    },
+    {
+      "fr": "le sommeil",
+      "gender": "m",
+      "meaning": "the sleep",
+      "added": "2025-04-10"
+    },
+    {
+      "fr": "le son",
+      "gender": "m",
+      "meaning": "the sound",
+      "added": "2026-09-07"
+    },
+    {
+      "fr": "le souffle",
+      "gender": "m",
+      "meaning": "the breath / Atemzug",
+      "added": "2025-10-08"
+    },
+    {
+      "fr": "le soulèvement",
+      "gender": "m",
+      "meaning": "the uprising",
+      "added": "2025-10-11"
+    },
+    {
+      "fr": "le sourire",
+      "gender": "m",
+      "meaning": "the smile",
+      "added": "2025-01-20"
+    },
+    {
+      "fr": "le soutien",
+      "gender": "m",
+      "meaning": "the support",
+      "added": "2025-01-17"
+    },
+    {
+      "fr": "le stylo",
+      "gender": "m",
+      "meaning": "the pen",
+      "added": "2025-08-15"
+    },
+    {
+      "fr": "Le sujet dont il parle n'est pas facil.",
+      "gender": "m",
+      "meaning": "The subject he is talking about is not easy.",
+      "added": "2026-09-15"
+    },
+    {
+      "fr": "le témoin",
+      "gender": "m",
+      "meaning": "the witness",
+      "added": "2025-03-09"
+    },
+    {
+      "fr": "le tiers-monde",
+      "gender": "m",
+      "meaning": "the Third World",
+      "added": "2025-11-14"
+    },
+    {
+      "fr": "le toit",
+      "gender": "m",
+      "meaning": "the roof",
+      "added": "2025-03-21"
+    },
+    {
+      "fr": "le tournage",
+      "gender": "m",
+      "meaning": "the shooting / der Dreh",
+      "added": "2025-05-29"
+    },
+    {
+      "fr": "le trajet",
+      "gender": "m",
+      "meaning": "die Fahrt / Strecke",
+      "added": "2025-08-29"
+    },
+    {
+      "fr": "le va-et-vient",
+      "gender": "m",
+      "meaning": "the back and forth",
+      "added": "2025-03-24"
+    },
+    {
+      "fr": "le vainqueur",
+      "gender": "m",
+      "meaning": "the winner",
+      "added": "2025-03-09"
+    },
+    {
+      "fr": "le vendeur",
+      "gender": "m",
+      "meaning": "the seller",
+      "added": "2026-09-03"
+    },
+    {
+      "fr": "le vent",
+      "gender": "m",
+      "meaning": "wind",
+      "added": "2025-01-06"
+    },
+    {
+      "fr": "le ventre",
+      "gender": "m",
+      "meaning": "the belly",
+      "added": "2026-06-11"
+    },
+    {
+      "fr": "le verre",
+      "gender": "m",
+      "meaning": "the glass",
+      "added": "2025-01-06"
+    },
+    {
+      "fr": "le versant",
+      "gender": "m",
+      "meaning": "the side / slope",
+      "added": "2025-10-05"
+    },
+    {
+      "fr": "le versement",
+      "gender": "m",
+      "meaning": "the payment",
+      "added": "2026-06-07"
+    },
+    {
+      "fr": "le virement",
+      "gender": "m",
+      "meaning": "bank transfer",
+      "added": "2025-01-05"
+    },
+    {
+      "fr": "le visage",
+      "gender": "m",
+      "meaning": "face",
+      "example": "De frais visages d'enfants.",
+      "added": "2025-01-06"
+    },
+    {
+      "fr": "le voisin",
+      "gender": "m",
+      "meaning": "the neighbor",
+      "added": "2025-01-05"
+    },
+    {
+      "fr": "le/la colocataire",
+      "gender": "mf",
+      "meaning": "the roommate",
+      "added": "2026-06-27"
+    },
+    {
+      "fr": "le/la juge",
+      "gender": "mf",
+      "meaning": "the judge",
+      "added": "2025-04-19"
+    },
+    {
+      "fr": "léger",
+      "meaning": "lightweight",
+      "added": "2025-03-28"
+    },
+    {
+      "fr": "les aveux",
+      "gender": "pl",
+      "meaning": "das Geständnis",
+      "added": "2026-12-04"
+    },
+    {
+      "fr": "les chaussures",
+      "gender": "pl",
+      "meaning": "the shoes",
+      "added": "2025-01-11"
+    },
+    {
+      "fr": "les cheveux",
+      "gender": "pl",
+      "meaning": "the hair",
+      "added": "2025-01-26"
+    },
+    {
+      "fr": "les courses",
+      "gender": "pl",
+      "meaning": "the groceries",
+      "added": "2025-01-05"
+    },
+    {
+      "fr": "les déchets",
+      "gender": "pl",
+      "meaning": "the waste",
+      "added": "2026-07-22"
+    },
+    {
+      "fr": "les devoirs",
+      "gender": "pl",
+      "meaning": "the homework",
+      "added": "2026-06-29"
+    },
+    {
+      "fr": "les données",
+      "gender": "pl",
+      "meaning": "the data",
+      "added": "2025-03-09"
+    },
+    {
+      "fr": "les flocons d'avoine",
+      "gender": "pl",
+      "meaning": "the oat flakes",
+      "added": "2025-11-05"
+    },
+    {
+      "fr": "les frais",
+      "gender": "pl",
+      "meaning": "the costs",
+      "added": "2025-08-29"
+    },
+    {
+      "fr": "les freins",
+      "gender": "pl",
+      "meaning": "the brakes",
+      "added": "2025-07-21"
+    },
+    {
+      "fr": "les gants",
+      "gender": "pl",
+      "meaning": "the gloves",
+      "added": "2026-06-23"
+    },
+    {
+      "fr": "les gens",
+      "gender": "pl",
+      "meaning": "the people (die Leute)",
+      "added": "2025-09-06"
+    },
+    {
+      "fr": "les grandes lignes",
+      "gender": "pl",
+      "meaning": "the main points",
+      "added": "2025-08-15"
+    },
+    {
+      "fr": "les lunettes",
+      "gender": "pl",
+      "meaning": "glasses",
+      "added": "2025-03-02"
+    },
+    {
+      "fr": "les miennes, la tienne, le sien",
+      "gender": "pl",
+      "meaning": "die meinen, die deine, der seine",
+      "added": "2026-06-23"
+    },
+    {
+      "fr": "les millier",
+      "gender": "pl",
+      "meaning": "die Tausenden",
+      "added": "2026-10-03"
+    },
+    {
+      "fr": "les néo-ruraux",
+      "gender": "pl",
+      "meaning": "Städter, die aufs Land ziehen",
+      "added": "2026-11-26"
+    },
+    {
+      "fr": "les pâtes",
+      "gender": "pl",
+      "meaning": "the pasta",
+      "added": "2026-07-21"
+    },
+    {
+      "fr": "les pompiers",
+      "gender": "pl",
+      "meaning": "the firefighters",
+      "added": "2026-11-25"
+    },
+    {
+      "fr": "les poumons",
+      "gender": "pl",
+      "meaning": "the lungs",
+      "added": "2026-11-16"
+    },
+    {
+      "fr": "les propos",
+      "gender": "pl",
+      "meaning": "the sayings / Äußerungen",
+      "added": "2025-03-24"
+    },
+    {
+      "fr": "les vêtements",
+      "gender": "pl",
+      "meaning": "the clothes",
+      "added": "2025-01-12"
+    },
+    {
+      "fr": "licencier qn.",
+      "meaning": "to fire someone",
+      "added": "2026-12-05"
+    },
+    {
+      "fr": "lire",
+      "meaning": "to read",
+      "example": "Paulo et Geneviève lisent une bande dessinée. Je/tu lis, il lit, nous lisons, j'ai lu",
+      "added": "2025-01-03"
+    },
+    {
+      "fr": "lors de",
+      "meaning": "during",
+      "example": "Lors de son voyage, elle a visité plusieurs pays.",
+      "added": "2025-01-26"
+    },
+    {
+      "fr": "louer",
+      "meaning": "to rent",
+      "added": "2026-04-13"
+    },
+    {
+      "fr": "louper qc.",
+      "meaning": "etwas vermasseln, versäumen",
+      "added": "2026-09-02"
+    },
+    {
+      "fr": "lourd",
+      "meaning": "heavy",
+      "added": "2025-01-05"
+    },
+    {
+      "fr": "lucide",
+      "meaning": "lucid / scharfsinnig",
+      "added": "2025-07-21"
+    },
+    {
+      "fr": "lui",
+      "meaning": "him",
+      "added": "2025-03-02"
+    },
+    {
+      "fr": "magnifique",
+      "meaning": "wunderbar",
+      "added": "2025-08-15"
+    },
+    {
+      "fr": "maison à colombage",
+      "meaning": "half-timbered house / Fachwerkhaus",
+      "added": "2025-03-24"
+    },
+    {
+      "fr": "maîtriser qc.",
+      "meaning": "to master sth. / etw. beherrschen",
+      "added": "2025-10-15"
+    },
+    {
+      "fr": "maladroit",
+      "meaning": "clumsy / unbeholfen",
+      "added": "2025-08-14"
+    },
+    {
+      "fr": "malgré tout",
+      "meaning": "nevertheless / trotz allem",
+      "added": "2025-06-08"
+    },
+    {
+      "fr": "malin",
+      "meaning": "clever / schlau (negativ)",
+      "added": "2026-12-04"
+    },
+    {
+      "fr": "manquer",
+      "meaning": "to lack",
+      "added": "2025-01-05"
+    },
+    {
+      "fr": "marquer un but",
+      "meaning": "ein Tor schießen",
+      "added": "2026-10-31"
+    },
+    {
+      "fr": "marrant",
+      "meaning": "lustig / komisch",
+      "added": "2026-08-09"
+    },
+    {
+      "fr": "méchant",
+      "meaning": "mean",
+      "added": "2025-01-05"
+    },
+    {
+      "fr": "meilleur",
+      "meaning": "better",
+      "added": "2025-01-05"
+    },
+    {
+      "fr": "menacé",
+      "meaning": "threatened",
+      "added": "2025-04-19"
+    },
+    {
+      "fr": "mener qqc",
+      "meaning": "carry sth. out (etwas durchführen)",
+      "added": "2025-01-17"
+    },
+    {
+      "fr": "mensuel",
+      "meaning": "monthly",
+      "added": "2025-06-19"
+    },
+    {
+      "fr": "mentionner qc.",
+      "meaning": "etwas erwähnen",
+      "added": "2026-07-14"
+    },
+    {
+      "fr": "mentir",
+      "meaning": "lügen",
+      "added": "2026-09-03"
+    },
+    {
+      "fr": "mettre à jour qqc.",
+      "meaning": "update sth.",
+      "added": "2025-04-14"
+    },
+    {
+      "fr": "mignon",
+      "meaning": "cute",
+      "example": "Les enfants sont toujours mignons quand ils jouent.",
+      "added": "2026-06-07"
+    },
+    {
+      "fr": "Mince !",
+      "meaning": "Verflixt!",
+      "added": "2026-11-01"
+    },
+    {
+      "fr": "minuscule",
+      "meaning": "tiny",
+      "added": "2025-08-14"
+    },
+    {
+      "fr": "moins",
+      "meaning": "less",
+      "added": "2025-01-03"
+    },
+    {
+      "fr": "monter au deuxième etage",
+      "meaning": "go up to the second floor",
+      "added": "2026-11-08"
+    },
+    {
+      "fr": "montrer",
+      "meaning": "to show",
+      "added": "2025-01-20"
+    },
+    {
+      "fr": "nager",
+      "meaning": "swim",
+      "example": "Nagez-vous bien?",
+      "added": "2025-03-02"
+    },
+    {
+      "fr": "ne ... que",
+      "meaning": "only ... / nothing but ...",
+      "added": "2025-01-07"
+    },
+    {
+      "fr": "né à",
+      "meaning": "born",
+      "added": "2025-01-11"
+    },
+    {
+      "fr": "nettoyer",
+      "meaning": "to clean",
+      "added": "2025-02-05"
+    },
+    {
+      "fr": "nombreux",
+      "meaning": "numerous",
+      "added": "2025-03-09"
+    },
+    {
+      "fr": "notamment",
+      "meaning": "especially",
+      "added": "2025-03-24"
+    },
+    {
+      "fr": "nourrir",
+      "meaning": "füttern / am laufen halten",
+      "added": "2025-08-08"
+    },
+    {
+      "fr": "Nous avons attendu assez longtemps.",
+      "meaning": "We've waited long enough.",
+      "added": "2025-02-09"
+    },
+    {
+      "fr": "Nous pourrions ouvrir un compte.",
+      "meaning": "We could open a (bank) account.",
+      "added": "2026-08-09"
+    },
+    {
+      "fr": "Nous sommes arriver il y a 10 jours.",
+      "meaning": "We arrived 10 days ago.",
+      "added": "2025-02-08"
+    },
+    {
+      "fr": "Nous sommes ici depuis 10 jours.",
+      "meaning": "We are here since 10 days.",
+      "added": "2025-02-08"
+    },
+    {
+      "fr": "Nous venons d'embarquer.",
+      "meaning": "We have just boarded.",
+      "added": "2026-07-24"
+    },
+    {
+      "fr": "numérique",
+      "meaning": "digital",
+      "added": "2026-02-16"
+    },
+    {
+      "fr": "numériser qc.",
+      "meaning": "to scan/digitalize sth.",
+      "added": "2026-02-16"
+    },
+    {
+      "fr": "obscur",
+      "meaning": "obscure/dark",
+      "added": "2025-01-26"
+    },
+    {
+      "fr": "observer qqn/qqc",
+      "meaning": "watch sb/qc",
+      "added": "2025-02-19"
+    },
+    {
+      "fr": "obtenir",
+      "meaning": "to obtain",
+      "added": "2025-01-03"
+    },
+    {
+      "fr": "offensant",
+      "meaning": "offensive",
+      "example": "Les blagues du comédien étaient offensantes pour de nombreuses personnes dans le public.",
+      "added": "2025-10-28"
+    },
+    {
+      "fr": "papoter",
+      "meaning": "to chat / quatschen/ plaudern",
+      "added": "2026-11-26"
+    },
+    {
+      "fr": "par contre",
+      "meaning": "on the other hand / hingegen",
+      "added": "2025-03-09"
+    },
+    {
+      "fr": "par rapport à",
+      "meaning": "compared to / im Verhältnis zu / im Bezug auf",
+      "added": "2025-03-09"
+    },
+    {
+      "fr": "pareil",
+      "meaning": "the same / gleich",
+      "added": "2025-03-19"
+    },
+    {
+      "fr": "paresseux",
+      "meaning": "lazy",
+      "added": "2025-01-05"
+    },
+    {
+      "fr": "partir",
+      "meaning": "to go / leave",
+      "example": "je/tu pars, il part, nous partons, je suis parti(e)",
+      "added": "2025-01-06"
+    },
+    {
+      "fr": "parvenir à qc.",
+      "meaning": "etwas erreichen",
+      "added": "2026-10-05"
+    },
+    {
+      "fr": "patienter",
+      "meaning": "to wait / sich gedulden",
+      "added": "2025-10-06"
+    },
+    {
+      "fr": "Patientez quelques instants",
+      "meaning": "Please wait a moment",
+      "added": "2025-10-02"
+    },
+    {
+      "fr": "pénaliser qn.",
+      "meaning": "jmnd bestrafen",
+      "added": "2025-10-08"
+    },
+    {
+      "fr": "pendant",
+      "meaning": "while",
+      "added": "2025-01-22"
+    },
+    {
+      "fr": "perdre",
+      "meaning": "to lose",
+      "example": "Il est triste d'avoir perdu son ami d'enfance.",
+      "added": "2025-01-03"
+    },
+    {
+      "fr": "pérenne",
+      "meaning": "ausdauernd",
+      "added": "2026-10-01"
+    },
+    {
+      "fr": "périmé",
+      "meaning": "expired / abgelaufen",
+      "added": "2025-08-11"
+    },
+    {
+      "fr": "pertinant",
+      "meaning": "relevant",
+      "added": "2025-02-19"
+    },
+    {
+      "fr": "planer",
+      "meaning": "to hover",
+      "added": "2025-01-30"
+    },
+    {
+      "fr": "planter",
+      "meaning": "to plant /(an)pflanzen",
+      "added": "2026-06-28"
+    },
+    {
+      "fr": "Pleurer",
+      "meaning": "To Cry",
+      "example": "Elle pleure parce qu'elle a perdu son jouet.",
+      "added": "2025-03-06"
+    },
+    {
+      "fr": "plisser qqc.",
+      "meaning": "to wrinkle sth. / etw. falten",
+      "added": "2025-10-05"
+    },
+    {
+      "fr": "plutôt",
+      "meaning": "rather / eher / vielmehr",
+      "added": "2025-03-09"
+    },
+    {
+      "fr": "pour l'instant",
+      "meaning": "for the moment / zunächst",
+      "added": "2025-03-26"
+    },
+    {
+      "fr": "pousser",
+      "meaning": "to push",
+      "added": "2025-02-19"
+    },
+    {
+      "fr": "pouvoir qqc",
+      "meaning": "be able to sth",
+      "example": "je/tu peux, il peut, nous pouvons, ils peuvent j'ai pus je pouvais, ...",
+      "added": "2025-01-15"
+    },
+    {
+      "fr": "prendre la parole",
+      "meaning": "das Wort ergreifen",
+      "added": "2025-08-11"
+    },
+    {
+      "fr": "présenter",
+      "meaning": "to present, to introduce",
+      "example": "Permettez-moi de vous présenter mon frère.",
+      "added": "2025-01-03"
+    },
+    {
+      "fr": "presque",
+      "meaning": "almost",
+      "added": "2025-10-12"
+    },
+    {
+      "fr": "prêt",
+      "meaning": "ready",
+      "added": "2025-01-17"
+    },
+    {
+      "fr": "prévenir qqn",
+      "meaning": "jdn bescheid geben / warnen",
+      "added": "2026-12-15"
+    },
+    {
+      "fr": "prévoir qc.",
+      "meaning": "to plan/foresee something",
+      "added": "2026-07-13"
+    },
+    {
+      "fr": "primordial",
+      "meaning": "entscheidend",
+      "added": "2025-01-22"
+    },
+    {
+      "fr": "prochaine",
+      "meaning": "next",
+      "added": "2025-01-03"
+    },
+    {
+      "fr": "proche",
+      "meaning": "nearby",
+      "added": "2025-01-17"
+    },
+    {
+      "fr": "procurer qqc à qqn",
+      "meaning": "provide sb. with sb.",
+      "added": "2025-01-17"
+    },
+    {
+      "fr": "produire",
+      "meaning": "to produce",
+      "example": "Ce peintre a produit un tableau merveilleux.",
+      "added": "2025-01-03"
+    },
+    {
+      "fr": "promettre",
+      "meaning": "to promise",
+      "added": "2025-03-05"
+    },
+    {
+      "fr": "propre",
+      "meaning": "clean",
+      "added": "2025-02-05"
+    },
+    {
+      "fr": "prudent",
+      "meaning": "cautious",
+      "added": "2025-01-05"
+    },
+    {
+      "fr": "puisque",
+      "meaning": "since / weil / da nun einmal",
+      "added": "2025-03-09"
+    },
+    {
+      "fr": "puissant",
+      "meaning": "powerful",
+      "added": "2025-10-11"
+    },
+    {
+      "fr": "Putain !",
+      "meaning": "Fuck!",
+      "added": "2025-08-11"
+    },
+    {
+      "fr": "Qu'est-ce que tu en penses?",
+      "meaning": "What do you think about it?",
+      "added": "2026-08-09"
+    },
+    {
+      "fr": "quand même",
+      "meaning": "still (trotzdem)",
+      "added": "2025-02-20"
+    },
+    {
+      "fr": "quatre-vingt-neuf",
+      "meaning": "eighty-nine",
+      "added": "2025-01-06"
+    },
+    {
+      "fr": "Quelle chance !",
+      "meaning": "How lucky! / Was ein Glück!",
+      "added": "2026-06-28"
+    },
+    {
+      "fr": "quelquefois",
+      "meaning": "sometimes",
+      "added": "2025-01-07"
+    },
+    {
+      "fr": "quoi",
+      "meaning": "what",
+      "added": "2025-03-02"
+    },
+    {
+      "fr": "Quoi de neuf ?",
+      "meaning": "What's new?",
+      "added": "2026-07-12"
+    },
+    {
+      "fr": "raccorder qqc",
+      "meaning": "etwas anschließen",
+      "added": "2026-11-14"
+    },
+    {
+      "fr": "racheter qc.",
+      "meaning": "to buy something back",
+      "added": "2026-11-16"
+    },
+    {
+      "fr": "raconter qqc",
+      "meaning": "to tell something",
+      "added": "2025-01-20"
+    },
+    {
+      "fr": "rajouter qqc",
+      "meaning": "add sth. (hinzufügen)",
+      "added": "2025-02-16"
+    },
+    {
+      "fr": "ralentir",
+      "meaning": "to slow down",
+      "example": "Le professeur a demandé aux élèves de ralentir leur rythme de travail.",
+      "added": "2025-08-15"
+    },
+    {
+      "fr": "ranger",
+      "meaning": "to tidy",
+      "added": "2025-01-05"
+    },
+    {
+      "fr": "rapatrier qn./qc.",
+      "meaning": "jdn. zurückbringen (ins eigene Land)",
+      "added": "2025-06-29"
+    },
+    {
+      "fr": "rassembler",
+      "meaning": "to gather / versammeln",
+      "added": "2025-05-06"
+    },
+    {
+      "fr": "rassurer",
+      "meaning": "beruhigen",
+      "added": "2026-12-15"
+    },
+    {
+      "fr": "rechercher quelque chose",
+      "meaning": "to look something up",
+      "added": "2025-01-07"
+    },
+    {
+      "fr": "reconnaître",
+      "meaning": "to recognize, to acknowledge",
+      "example": "Je le reconnais bien malgré toutes ces années, il n'a pas changé.",
+      "added": "2025-01-03"
+    },
+    {
+      "fr": "reculé",
+      "meaning": "remote",
+      "added": "2025-06-19"
+    },
+    {
+      "fr": "récupérer qc.",
+      "meaning": "etwas zurück bekommen, sammeln",
+      "added": "2026-09-08"
+    },
+    {
+      "fr": "récupérer qn.",
+      "meaning": "jdn. abholen",
+      "added": "2026-09-08"
+    },
+    {
+      "fr": "refoulement",
+      "meaning": "pushback",
+      "added": "2025-01-12"
+    },
+    {
+      "fr": "refuser",
+      "meaning": "to refuse",
+      "example": "Le théâtre a refusé des spectateurs.",
+      "added": "2025-01-03"
+    },
+    {
+      "fr": "rejoindre",
+      "meaning": "to join",
+      "example": "je/tu rejoins, il rejoint, nous rejoignons nous rejoignons les champignos dans le champ",
+      "added": "2025-01-06"
+    },
+    {
+      "fr": "relancer qc.",
+      "meaning": "relaunch qc. / wieder aufnehmen",
+      "added": "2025-05-29"
+    },
+    {
+      "fr": "relever",
+      "meaning": "to make (someone, something) stand up; to collect; to note down; to notice",
+      "example": "Il a relevé la chaise qui était tombée.",
+      "added": "2025-01-03"
+    },
+    {
+      "fr": "rembourser",
+      "meaning": "to refund",
+      "added": "2025-01-05"
+    },
+    {
+      "fr": "remplir qqc.",
+      "meaning": "populate/fill sth.",
+      "added": "2025-06-29"
+    },
+    {
+      "fr": "rencontrer",
+      "meaning": "to meet / to encounter",
+      "example": "Rencontrer une amie au restaurant.",
+      "added": "2025-01-03"
+    },
+    {
+      "fr": "rentrer",
+      "meaning": "come home/back",
+      "added": "2025-01-18"
+    },
+    {
+      "fr": "reprendre",
+      "meaning": "to resume / to recover / to take back",
+      "example": "Reprendrez-vous un peu de gigot?",
+      "added": "2025-01-03"
+    },
+    {
+      "fr": "représenter",
+      "meaning": "to represent",
+      "example": "Le peintre a représenté ce paysage de façon réaliste.",
+      "added": "2025-01-03"
+    },
+    {
+      "fr": "résilier qc.",
+      "meaning": "to terminate something",
+      "added": "2026-09-13"
+    },
+    {
+      "fr": "résoudre qqc",
+      "meaning": "to solve sth.",
+      "added": "2025-03-18"
+    },
+    {
+      "fr": "responsable",
+      "meaning": "responsible",
+      "example": "Il est important d'être responsable avec votre argent.",
+      "added": "2025-10-28"
+    },
+    {
+      "fr": "ressentir qqc.",
+      "meaning": "feel sth. / empfinden/fühlen/spüren",
+      "example": "Nous ressentons la chaleur du soleil.",
+      "added": "2025-06-29"
+    },
+    {
+      "fr": "ressortir",
+      "meaning": "hervortreten, auftauchen",
+      "example": "Je vais ressortir après le dîner.",
+      "added": "2026-09-02"
+    },
+    {
+      "fr": "restreint",
+      "meaning": "restricted",
+      "added": "2025-08-15"
+    },
+    {
+      "fr": "retenir qc.",
+      "meaning": "etw. festhalten, im Gedächnis behalten",
+      "added": "2026-10-03"
+    },
+    {
+      "fr": "retrouver",
+      "meaning": "to find (after losing it)",
+      "example": "Il a retrouvé son chapeau.",
+      "added": "2025-01-03"
+    },
+    {
+      "fr": "réussir",
+      "meaning": "to succeed",
+      "example": "J'ai réussi à apprendre le français Je/tu réussis, il réussit, nous réussisons J'ai réussi Je réussisais",
+      "added": "2025-01-03"
+    },
+    {
+      "fr": "Revenir",
+      "meaning": "Return",
+      "example": "Je reviens de l'école.",
+      "added": "2025-03-03"
+    },
+    {
+      "fr": "revoir qqc",
+      "meaning": "review sth.",
+      "added": "2025-07-21"
+    },
+    {
+      "fr": "rompre qc.",
+      "meaning": "to break (through) something",
+      "added": "2026-05-13"
+    },
+    {
+      "fr": "s'agit de",
+      "meaning": "be about / es handelt sich um",
+      "example": "Il s'agit d'un projet important.",
+      "added": "2025-06-22"
+    },
+    {
+      "fr": "s'assoir",
+      "meaning": "to sit / sich setzen",
+      "example": "Je m'assois / Elles s'assoient",
+      "added": "2025-03-19"
+    },
+    {
+      "fr": "s'echapper qc.",
+      "meaning": "to escape something",
+      "added": "2026-03-10"
+    },
+    {
+      "fr": "s'échapper qn./qc.",
+      "meaning": "escape sb./sth.",
+      "example": "Les enfants se sont échappés du parc pour aller jouer au bord de la rivière.",
+      "added": "2025-06-19"
+    },
+    {
+      "fr": "s'écouler",
+      "meaning": "to flow",
+      "added": "2025-03-09"
+    },
+    {
+      "fr": "s'écraser",
+      "meaning": "to crash / abstürzen",
+      "added": "2025-07-21"
+    },
+    {
+      "fr": "s'inquiéter",
+      "meaning": "to worry",
+      "added": "2026-06-24"
+    },
+    {
+      "fr": "s'installer",
+      "meaning": "to settle down",
+      "added": "2025-08-15"
+    },
+    {
+      "fr": "sain",
+      "meaning": "healthy",
+      "added": "2025-08-14"
+    },
+    {
+      "fr": "saisir qc.",
+      "meaning": "etwas begreifen, erfassen",
+      "example": "Elle a saisi l'idée rapidement.",
+      "added": "2026-09-01"
+    },
+    {
+      "fr": "sale",
+      "meaning": "dirty",
+      "added": "2026-09-17"
+    },
+    {
+      "fr": "salé",
+      "meaning": "salted",
+      "added": "2025-01-07"
+    },
+    {
+      "fr": "sans doute",
+      "meaning": "undoubtedly / zweifellos",
+      "added": "2025-10-12"
+    },
+    {
+      "fr": "sauf",
+      "meaning": "except",
+      "added": "2025-02-05"
+    },
+    {
+      "fr": "sauter",
+      "meaning": "to jump",
+      "added": "2025-04-19"
+    },
+    {
+      "fr": "sauver",
+      "meaning": "to rescue",
+      "added": "2025-01-06"
+    },
+    {
+      "fr": "se consacrer à qc.",
+      "meaning": "dedicate yourself to qc.",
+      "added": "2025-04-02"
+    },
+    {
+      "fr": "se débarrasser de qc.",
+      "meaning": "to get rid of sth.",
+      "added": "2025-10-08"
+    },
+    {
+      "fr": "se débrouiller",
+      "meaning": "to get by / zurechtkommen",
+      "added": "2025-05-25"
+    },
+    {
+      "fr": "se déplacer",
+      "meaning": "to move / sich fortbewegen",
+      "added": "2025-10-21"
+    },
+    {
+      "fr": "se détendre",
+      "meaning": "to relax / sich entspannen",
+      "added": "2026-06-28"
+    },
+    {
+      "fr": "se faire du souci",
+      "meaning": "to worry",
+      "added": "2025-02-20"
+    },
+    {
+      "fr": "se fier à qn./qc.",
+      "meaning": "sich auf jdn./etw. verlassen",
+      "added": "2026-07-09"
+    },
+    {
+      "fr": "se focaliser sur qc.",
+      "meaning": "to focus on sth.",
+      "added": "2025-10-08"
+    },
+    {
+      "fr": "se ménager qc.",
+      "meaning": "sich etwas offenhalten",
+      "example": "Il est important de se ménager un peu de temps pour soi chaque semaine.",
+      "added": "2026-03-02"
+    },
+    {
+      "fr": "se moquer de qn.",
+      "meaning": "to mock someone / sich über jmdn lustig machen",
+      "added": "2025-10-08"
+    },
+    {
+      "fr": "se perdre",
+      "meaning": "to get lost",
+      "added": "2026-03-02"
+    },
+    {
+      "fr": "se plaindre",
+      "meaning": "to complain / sich beschweren",
+      "added": "2026-11-08"
+    },
+    {
+      "fr": "se plonger dans qqc",
+      "meaning": "sich in etwas vertiefen (eintauchen)",
+      "added": "2026-11-14"
+    },
+    {
+      "fr": "se porter bien",
+      "meaning": "to be well / wohlauf sein",
+      "added": "2025-08-02"
+    },
+    {
+      "fr": "se raccrocher à qn./qc.",
+      "meaning": "sich an etwas festklammern",
+      "added": "2026-11-26"
+    },
+    {
+      "fr": "se rapprocher",
+      "meaning": "to get closer",
+      "added": "2025-03-09"
+    },
+    {
+      "fr": "se réconcilier",
+      "meaning": "reconcile / sich versöhnen",
+      "added": "2026-07-10"
+    },
+    {
+      "fr": "se réjouir de qqc.",
+      "meaning": "look forward to sth.",
+      "added": "2025-03-16"
+    },
+    {
+      "fr": "se rendre compte",
+      "meaning": "to realize (sich bewusst werden)",
+      "added": "2025-01-20"
+    },
+    {
+      "fr": "se reposer",
+      "meaning": "to rest",
+      "example": "Es-tu bien reposé ?",
+      "added": "2025-02-06"
+    },
+    {
+      "fr": "se réveiller",
+      "meaning": "to wake up",
+      "added": "2025-02-20"
+    },
+    {
+      "fr": "se souvenir",
+      "meaning": "to remember / sich erinnern",
+      "added": "2026-04-12"
+    },
+    {
+      "fr": "se souvenir de quelque chose",
+      "meaning": "to remember something",
+      "example": "je/tu me/te souviens, souvient, souvenons, souviennent, je me suis souvenu(e)",
+      "added": "2025-01-09"
+    },
+    {
+      "fr": "se taire",
+      "meaning": "to shut up",
+      "example": "Je me tais",
+      "added": "2025-02-28"
+    },
+    {
+      "fr": "se tromper de qc",
+      "meaning": "to be mistaken about something",
+      "added": "2026-03-30"
+    },
+    {
+      "fr": "seize",
+      "meaning": "sixteen",
+      "added": "2025-01-06"
+    },
+    {
+      "fr": "semer la pagaille",
+      "meaning": "Chaos stiften",
+      "added": "2026-06-17"
+    },
+    {
+      "fr": "sentir (le nez)",
+      "meaning": "to smell",
+      "added": "2026-06-11"
+    },
+    {
+      "fr": "sinon",
+      "meaning": "if not",
+      "added": "2025-01-18"
+    },
+    {
+      "fr": "sociable",
+      "meaning": "gesellig / umgänglich",
+      "example": "Frank est amical et sociable.",
+      "added": "2025-10-28"
+    },
+    {
+      "fr": "soi-disant",
+      "meaning": "so-called",
+      "added": "2025-03-09"
+    },
+    {
+      "fr": "soixante-treize",
+      "meaning": "seventy-three",
+      "added": "2025-01-06"
+    },
+    {
+      "fr": "sombre",
+      "meaning": "dark",
+      "example": "Une pièce sombre.",
+      "added": "2025-02-14"
+    },
+    {
+      "fr": "sortir",
+      "meaning": "go out",
+      "example": "Sortir son chien et son vélo.",
+      "added": "2025-01-03"
+    },
+    {
+      "fr": "souder qc.",
+      "meaning": "to weld sth.",
+      "added": "2025-10-12"
+    },
+    {
+      "fr": "souffrir",
+      "meaning": "to suffer",
+      "added": "2025-10-08"
+    },
+    {
+      "fr": "souhaiter qqc.",
+      "meaning": "to wish sth.",
+      "added": "2025-02-17"
+    },
+    {
+      "fr": "soulagé",
+      "meaning": "relieved / erleichtert",
+      "added": "2026-07-09"
+    },
+    {
+      "fr": "soumettre",
+      "meaning": "to submit",
+      "added": "2025-07-10"
+    },
+    {
+      "fr": "Sourir",
+      "meaning": "To Smile",
+      "added": "2025-03-03"
+    },
+    {
+      "fr": "sourire",
+      "meaning": "to smile",
+      "added": "2026-12-04"
+    },
+    {
+      "fr": "sous",
+      "meaning": "under",
+      "added": "2025-01-07"
+    },
+    {
+      "fr": "soutenir",
+      "meaning": "to support",
+      "added": "2025-01-22"
+    },
+    {
+      "fr": "souvent",
+      "meaning": "often",
+      "added": "2025-01-22"
+    },
+    {
+      "fr": "Soyez heureux !",
+      "meaning": "Be happy! / Seid glücklich!",
+      "added": "2026-06-24"
+    },
+    {
+      "fr": "Soyons patients et ayons confiance.",
+      "meaning": "Let us be patient and have faith.",
+      "added": "2026-06-24"
+    },
+    {
+      "fr": "stupéfait",
+      "meaning": "stunned",
+      "example": "Il était super stupéfait par le saut.",
+      "added": "2025-07-21"
+    },
+    {
+      "fr": "suivre",
+      "meaning": "to follow",
+      "example": "je/tu suis, il suit, nous suivons j'ai suivi je suivais",
+      "added": "2025-01-03"
+    },
+    {
+      "fr": "superficiel",
+      "meaning": "oberflächlich",
+      "added": "2025-08-14"
+    },
+    {
+      "fr": "superflu",
+      "meaning": "überflüssig",
+      "added": "2026-10-05"
+    },
+    {
+      "fr": "superviser qqc.",
+      "meaning": "jmd. überwachen",
+      "added": "2025-07-25"
+    },
+    {
+      "fr": "supprimer un fichier",
+      "meaning": "to delete a file",
+      "added": "2026-11-17"
+    },
+    {
+      "fr": "sur",
+      "meaning": "over",
+      "added": "2025-01-07"
+    },
+    {
+      "fr": "surchauffer",
+      "meaning": "overheating",
+      "added": "2025-08-07"
+    },
+    {
+      "fr": "surmené",
+      "meaning": "overworked",
+      "added": "2026-09-07"
+    },
+    {
+      "fr": "surtout",
+      "meaning": "mostly / vorwiegend / besonders",
+      "added": "2025-04-02"
+    },
+    {
+      "fr": "survenir",
+      "meaning": "auftreten, vorkommen",
+      "example": "Un accident peut survenir à tout moment.",
+      "added": "2025-10-21"
+    },
+    {
+      "fr": "survivre",
+      "meaning": "to survive",
+      "added": "2026-06-16"
+    },
+    {
+      "fr": "suspecter",
+      "meaning": "verdächtigen",
+      "added": "2026-10-17"
+    },
+    {
+      "fr": "sympa",
+      "meaning": "friendly/likeable",
+      "added": "2025-01-05"
+    },
+    {
+      "fr": "téléverser un fichier",
+      "meaning": "upload a file",
+      "added": "2026-10-11"
+    },
+    {
+      "fr": "tellement",
+      "meaning": "so much / dermaßen",
+      "added": "2025-07-21"
+    },
+    {
+      "fr": "tempéré",
+      "meaning": "temperate / gemäßigt",
+      "added": "2025-03-09"
+    },
+    {
+      "fr": "Tenir",
+      "meaning": "To Hold",
+      "example": "Je tiens le livre.",
+      "added": "2025-03-06"
+    },
+    {
+      "fr": "tenir qqn au courant",
+      "meaning": "keep sb. up to date",
+      "example": "Je te tiens ou courant de ce qu'on fait.",
+      "added": "2025-02-04"
+    },
+    {
+      "fr": "tenter",
+      "meaning": "to try / to tempt",
+      "example": "Vous ne devriez pas me tenter ainsi.",
+      "added": "2025-01-03"
+    },
+    {
+      "fr": "timide",
+      "meaning": "shy",
+      "added": "2025-10-07"
+    },
+    {
+      "fr": "tirer",
+      "meaning": "to shoot / to pull",
+      "example": "Le remorqueur tire un navire.",
+      "added": "2025-01-03"
+    },
+    {
+      "fr": "tomber",
+      "meaning": "to fall",
+      "added": "2025-01-13"
+    },
+    {
+      "fr": "tomber sur qqc",
+      "meaning": "come across sth.",
+      "added": "2025-01-13"
+    },
+    {
+      "fr": "tôt",
+      "meaning": "early",
+      "example": "Nous devons partir tôt pour éviter le trafic.",
+      "added": "2025-01-07"
+    },
+    {
+      "fr": "tôt ou tard",
+      "meaning": "sooner or later",
+      "added": "2026-07-21"
+    },
+    {
+      "fr": "totalement",
+      "meaning": "totally",
+      "example": "Vous avez totalement raison.",
+      "added": "2025-01-03"
+    },
+    {
+      "fr": "toucher",
+      "meaning": "to touch",
+      "example": "Je touche le mur.",
+      "added": "2025-01-03"
+    },
+    {
+      "fr": "tourner qn./qc. en dérision",
+      "meaning": "jdn/etw verspotten / lächerlich machen",
+      "added": "2026-12-14"
+    },
+    {
+      "fr": "tout à fait",
+      "meaning": "absolutely / durchaus / völlig",
+      "added": "2025-10-08"
+    },
+    {
+      "fr": "tout à l'heure",
+      "meaning": "just now / gerade eben",
+      "added": "2025-03-19"
+    },
+    {
+      "fr": "tout de suite",
+      "meaning": "right now / sofort",
+      "added": "2025-02-17"
+    },
+    {
+      "fr": "transpirer",
+      "meaning": "to sweat",
+      "added": "2026-07-14"
+    },
+    {
+      "fr": "treize",
+      "meaning": "thirteen",
+      "added": "2025-01-06"
+    },
+    {
+      "fr": "tricher",
+      "meaning": "to cheat",
+      "added": "2025-01-22"
+    },
+    {
+      "fr": "tromper qn.",
+      "meaning": "deceive sb. / trügen / hintergehen",
+      "added": "2025-08-11"
+    },
+    {
+      "fr": "Tu iras ramasser les déchets.",
+      "meaning": "You will pick up the trash.",
+      "added": "2026-07-22"
+    },
+    {
+      "fr": "Tu parles en ne sachant pas rien.",
+      "meaning": "You speak without knowing anything.",
+      "added": "2026-06-29"
+    },
+    {
+      "fr": "un aller-retour",
+      "gender": "m",
+      "meaning": "a round trip ticket",
+      "added": "2026-07-27"
+    },
+    {
+      "fr": "un cascadeur",
+      "gender": "m",
+      "meaning": "a stuntman",
+      "added": "2025-07-21"
+    },
+    {
+      "fr": "un coup de fil",
+      "gender": "m",
+      "meaning": "a phone call",
+      "added": "2026-08-09"
+    },
+    {
+      "fr": "un gran pas",
+      "gender": "m",
+      "meaning": "a big step",
+      "added": "2025-02-19"
+    },
+    {
+      "fr": "un tel",
+      "gender": "m",
+      "meaning": "such / ein solcher",
+      "example": "Il a fait un tel exploit !",
+      "added": "2025-07-21"
+    },
+    {
+      "fr": "un tiers",
+      "gender": "m",
+      "meaning": "ein Drittel",
+      "added": "2026-09-07"
+    },
+    {
+      "fr": "Un tot bonjour aux tous",
+      "gender": "m",
+      "meaning": "An early hello to you all",
+      "added": "2025-07-09"
+    },
+    {
+      "fr": "une dizaine",
+      "gender": "f",
+      "meaning": "about ten",
+      "added": "2025-06-19"
+    },
+    {
+      "fr": "vers",
+      "meaning": "towards / nach / hin zu",
+      "added": "2025-06-26"
+    },
+    {
+      "fr": "vide",
+      "meaning": "empty",
+      "added": "2025-01-03"
+    },
+    {
+      "fr": "voler",
+      "meaning": "steal",
+      "example": "On leur a volé leur voiture.",
+      "added": "2025-03-02"
+    }
+  ]
+}

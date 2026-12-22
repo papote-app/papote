@@ -1,0 +1,1329 @@
+{
+  "topic": "prepositions",
+  "exercises": [
+    {
+      "id": "prep-089",
+      "text": "Le colis est arrivé {0} 14 heures, mais je n'étais pas {1} moi.",
+      "gaps": [
+        {
+          "answers": [
+            "à"
+          ],
+          "rule": "a-heure"
+        },
+        {
+          "answers": [
+            "chez"
+          ],
+          "rule": "chez-personne"
+        }
+      ],
+      "translation": "Das Paket kam um 14 Uhr an, aber ich war nicht zu Hause.",
+      "vocab": [
+        "le colis"
+      ]
+    },
+    {
+      "id": "prep-090",
+      "text": "J'ai trouvé une araignée énorme {0} l'armoire de ma chambre.",
+      "gaps": [
+        {
+          "answers": [
+            "dans"
+          ],
+          "rule": "dans-interieur"
+        }
+      ],
+      "translation": "Ich habe eine riesige Spinne im Schrank in meinem Zimmer gefunden.",
+      "vocab": [
+        "l'araignée",
+        "l'armoire"
+      ]
+    },
+    {
+      "id": "prep-091",
+      "text": "Laisse le gâteau encore dix minutes {0} le four.",
+      "gaps": [
+        {
+          "answers": [
+            "dans"
+          ],
+          "rule": "dans-interieur"
+        }
+      ],
+      "translation": "Lass den Kuchen noch zehn Minuten im Ofen.",
+      "vocab": [
+        "le four"
+      ]
+    },
+    {
+      "id": "prep-092",
+      "text": "Pour faire du pain, il faut de la farine et de la levure : tu trouveras tout {0}épicerie du coin.",
+      "gaps": [
+        {
+          "answers": [
+            "à l'"
+          ],
+          "rule": "a-lieu"
+        }
+      ],
+      "translation": "Für Brot braucht man Mehl und Hefe: Du findest alles im Lebensmittelladen um die Ecke.",
+      "vocab": [
+        "la farine",
+        "la levure",
+        "l'épicerie"
+      ]
+    },
+    {
+      "id": "prep-093",
+      "text": "{0} trois minutes, tu arrives au rond-point : là, prends la deuxième sortie.",
+      "gaps": [
+        {
+          "answers": [
+            "Dans"
+          ],
+          "rule": "dans-delai"
+        }
+      ],
+      "translation": "In drei Minuten kommst du zum Kreisverkehr: Dort nimmst du die zweite Ausfahrt.",
+      "vocab": [
+        "le rond-point"
+      ]
+    },
+    {
+      "id": "prep-094",
+      "text": "On a perdu une heure {0} les bouchons sur l'autoroute.",
+      "gaps": [
+        {
+          "answers": [
+            "dans"
+          ],
+          "rule": "dans-interieur"
+        }
+      ],
+      "translation": "Wir haben auf der Autobahn eine Stunde im Stau verloren.",
+      "vocab": [
+        "le bouchon"
+      ]
+    },
+    {
+      "id": "prep-095",
+      "text": "Le trajet entre Lyon et Grenoble se fait {0} une heure {1} voiture.",
+      "gaps": [
+        {
+          "answers": [
+            "en"
+          ],
+          "rule": "en-duree"
+        },
+        {
+          "answers": [
+            "en"
+          ],
+          "rule": "en-transport"
+        }
+      ],
+      "translation": "Die Strecke zwischen Lyon und Grenoble schafft man mit dem Auto in einer Stunde.",
+      "vocab": [
+        "le trajet"
+      ]
+    },
+    {
+      "id": "prep-096",
+      "text": "Le train a vingt minutes de retard : les passagers s'impatientent {0} le quai.",
+      "gaps": [
+        {
+          "answers": [
+            "sur"
+          ],
+          "rule": "sur-surface"
+        }
+      ],
+      "translation": "Der Zug hat zwanzig Minuten Verspätung: Die Fahrgäste werden auf dem Bahnsteig ungeduldig.",
+      "vocab": [
+        "le retard",
+        "le quai"
+      ]
+    },
+    {
+      "id": "prep-097",
+      "text": "Nous venons d'embarquer : l'avion décolle {0} dix minutes.",
+      "gaps": [
+        {
+          "answers": [
+            "dans"
+          ],
+          "rule": "dans-delai"
+        }
+      ],
+      "translation": "Wir sind gerade eingestiegen: Das Flugzeug hebt in zehn Minuten ab.",
+      "vocab": [
+        "Nous venons d'embarquer.",
+        "décoller"
+      ]
+    },
+    {
+      "id": "prep-098",
+      "text": "Mon séjour {0} Montréal a duré une quinzaine de jours.",
+      "gaps": [
+        {
+          "answers": [
+            "à"
+          ],
+          "rule": "a-ville"
+        }
+      ],
+      "translation": "Mein Aufenthalt in Montreal hat etwa zwei Wochen gedauert.",
+      "vocab": [
+        "le séjour",
+        "la quinzaine"
+      ]
+    },
+    {
+      "id": "prep-099",
+      "text": "La veille du départ, j'ai prévenu mes voisins que je partais {0} Canada.",
+      "gaps": [
+        {
+          "answers": [
+            "au"
+          ],
+          "rule": "au-pays-masc"
+        }
+      ],
+      "translation": "Am Tag vor der Abreise habe ich meinen Nachbarn Bescheid gesagt, dass ich nach Kanada fahre.",
+      "vocab": [
+        "la veille",
+        "prévenir qqn"
+      ]
+    },
+    {
+      "id": "prep-100",
+      "text": "Le lendemain, il a démissionné et il est parti s'installer {0} Portugal.",
+      "gaps": [
+        {
+          "answers": [
+            "au"
+          ],
+          "rule": "au-pays-masc"
+        }
+      ],
+      "translation": "Am nächsten Tag hat er gekündigt und ist nach Portugal gezogen.",
+      "vocab": [
+        "le lendemain",
+        "démissionner",
+        "s'installer"
+      ]
+    },
+    {
+      "id": "prep-101",
+      "text": "Les pompiers sont arrivés {0} cinq minutes à peine.",
+      "gaps": [
+        {
+          "answers": [
+            "en"
+          ],
+          "rule": "en-duree"
+        }
+      ],
+      "translation": "Die Feuerwehr war in knapp fünf Minuten da.",
+      "vocab": [
+        "les pompiers"
+      ]
+    },
+    {
+      "id": "prep-102",
+      "text": "Le mec {0} le canapé, c'est mon nouveau colocataire.",
+      "gaps": [
+        {
+          "answers": [
+            "sur"
+          ],
+          "rule": "sur-surface"
+        }
+      ],
+      "translation": "Der Typ auf dem Sofa ist mein neuer Mitbewohner.",
+      "vocab": [
+        "le mec",
+        "le canapé",
+        "le/la colocataire"
+      ]
+    },
+    {
+      "id": "prep-103",
+      "text": "Pendant la canicule, mon fils dort {0} un hamac {1} le jardin.",
+      "gaps": [
+        {
+          "answers": [
+            "dans"
+          ],
+          "rule": "dans-interieur"
+        },
+        {
+          "answers": [
+            "dans"
+          ],
+          "rule": "dans-interieur"
+        }
+      ],
+      "translation": "Während der Hitzewelle schläft mein Sohn in einer Hängematte im Garten.",
+      "vocab": [
+        "la canicule",
+        "le hamac"
+      ]
+    },
+    {
+      "id": "prep-104",
+      "text": "Tu peux poser le haut-parleur {0} mon bureau, à côté de l'écran ?",
+      "gaps": [
+        {
+          "answers": [
+            "sur"
+          ],
+          "rule": "sur-surface"
+        }
+      ],
+      "translation": "Kannst du den Lautsprecher auf meinen Schreibtisch neben den Bildschirm stellen?",
+      "vocab": [
+        "le haut-parleur",
+        "le bureau (le meuble)"
+      ]
+    },
+    {
+      "id": "prep-105",
+      "text": "J'ai enregistré le fichier {0} mon ordinateur avant de le téléverser {1} le site.",
+      "gaps": [
+        {
+          "answers": [
+            "sur"
+          ],
+          "rule": "sur-surface"
+        },
+        {
+          "answers": [
+            "sur"
+          ],
+          "rule": "sur-surface"
+        }
+      ],
+      "translation": "Ich habe die Datei auf meinem Computer gespeichert, bevor ich sie auf die Website hochgeladen habe.",
+      "vocab": [
+        "enregistrer un fichier",
+        "l'ordinateur",
+        "téléverser un fichier"
+      ]
+    },
+    {
+      "id": "prep-106",
+      "text": "Le brouillon est {0} la pile de papiers, tout en haut.",
+      "gaps": [
+        {
+          "answers": [
+            "sur"
+          ],
+          "rule": "sur-surface"
+        }
+      ],
+      "translation": "Der Entwurf liegt ganz oben auf dem Papierstapel.",
+      "vocab": [
+        "le brouillon",
+        "la pile"
+      ]
+    },
+    {
+      "id": "prep-107",
+      "text": "On a passé tout le dimanche {0} brocante, mais on n'a rien trouvé d'intéressant.",
+      "gaps": [
+        {
+          "answers": [
+            "à la"
+          ],
+          "rule": "a-lieu"
+        }
+      ],
+      "translation": "Wir haben den ganzen Sonntag auf dem Flohmarkt verbracht, aber nichts Interessantes gefunden.",
+      "vocab": [
+        "la brocante"
+      ]
+    },
+    {
+      "id": "prep-108",
+      "text": "Après le match, les supporters se retrouvent {0} buvette.",
+      "gaps": [
+        {
+          "answers": [
+            "à la"
+          ],
+          "rule": "a-lieu"
+        }
+      ],
+      "translation": "Nach dem Spiel treffen sich die Fans am Imbissstand.",
+      "vocab": [
+        "la buvette"
+      ]
+    },
+    {
+      "id": "prep-109",
+      "text": "{0} hiver, on allume le poêle à bois tous les soirs.",
+      "gaps": [
+        {
+          "answers": [
+            "En"
+          ],
+          "rule": "en-moment"
+        }
+      ],
+      "translation": "Im Winter heizen wir jeden Abend den Holzofen an.",
+      "vocab": [
+        "le poêle à bois"
+      ]
+    },
+    {
+      "id": "prep-110",
+      "text": "Mes grands-parents vivent dans un petit hameau, {0} campagne.",
+      "gaps": [
+        {
+          "answers": [
+            "à la"
+          ],
+          "rule": "a-lieu"
+        }
+      ],
+      "translation": "Meine Großeltern leben in einem kleinen Weiler auf dem Land.",
+      "vocab": [
+        "le hameau",
+        "la campagne"
+      ]
+    },
+    {
+      "id": "prep-111",
+      "text": "Beaucoup de néo-ruraux quittent Paris pour s'installer {0} Normandie.",
+      "gaps": [
+        {
+          "answers": [
+            "en"
+          ],
+          "rule": "en-pays-fem"
+        }
+      ],
+      "translation": "Viele Städter verlassen Paris, um sich in der Normandie niederzulassen.",
+      "vocab": [
+        "les néo-ruraux",
+        "s'installer"
+      ]
+    },
+    {
+      "id": "prep-112",
+      "text": "{0} années 70, on construisait encore beaucoup de bâtiments avec de l'amiante.",
+      "gaps": [
+        {
+          "answers": [
+            "Dans les"
+          ],
+          "rule": "dans-annees"
+        }
+      ],
+      "translation": "In den 70er-Jahren hat man noch viele Gebäude mit Asbest gebaut.",
+      "vocab": [
+        "l'amiante"
+      ]
+    },
+    {
+      "id": "prep-113",
+      "text": "La mondialisation s'est fortement accélérée {0} années 90.",
+      "gaps": [
+        {
+          "answers": [
+            "dans les"
+          ],
+          "rule": "dans-annees"
+        }
+      ],
+      "translation": "Die Globalisierung hat sich in den 90er-Jahren stark beschleunigt.",
+      "vocab": [
+        "la mondialisation"
+      ]
+    },
+    {
+      "id": "prep-114",
+      "text": "{0} années 2010, beaucoup de bobos se sont installés dans ce quartier.",
+      "gaps": [
+        {
+          "answers": [
+            "Dans les"
+          ],
+          "rule": "dans-annees"
+        }
+      ],
+      "translation": "In den 2010er-Jahren sind viele Bobos in dieses Viertel gezogen.",
+      "vocab": [
+        "le bobo (bourgeois-bohème)"
+      ]
+    },
+    {
+      "id": "prep-115",
+      "text": "Le salarié a été licencié {0} mars, juste avant son entretien annuel.",
+      "gaps": [
+        {
+          "answers": [
+            "en"
+          ],
+          "rule": "en-moment"
+        }
+      ],
+      "translation": "Der Angestellte wurde im März entlassen, kurz vor seinem Jahresgespräch.",
+      "vocab": [
+        "le salarié",
+        "licencier qn."
+      ]
+    },
+    {
+      "id": "prep-116",
+      "text": "J'ai mon entretien d'embauche {0} 9 h 30 : je suis tellement stressé que j'ai des nausées.",
+      "gaps": [
+        {
+          "answers": [
+            "à"
+          ],
+          "rule": "a-heure"
+        }
+      ],
+      "translation": "Ich habe um 9:30 Uhr mein Vorstellungsgespräch: Ich bin so gestresst, dass mir übel ist.",
+      "vocab": [
+        "l'entretien d'embauche",
+        "avoir des nausées"
+      ]
+    },
+    {
+      "id": "prep-117",
+      "text": "Elle est enceinte et l'accouchement est prévu {0} juin.",
+      "gaps": [
+        {
+          "answers": [
+            "en"
+          ],
+          "rule": "en-moment"
+        }
+      ],
+      "translation": "Sie ist schwanger, und die Geburt ist für Juni geplant.",
+      "vocab": [
+        "être enceinte",
+        "l'accouchement"
+      ]
+    },
+    {
+      "id": "prep-118",
+      "text": "Avec ce rhume, je préfère rester {0} moi ce soir.",
+      "gaps": [
+        {
+          "answers": [
+            "chez"
+          ],
+          "rule": "chez-personne"
+        }
+      ],
+      "translation": "Mit dieser Erkältung bleibe ich heute Abend lieber zu Hause.",
+      "vocab": [
+        "le rhume"
+      ]
+    },
+    {
+      "id": "prep-119",
+      "text": "Elle a reçu un coup de fil de sa sœur, qui vit {0} Philippines.",
+      "gaps": [
+        {
+          "answers": [
+            "aux"
+          ],
+          "rule": "aux-pays-pl"
+        }
+      ],
+      "translation": "Sie hat einen Anruf von ihrer Schwester bekommen, die auf den Philippinen lebt.",
+      "vocab": [
+        "un coup de fil"
+      ]
+    },
+    {
+      "id": "prep-120",
+      "text": "Le constructeur de ma voiture vient {0} Corée du Sud.",
+      "gaps": [
+        {
+          "answers": [
+            "de"
+          ],
+          "rule": "de-origine"
+        }
+      ],
+      "translation": "Der Hersteller meines Autos kommt aus Südkorea.",
+      "vocab": [
+        "le constructeur"
+      ]
+    },
+    {
+      "id": "prep-121",
+      "text": "Range tes gants {0} ton sac, il va faire froid.",
+      "gaps": [
+        {
+          "answers": [
+            "dans"
+          ],
+          "rule": "dans-interieur"
+        }
+      ],
+      "translation": "Pack deine Handschuhe in deine Tasche, es wird kalt.",
+      "vocab": [
+        "les gants"
+      ]
+    },
+    {
+      "id": "prep-122",
+      "text": "La caisse de bière est {0} le coffre de la voiture.",
+      "gaps": [
+        {
+          "answers": [
+            "dans"
+          ],
+          "rule": "dans-interieur"
+        }
+      ],
+      "translation": "Der Bierkasten ist im Kofferraum des Autos.",
+      "vocab": [
+        "la caisse de bière"
+      ]
+    },
+    {
+      "id": "prep-123",
+      "text": "Le chat a encore creusé un trou {0} le potager.",
+      "gaps": [
+        {
+          "answers": [
+            "dans"
+          ],
+          "rule": "dans-interieur"
+        }
+      ],
+      "translation": "Die Katze hat schon wieder ein Loch in den Gemüsegarten gegraben.",
+      "vocab": [
+        "le potager"
+      ]
+    },
+    {
+      "id": "prep-124",
+      "text": "Pendant mon séjour {0} Italie, n'oublie pas d'arroser les plantes : elles sont {1} la cour intérieure.",
+      "gaps": [
+        {
+          "answers": [
+            "en"
+          ],
+          "rule": "en-pays-fem"
+        },
+        {
+          "answers": [
+            "dans"
+          ],
+          "rule": "dans-interieur"
+        }
+      ],
+      "translation": "Vergiss während meines Aufenthalts in Italien nicht, die Pflanzen zu gießen: Sie stehen im Innenhof.",
+      "vocab": [
+        "le séjour",
+        "arroser",
+        "la cour intérieure"
+      ]
+    },
+    {
+      "id": "prep-125",
+      "text": "Il y a des moustiques partout {0} la roulotte.",
+      "gaps": [
+        {
+          "answers": [
+            "dans"
+          ],
+          "rule": "dans-interieur"
+        }
+      ],
+      "translation": "Im Wohnwagen sind überall Mücken.",
+      "vocab": [
+        "le moustique",
+        "la roulotte"
+      ]
+    },
+    {
+      "id": "prep-126",
+      "text": "J'ai oublié mon sac de couchage {0} Marie, alors je dormirai {1} le matelas.",
+      "gaps": [
+        {
+          "answers": [
+            "chez"
+          ],
+          "rule": "chez-personne"
+        },
+        {
+          "answers": [
+            "sur"
+          ],
+          "rule": "sur-surface"
+        }
+      ],
+      "translation": "Ich habe meinen Schlafsack bei Marie vergessen, also schlafe ich auf der Matratze.",
+      "vocab": [
+        "le sac de couchage",
+        "le matelas"
+      ]
+    },
+    {
+      "id": "prep-127",
+      "text": "L'ascenseur est hors service : il faut prendre l'escalier jusqu'{0} cinquième étage.",
+      "gaps": [
+        {
+          "answers": [
+            "au"
+          ],
+          "rule": "a-lieu"
+        }
+      ],
+      "translation": "Der Aufzug ist außer Betrieb: Man muss die Treppe bis in den fünften Stock nehmen.",
+      "vocab": [
+        "hors service",
+        "l'escalier"
+      ]
+    },
+    {
+      "id": "prep-128",
+      "text": "L'accueil se trouve {0} rez-de-chaussée.",
+      "gaps": [
+        {
+          "answers": [
+            "au"
+          ],
+          "rule": "a-lieu"
+        }
+      ],
+      "translation": "Der Empfang befindet sich im Erdgeschoss.",
+      "vocab": [
+        "le rez-de-chaussée"
+      ]
+    },
+    {
+      "id": "prep-129",
+      "text": "Il est arrivé {0} retard à son entretien d'embauche à cause d'un barrage routier.",
+      "gaps": [
+        {
+          "answers": [
+            "en"
+          ],
+          "rule": "en-expression"
+        }
+      ],
+      "translation": "Wegen einer Straßensperre kam er zu spät zu seinem Vorstellungsgespräch.",
+      "vocab": [
+        "l'entretien d'embauche",
+        "le barrage routier"
+      ]
+    },
+    {
+      "id": "prep-130",
+      "text": "Toute l'équipe est {0} grève depuis lundi.",
+      "gaps": [
+        {
+          "answers": [
+            "en"
+          ],
+          "rule": "en-expression"
+        }
+      ],
+      "translation": "Das ganze Team streikt seit Montag.",
+      "vocab": [
+        "la grève"
+      ]
+    },
+    {
+      "id": "prep-131",
+      "text": "Mon ordinateur est encore {0} panne : tôt ou tard, il faudra en racheter un.",
+      "gaps": [
+        {
+          "answers": [
+            "en"
+          ],
+          "rule": "en-expression"
+        }
+      ],
+      "translation": "Mein Computer ist schon wieder kaputt: Früher oder später muss ich einen neuen kaufen.",
+      "vocab": [
+        "l'ordinateur",
+        "tôt ou tard",
+        "racheter qc."
+      ]
+    },
+    {
+      "id": "prep-132",
+      "text": "Les adhérents de l'association se réunissent tous les jeudis {0} 19 heures.",
+      "gaps": [
+        {
+          "answers": [
+            "à"
+          ],
+          "rule": "a-heure"
+        }
+      ],
+      "translation": "Die Vereinsmitglieder treffen sich jeden Donnerstag um 19 Uhr.",
+      "vocab": [
+        "l'adhérent"
+      ]
+    },
+    {
+      "id": "prep-133",
+      "text": "Le maître a lu aux enfants un récit passionnant {0} les pirates.",
+      "gaps": [
+        {
+          "answers": [
+            "sur"
+          ],
+          "rule": "sur-surface"
+        }
+      ],
+      "translation": "Der Lehrer hat den Kindern eine spannende Geschichte über Piraten vorgelesen.",
+      "vocab": [
+        "le maître",
+        "le récit"
+      ]
+    },
+    {
+      "id": "prep-134",
+      "text": "Elle s'est plongée {0} son livre pendant tout le trajet.",
+      "gaps": [
+        {
+          "answers": [
+            "dans"
+          ],
+          "rule": "dans-interieur"
+        }
+      ],
+      "translation": "Sie hat sich während der ganzen Fahrt in ihr Buch vertieft.",
+      "vocab": [
+        "se plonger dans qqc",
+        "le trajet"
+      ]
+    },
+    {
+      "id": "prep-135",
+      "text": "J'ai téléversé toutes les photos {0} le site de l'association.",
+      "gaps": [
+        {
+          "answers": [
+            "sur"
+          ],
+          "rule": "sur-surface"
+        }
+      ],
+      "translation": "Ich habe alle Fotos auf die Website des Vereins hochgeladen.",
+      "vocab": [
+        "téléverser un fichier"
+      ]
+    },
+    {
+      "id": "prep-136",
+      "text": "Les gens papotent {0} terrasse en attendant le début de la séance.",
+      "gaps": [
+        {
+          "answers": [
+            "en"
+          ],
+          "rule": "en-expression"
+        }
+      ],
+      "translation": "Die Leute plaudern auf der Terrasse, während sie auf den Beginn der Vorstellung warten.",
+      "vocab": [
+        "les gens",
+        "papoter",
+        "la séance"
+      ]
+    },
+    {
+      "id": "prep-137",
+      "text": "Pendant la tempête, nous sommes restés {0} nos voisins du rez-de-chaussée.",
+      "gaps": [
+        {
+          "answers": [
+            "chez"
+          ],
+          "rule": "chez-personne"
+        }
+      ],
+      "translation": "Während des Sturms sind wir bei unseren Nachbarn im Erdgeschoss geblieben.",
+      "vocab": [
+        "la tempête",
+        "le rez-de-chaussée"
+      ]
+    },
+    {
+      "id": "prep-138",
+      "text": "Depuis la grève des transports, beaucoup de salariés vont au travail {0} vélo ou {1} pied.",
+      "gaps": [
+        {
+          "answers": [
+            "à"
+          ],
+          "rule": "a-transport"
+        },
+        {
+          "answers": [
+            "à"
+          ],
+          "rule": "a-transport"
+        }
+      ],
+      "translation": "Seit dem Verkehrsstreik fahren viele Angestellte mit dem Rad zur Arbeit oder gehen zu Fuß.",
+      "vocab": [
+        "la grève",
+        "le salarié"
+      ]
+    },
+    {
+      "id": "prep-139",
+      "text": "L'échéance est {0} deux jours et je n'ai même pas fini le brouillon.",
+      "gaps": [
+        {
+          "answers": [
+            "dans"
+          ],
+          "rule": "dans-delai"
+        }
+      ],
+      "translation": "Die Frist läuft in zwei Tagen ab, und ich habe noch nicht einmal den Entwurf fertig.",
+      "vocab": [
+        "l'échéance",
+        "le brouillon"
+      ]
+    },
+    {
+      "id": "prep-140",
+      "text": "Il a économisé pendant deux ans pour partir {0} États-Unis.",
+      "gaps": [
+        {
+          "answers": [
+            "aux"
+          ],
+          "rule": "aux-pays-pl"
+        }
+      ],
+      "translation": "Er hat zwei Jahre gespart, um in die USA zu reisen.",
+      "vocab": [
+        "économiser"
+      ]
+    },
+    {
+      "id": "prep-141",
+      "text": "Mon cousin revient {0}Australie {1} un mois : j'ai tellement hâte de le revoir !",
+      "gaps": [
+        {
+          "answers": [
+            "d'"
+          ],
+          "rule": "de-origine"
+        },
+        {
+          "answers": [
+            "dans"
+          ],
+          "rule": "dans-delai"
+        }
+      ],
+      "translation": "Mein Cousin kommt in einem Monat aus Australien zurück: Ich kann es kaum erwarten, ihn wiederzusehen!",
+      "vocab": [
+        "avoir hâte de faire qqc."
+      ]
+    },
+    {
+      "id": "prep-142",
+      "text": "On loue une petite maison {0} littoral, {1} Bretagne.",
+      "gaps": [
+        {
+          "answers": [
+            "sur le"
+          ],
+          "rule": "sur-surface"
+        },
+        {
+          "answers": [
+            "en"
+          ],
+          "rule": "en-pays-fem"
+        }
+      ],
+      "translation": "Wir mieten ein kleines Haus an der Küste, in der Bretagne.",
+      "vocab": [
+        "louer",
+        "le littoral"
+      ]
+    },
+    {
+      "id": "prep-143",
+      "text": "Depuis la fin de sa formation, elle travaille dans une menuiserie {0} Belgique.",
+      "gaps": [
+        {
+          "answers": [
+            "en"
+          ],
+          "rule": "en-pays-fem"
+        }
+      ],
+      "translation": "Seit dem Ende ihrer Ausbildung arbeitet sie in einer Tischlerei in Belgien.",
+      "vocab": [
+        "la formation",
+        "la menuiserie"
+      ]
+    },
+    {
+      "id": "prep-144",
+      "text": "{0} printemps, on plante les tomates dans le potager.",
+      "gaps": [
+        {
+          "answers": [
+            "Au"
+          ],
+          "rule": "au-printemps-siecle"
+        }
+      ],
+      "translation": "Im Frühling pflanzen wir die Tomaten im Gemüsegarten.",
+      "vocab": [
+        "planter",
+        "le potager"
+      ]
+    },
+    {
+      "id": "prep-145",
+      "text": "Ce château a été incendié {0} XVIe siècle, puis reconstruit.",
+      "gaps": [
+        {
+          "answers": [
+            "au"
+          ],
+          "rule": "au-printemps-siecle"
+        }
+      ],
+      "translation": "Dieses Schloss ist im 16. Jahrhundert abgebrannt und wurde dann wieder aufgebaut.",
+      "vocab": [
+        "incendié"
+      ]
+    },
+    {
+      "id": "prep-146",
+      "text": "Le drapeau flotte {0} le toit de la mairie.",
+      "gaps": [
+        {
+          "answers": [
+            "sur"
+          ],
+          "rule": "sur-surface"
+        }
+      ],
+      "translation": "Die Fahne weht auf dem Dach des Rathauses.",
+      "vocab": [
+        "le drapeau"
+      ]
+    },
+    {
+      "id": "prep-147",
+      "text": "Il n'y a plus de pâtes {0} le placard, il faut passer {1}épicerie.",
+      "gaps": [
+        {
+          "answers": [
+            "dans"
+          ],
+          "rule": "dans-interieur"
+        },
+        {
+          "answers": [
+            "à l'"
+          ],
+          "rule": "a-lieu"
+        }
+      ],
+      "translation": "Es sind keine Nudeln mehr im Schrank, wir müssen beim Lebensmittelladen vorbei.",
+      "vocab": [
+        "les pâtes",
+        "l'épicerie"
+      ]
+    },
+    {
+      "id": "prep-148",
+      "text": "Je suis épuisé : je rentre {0} moi et je me couche.",
+      "gaps": [
+        {
+          "answers": [
+            "chez"
+          ],
+          "rule": "chez-personne"
+        }
+      ],
+      "translation": "Ich bin erschöpft: Ich gehe nach Hause und lege mich hin.",
+      "vocab": [
+        "épuisé"
+      ]
+    },
+    {
+      "id": "prep-149",
+      "text": "Quelqu'un a laissé un commentaire méchant {0} mon blog.",
+      "gaps": [
+        {
+          "answers": [
+            "sur"
+          ],
+          "rule": "sur-surface"
+        }
+      ],
+      "translation": "Jemand hat einen gemeinen Kommentar in meinem Blog hinterlassen.",
+      "vocab": [
+        "le commentaire"
+      ]
+    },
+    {
+      "id": "prep-150",
+      "text": "{0} août, pendant la canicule, il faisait 40 degrés {1} Espagne.",
+      "gaps": [
+        {
+          "answers": [
+            "En"
+          ],
+          "rule": "en-moment"
+        },
+        {
+          "answers": [
+            "en"
+          ],
+          "rule": "en-pays-fem"
+        }
+      ],
+      "translation": "Im August, während der Hitzewelle, war es in Spanien 40 Grad heiß.",
+      "vocab": [
+        "la canicule"
+      ]
+    },
+    {
+      "id": "prep-151",
+      "text": "J'ai mis les flocons d'avoine {0} un pot en verre.",
+      "gaps": [
+        {
+          "answers": [
+            "dans"
+          ],
+          "rule": "dans-interieur"
+        }
+      ],
+      "translation": "Ich habe die Haferflocken in ein Glas gefüllt.",
+      "vocab": [
+        "les flocons d'avoine",
+        "le pot"
+      ]
+    },
+    {
+      "id": "prep-152",
+      "text": "On va papoter {0} Julie ce soir ?",
+      "gaps": [
+        {
+          "answers": [
+            "chez"
+          ],
+          "rule": "chez-personne"
+        }
+      ],
+      "translation": "Wollen wir heute Abend bei Julie quatschen?",
+      "vocab": [
+        "papoter"
+      ]
+    },
+    {
+      "id": "prep-153",
+      "text": "Le siège de l'entreprise est {0} Lyon, mais la plupart des salariés travaillent {1} Pays-Bas.",
+      "gaps": [
+        {
+          "answers": [
+            "à"
+          ],
+          "rule": "a-ville"
+        },
+        {
+          "answers": [
+            "aux"
+          ],
+          "rule": "aux-pays-pl"
+        }
+      ],
+      "translation": "Der Firmensitz ist in Lyon, aber die meisten Angestellten arbeiten in den Niederlanden.",
+      "vocab": [
+        "l'entreprise",
+        "le salarié"
+      ]
+    },
+    {
+      "id": "prep-154",
+      "text": "Les ressortissants français ont été rapatriés {0} Marseille par bateau.",
+      "gaps": [
+        {
+          "answers": [
+            "à"
+          ],
+          "rule": "a-ville"
+        }
+      ],
+      "translation": "Die französischen Staatsangehörigen wurden per Schiff nach Marseille zurückgebracht.",
+      "vocab": [
+        "le ressortissant",
+        "rapatrier qn./qc."
+      ]
+    },
+    {
+      "id": "prep-155",
+      "text": "Ma colocataire rentre {0} Maroc demain soir.",
+      "gaps": [
+        {
+          "answers": [
+            "du"
+          ],
+          "rule": "de-origine"
+        }
+      ],
+      "translation": "Meine Mitbewohnerin kommt morgen Abend aus Marokko zurück.",
+      "vocab": [
+        "le/la colocataire"
+      ]
+    },
+    {
+      "id": "prep-156",
+      "text": "Il envoie chaque mois un colis à sa famille {0} Mexique.",
+      "gaps": [
+        {
+          "answers": [
+            "au"
+          ],
+          "rule": "au-pays-masc"
+        }
+      ],
+      "translation": "Er schickt jeden Monat ein Paket an seine Familie in Mexiko.",
+      "vocab": [
+        "le colis"
+      ]
+    },
+    {
+      "id": "prep-157",
+      "text": "La séance commence {0} 20 heures précises : ne soyez pas {1} retard !",
+      "gaps": [
+        {
+          "answers": [
+            "à"
+          ],
+          "rule": "a-heure"
+        },
+        {
+          "answers": [
+            "en"
+          ],
+          "rule": "en-expression"
+        }
+      ],
+      "translation": "Die Vorstellung beginnt pünktlich um 20 Uhr: Seien Sie nicht zu spät!",
+      "vocab": [
+        "la séance",
+        "le retard"
+      ]
+    },
+    {
+      "id": "prep-158",
+      "text": "Les néo-ruraux se sont installés dans le hameau {0} printemps dernier.",
+      "gaps": [
+        {
+          "answers": [
+            "au"
+          ],
+          "rule": "au-printemps-siecle"
+        }
+      ],
+      "translation": "Die zugezogenen Städter haben sich letzten Frühling in dem Weiler niedergelassen.",
+      "vocab": [
+        "les néo-ruraux",
+        "le hameau"
+      ]
+    },
+    {
+      "id": "prep-159",
+      "text": "Ce blé vient directement {0}Ukraine.",
+      "gaps": [
+        {
+          "answers": [
+            "d'"
+          ],
+          "rule": "de-origine"
+        }
+      ],
+      "translation": "Dieser Weizen kommt direkt aus der Ukraine.",
+      "vocab": [
+        "le blé"
+      ]
+    },
+    {
+      "id": "prep-160",
+      "text": "Ils ont vidé tout le grenier {0} une seule journée.",
+      "gaps": [
+        {
+          "answers": [
+            "en"
+          ],
+          "rule": "en-duree"
+        }
+      ],
+      "translation": "Sie haben den ganzen Dachboden an einem einzigen Tag ausgeräumt.",
+      "vocab": [
+        "le grenier"
+      ]
+    },
+    {
+      "id": "prep-161",
+      "text": "Pendant la grève, impossible de venir {0} métro : j'ai dû prendre un taxi.",
+      "gaps": [
+        {
+          "answers": [
+            "en"
+          ],
+          "rule": "en-transport"
+        }
+      ],
+      "translation": "Während des Streiks konnte man nicht mit der U-Bahn kommen: Ich musste ein Taxi nehmen.",
+      "vocab": [
+        "la grève"
+      ]
+    },
+    {
+      "id": "prep-162",
+      "text": "Dépêche-toi, la buvette ferme {0} un quart d'heure !",
+      "gaps": [
+        {
+          "answers": [
+            "dans"
+          ],
+          "rule": "dans-delai"
+        }
+      ],
+      "translation": "Beeil dich, der Imbissstand schließt in einer Viertelstunde!",
+      "vocab": [
+        "la buvette"
+      ]
+    },
+    {
+      "id": "prep-163",
+      "text": "Ils ont fait tout le trajet jusqu'au hameau {0} cheval.",
+      "gaps": [
+        {
+          "answers": [
+            "à"
+          ],
+          "rule": "a-transport"
+        }
+      ],
+      "translation": "Sie haben die ganze Strecke bis zum Weiler zu Pferd zurückgelegt.",
+      "vocab": [
+        "le trajet",
+        "le hameau"
+      ]
+    }
+  ]
+}
