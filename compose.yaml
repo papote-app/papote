@@ -1,0 +1,14 @@
+services:
+  papote:
+    build:
+      context: .
+      dockerfile: Containerfile
+    image: papote
+    ports:
+      - "8080:8080"
+    volumes:
+      - papote-data:/data
+    restart: unless-stopped
+
+volumes:
+  papote-data:

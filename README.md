@@ -18,40 +18,24 @@ npm run serve                                            # serve dist/ and the A
 ## Container
 
 The image contains only the Go binary and the built app (based on `scratch`, runs as `nobody` on port 8080).
-User progress is stored in `/data`: mount a volume there, otherwise it is lost when the container is recreated.
-For a bind mount, the host directory must be writable by UID 65534. At most 50 users can be created by default (`--max-users`).
-The `Containerfile` is meant for both Podman and Docker (both read `.dockerignore`).
-
-Podman:
-
-```sh
-podman build -t papote -f Containerfile .
-podman run --rm -p 8080:8080 -v papote-data:/data papote
-```
+User progress is stored in `/data`, which `compose.yaml` keeps in the named volume `papote-data`, so it survives rebuilds.
+For a bind mount instead, the host directory must be writable by UID 65534. At most 50 users can be created by default (`--max-users`).
+The `Containerfile` and `compose.yaml` are meant for both Podman and Docker (both read `.dockerignore`).
 
 Docker:
 
 ```sh
-docker build -t papote -f Containerfile .
-docker run --rm -p 8080:8080 -v papote-data:/data papote
+docker compose up -d --build      # build and start; run again after pulling changes
+docker compose logs -f
+docker compose down               # stop; the data volume is kept
 ```
 
-Docker Compose:
+Podman: the same commands with `podman compose`, which needs `podman-compose` or `docker-compose` installed as provider:
 
-```yaml
-services:
-  papote:
-    build:
-      context: .
-      dockerfile: Containerfile
-    ports:
-      - "8080:8080"
-    volumes:
-      - papote-data:/data
-    restart: unless-stopped
-
-volumes:
-  papote-data:
+```sh
+podman compose up -d --build
+podman compose logs -f
+podman compose down
 ```
 
 The app is then available at http://localhost:8080.
