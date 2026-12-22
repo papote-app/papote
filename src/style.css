@@ -108,11 +108,19 @@ button.primary.big { width: 100%; padding: 0.9rem; font-size: 1.1rem; margin-top
 .hint { font-family: system-ui, sans-serif; font-size: 0.8rem; color: var(--muted); font-style: italic; margin: 0 0.2rem; }
 .solution { color: var(--ok); font-weight: 700; margin-left: 0.2rem; font-size: 1.05rem; }
 
-.accent-bar { display: flex; flex-wrap: wrap; gap: 0.35rem; margin: 0.75rem 0; }
+.accents { margin: 0.6rem 0; }
+.accent-toggle {
+  border: 0; background: none; padding: 0.6rem 0.75rem; margin: -0.6rem -0.75rem; color: var(--muted);
+  -webkit-tap-highlight-color: transparent;
+  font-size: 0.85rem; touch-action: manipulation; user-select: none; -webkit-user-select: none;
+}
+.accent-toggle[aria-expanded="true"] { color: var(--text); }
+.accent-bar { display: flex; flex-wrap: wrap; gap: 0.35rem; margin-top: 0.35rem; }
 .accent-bar button {
   min-width: 2.6rem; height: 2.6rem; border-radius: 8px;
   border: 1px solid var(--line); background: var(--bg); font-size: 1.15rem;
   touch-action: manipulation; user-select: none; -webkit-user-select: none;
+  -webkit-tap-highlight-color: transparent;
 }
 .accent-bar button:active { background: var(--line); }
 

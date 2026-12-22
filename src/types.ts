@@ -96,4 +96,5 @@ export interface Settings {
   sessionSize: number
   filters: Record<string, Record<string, string[]>>
   seenTopics: string[]
+  showAccents: boolean
 }
