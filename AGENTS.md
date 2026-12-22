@@ -1,6 +1,14 @@
 # papote
 
-Personal French grammar trainer (PWA, Vite + Vue 3 + TS). Static app, progress lives in browser localStorage. Content is pre-generated JSON, bundled at build time.
+Personal French grammar trainer (PWA, Vite + Vue 3 + TS) with a small Go backend that stores learning progress per user. Content is pre-generated JSON, bundled at build time.
+
+## Users and sync
+
+- The only "authentication" is a name the user types (user's explicit decision; the UI says so). Names are matched case-insensitively after whitespace trimming; stored as `data/<sha256(lowercase name)>.json`. `--max-users` (default 50) caps account creation.
+- The browser stays offline-first: progress lives in localStorage and is synced via `POST /api/sync` (`{name, progress}` → merged `{name, progress}`), debounced 2 s after each answer, on start, on `online` and on `visibilitychange`.
+- Synced: `rules`, `exercises`, `days`, `resetAt`. Per device only: `settings`, `selectedTopics`, `recent`.
+- Merge (`internal/store/progress.go`): per rule the newest `updated` wins; exercise counters and per-device day counters (`days[date][deviceId]`) take the max; `resetAt` hides older rules/exercises but keeps days (streak). Never replace server state wholesale.
+- The client applies the server response only if nothing changed locally while the request was in flight; otherwise it syncs again. The merge logic exists only in Go.
 
 UI language is French throughout. Exceptions on purpose: the German sentence `translation`, and rule explanations, which exist in French and German (user toggles FR/DE, stored in `progress.settings.explanationLang`).
 
@@ -13,8 +21,8 @@ UI language is French throughout. Exceptions on purpose: the German sentence `tr
 - `src/lib/srs.ts`: Leitner boxes per rule (`topic:rule`). Promotion only when correct in a *different* exercise than the last correct one; any mistake (wrong, accent, trap) demotes the rule by 2 boxes and makes it due now (user decided against a full reset)
 - `src/lib/scheduler.ts`: pool = selected topics filtered by topic `filters` (gap `tags`, all gaps must match); weighted random pick over gap rules and trap rules; due/new rules weight 1, mastered rules 0.12/box; recently shown exercises blocked
 - Sessions ("paquets"): user picks topics, filter options and size (10/20/30/50, default 20); choices persist in `progress.settings`. Topics not in `settings.seenTopics` get auto-selected once.
-- `src/lib/streak.ts`: a day counts when ≥ 10 exercises were answered (`progress.days`, local date). Up to 2 missed days per Mon–Sun week are frozen automatically; frozen days keep the streak but don't count. Today never breaks the streak while pending.
-- `cmd/papote` + `internal/`: Go 1.24 binary with `serve` (static files from `dist/`, CSP + cache headers), `validate` (content checks, strict JSON) and `import-vocab`. Keep dependencies at versions that support Go 1.24 (installed via Debian); run Go with `GOTOOLCHAIN=local` so no newer toolchain gets downloaded.
+- `src/lib/streak.ts`: a day counts when ≥ 10 exercises were answered across all devices (`progress.days[date][deviceId]`, local date). Up to 2 missed days per Mon–Sun week are frozen automatically; frozen days keep the streak but don't count. Today never breaks the streak while pending.
+- `cmd/papote` + `internal/`: Go 1.24 binary with `serve` (static files from `dist/` plus `/api/sync`, CSP + cache headers; `--data` dir for user files), `validate` (content checks, strict JSON) and `import-vocab`. Keep dependencies at versions that support Go 1.24 (installed via Debian); run Go with `GOTOOLCHAIN=local` so no newer toolchain gets downloaded.
 - `Containerfile`: node build → go build/test → scratch image, runs as nobody on :8080. HTTPS must come from a reverse proxy (needed for the PWA on phones).
 
 ## Generating content (main recurring task)
@@ -44,7 +52,7 @@ Rules for writing exercises:
 
 - `npm run dev` / `npm run build` (validate + vue-tsc + vite) / `npm test` (vitest + go test)
 - `npm run import-vocab -- [--dry-run] import/<export>.csv` (flags before the file)
-- `npm run serve` serves `dist/` on :8080
+- `npm run serve` serves `dist/` and the API on :8080 (user data in `./data`, gitignored); `npm run dev` proxies `/api` to it
 
 ## Conjugation topic conventions
 

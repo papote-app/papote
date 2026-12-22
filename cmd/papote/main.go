@@ -15,6 +15,7 @@ import (
 
 	"papote/internal/content"
 	"papote/internal/server"
+	"papote/internal/store"
 	"papote/internal/vocab"
 )
 
@@ -57,14 +58,20 @@ func serve(args []string) error {
 	fs := flag.NewFlagSet("serve", flag.ExitOnError)
 	addr := fs.String("addr", ":8080", "listen-adresse")
 	dir := fs.String("dir", "dist", "verzeichnis mit der gebauten app")
+	data := fs.String("data", "data", "verzeichnis für den lernstand der nutzer")
+	maxUsers := fs.Int("max-users", 50, "höchstzahl an nutzern (0 = unbegrenzt)")
 	_ = fs.Parse(args)
 
 	if _, err := os.Stat(*dir + "/index.html"); err != nil {
-		return fmt.Errorf("%s/index.html fehlt, erst 'npm run build' ausführen", *dir)
+		log.Printf("warnung: %s/index.html fehlt, es läuft nur die api ('npm run build' ausführen)", *dir)
+	}
+	st, err := store.New(*data, *maxUsers)
+	if err != nil {
+		return fmt.Errorf("datenverzeichnis %s: %w", *data, err)
 	}
 	srv := &http.Server{
 		Addr:              *addr,
-		Handler:           server.Handler(os.DirFS(*dir)),
+		Handler:           server.New(os.DirFS(*dir), st),
 		ReadHeaderTimeout: 10 * time.Second,
 		ReadTimeout:       30 * time.Second,
 		WriteTimeout:      60 * time.Second,
@@ -78,7 +85,7 @@ func serve(args []string) error {
 		defer cancel()
 		_ = srv.Shutdown(shutdown)
 	}()
-	log.Printf("papote auf %s, dateien aus %s", *addr, *dir)
+	log.Printf("papote auf %s, dateien aus %s, daten in %s", *addr, *dir, *data)
 	if err := srv.ListenAndServe(); !errors.Is(err, http.ErrServerClosed) {
 		return err
 	}

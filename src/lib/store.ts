@@ -1,6 +1,6 @@
-import { reactive, watch } from 'vue'
-import type { GapCheck, LoadedExercise, Localized, Progress } from '../types'
-import { emptyProgress, loadProgress, saveProgress } from './storage'
+import { reactive, ref, watch } from 'vue'
+import type { GapCheck, LoadedExercise, Localized, Progress, SyncedProgress } from '../types'
+import { emptyProgress, getDeviceId, loadProgress, saveProgress } from './storage'
 import { applyResult } from './srs'
 import { ruleKey } from './scheduler'
 import { frenchSpacing } from './typography'
@@ -9,6 +9,8 @@ import { dayKey } from './streak'
 const RECENT_KEEP = 100
 
 export const progress = reactive<Progress>(loadProgress())
+
+export const revision = ref(0)
 
 watch(progress, (p) => saveProgress(p), { deep: true })
 
@@ -33,18 +35,42 @@ export function recordAnswer(ex: LoadedExercise, checks: GapCheck[], now = Date.
     progress.rules[key] = applyResult(progress.rules[key], result, ex.id, now)
   })
   const today = dayKey(new Date(now))
-  progress.days[today] = (progress.days[today] ?? 0) + 1
+  const device = getDeviceId()
+  progress.days[today] = { ...progress.days[today], [device]: (progress.days[today]?.[device] ?? 0) + 1 }
   const st = progress.exercises[ex.id] ?? { seen: 0, lastSeen: 0 }
   progress.exercises[ex.id] = { seen: st.seen + 1, lastSeen: now }
   progress.recent.push(ex.id)
   if (progress.recent.length > RECENT_KEEP) progress.recent.splice(0, progress.recent.length - RECENT_KEEP)
+  revision.value++
+}
+
+export function syncedPart(): SyncedProgress {
+  const { version, resetAt, rules, exercises, days } = progress
+  return { version, resetAt, rules, exercises, days }
+}
+
+export function applySynced(p: SyncedProgress): void {
+  progress.resetAt = p.resetAt
+  progress.rules = p.rules
+  progress.exercises = p.exercises
+  progress.days = p.days
+}
+
+export function clearSynced(): void {
+  const empty = emptyProgress()
+  applySynced(empty)
+  progress.recent = []
 }
 
 export function replaceProgress(p: Progress): void {
   Object.assign(progress, p)
+  revision.value++
 }
 
-export function resetProgress(): void {
-  const { selectedTopics, settings, days } = progress
-  Object.assign(progress, emptyProgress(), { selectedTopics, settings, days })
+export function resetProgress(now = Date.now()): void {
+  progress.resetAt = now
+  progress.rules = {}
+  progress.exercises = {}
+  progress.recent = []
+  revision.value++
 }

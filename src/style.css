@@ -169,3 +169,14 @@ button.primary.big { width: 100%; padding: 0.9rem; font-size: 1.1rem; margin-top
 .tally strong { font-size: 2rem; line-height: 1.1; }
 .tally .right { background: var(--ok-bg); color: var(--ok); }
 .tally .wrong { background: var(--bad-bg); color: var(--bad); }
+
+.name-view { max-width: 460px; margin: 1.5rem auto; }
+.name-view h1 { margin-top: 0; }
+.name-view form { display: grid; gap: 0.5rem; margin: 1rem 0; }
+.name-input { font-size: 1.2rem; padding: 0.75rem 0.9rem; border: 2px solid var(--line); border-radius: 10px; background: var(--bg); }
+.name-input:focus { outline: none; border-color: var(--navy); }
+.account { display: flex; flex-wrap: wrap; gap: 0.75rem; justify-content: space-between; align-items: center; background: var(--card); border-radius: var(--radius); padding: 0.9rem 1rem; margin-bottom: 1rem; }
+.account > div:first-child { display: grid; }
+.account .error { color: var(--bad); }
+.account .offline { color: var(--warn); }
+.account-actions { display: flex; flex-wrap: wrap; gap: 0.5rem; }

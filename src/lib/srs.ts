@@ -14,7 +14,7 @@ export function applyResult(
   exerciseId: string,
   now: number,
 ): RuleState {
-  const s = { ...(prev ?? newRuleState()) }
+  const s = { ...(prev ?? newRuleState()), updated: now }
   if (result === 'correct') {
     s.correct++
     if (s.lastCorrectExercise !== exerciseId) {

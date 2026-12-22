@@ -1,9 +1,54 @@
 import type { Progress } from '../types'
 
 const KEY = 'papote:v1'
+const DEVICE_KEY = 'papote:device'
+const USER_KEY = 'papote:user'
+
+function randomId(): string {
+  const bytes = crypto.getRandomValues(new Uint8Array(8))
+  return Array.from(bytes, (b) => b.toString(16).padStart(2, '0')).join('')
+}
+
+let deviceId: string | undefined
+
+export function getDeviceId(): string {
+  if (deviceId) return deviceId
+  try {
+    deviceId = localStorage.getItem(DEVICE_KEY) ?? undefined
+    if (!deviceId) {
+      deviceId = randomId()
+      localStorage.setItem(DEVICE_KEY, deviceId)
+    }
+  } catch {
+    deviceId = randomId()
+  }
+  return deviceId
+}
+
+export function loadUserName(): string | null {
+  try {
+    return localStorage.getItem(USER_KEY)
+  } catch {
+    return null
+  }
+}
+
+export function saveUserName(name: string | null): void {
+  if (name === null) localStorage.removeItem(USER_KEY)
+  else localStorage.setItem(USER_KEY, name)
+}
 
 export function emptyProgress(): Progress {
-  return { version: 1, rules: {}, exercises: {}, recent: [], selectedTopics: [], settings: { explanationLang: 'fr', sessionSize: 20, filters: {}, seenTopics: [] }, days: {} }
+  return {
+    version: 1,
+    rules: {},
+    exercises: {},
+    recent: [],
+    selectedTopics: [],
+    settings: { explanationLang: 'fr', sessionSize: 20, filters: {}, seenTopics: [] },
+    days: {},
+    resetAt: 0,
+  }
 }
 
 export function loadProgress(): Progress {
@@ -22,7 +67,11 @@ export function parseProgress(raw: string): Progress {
     throw new Error('format inconnu')
   }
   const base = emptyProgress()
-  return { ...base, ...data, settings: { ...base.settings, ...data.settings } }
+  const days: Progress['days'] = {}
+  for (const [day, value] of Object.entries(data.days ?? {})) {
+    days[day] = typeof value === 'number' ? { [getDeviceId()]: value } : (value as Record<string, number>)
+  }
+  return { ...base, ...data, days, settings: { ...base.settings, ...data.settings } }
 }
 
 export function saveProgress(p: Progress): void {

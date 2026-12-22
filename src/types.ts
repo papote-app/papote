@@ -70,6 +70,7 @@ export interface RuleState {
   lastCorrectExercise?: string
   correct: number
   wrong: number
+  updated?: number
 }
 
 export interface ExerciseState {
@@ -84,8 +85,11 @@ export interface Progress {
   recent: string[]
   selectedTopics: string[]
   settings: Settings
-  days: Record<string, number>
+  days: Record<string, Record<string, number>>
+  resetAt: number
 }
+
+export type SyncedProgress = Pick<Progress, 'version' | 'resetAt' | 'rules' | 'exercises' | 'days'>
 
 export interface Settings {
   explanationLang: Lang

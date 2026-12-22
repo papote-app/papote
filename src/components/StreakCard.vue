@@ -1,12 +1,12 @@
 <script setup lang="ts">
 import { computed } from 'vue'
 import { progress } from '../lib/store'
-import { computeStreak, DAILY_GOAL, dayKey, FREEZES_PER_WEEK } from '../lib/streak'
+import { computeStreak, DAILY_GOAL, dailyTotals, dayKey, FREEZES_PER_WEEK } from '../lib/streak'
 
 defineProps<{ compact?: boolean }>()
 
 const labels = ['L', 'M', 'M', 'J', 'V', 'S', 'D']
-const streak = computed(() => computeStreak(progress.days, dayKey(new Date())))
+const streak = computed(() => computeStreak(dailyTotals(progress.days), dayKey(new Date())))
 </script>
 
 <template>

@@ -32,6 +32,12 @@ export function weekStart(key: string): string {
   return addDays(key, -((parse(key).getDay() + 6) % 7))
 }
 
+export function dailyTotals(days: Record<string, Record<string, number>>): Record<string, number> {
+  return Object.fromEntries(
+    Object.entries(days).map(([day, devices]) => [day, Object.values(devices).reduce((a, b) => a + b, 0)]),
+  )
+}
+
 export function computeStreak(days: Record<string, number>, today: string): StreakInfo {
   const learned = (k: string) => (days[k] ?? 0) >= DAILY_GOAL
   const learnedKeys = Object.keys(days).filter(learned).sort()

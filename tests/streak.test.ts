@@ -50,3 +50,21 @@ describe('computeStreak', () => {
     expect(s.week.every((d) => d.state !== 'frozen')).toBe(true)
   })
 })
+
+import { dailyTotals } from '../src/lib/streak'
+import { parseProgress } from '../src/lib/storage'
+
+describe('per-device day counts', () => {
+  it('sums all devices per day', () => {
+    expect(dailyTotals({ '2026-12-22': { phone: 6, desktop: 4 }, '2026-12-21': { phone: 2 } })).toEqual({
+      '2026-12-22': 10,
+      '2026-12-21': 2,
+    })
+  })
+  it('migrates old single-number day counts to this device', () => {
+    const p = parseProgress(JSON.stringify({ version: 1, rules: {}, exercises: {}, days: { '2026-12-22': 7 } }))
+    const devices = Object.values(p.days['2026-12-22'])
+    expect(devices).toEqual([7])
+    expect(p.resetAt).toBe(0)
+  })
+})

@@ -17,10 +17,13 @@ COPY internal internal
 COPY content content
 RUN go test ./... && go run ./cmd/papote validate
 RUN CGO_ENABLED=0 go build -trimpath -ldflags="-s -w" -o /papote ./cmd/papote
+RUN mkdir -p /empty-data
 
 FROM scratch
 COPY --from=bin /papote /papote
 COPY --from=web /src/dist /dist
+COPY --from=bin --chown=65534:65534 /empty-data /data
 USER 65534:65534
 EXPOSE 8080
-ENTRYPOINT ["/papote", "serve", "--dir", "/dist", "--addr", ":8080"]
+VOLUME /data
+ENTRYPOINT ["/papote", "serve", "--dir", "/dist", "--data", "/data", "--addr", ":8080"]

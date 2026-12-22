@@ -6,7 +6,30 @@ import { MAX_BOX } from '../lib/srs'
 import { progress, replaceProgress, resetProgress } from '../lib/store'
 import { parseProgress } from '../lib/storage'
 import { ruleText } from '../lib/store'
+import { hasPendingChanges, logout, syncNow, syncState, user } from '../lib/sync'
 import LangToggle from './LangToggle.vue'
+
+function syncLabel() {
+  switch (syncState.status) {
+    case 'syncing':
+      return 'Synchronisation…'
+    case 'ok':
+      return `Synchronisé à ${new Date(syncState.lastSync).toLocaleTimeString('fr-FR', { hour: '2-digit', minute: '2-digit' })}`
+    case 'offline':
+      return 'Hors ligne : synchronisation dès que possible'
+    case 'error':
+      return syncState.message
+    default:
+      return 'Pas encore synchronisé'
+  }
+}
+
+function switchUser() {
+  const warning = hasPendingChanges()
+    ? 'Certains progrès ne sont pas encore synchronisés et seront perdus sur cet appareil. Changer quand même ?'
+    : 'Changer d\'utilisateur ? Tes progrès restent enregistrés sur le serveur.'
+  if (confirm(warning)) logout()
+}
 
 const message = ref('')
 
@@ -45,6 +68,16 @@ function reset() {
 
 <template>
   <section class="progress">
+    <div class="account">
+      <div>
+        <strong>{{ user.name }}</strong>
+        <span class="muted small" :class="syncState.status">{{ syncLabel() }}</span>
+      </div>
+      <div class="account-actions">
+        <button class="ghost" :disabled="syncState.status === 'syncing'" @click="syncNow">Synchroniser</button>
+        <button class="ghost" @click="switchUser">Changer d'utilisateur</button>
+      </div>
+    </div>
     <div class="progress-head">
       <span class="muted small">Langue des explications</span>
       <LangToggle />
