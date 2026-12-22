@@ -40,6 +40,33 @@ podman compose down
 
 The app is then available at http://localhost:8080.
 
+## Prebuilt image
+
+GitHub Actions publishes `ghcr.io/mejo-/papote` (linux/amd64): `latest` on every push to `main`, `X.Y.Z` and `X.Y` for version tags like `v1.2.0` (`git tag v1.2.0 && git push origin v1.2.0`).
+Pull requests are only built, not published.
+
+To run it without the source code, use this `compose.yaml`:
+
+```yaml
+services:
+  papote:
+    image: ghcr.io/mejo-/papote:latest
+    ports:
+      - "8080:8080"
+    volumes:
+      - papote-data:/data
+    restart: unless-stopped
+
+volumes:
+  papote-data:
+```
+
+```sh
+docker compose pull && docker compose up -d    # start or update (podman compose works the same)
+```
+
+## HTTPS
+
 Installing the PWA on a phone requires HTTPS, so put a reverse proxy in front of the container. App and API share one origin, a single endpoint is enough.
 
 See AGENTS.md for how content is structured and generated.

@@ -24,6 +24,7 @@ UI language is French throughout. Exceptions on purpose: the German sentence `tr
 - `src/lib/streak.ts`: a day counts when ≥ 10 exercises were answered across all devices (`progress.days[date][deviceId]`, local date). Up to 2 missed days per Mon–Sun week are frozen automatically; frozen days keep the streak but don't count. Today never breaks the streak while pending.
 - `cmd/papote` + `internal/`: Go 1.24 binary with `serve` (static files from `dist/` plus `/api/sync`, CSP + cache headers; `--data` dir for user files), `validate` (content checks, strict JSON) and `import-vocab`. Keep dependencies at versions that support Go 1.24 (installed via Debian); run Go with `GOTOOLCHAIN=local` so no newer toolchain gets downloaded.
 - `Containerfile`: node build → go build/test → scratch image, runs as nobody on :8080. HTTPS must come from a reverse proxy (needed for the PWA on phones).
+- `.github/workflows/container.yml` builds the image on every push and PR and publishes it to `ghcr.io/mejo-/papote` from `main` (`latest`) and `v*` tags (amd64 only).
 
 ## Generating content (main recurring task)
 
