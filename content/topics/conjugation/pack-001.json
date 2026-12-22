@@ -425,7 +425,7 @@
     },
     {
       "id": "conj-022",
-      "text": "Chez nous, on {0} les poules avec les restes du repas.",
+      "text": "Chez nous, on {0} les poules avec les restes du repas : rien ne se perd.",
       "gaps": [
         {
           "answers": [
@@ -439,7 +439,7 @@
           }
         }
       ],
-      "translation": "Bei uns füttern wir die Hühner mit den Essensresten.",
+      "translation": "Bei uns füttern wir die Hühner mit den Essensresten: Nichts wird verschwendet.",
       "vocab": [
         "nourrir"
       ]
@@ -923,7 +923,7 @@
     },
     {
       "id": "conj-046",
-      "text": "Quelqu'un {0} toutes mes photos du serveur !",
+      "text": "Hier soir, quelqu'un {0} toutes mes photos du serveur !",
       "gaps": [
         {
           "answers": [
@@ -945,14 +945,14 @@
           ]
         }
       ],
-      "translation": "Jemand hat alle meine Fotos vom Server gelöscht!",
+      "translation": "Gestern Abend hat jemand alle meine Fotos vom Server gelöscht!",
       "vocab": [
         "supprimer un fichier"
       ]
     },
     {
       "id": "conj-047",
-      "text": "L'avion {0} avec deux heures de retard.",
+      "text": "Hier, l'avion {0} avec deux heures de retard.",
       "gaps": [
         {
           "answers": [
@@ -974,7 +974,7 @@
           ]
         }
       ],
-      "translation": "Das Flugzeug ist mit zwei Stunden Verspätung gestartet.",
+      "translation": "Gestern ist das Flugzeug mit zwei Stunden Verspätung gestartet.",
       "vocab": [
         "décoller",
         "le retard"
@@ -982,7 +982,7 @@
     },
     {
       "id": "conj-048",
-      "text": "Les enquêteurs {0} le suspect pendant six heures.",
+      "text": "Hier, les enquêteurs {0} le suspect pendant six heures.",
       "gaps": [
         {
           "answers": [
@@ -1004,14 +1004,14 @@
           ]
         }
       ],
-      "translation": "Die Ermittler haben den Verdächtigen sechs Stunden lang verhört.",
+      "translation": "Gestern haben die Ermittler den Verdächtigen sechs Stunden lang verhört.",
       "vocab": [
         "interroger qn."
       ]
     },
     {
       "id": "conj-049",
-      "text": "La police {0} les voisins avant d'entrer dans l'immeuble.",
+      "text": "Hier matin, la police {0} les voisins avant d'entrer dans l'immeuble.",
       "gaps": [
         {
           "answers": [
@@ -1033,7 +1033,7 @@
           ]
         }
       ],
-      "translation": "Die Polizei hat die Nachbarn gewarnt, bevor sie das Gebäude betrat.",
+      "translation": "Gestern Morgen hat die Polizei die Nachbarn gewarnt, bevor sie das Gebäude betrat.",
       "vocab": [
         "avertir qqn."
       ]
@@ -1148,7 +1148,7 @@
     },
     {
       "id": "conj-054",
-      "text": "Il {0} médecin après dix ans d'études.",
+      "text": "En 2015, après dix ans d'études, il {0} médecin.",
       "gaps": [
         {
           "answers": [
@@ -1170,7 +1170,7 @@
           ]
         }
       ],
-      "translation": "Nach zehn Jahren Studium ist er Arzt geworden."
+      "translation": "2015 ist er nach zehn Jahren Studium Arzt geworden."
     },
     {
       "id": "conj-055",
@@ -1230,7 +1230,7 @@
     },
     {
       "id": "conj-057",
-      "text": "Nous {0} dans la vieille ville de Fès pendant deux heures.",
+      "text": "L'été dernier, nous {0} dans la vieille ville de Fès pendant deux heures.",
       "gaps": [
         {
           "answers": [
@@ -1253,7 +1253,7 @@
           ]
         }
       ],
-      "translation": "Wir haben uns zwei Stunden lang in der Altstadt von Fès verlaufen.",
+      "translation": "Letzten Sommer haben wir uns zwei Stunden lang in der Altstadt von Fès verlaufen.",
       "vocab": [
         "se perdre"
       ]
@@ -1341,7 +1341,7 @@
     },
     {
       "id": "conj-061",
-      "text": "Finalement, elle {0} toute la vérité à la police.",
+      "text": "Hier soir, après six heures d'interrogatoire, elle {0} toute la vérité à la police.",
       "gaps": [
         {
           "answers": [
@@ -1363,7 +1363,7 @@
           ]
         }
       ],
-      "translation": "Schließlich hat sie der Polizei die ganze Wahrheit gesagt."
+      "translation": "Gestern Abend hat sie der Polizei nach sechs Stunden Verhör die ganze Wahrheit gesagt."
     },
     {
       "id": "conj-062",
@@ -1393,7 +1393,7 @@
     },
     {
       "id": "conj-063",
-      "text": "Ils {0} à l'accident sans une seule égratignure.",
+      "text": "Le mois dernier, ils {0} à un grave accident sans une seule égratignure.",
       "gaps": [
         {
           "answers": [
@@ -1415,7 +1415,7 @@
           ]
         }
       ],
-      "translation": "Sie haben den Unfall ohne einen einzigen Kratzer überlebt.",
+      "translation": "Letzten Monat haben sie einen schweren Unfall ohne einen einzigen Kratzer überlebt.",
       "vocab": [
         "survivre"
       ]
@@ -1671,7 +1671,7 @@
     },
     {
       "id": "conj-073",
-      "text": "Pendant les vacances, nous {0} toujours au lit jusqu'à midi.",
+      "text": "Quand nous étions ados, nous {0} toujours au lit jusqu'à midi pendant les vacances.",
       "gaps": [
         {
           "answers": [
@@ -1694,7 +1694,7 @@
           ]
         }
       ],
-      "translation": "In den Ferien blieben wir immer bis mittags im Bett."
+      "translation": "Als wir Teenager waren, blieben wir in den Ferien immer bis mittags im Bett."
     },
     {
       "id": "conj-074",
@@ -1724,7 +1724,7 @@
     },
     {
       "id": "conj-075",
-      "text": "Chez mes grands-parents, le vieux poêle à bois {0} toute la maison.",
+      "text": "Quand j'étais enfant, chez mes grands-parents, le vieux poêle à bois {0} toute la maison.",
       "gaps": [
         {
           "answers": [
@@ -1746,7 +1746,7 @@
           ]
         }
       ],
-      "translation": "Bei meinen Großeltern heizte der alte Holzofen das ganze Haus.",
+      "translation": "Als ich ein Kind war, heizte bei meinen Großeltern der alte Holzofen das ganze Haus.",
       "vocab": [
         "le poêle à bois"
       ]
@@ -1837,7 +1837,7 @@
     },
     {
       "id": "conj-079",
-      "text": "Je {0} tranquillement quand le téléphone {1}.",
+      "text": "Cette nuit, je {0} tranquillement quand le téléphone {1}.",
       "gaps": [
         {
           "answers": [
@@ -1878,11 +1878,11 @@
           ]
         }
       ],
-      "translation": "Ich schlief seelenruhig, als das Telefon klingelte."
+      "translation": "Heute Nacht schlief ich seelenruhig, als das Telefon klingelte."
     },
     {
       "id": "conj-080",
-      "text": "Nous {0} le dîner quand les pompiers {1} à la porte.",
+      "text": "Hier soir, nous {0} le dîner quand les pompiers {1} à la porte.",
       "gaps": [
         {
           "answers": [
@@ -1923,7 +1923,7 @@
           ]
         }
       ],
-      "translation": "Wir bereiteten gerade das Abendessen zu, als die Feuerwehr an die Tür klopfte.",
+      "translation": "Gestern Abend bereiteten wir gerade das Abendessen zu, als die Feuerwehr an die Tür klopfte.",
       "vocab": [
         "les pompiers"
       ]
@@ -1976,7 +1976,7 @@
     },
     {
       "id": "conj-082",
-      "text": "Quand Paul {0} à la gare, il {1} des cordes.",
+      "text": "Hier, quand Paul {0} à la gare, il {1} des cordes.",
       "gaps": [
         {
           "answers": [
@@ -2017,11 +2017,11 @@
           ]
         }
       ],
-      "translation": "Als Paul am Bahnhof ankam, regnete es in Strömen."
+      "translation": "Als Paul gestern am Bahnhof ankam, regnete es in Strömen."
     },
     {
       "id": "conj-083",
-      "text": "Pendant que je {0} la vaisselle, mon colocataire {1} le salon.",
+      "text": "Hier soir, pendant que je {0} la vaisselle, mon colocataire {1} le salon.",
       "gaps": [
         {
           "answers": [
@@ -2062,14 +2062,14 @@
           ]
         }
       ],
-      "translation": "Während ich abwusch, räumte mein Mitbewohner das Wohnzimmer auf.",
+      "translation": "Während ich gestern Abend abwusch, räumte mein Mitbewohner das Wohnzimmer auf.",
       "vocab": [
         "le/la colocataire"
       ]
     },
     {
       "id": "conj-084",
-      "text": "Soudain, la lumière {0} et tout le monde {1} à crier.",
+      "text": "Hier soir, au milieu du concert, la lumière {0} et tout le monde {1} à crier.",
       "gaps": [
         {
           "answers": [
@@ -2110,7 +2110,7 @@
           ]
         }
       ],
-      "translation": "Plötzlich ging das Licht aus, und alle fingen an zu schreien."
+      "translation": "Gestern Abend ging mitten im Konzert das Licht aus, und alle fingen an zu schreien."
     },
     {
       "id": "conj-085",
@@ -2159,7 +2159,7 @@
     },
     {
       "id": "conj-086",
-      "text": "La police {0} pendant des mois et finalement, elle {1} le coupable.",
+      "text": "L'an dernier, la police {0} pendant des mois et finalement, elle {1} le coupable.",
       "gaps": [
         {
           "answers": [
@@ -2200,14 +2200,14 @@
           ]
         }
       ],
-      "translation": "Die Polizei hat monatelang ermittelt und schließlich den Täter gefunden.",
+      "translation": "Letztes Jahr hat die Polizei monatelang ermittelt und schließlich den Täter gefunden.",
       "vocab": [
         "enquêter"
       ]
     },
     {
       "id": "conj-087",
-      "text": "Comme il {0} froid, Marie {1} son gros pull.",
+      "text": "Hier matin, comme il {0} froid, Marie {1} son gros pull.",
       "gaps": [
         {
           "answers": [
@@ -2248,11 +2248,11 @@
           ]
         }
       ],
-      "translation": "Weil es kalt war, hat Marie ihren dicken Pullover angezogen."
+      "translation": "Weil es gestern Morgen kalt war, hat Marie ihren dicken Pullover angezogen."
     },
     {
       "id": "conj-088",
-      "text": "Le bébé {0} depuis une heure quand sa mère {1}.",
+      "text": "Hier soir, le bébé {0} depuis une heure quand sa mère {1}.",
       "gaps": [
         {
           "answers": [
@@ -2293,11 +2293,11 @@
           ]
         }
       ],
-      "translation": "Das Baby weinte schon seit einer Stunde, als seine Mutter heimkam."
+      "translation": "Gestern Abend weinte das Baby schon seit einer Stunde, als seine Mutter heimkam."
     },
     {
       "id": "conj-089",
-      "text": "Les deux amis {0} tranquillement au café quand une voiture {1} contre la vitrine.",
+      "text": "Hier après-midi, les deux amis {0} tranquillement au café quand une voiture {1} contre la vitrine.",
       "gaps": [
         {
           "answers": [
@@ -2338,7 +2338,7 @@
           ]
         }
       ],
-      "translation": "Die beiden Freunde quatschten gemütlich im Café, als ein Auto gegen das Schaufenster krachte.",
+      "translation": "Gestern Nachmittag quatschten die beiden Freunde gemütlich im Café, als ein Auto gegen das Schaufenster krachte.",
       "vocab": [
         "papoter",
         "s'écraser"
@@ -2346,7 +2346,7 @@
     },
     {
       "id": "conj-090",
-      "text": "Elle {0} très malade, alors nous {1} le médecin.",
+      "text": "La semaine dernière, elle {0} très malade, alors nous {1} le médecin.",
       "gaps": [
         {
           "answers": [
@@ -2387,14 +2387,14 @@
           ]
         }
       ],
-      "translation": "Sie war sehr krank, also haben wir den Arzt benachrichtigt.",
+      "translation": "Letzte Woche war sie sehr krank, also haben wir den Arzt benachrichtigt.",
       "vocab": [
         "prévenir qqn"
       ]
     },
     {
       "id": "conj-091",
-      "text": "Quand nous {0} à Paris, nous {1} souvent au musée le dimanche.",
+      "text": "Il y a dix ans, quand nous {0} à Paris, nous {1} souvent au musée le dimanche.",
       "gaps": [
         {
           "answers": [
@@ -2436,11 +2436,11 @@
           ]
         }
       ],
-      "translation": "Als wir in Paris wohnten, gingen wir sonntags oft ins Museum."
+      "translation": "Als wir vor zehn Jahren in Paris wohnten, gingen wir sonntags oft ins Museum."
     },
     {
       "id": "conj-092",
-      "text": "Pendant qu'elle {0} dans le jardin, un orage {1}.",
+      "text": "Hier, pendant qu'elle {0} dans le jardin, un orage {1}.",
       "gaps": [
         {
           "answers": [
@@ -2481,7 +2481,7 @@
           ]
         }
       ],
-      "translation": "Während sie im Garten arbeitete, brach ein Gewitter los."
+      "translation": "Während sie gestern im Garten arbeitete, brach ein Gewitter los."
     },
     {
       "id": "conj-093",
@@ -2530,7 +2530,7 @@
     },
     {
       "id": "conj-094",
-      "text": "Quand le facteur {0}, mon frère {1} encore en pyjama.",
+      "text": "Ce matin, quand le facteur {0}, mon frère {1} encore en pyjama.",
       "gaps": [
         {
           "answers": [
@@ -2571,11 +2571,11 @@
           ]
         }
       ],
-      "translation": "Als der Briefträger vorbeikam, war mein Bruder noch im Schlafanzug."
+      "translation": "Als der Briefträger heute Morgen vorbeikam, war mein Bruder noch im Schlafanzug."
     },
     {
       "id": "conj-095",
-      "text": "Comme le magasin {0} fermé, nous {1} nos courses à l'épicerie.",
+      "text": "Dimanche dernier, comme le magasin {0} fermé, nous {1} nos courses à l'épicerie.",
       "gaps": [
         {
           "answers": [
@@ -2616,14 +2616,14 @@
           ]
         }
       ],
-      "translation": "Weil der Laden geschlossen war, haben wir im Lebensmittelladen eingekauft.",
+      "translation": "Weil der Laden letzten Sonntag geschlossen war, haben wir im Lebensmittelladen eingekauft.",
       "vocab": [
         "l'épicerie"
       ]
     },
     {
       "id": "conj-096",
-      "text": "Comme il {0} malade, Thomas {1} chez lui toute la semaine.",
+      "text": "Comme il {0} malade, Thomas {1} chez lui toute la semaine dernière.",
       "gaps": [
         {
           "answers": [
@@ -2664,11 +2664,11 @@
           ]
         }
       ],
-      "translation": "Weil er krank war, ist Thomas die ganze Woche zu Hause geblieben."
+      "translation": "Weil er krank war, ist Thomas die ganze letzte Woche zu Hause geblieben."
     },
     {
       "id": "conj-097",
-      "text": "Le jour de mon anniversaire, il {0} un temps magnifique et mes amis m'{1} une fête surprise.",
+      "text": "L'année dernière, le jour de mon anniversaire, il {0} un temps magnifique et mes amis m'{1} une fête surprise.",
       "gaps": [
         {
           "answers": [
@@ -2709,7 +2709,7 @@
           ]
         }
       ],
-      "translation": "An meinem Geburtstag war herrliches Wetter, und meine Freunde haben mir eine Überraschungsparty organisiert."
+      "translation": "Letztes Jahr war an meinem Geburtstag herrliches Wetter, und meine Freunde haben mir eine Überraschungsparty organisiert."
     },
     {
       "id": "conj-098",
@@ -2761,7 +2761,7 @@
     },
     {
       "id": "conj-099",
-      "text": "Le chat {0} sur le canapé quand le chien {1} dans le salon.",
+      "text": "Hier soir, le chat {0} sur le canapé quand le chien {1} dans le salon.",
       "gaps": [
         {
           "answers": [
@@ -2802,14 +2802,14 @@
           ]
         }
       ],
-      "translation": "Die Katze schlief auf dem Sofa, als der Hund ins Wohnzimmer kam.",
+      "translation": "Gestern Abend schlief die Katze auf dem Sofa, als der Hund ins Wohnzimmer kam.",
       "vocab": [
         "le canapé"
       ]
     },
     {
       "id": "conj-100",
-      "text": "Le vendeur nous {0} une remise parce que le canapé {1} abîmé.",
+      "text": "Samedi dernier, le vendeur nous {0} une remise parce que le canapé {1} abîmé.",
       "gaps": [
         {
           "answers": [
@@ -2850,7 +2850,7 @@
           ]
         }
       ],
-      "translation": "Der Verkäufer hat uns einen Rabatt gegeben, weil das Sofa beschädigt war.",
+      "translation": "Letzten Samstag hat uns der Verkäufer einen Rabatt gegeben, weil das Sofa beschädigt war.",
       "vocab": [
         "le vendeur",
         "la remise",
