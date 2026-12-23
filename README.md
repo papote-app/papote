@@ -2,6 +2,12 @@
 
 French grammar practice as a PWA for desktop and mobile. Learning progress is kept in the browser and synced to the server per user name, so it follows you across devices.
 
+<p>
+  <img src="docs/screenshots/home.png" alt="Start screen with streak, topics and filters" width="30%">
+  <img src="docs/screenshots/exercise.png" alt="Exercise with feedback and rule explanation" width="30%">
+  <img src="docs/screenshots/progress.png" alt="Progress per grammar rule" width="30%">
+</p>
+
 The app is protected by an access code shared by all users of an instance (`PAPOTE_ACCESS_CODE`). It is entered once per device; the server then sets a cookie valid for a year, renewed on every sync. Without the cookie the server only shows the code form (plus manifest and icons, which browsers fetch without cookies).
 There are no personal passwords: anyone with the access code who knows a user name can use that profile. Without `PAPOTE_ACCESS_CODE`, app and sync are open to everyone (the server logs a warning).
 Changing the code locks out every device: a device that has the app cached for offline use still opens it, but asks for the new code before it syncs again.

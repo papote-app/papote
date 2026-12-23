@@ -5,3 +5,4 @@ import
 *.swp
 data
 .env
+docs
