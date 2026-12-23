@@ -32,8 +32,8 @@
         "de": "de / d' nach einer Verneinung"
       },
       "explanation": {
-        "fr": "Après pas, plus, jamais, les articles un, une, du, de la, des deviennent de (d' devant une voyelle) : J'ai du temps → je n'ai pas de temps. Exception : avec être, l'article reste : Ce n'est pas du sucre, c'est du sel. L'article défini ne change pas non plus : Je n'aime pas le sel.",
-        "de": "Nach pas, plus, jamais werden un, une, du, de la, des zu de (d' vor Vokal): J'ai du temps → je n'ai pas de temps. Ausnahme: Bei être bleibt der Artikel: Ce n'est pas du sucre, c'est du sel. Auch der bestimmte Artikel bleibt: Je n'aime pas le sel."
+        "fr": "Après pas, plus, jamais, les articles un, une, du, de la, de l', des deviennent de (d' devant une voyelle) : J'ai du temps → je n'ai pas de temps. Exception : avec être, l'article reste : Ce n'est pas du sucre, c'est du sel. L'article défini ne change pas non plus : Je n'aime pas le sel. Attention : ne … que n'est pas une négation : Je ne bois que du thé.",
+        "de": "Nach pas, plus, jamais werden un, une, du, de la, de l', des zu de (d' vor Vokal): J'ai du temps → je n'ai pas de temps. Ausnahme: Bei être bleibt der Artikel: Ce n'est pas du sucre, c'est du sel. Auch der bestimmte Artikel bleibt: Je n'aime pas le sel. Achtung: ne … que ist keine Verneinung: Je ne bois que du thé."
       }
     },
     {
@@ -54,8 +54,8 @@
         "de": "de + Adjektiv + Nomen im Plural"
       },
       "explanation": {
-        "fr": "Quand un adjectif précède un nom au pluriel, des devient de (d' devant une voyelle) : de belles maisons, d'autres projets. Si l'adjectif suit le nom, on garde des : des maisons anciennes. À l'oral, on entend souvent « des belles maisons », mais de est la forme soignée ; d'autres est obligatoire.",
-        "de": "Steht ein Adjektiv vor einem Nomen im Plural, wird des zu de (d' vor Vokal): de belles maisons, d'autres projets. Steht das Adjektiv dahinter, bleibt des: des maisons anciennes. Gesprochen hört man oft « des belles maisons », korrekt geschrieben ist de; d'autres ist immer Pflicht."
+        "fr": "Quand un adjectif précède un nom au pluriel, des devient de (d' devant une voyelle) : de belles maisons, d'autres projets. Si l'adjectif suit le nom, on garde des : des maisons anciennes. À l'oral, on entend souvent « des belles maisons », mais de est la forme soignée ; d'autres est obligatoire. Exception : quand adjectif + nom forment un tout, des reste : des petits pois, des jeunes gens, des grands-parents. Non concerné : l'avis des autres (de + les).",
+        "de": "Steht ein Adjektiv vor einem Nomen im Plural, wird des zu de (d' vor Vokal): de belles maisons, d'autres projets. Steht das Adjektiv dahinter, bleibt des: des maisons anciennes. Gesprochen hört man oft « des belles maisons », korrekt geschrieben ist de; d'autres ist immer Pflicht. Ausnahme: Bilden Adjektiv + Nomen eine feste Einheit, bleibt des: des petits pois, des jeunes gens, des grands-parents. Nicht betroffen: l'avis des autres (de + les)."
       }
     },
     {
