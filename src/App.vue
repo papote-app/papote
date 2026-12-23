@@ -1,6 +1,7 @@
 <script setup lang="ts">
 import { ref } from 'vue'
 import { topics } from './lib/content'
+import { clearSession, hasSession } from './lib/session'
 import { syncTopics } from './lib/store'
 import { access, startSync, user } from './lib/sync'
 import NameView from './components/NameView.vue'
@@ -10,24 +11,30 @@ import ProgressView from './components/ProgressView.vue'
 import UserAvatar from './components/UserAvatar.vue'
 
 type View = 'home' | 'practice' | 'progress'
-const view = ref<View>('home')
+const view = ref<View>(hasSession() ? 'practice' : 'home')
+
+function leaveTo(target: View) {
+  clearSession()
+  view.value = target
+}
+
 syncTopics(topics.map((t) => t.id))
 startSync()
 </script>
 
 <template>
   <header class="topbar">
-    <button class="brand" @click="view = 'home'">papote</button>
+    <button class="brand" @click="leaveTo('home')">papote</button>
     <nav v-if="user.name && !access.needed">
-      <button :class="{ active: view === 'home' }" @click="view = 'home'">Thèmes</button>
-      <button :class="{ active: view === 'progress' }" @click="view = 'progress'">Progrès</button>
+      <button :class="{ active: view === 'home' }" @click="leaveTo('home')">Thèmes</button>
+      <button :class="{ active: view === 'progress' }" @click="leaveTo('progress')">Progrès</button>
     </nav>
-    <UserAvatar v-if="user.name && !access.needed" :name="user.name" @click="view = 'progress'" />
+    <UserAvatar v-if="user.name && !access.needed" :name="user.name" @click="leaveTo('progress')" />
   </header>
   <main>
     <NameView v-if="!user.name || access.needed" />
     <HomeView v-else-if="view === 'home'" @start="view = 'practice'" />
-    <PracticeView v-else-if="view === 'practice'" @exit="view = 'home'" />
+    <PracticeView v-else-if="view === 'practice'" @exit="leaveTo('home')" />
     <ProgressView v-else />
   </main>
 </template>

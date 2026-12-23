@@ -4,14 +4,18 @@ import type { GapCheck, LoadedExercise } from '../types'
 import { exercisesByTopic, findRule, topics } from '../lib/content'
 import { buildPool, pickExercise, ruleKey } from '../lib/scheduler'
 import { progress, recordAnswer, ruleText } from '../lib/store'
+import { COMPOUND_RULES, ruleToReview } from '../lib/checker'
+import { clearSession, loadSession, saveSession } from '../lib/session'
 import ExerciseCard from './ExerciseCard.vue'
 import StreakCard from './StreakCard.vue'
 
 const emit = defineEmits<{ exit: [] }>()
 
-const size = progress.settings.sessionSize
+const size = ref(progress.settings.sessionSize)
 const pool = buildPool(topics, exercisesByTopic, progress)
 const current = ref<LoadedExercise | undefined>()
+const values = ref<string[]>([])
+const checks = ref<GapCheck[] | null>(null)
 const round = ref(0)
 const done = ref(0)
 const shown = ref(0)
@@ -20,7 +24,23 @@ const gapsCorrect = ref(0)
 const missed = ref<Record<string, number>>({})
 const finished = ref(false)
 
+function save() {
+  if (!current.value) return clearSession()
+  saveSession({
+    size: size.value,
+    exercise: current.value.id,
+    done: done.value,
+    shown: shown.value,
+    gapsTotal: gapsTotal.value,
+    gapsCorrect: gapsCorrect.value,
+    missed: missed.value,
+    values: values.value,
+    checks: checks.value,
+  })
+}
+
 function start() {
+  size.value = progress.settings.sessionSize
   done.value = 0
   shown.value = 0
   gapsTotal.value = 0
@@ -30,28 +50,61 @@ function start() {
   next()
 }
 
-function onAnswered(checks: GapCheck[]) {
+function resume() {
+  const s = loadSession()
+  if (!s) return start()
+  size.value = s.size
+  done.value = s.done
+  shown.value = s.shown
+  gapsTotal.value = s.gapsTotal
+  gapsCorrect.value = s.gapsCorrect
+  missed.value = s.missed
+  const ex = Object.values(exercisesByTopic).flat().find((e) => e.id === s.exercise)
+  if (ex && ex.gaps.length === s.values.length) {
+    current.value = ex
+    values.value = s.values
+    checks.value = s.checks
+  } else if (s.checks) next()
+  else pick()
+}
+
+function onTyped(typed: string[]) {
+  values.value = typed
+  save()
+}
+
+function onAnswered(answered: GapCheck[]) {
   const ex = current.value
   if (!ex) return
-  recordAnswer(ex, checks)
+  recordAnswer(ex, answered)
+  checks.value = answered
   done.value++
-  gapsTotal.value += checks.length
-  gapsCorrect.value += checks.filter((c) => c.result === 'correct').length
-  checks.forEach((c, i) => {
+  gapsTotal.value += answered.length
+  gapsCorrect.value += answered.filter((c) => c.result === 'correct').length
+  answered.forEach((c, i) => {
     if (c.result === 'correct') return
-    const key = ruleKey(ex.topic, c.trap?.rule ?? ex.gaps[i].rule)
+    const key = ruleKey(ex.topic, ruleToReview(values.value[i], ex.gaps[i], c))
     missed.value[key] = (missed.value[key] ?? 0) + 1
   })
+  save()
 }
 
 function next() {
-  if (done.value >= size) {
+  if (done.value >= size.value) {
     finished.value = true
+    clearSession()
     return
   }
-  current.value = pickExercise(pool, progress, Date.now())
-  round.value++
   shown.value++
+  pick()
+}
+
+function pick() {
+  current.value = pickExercise(pool, progress, Date.now())
+  values.value = current.value?.gaps.map(() => '') ?? []
+  checks.value = null
+  round.value++
+  save()
 }
 
 const missedList = computed(() =>
@@ -59,11 +112,11 @@ const missedList = computed(() =>
     .sort((a, b) => b[1] - a[1])
     .map(([key, count]) => {
       const [topic, rule] = key.split(':')
-      return { key, count, label: ruleText(findRule(topic, rule)?.label) || rule }
+      return { key, count, label: ruleText((COMPOUND_RULES[rule] ?? findRule(topic, rule))?.label) || rule }
     }),
 )
 
-start()
+resume()
 </script>
 
 <template>
@@ -102,6 +155,9 @@ start()
       v-else-if="current"
       :key="`${current.id}-${round}`"
       :exercise="current"
+      :initial-values="values"
+      :initial-checks="checks"
+      @typed="onTyped"
       @answered="onAnswered"
       @next="next"
     />

@@ -1,5 +1,5 @@
 <script setup lang="ts">
-import { computed, nextTick, onMounted, ref } from 'vue'
+import { computed, nextTick, onMounted, ref, watch } from 'vue'
 import type { GapCheck, LoadedExercise } from '../types'
 import { exerciseNotes, findRule, gapHint, parseText } from '../lib/content'
 import { checkGap, COMPOUND_RULES, compoundMessage, diagnoseCompound, ruleToReview } from '../lib/checker'
@@ -8,14 +8,14 @@ import { frenchSpacing } from '../lib/typography'
 import AccentBar from './AccentBar.vue'
 import LangToggle from './LangToggle.vue'
 
-const props = defineProps<{ exercise: LoadedExercise }>()
-const emit = defineEmits<{ answered: [checks: GapCheck[]]; next: [] }>()
+const props = defineProps<{ exercise: LoadedExercise; initialValues: string[]; initialChecks: GapCheck[] | null }>()
+const emit = defineEmits<{ typed: [values: string[]]; answered: [checks: GapCheck[]]; next: [] }>()
 
 const segments = computed(() => parseText(props.exercise.text))
 const hints = computed(() => props.exercise.gaps.map((_, i) => gapHint(props.exercise, i)))
 const notes = computed(() => exerciseNotes(props.exercise))
-const values = ref<string[]>(props.exercise.gaps.map(() => ''))
-const checks = ref<GapCheck[] | null>(null)
+const values = ref<string[]>([...props.initialValues])
+const checks = ref<GapCheck[] | null>(props.initialChecks)
 const results = computed(() => checks.value?.map((c) => c.result) ?? null)
 const showTranslation = ref(false)
 const inputs = ref<HTMLInputElement[]>([])
@@ -30,7 +30,9 @@ function focusGap(index: number) {
   inputFor(index)?.focus()
 }
 
-onMounted(() => nextTick(() => focusGap(0)))
+onMounted(() => nextTick(() => (checks.value ? nextBtn.value?.focus() : focusGap(0))))
+
+watch(values, (v) => emit('typed', [...v]), { deep: true, flush: 'sync' })
 
 function check(fromButton = false) {
   if (checks.value) return

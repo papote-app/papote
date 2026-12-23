@@ -5,6 +5,7 @@ import { applyResult } from './srs'
 import { ruleKey } from './scheduler'
 import { frenchSpacing } from './typography'
 import { dayKey } from './streak'
+import { clearSession } from './session'
 
 const RECENT_KEEP = 100
 
@@ -60,10 +61,12 @@ export function clearSynced(): void {
   const empty = emptyProgress()
   applySynced(empty)
   progress.recent = []
+  clearSession()
 }
 
 export function replaceProgress(p: Progress): void {
   Object.assign(progress, p)
+  clearSession()
   revision.value++
 }
 
@@ -72,5 +75,6 @@ export function resetProgress(now = Date.now()): void {
   progress.rules = {}
   progress.exercises = {}
   progress.recent = []
+  clearSession()
   revision.value++
 }
