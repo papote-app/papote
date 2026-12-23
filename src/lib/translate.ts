@@ -76,6 +76,7 @@ export function tokenize(s: string): string[] {
     .replace(/[.,;:!?«»"“”„…()]/g, ' ')
     .replace(/(^|\s)(aujourd|quelqu)'/gi, '$1$2\u0001')
     .replace(/'/g, "' ")
+    .replace(/(\d)\s*h(?=\s|$)/gi, '$1 heures')
     .replace(/(\S)(-(?:t-)?(?:je|tu|il|elle|on|nous|vous|ils|elles))(?=\s|$)/gi, '$1 $2')
     .replace(/\u0001/g, "'")
     .split(/\s+/)
