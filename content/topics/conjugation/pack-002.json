@@ -285,7 +285,8 @@
       "gaps": [
         {
           "answers": [
-            "habites"
+            "habites",
+            "vis"
           ],
           "rule": "present-er",
           "hint": "wohnen",

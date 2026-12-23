@@ -1067,7 +1067,7 @@
     },
     {
       "id": "det-110",
-      "text": "Elle a oublié {0} lunettes, alors elle ne peut pas lire {1} petites lettres.",
+      "text": "Elle a oublié {0} lunettes, alors elle ne peut pas lire {1} petits caractères.",
       "gaps": [
         {
           "answers": [
@@ -1084,7 +1084,7 @@
           "hint": "dieser"
         }
       ],
-      "translation": "Sie hat ihre Brille vergessen, deshalb kann sie diese kleinen Buchstaben nicht lesen.",
+      "translation": "Sie hat ihre Brille vergessen, deshalb kann sie diese kleine Schrift nicht lesen.",
       "vocab": [
         "les lunettes",
         "lire"
