@@ -5,6 +5,7 @@ import { exerciseNotes, findRule, gapHint, hasTenseChoice, parseText } from '../
 import { checkGap, COMPOUND_RULES, compoundMessage, diagnoseCompound, ruleToReview } from '../lib/checker'
 import { ruleText } from '../lib/store'
 import { frenchSpacing } from '../lib/typography'
+import { vNoSuggestions } from '../lib/keyboard'
 import AccentBar from './AccentBar.vue'
 import LangToggle from './LangToggle.vue'
 
@@ -105,6 +106,7 @@ const hasTrap = computed(() => results.value?.includes('trap') ?? false)
             <input
               ref="inputs"
               v-model="values[seg.index]"
+              v-no-suggestions
               :data-gap="seg.index"
               class="gap"
               :class="results ? results[seg.index] : ''"

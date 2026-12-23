@@ -3,6 +3,7 @@ import { computed, nextTick, onMounted, ref, watch } from 'vue'
 import {
   clearSession, loadTranslationSession, saveTranslationSession, TRANSLATIONS_PER_PACKET,
 } from '../lib/session'
+import { isAndroid, vNoSuggestions } from '../lib/keyboard'
 import { progress, recordTranslation } from '../lib/store'
 import { evaluate, otherSolutions, pickTranslations, translations, type UnitResult } from '../lib/translate'
 import AccentBar from './AccentBar.vue'
@@ -16,7 +17,8 @@ const percents = ref<number[]>([])
 const value = ref('')
 const checked = ref(false)
 const finished = ref(false)
-const input = ref<HTMLTextAreaElement>()
+const input = ref<HTMLInputElement | HTMLTextAreaElement>()
+const overflows = ref(false)
 const nextBtn = ref<HTMLButtonElement>()
 
 const position = computed(() => percents.value.length - (checked.value ? 1 : 0))
@@ -91,6 +93,12 @@ if (saved && saved.ids.every((id) => byId.has(id))) {
 watch(value, () => {
   if (!checked.value && !finished.value) save()
 }, { flush: 'sync' })
+// A single-line input scrolls, so show the whole sentence below it.
+function measure() {
+  const el = input.value
+  overflows.value = isAndroid && !!el && el.scrollWidth > el.clientWidth
+}
+watch([value, input], measure, { flush: 'post' })
 onMounted(() => (checked.value ? nextBtn.value?.focus() : input.value?.focus()))
 </script>
 
@@ -116,7 +124,26 @@ onMounted(() => (checked.value ? nextBtn.value?.focus() : input.value?.focus()))
 
     <article v-else-if="current" class="card">
       <p class="source" lang="de">{{ current.source }}</p>
+      <input
+        v-if="isAndroid"
+        ref="input"
+        v-model="value"
+        v-no-suggestions
+        type="text"
+        class="translate-input"
+        lang="fr"
+        aria-label="Ta traduction en français"
+        placeholder="Ta traduction en français"
+        autocomplete="off"
+        autocorrect="off"
+        autocapitalize="off"
+        spellcheck="false"
+        enterkeyhint="done"
+        :readonly="checked"
+        @keydown.enter.prevent="checked ? next() : check()"
+      />
       <textarea
+        v-else
         ref="input"
         v-model="value"
         class="translate-input"
@@ -132,6 +159,7 @@ onMounted(() => (checked.value ? nextBtn.value?.focus() : input.value?.focus()))
         :readonly="checked"
         @keydown.enter.prevent="checked ? next() : check()"
       />
+      <p v-if="overflows" class="typed-preview" aria-hidden="true">{{ value }}</p>
       <AccentBar v-if="!checked" @insert="insert" />
 
       <div v-if="result" class="feedback">
