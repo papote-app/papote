@@ -10,6 +10,7 @@ import (
 	"regexp"
 	"slices"
 	"sort"
+	"strconv"
 	"strings"
 
 	"papote/internal/vocab"
@@ -77,6 +78,26 @@ type Pack struct {
 	Exercises []Exercise `json:"exercises"`
 }
 
+type VerbSpec struct {
+	Lemma  string   `json:"lemma"`
+	Tense  string   `json:"tense"`
+	Person int      `json:"person"`
+	Agree  []string `json:"agree,omitempty"`
+	Insert string   `json:"insert,omitempty"`
+}
+
+type Translation struct {
+	ID        string            `json:"id"`
+	Source    string            `json:"source"`
+	Solutions []string          `json:"solutions"`
+	Verbs     [][]VerbSpec      `json:"verbs"`
+	Rules     map[string]string `json:"rules,omitempty"`
+}
+
+type TranslationPack struct {
+	Exercises []Translation `json:"exercises"`
+}
+
 type Report struct {
 	Exercises int
 	Errors    []string
@@ -127,6 +148,7 @@ func Validate(root string) (Report, error) {
 		return rep, err
 	}
 	exerciseIDs := map[string]bool{}
+	ruleKeys := map[string]bool{}
 	for _, e := range entries {
 		if !e.IsDir() {
 			continue
@@ -169,6 +191,7 @@ func Validate(root string) (Report, error) {
 				errf(topicFile, "regel-id doppelt: %s", r.ID)
 			}
 			ruleCount[r.ID] = 0
+			ruleKeys[topic.ID+":"+r.ID] = true
 		}
 
 		packs, _ := filepath.Glob(filepath.Join(base, "pack-*.json"))
@@ -262,6 +285,39 @@ func Validate(root string) (Report, error) {
 		for _, r := range topic.Rules {
 			if n := ruleCount[r.ID]; n < MinExercisesPerRule {
 				warnf("regel %s:%s hat nur %d übungen (mindestens %d empfohlen)", topic.ID, r.ID, n, MinExercisesPerRule)
+			}
+		}
+	}
+
+	// Only the shape is checked here; tests/translate.test.ts expands and grades every solution.
+	translationPacks, _ := filepath.Glob(filepath.Join(root, "translations", "pack-*.json"))
+	for _, file := range translationPacks {
+		var pack TranslationPack
+		if err := decodeStrict(file, &pack); err != nil {
+			errf(file, "%v", err)
+			continue
+		}
+		for _, tr := range pack.Exercises {
+			rep.Exercises++
+			where := fmt.Sprintf("%s [%s]", file, tr.ID)
+			if tr.ID == "" || exerciseIDs[tr.ID] {
+				errf(where, "id fehlt oder doppelt")
+			}
+			exerciseIDs[tr.ID] = true
+			if strings.TrimSpace(tr.Source) == "" || blank(tr.Solutions) {
+				errf(where, "source oder solutions leer")
+			}
+			for _, s := range tr.Solutions {
+				for _, m := range placeholder.FindAllStringSubmatch(s, -1) {
+					if i, err := strconv.Atoi(m[1]); err != nil || i >= len(tr.Verbs) || len(tr.Verbs[i]) == 0 {
+						errf(where, "verb {%s} fehlt", m[1])
+					}
+				}
+			}
+			for _, r := range tr.Rules {
+				if !ruleKeys[r] {
+					errf(where, "unbekannte regel %q", r)
+				}
 			}
 		}
 	}

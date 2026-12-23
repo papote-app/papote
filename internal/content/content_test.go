@@ -73,3 +73,26 @@ func TestValidateFiltersAndTraps(t *testing.T) {
 		}
 	}
 }
+
+func TestValidateTranslations(t *testing.T) {
+	root := t.TempDir()
+	write(t, filepath.Join(root, "topics/t/topic.json"),
+		`{"id":"t","title":"T","description":"D","rules":[{"id":"r","label":{"fr":"L","de":"L"},"explanation":{"fr":"E","de":"E"}}]}`)
+	write(t, filepath.Join(root, "translations/pack-001.json"), `{"exercises":[
+		{"id":"a","source":"x","solutions":["je {0}"],"verbs":[[{"lemma":"l","tense":"present","person":1}]],"rules":{"je":"t:r"}},
+		{"id":"a","source":"","solutions":["je {1}"],"verbs":[],"rules":{"je":"t:nope"}}
+	]}`)
+	rep, err := Validate(root)
+	if err != nil {
+		t.Fatal(err)
+	}
+	all := strings.Join(rep.Errors, "\n")
+	for _, want := range []string{"id fehlt oder doppelt", "source oder solutions leer", "verb {1} fehlt", "unbekannte regel"} {
+		if !strings.Contains(all, want) {
+			t.Errorf("missing error %q in:\n%s", want, all)
+		}
+	}
+	if len(rep.Errors) != 4 {
+		t.Errorf("unexpected errors:\n%s", all)
+	}
+}

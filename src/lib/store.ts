@@ -30,6 +30,14 @@ export function syncTopics(topicIds: string[]): void {
   }
 }
 
+function countAnswer(id: string, now: number): void {
+  const today = dayKey(new Date(now))
+  const device = getDeviceId()
+  progress.days[today] = { ...progress.days[today], [device]: (progress.days[today]?.[device] ?? 0) + 1 }
+  const st = progress.exercises[id] ?? { seen: 0, lastSeen: 0 }
+  progress.exercises[id] = { seen: st.seen + 1, lastSeen: now }
+}
+
 export function recordAnswer(ex: LoadedExercise, checks: GapCheck[], revealed = false, now = Date.now()): void {
   ex.gaps.forEach((gap, i) => {
     const { result, trap } = checks[i]
@@ -40,13 +48,16 @@ export function recordAnswer(ex: LoadedExercise, checks: GapCheck[], revealed = 
       progress.rules[key] = applyResult(progress.rules[key], result, ex.id, now)
     }
   })
-  const today = dayKey(new Date(now))
-  const device = getDeviceId()
-  progress.days[today] = { ...progress.days[today], [device]: (progress.days[today]?.[device] ?? 0) + 1 }
-  const st = progress.exercises[ex.id] ?? { seen: 0, lastSeen: 0 }
-  progress.exercises[ex.id] = { seen: st.seen + 1, lastSeen: now }
+  countAnswer(ex.id, now)
   progress.recent.push(ex.id)
   if (progress.recent.length > RECENT_KEEP) progress.recent.splice(0, progress.recent.length - RECENT_KEEP)
+  revision.value++
+}
+
+/** Translations only ever promote rules: mistakes there cost points, not progress. */
+export function recordTranslation(id: string, correctRules: string[], now = Date.now()): void {
+  for (const key of correctRules) progress.rules[key] = applyResult(progress.rules[key], 'correct', id, now)
+  countAnswer(id, now)
   revision.value++
 }
 
