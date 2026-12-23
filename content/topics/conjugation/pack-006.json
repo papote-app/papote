@@ -1,0 +1,808 @@
+{
+  "topic": "conjugation",
+  "exercises": [
+    {
+      "id": "conj-231",
+      "text": "Regarde le ciel, il {0} ! Rentrons vite ; quand le temps {1} meilleur, nous ressortirons.",
+      "gaps": [
+        {
+          "answers": [
+            "va pleuvoir"
+          ],
+          "rule": "futur-proche",
+          "hint": "regnen",
+          "tags": {
+            "tense": "futur-proche",
+            "verbType": "irregular"
+          },
+          "traps": [
+            {
+              "answers": [
+                "pleuvra"
+              ],
+              "rule": "choix-futur"
+            }
+          ]
+        },
+        {
+          "answers": [
+            "sera"
+          ],
+          "rule": "futur-simple-irr",
+          "hint": "sein",
+          "tags": {
+            "tense": "futur-simple",
+            "verbType": "irregular"
+          },
+          "traps": [
+            {
+              "answers": [
+                "va être"
+              ],
+              "rule": "choix-futur"
+            }
+          ]
+        }
+      ],
+      "translation": "Schau dir den Himmel an, es regnet gleich! Gehen wir schnell rein; wenn das Wetter besser ist, gehen wir wieder raus.",
+      "vocab": [
+        "meilleur"
+      ]
+    },
+    {
+      "id": "conj-232",
+      "text": "Attention, tu {0} ! Si tu te casses une jambe, tu ne {1} pas venir au ski.",
+      "gaps": [
+        {
+          "answers": [
+            "vas tomber"
+          ],
+          "rule": "futur-proche",
+          "hint": "fallen",
+          "tags": {
+            "tense": "futur-proche",
+            "verbType": "regular"
+          },
+          "traps": [
+            {
+              "answers": [
+                "tomberas"
+              ],
+              "rule": "choix-futur"
+            }
+          ]
+        },
+        {
+          "answers": [
+            "pourras"
+          ],
+          "rule": "futur-simple-irr",
+          "hint": "können",
+          "tags": {
+            "tense": "futur-simple",
+            "verbType": "irregular"
+          },
+          "traps": [
+            {
+              "answers": [
+                "vas pouvoir"
+              ],
+              "rule": "choix-futur"
+            }
+          ]
+        }
+      ],
+      "translation": "Vorsicht, du fällst gleich! Wenn du dir ein Bein brichst, kannst du nicht mit zum Skifahren kommen.",
+      "vocab": [
+        "tomber"
+      ]
+    },
+    {
+      "id": "conj-233",
+      "text": "La semaine dernière, Léa {0} : elle a dit qu'elle {1} d'abord un mois de repos.",
+      "gaps": [
+        {
+          "answers": [
+            "a démissionné"
+          ],
+          "rule": "pc-avoir",
+          "hint": "kündigen",
+          "tags": {
+            "tense": "passe-compose",
+            "verbType": "regular"
+          },
+          "traps": [
+            {
+              "answers": [
+                "démissionnait"
+              ],
+              "rule": "choix-pc-imparfait"
+            }
+          ]
+        },
+        {
+          "answers": [
+            "prendrait"
+          ],
+          "rule": "conditionnel-reg",
+          "hint": "nehmen",
+          "tags": {
+            "tense": "conditionnel-present",
+            "verbType": "irregular"
+          },
+          "traps": [
+            {
+              "answers": [
+                "prendra"
+              ],
+              "rule": "choix-futur-conditionnel"
+            }
+          ]
+        }
+      ],
+      "translation": "Letzte Woche hat Léa gekündigt: Sie hat gesagt, dass sie sich zuerst einen Monat Erholung nimmt.",
+      "vocab": [
+        "démissionner",
+        "d'abord"
+      ]
+    },
+    {
+      "id": "conj-234",
+      "text": "Je raccroche, l'avion {0} ! Je vous {1} dès que je serai à l'hôtel.",
+      "gaps": [
+        {
+          "answers": [
+            "va décoller"
+          ],
+          "rule": "futur-proche",
+          "hint": "abheben",
+          "tags": {
+            "tense": "futur-proche",
+            "verbType": "regular"
+          },
+          "traps": [
+            {
+              "answers": [
+                "décollera"
+              ],
+              "rule": "choix-futur"
+            }
+          ]
+        },
+        {
+          "answers": [
+            "appellerai"
+          ],
+          "rule": "futur-simple-orth",
+          "hint": "anrufen",
+          "tags": {
+            "tense": "futur-simple",
+            "verbType": "irregular"
+          },
+          "traps": [
+            {
+              "answers": [
+                "vais appeler",
+                "vais vous appeler"
+              ],
+              "rule": "choix-futur"
+            },
+            {
+              "answers": [
+                "appellerais"
+              ],
+              "rule": "choix-futur-conditionnel"
+            }
+          ]
+        }
+      ],
+      "translation": "Ich lege auf, das Flugzeug hebt gleich ab! Ich rufe euch an, sobald ich im Hotel bin.",
+      "vocab": [
+        "l'avion",
+        "décoller"
+      ]
+    },
+    {
+      "id": "conj-235",
+      "text": "Tu {0} vraiment l'air fatigué : à ta place, je {1} un peu.",
+      "gaps": [
+        {
+          "answers": [
+            "as"
+          ],
+          "rule": "present-base",
+          "hint": "haben",
+          "tags": {
+            "tense": "present",
+            "verbType": "irregular"
+          }
+        },
+        {
+          "answers": [
+            "me reposerais"
+          ],
+          "rule": "conditionnel-reg",
+          "hint": "sich ausruhen",
+          "tags": {
+            "tense": "conditionnel-present",
+            "verbType": "regular"
+          },
+          "traps": [
+            {
+              "answers": [
+                "me reposerai"
+              ],
+              "rule": "choix-futur-conditionnel"
+            }
+          ]
+        }
+      ],
+      "translation": "Du siehst wirklich müde aus: An deiner Stelle würde ich mich ein bisschen ausruhen.",
+      "vocab": [
+        "se reposer"
+      ]
+    },
+    {
+      "id": "conj-236",
+      "text": "Mon frère {0} toujours en retard ; s'il mettait un réveil, il {1} à l'heure.",
+      "gaps": [
+        {
+          "answers": [
+            "est"
+          ],
+          "rule": "present-base",
+          "hint": "sein",
+          "tags": {
+            "tense": "present",
+            "verbType": "irregular"
+          }
+        },
+        {
+          "answers": [
+            "serait"
+          ],
+          "rule": "conditionnel-si",
+          "hint": "sein",
+          "tags": {
+            "tense": "conditionnel-present",
+            "verbType": "irregular"
+          },
+          "traps": [
+            {
+              "answers": [
+                "sera"
+              ],
+              "rule": "choix-futur-conditionnel"
+            }
+          ]
+        }
+      ],
+      "translation": "Mein Bruder ist immer zu spät; wenn er sich einen Wecker stellen würde, wäre er pünktlich.",
+      "vocab": [
+        "le retard"
+      ]
+    },
+    {
+      "id": "conj-237",
+      "text": "Quand nous {0} enfants, nous pensions que les gens {1} un jour sur la Lune.",
+      "gaps": [
+        {
+          "answers": [
+            "étions"
+          ],
+          "rule": "imparfait",
+          "hint": "sein",
+          "tags": {
+            "tense": "imparfait",
+            "verbType": "irregular"
+          },
+          "traps": [
+            {
+              "answers": [
+                "avons été"
+              ],
+              "rule": "choix-pc-imparfait"
+            }
+          ]
+        },
+        {
+          "answers": [
+            "vivraient",
+            "habiteraient"
+          ],
+          "rule": "conditionnel-reg",
+          "hint": "leben",
+          "tags": {
+            "tense": "conditionnel-present",
+            "verbType": "irregular"
+          },
+          "traps": [
+            {
+              "answers": [
+                "vivront",
+                "habiteront"
+              ],
+              "rule": "choix-futur-conditionnel"
+            }
+          ]
+        }
+      ],
+      "translation": "Als wir Kinder waren, dachten wir, dass die Menschen eines Tages auf dem Mond leben würden.",
+      "vocab": [
+        "les gens"
+      ]
+    },
+    {
+      "id": "conj-238",
+      "text": "Chut ! Les musiciens {0} déjà sur scène, le concert {1} !",
+      "gaps": [
+        {
+          "answers": [
+            "sont"
+          ],
+          "rule": "present-base",
+          "hint": "sein",
+          "tags": {
+            "tense": "present",
+            "verbType": "irregular"
+          }
+        },
+        {
+          "answers": [
+            "va commencer",
+            "va débuter",
+            "va démarrer"
+          ],
+          "rule": "futur-proche",
+          "hint": "anfangen",
+          "tags": {
+            "tense": "futur-proche",
+            "verbType": "irregular"
+          },
+          "traps": [
+            {
+              "answers": [
+                "commencera",
+                "débutera",
+                "démarrera"
+              ],
+              "rule": "choix-futur"
+            }
+          ]
+        }
+      ],
+      "translation": "Pst! Die Musiker sind schon auf der Bühne, das Konzert fängt gleich an!",
+      "vocab": [
+        "déjà"
+      ]
+    },
+    {
+      "id": "conj-239",
+      "text": "Ne vous inquiétez pas : dès que le médecin {0} les résultats, il vous {1}.",
+      "gaps": [
+        {
+          "answers": [
+            "aura"
+          ],
+          "rule": "futur-simple-irr",
+          "hint": "haben",
+          "tags": {
+            "tense": "futur-simple",
+            "verbType": "irregular"
+          },
+          "traps": [
+            {
+              "answers": [
+                "va avoir"
+              ],
+              "rule": "choix-futur"
+            }
+          ]
+        },
+        {
+          "answers": [
+            "appellera"
+          ],
+          "rule": "futur-simple-orth",
+          "hint": "anrufen",
+          "tags": {
+            "tense": "futur-simple",
+            "verbType": "irregular"
+          },
+          "traps": [
+            {
+              "answers": [
+                "va appeler",
+                "va vous appeler"
+              ],
+              "rule": "choix-futur"
+            }
+          ]
+        }
+      ],
+      "translation": "Machen Sie sich keine Sorgen: Sobald der Arzt die Ergebnisse hat, ruft er Sie an.",
+      "vocab": [
+        "s'inquiéter"
+      ]
+    },
+    {
+      "id": "conj-240",
+      "text": "Je {0} un verre d'eau, s'il vous plaît. Vite, j'ai la tête qui tourne, je {1} !",
+      "gaps": [
+        {
+          "answers": [
+            "voudrais"
+          ],
+          "rule": "conditionnel-irr",
+          "hint": "wollen",
+          "tags": {
+            "tense": "conditionnel-present",
+            "verbType": "irregular"
+          },
+          "traps": [
+            {
+              "answers": [
+                "voudrai"
+              ],
+              "rule": "choix-futur-conditionnel"
+            }
+          ]
+        },
+        {
+          "answers": [
+            "vais tomber"
+          ],
+          "rule": "futur-proche",
+          "hint": "fallen",
+          "tags": {
+            "tense": "futur-proche",
+            "verbType": "regular"
+          },
+          "traps": [
+            {
+              "answers": [
+                "tomberai"
+              ],
+              "rule": "choix-futur"
+            }
+          ]
+        }
+      ],
+      "translation": "Ich hätte gern ein Glas Wasser, bitte. Schnell, mir ist schwindelig, ich falle gleich um!",
+      "vocab": [
+        "le verre",
+        "tomber"
+      ]
+    },
+    {
+      "id": "conj-241",
+      "text": "Au Nouvel An dernier, mon voisin m'{0} qu'il {1} de fumer, mais il fume toujours autant.",
+      "gaps": [
+        {
+          "answers": [
+            "a promis"
+          ],
+          "rule": "pc-participe-irr",
+          "hint": "versprechen",
+          "tags": {
+            "tense": "passe-compose",
+            "verbType": "irregular"
+          },
+          "traps": [
+            {
+              "answers": [
+                "promettait"
+              ],
+              "rule": "choix-pc-imparfait"
+            }
+          ]
+        },
+        {
+          "answers": [
+            "arrêterait",
+            "cesserait"
+          ],
+          "rule": "conditionnel-reg",
+          "hint": "aufhören",
+          "tags": {
+            "tense": "conditionnel-present",
+            "verbType": "regular"
+          },
+          "traps": [
+            {
+              "answers": [
+                "arrêtera",
+                "cessera"
+              ],
+              "rule": "choix-futur-conditionnel"
+            }
+          ]
+        }
+      ],
+      "translation": "Letztes Neujahr hat mir mein Nachbar versprochen, dass er mit dem Rauchen aufhört, aber er raucht immer noch genauso viel.",
+      "vocab": [
+        "promettre",
+        "le voisin"
+      ]
+    },
+    {
+      "id": "conj-242",
+      "text": "Tu {0} porter ma valise, s'il te plaît ? Cours, le train {1} !",
+      "gaps": [
+        {
+          "answers": [
+            "pourrais"
+          ],
+          "rule": "conditionnel-irr",
+          "hint": "können",
+          "tags": {
+            "tense": "conditionnel-present",
+            "verbType": "irregular"
+          },
+          "traps": [
+            {
+              "answers": [
+                "pourras"
+              ],
+              "rule": "choix-futur-conditionnel"
+            }
+          ]
+        },
+        {
+          "answers": [
+            "va partir"
+          ],
+          "rule": "futur-proche",
+          "hint": "abfahren",
+          "tags": {
+            "tense": "futur-proche",
+            "verbType": "irregular"
+          },
+          "traps": [
+            {
+              "answers": [
+                "partira"
+              ],
+              "rule": "choix-futur"
+            }
+          ]
+        }
+      ],
+      "translation": "Könntest du bitte meinen Koffer tragen? Lauf, der Zug fährt gleich ab!",
+      "vocab": [
+        "la valise",
+        "partir"
+      ]
+    },
+    {
+      "id": "conj-243",
+      "text": "Si tu {0} plus de temps libre, tu {1} apprendre le piano.",
+      "gaps": [
+        {
+          "answers": [
+            "avais"
+          ],
+          "rule": "imparfait",
+          "hint": "haben",
+          "tags": {
+            "tense": "imparfait",
+            "verbType": "irregular"
+          },
+          "traps": [
+            {
+              "answers": [
+                "as eu"
+              ],
+              "rule": "choix-pc-imparfait"
+            },
+            {
+              "answers": [
+                "aurais"
+              ],
+              "rule": "conditionnel-si"
+            }
+          ]
+        },
+        {
+          "answers": [
+            "pourrais"
+          ],
+          "rule": "conditionnel-si",
+          "hint": "können",
+          "tags": {
+            "tense": "conditionnel-present",
+            "verbType": "irregular"
+          },
+          "traps": [
+            {
+              "answers": [
+                "pourras"
+              ],
+              "rule": "choix-futur-conditionnel"
+            }
+          ]
+        }
+      ],
+      "translation": "Wenn du mehr Freizeit hättest, könntest du Klavier lernen.",
+      "vocab": [
+        "apprendre"
+      ]
+    },
+    {
+      "id": "conj-244",
+      "text": "Si on {0} à la campagne, on {1} deux chiens et un cheval.",
+      "gaps": [
+        {
+          "answers": [
+            "habitait",
+            "vivait"
+          ],
+          "rule": "imparfait",
+          "hint": "wohnen",
+          "tags": {
+            "tense": "imparfait",
+            "verbType": "regular"
+          },
+          "traps": [
+            {
+              "answers": [
+                "a habité",
+                "a vécu"
+              ],
+              "rule": "choix-pc-imparfait"
+            },
+            {
+              "answers": [
+                "habiterait",
+                "vivrait"
+              ],
+              "rule": "conditionnel-si"
+            }
+          ]
+        },
+        {
+          "answers": [
+            "aurait"
+          ],
+          "rule": "conditionnel-si",
+          "hint": "haben",
+          "tags": {
+            "tense": "conditionnel-present",
+            "verbType": "irregular"
+          },
+          "traps": [
+            {
+              "answers": [
+                "aura"
+              ],
+              "rule": "choix-futur-conditionnel"
+            }
+          ]
+        }
+      ],
+      "translation": "Wenn wir auf dem Land wohnen würden, hätten wir zwei Hunde und ein Pferd.",
+      "vocab": [
+        "la campagne",
+        "le cheval"
+      ]
+    },
+    {
+      "id": "conj-245",
+      "text": "Si tu me {0} la vérité, je ne {1} pas en colère.",
+      "gaps": [
+        {
+          "answers": [
+            "disais"
+          ],
+          "rule": "imparfait",
+          "hint": "sagen",
+          "tags": {
+            "tense": "imparfait",
+            "verbType": "irregular"
+          },
+          "traps": [
+            {
+              "answers": [
+                "as dit"
+              ],
+              "rule": "choix-pc-imparfait"
+            },
+            {
+              "answers": [
+                "dirais"
+              ],
+              "rule": "conditionnel-si"
+            }
+          ]
+        },
+        {
+          "answers": [
+            "serais"
+          ],
+          "rule": "conditionnel-si",
+          "hint": "sein",
+          "tags": {
+            "tense": "conditionnel-present",
+            "verbType": "irregular"
+          },
+          "traps": [
+            {
+              "answers": [
+                "serai"
+              ],
+              "rule": "choix-futur-conditionnel"
+            }
+          ]
+        }
+      ],
+      "translation": "Wenn du mir die Wahrheit sagen würdest, wäre ich nicht wütend.",
+      "vocab": [
+        "la vérité"
+      ]
+    },
+    {
+      "id": "conj-246",
+      "text": "Si les enfants {0} plus tôt, ils {1} moins fatigués le matin.",
+      "gaps": [
+        {
+          "answers": [
+            "se couchaient",
+            "allaient au lit",
+            "allaient se coucher",
+            "allaient dormir"
+          ],
+          "rule": "imparfait",
+          "hint": "ins Bett gehen",
+          "tags": {
+            "tense": "imparfait",
+            "verbType": "regular"
+          },
+          "traps": [
+            {
+              "answers": [
+                "se sont couchés",
+                "sont allés au lit",
+                "sont allés se coucher",
+                "sont allés dormir"
+              ],
+              "rule": "choix-pc-imparfait"
+            },
+            {
+              "answers": [
+                "se coucheraient",
+                "iraient au lit",
+                "iraient se coucher",
+                "iraient dormir"
+              ],
+              "rule": "conditionnel-si"
+            }
+          ]
+        },
+        {
+          "answers": [
+            "seraient"
+          ],
+          "rule": "conditionnel-si",
+          "hint": "sein",
+          "tags": {
+            "tense": "conditionnel-present",
+            "verbType": "irregular"
+          },
+          "traps": [
+            {
+              "answers": [
+                "seront"
+              ],
+              "rule": "choix-futur-conditionnel"
+            }
+          ]
+        }
+      ],
+      "translation": "Wenn die Kinder früher ins Bett gehen würden, wären sie morgens weniger müde.",
+      "vocab": [
+        "tôt",
+        "l'enfant"
+      ]
+    }
+  ]
+}

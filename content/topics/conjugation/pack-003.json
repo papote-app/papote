@@ -1,0 +1,931 @@
+{
+  "topic": "conjugation",
+  "exercises": [
+    {
+      "id": "conj-131",
+      "text": "Regarde ces gros nuages noirs : il {0} !",
+      "gaps": [
+        {
+          "answers": [
+            "va pleuvoir"
+          ],
+          "rule": "futur-proche",
+          "hint": "regnen",
+          "tags": {
+            "tense": "futur-proche",
+            "verbType": "irregular"
+          },
+          "traps": [
+            {
+              "answers": [
+                "pleuvra"
+              ],
+              "rule": "choix-futur"
+            }
+          ]
+        }
+      ],
+      "translation": "Schau dir diese dicken schwarzen Wolken an: Es wird gleich regnen!",
+      "vocab": [
+        "le nuage",
+        "gros"
+      ]
+    },
+    {
+      "id": "conj-132",
+      "text": "Attention, la marche est cassée, tu {0} !",
+      "gaps": [
+        {
+          "answers": [
+            "vas tomber"
+          ],
+          "rule": "futur-proche",
+          "hint": "fallen",
+          "tags": {
+            "tense": "futur-proche",
+            "verbType": "regular"
+          },
+          "traps": [
+            {
+              "answers": [
+                "tomberas"
+              ],
+              "rule": "choix-futur"
+            }
+          ]
+        }
+      ],
+      "translation": "Vorsicht, die Stufe ist kaputt, du wirst fallen!",
+      "vocab": [
+        "cassé",
+        "tomber"
+      ]
+    },
+    {
+      "id": "conj-133",
+      "text": "Cours, on est presque sur le quai : le train {0} !",
+      "gaps": [
+        {
+          "answers": [
+            "va partir"
+          ],
+          "rule": "futur-proche",
+          "hint": "abfahren",
+          "tags": {
+            "tense": "futur-proche",
+            "verbType": "irregular"
+          },
+          "traps": [
+            {
+              "answers": [
+                "partira"
+              ],
+              "rule": "choix-futur"
+            }
+          ]
+        }
+      ],
+      "translation": "Lauf, wir sind fast am Bahnsteig: Der Zug fährt gleich ab!",
+      "vocab": [
+        "le quai",
+        "presque",
+        "partir"
+      ]
+    },
+    {
+      "id": "conj-134",
+      "text": "Chut, taisez-vous, la lumière s'éteint : le film {0} !",
+      "gaps": [
+        {
+          "answers": [
+            "va commencer",
+            "va débuter",
+            "va démarrer"
+          ],
+          "rule": "futur-proche",
+          "hint": "anfangen",
+          "tags": {
+            "tense": "futur-proche",
+            "verbType": "irregular"
+          },
+          "traps": [
+            {
+              "answers": [
+                "commencera",
+                "débutera",
+                "démarrera"
+              ],
+              "rule": "choix-futur"
+            }
+          ]
+        }
+      ],
+      "translation": "Pst, seid still, das Licht geht aus: Der Film fängt gleich an!",
+      "vocab": [
+        "se taire",
+        "la lumière"
+      ]
+    },
+    {
+      "id": "conj-135",
+      "text": "Tu as froid ? Ne bouge pas, je {0} la fenêtre.",
+      "gaps": [
+        {
+          "answers": [
+            "vais fermer"
+          ],
+          "rule": "futur-proche",
+          "hint": "schließen",
+          "tags": {
+            "tense": "futur-proche",
+            "verbType": "regular"
+          },
+          "traps": [
+            {
+              "answers": [
+                "fermerai"
+              ],
+              "rule": "choix-futur"
+            }
+          ]
+        }
+      ],
+      "translation": "Ist dir kalt? Bleib sitzen, ich mache das Fenster zu.",
+      "vocab": [
+        "la fenêtre",
+        "bouger"
+      ]
+    },
+    {
+      "id": "conj-136",
+      "text": "Vite, éteins le feu, le lait {0} !",
+      "gaps": [
+        {
+          "answers": [
+            "va déborder"
+          ],
+          "rule": "futur-proche",
+          "hint": "überlaufen",
+          "tags": {
+            "tense": "futur-proche",
+            "verbType": "regular"
+          },
+          "traps": [
+            {
+              "answers": [
+                "débordera"
+              ],
+              "rule": "choix-futur"
+            }
+          ]
+        }
+      ],
+      "translation": "Schnell, mach die Herdplatte aus, die Milch läuft gleich über!"
+    },
+    {
+      "id": "conj-137",
+      "text": "Attachez vite vos ceintures : l'avion est déjà sur la piste, nous {0} !",
+      "gaps": [
+        {
+          "answers": [
+            "allons décoller"
+          ],
+          "rule": "futur-proche",
+          "hint": "abheben",
+          "tags": {
+            "tense": "futur-proche",
+            "verbType": "regular"
+          },
+          "traps": [
+            {
+              "answers": [
+                "décollerons"
+              ],
+              "rule": "choix-futur"
+            }
+          ]
+        }
+      ],
+      "translation": "Schnallen Sie sich schnell an: Das Flugzeug ist schon auf der Startbahn, wir heben gleich ab!",
+      "vocab": [
+        "décoller",
+        "l'avion"
+      ]
+    },
+    {
+      "id": "conj-138",
+      "text": "Vite, appelle une ambulance ! Ma sœur est enceinte et elle a de fortes contractions : elle {0} !",
+      "gaps": [
+        {
+          "answers": [
+            "va accoucher"
+          ],
+          "rule": "futur-proche",
+          "hint": "entbinden",
+          "tags": {
+            "tense": "futur-proche",
+            "verbType": "regular"
+          },
+          "traps": [
+            {
+              "answers": [
+                "accouchera"
+              ],
+              "rule": "choix-futur"
+            }
+          ]
+        }
+      ],
+      "translation": "Schnell, ruf einen Krankenwagen! Meine Schwester ist schwanger und hat starke Wehen: Sie bekommt gleich ihr Kind!",
+      "vocab": [
+        "être enceinte"
+      ]
+    },
+    {
+      "id": "conj-139",
+      "text": "Baisse la voix, tu {0} le bébé !",
+      "gaps": [
+        {
+          "answers": [
+            "vas réveiller"
+          ],
+          "rule": "futur-proche",
+          "hint": "aufwecken",
+          "tags": {
+            "tense": "futur-proche",
+            "verbType": "regular"
+          },
+          "traps": [
+            {
+              "answers": [
+                "réveilleras"
+              ],
+              "rule": "choix-futur"
+            }
+          ]
+        }
+      ],
+      "translation": "Sprich leiser, du weckst noch das Baby auf!",
+      "vocab": [
+        "la voix"
+      ]
+    },
+    {
+      "id": "conj-140",
+      "text": "Recule, ce chien a l'air méchant, il te regarde bizarrement : il {0} !",
+      "gaps": [
+        {
+          "answers": [
+            "va mordre"
+          ],
+          "rule": "futur-proche",
+          "hint": "beißen",
+          "tags": {
+            "tense": "futur-proche",
+            "verbType": "irregular"
+          },
+          "traps": [
+            {
+              "answers": [
+                "mordra"
+              ],
+              "rule": "choix-futur"
+            }
+          ]
+        }
+      ],
+      "translation": "Geh zurück, dieser Hund sieht böse aus, er schaut dich komisch an: Er beißt gleich zu!",
+      "vocab": [
+        "méchant"
+      ]
+    },
+    {
+      "id": "conj-141",
+      "text": "Regarde l'arbitre : il lève déjà le bras, il {0} !",
+      "gaps": [
+        {
+          "answers": [
+            "va siffler"
+          ],
+          "rule": "futur-proche",
+          "hint": "pfeifen",
+          "tags": {
+            "tense": "futur-proche",
+            "verbType": "regular"
+          },
+          "traps": [
+            {
+              "answers": [
+                "sifflera"
+              ],
+              "rule": "choix-futur"
+            }
+          ]
+        }
+      ],
+      "translation": "Schau dir den Schiedsrichter an: Er hebt schon den Arm, er pfeift gleich!",
+      "vocab": [
+        "l'arbitre",
+        "le bras"
+      ]
+    },
+    {
+      "id": "conj-142",
+      "text": "Arrête de gonfler ce ballon, il est déjà énorme : il {0} !",
+      "gaps": [
+        {
+          "answers": [
+            "va éclater",
+            "va exploser",
+            "va péter"
+          ],
+          "rule": "futur-proche",
+          "hint": "platzen",
+          "tags": {
+            "tense": "futur-proche",
+            "verbType": "regular"
+          },
+          "traps": [
+            {
+              "answers": [
+                "éclatera",
+                "explosera",
+                "pétera",
+                "pètera"
+              ],
+              "rule": "choix-futur"
+            }
+          ]
+        }
+      ],
+      "translation": "Hör auf, diesen Ballon aufzublasen, er ist schon riesig: Er platzt gleich!"
+    },
+    {
+      "id": "conj-143",
+      "text": "Tiens bien l'échelle, s'il te plaît : je {0} !",
+      "gaps": [
+        {
+          "answers": [
+            "vais descendre"
+          ],
+          "rule": "futur-proche",
+          "hint": "heruntersteigen",
+          "tags": {
+            "tense": "futur-proche",
+            "verbType": "irregular"
+          },
+          "traps": [
+            {
+              "answers": [
+                "descendrai"
+              ],
+              "rule": "choix-futur"
+            }
+          ]
+        }
+      ],
+      "translation": "Halt bitte die Leiter gut fest: Ich steige jetzt herunter!",
+      "vocab": [
+        "l'échelle",
+        "descendre"
+      ]
+    },
+    {
+      "id": "conj-144",
+      "text": "Ne touche pas le four, il est encore chaud : tu {0} !",
+      "gaps": [
+        {
+          "answers": [
+            "vas te brûler"
+          ],
+          "rule": "futur-proche",
+          "hint": "sich verbrennen",
+          "tags": {
+            "tense": "futur-proche",
+            "verbType": "regular"
+          },
+          "traps": [
+            {
+              "answers": [
+                "te brûleras"
+              ],
+              "rule": "choix-futur"
+            }
+          ]
+        }
+      ],
+      "translation": "Fass den Ofen nicht an, er ist noch heiß: Du verbrennst dich!",
+      "vocab": [
+        "le four",
+        "toucher"
+      ]
+    },
+    {
+      "id": "conj-145",
+      "text": "Allez, les enfants, on éteint la lumière : vous êtes épuisés, vous {0} maintenant !",
+      "gaps": [
+        {
+          "answers": [
+            "allez dormir"
+          ],
+          "rule": "futur-proche",
+          "hint": "schlafen",
+          "tags": {
+            "tense": "futur-proche",
+            "verbType": "irregular"
+          },
+          "traps": [
+            {
+              "answers": [
+                "dormirez"
+              ],
+              "rule": "choix-futur"
+            }
+          ]
+        }
+      ],
+      "translation": "Los, Kinder, wir machen das Licht aus: Ihr seid völlig erschöpft, ihr schlaft jetzt!",
+      "vocab": [
+        "la lumière",
+        "épuisé"
+      ]
+    },
+    {
+      "id": "conj-146",
+      "text": "Tu es tout pâle, assieds-toi vite ! On dirait que tu {0}.",
+      "gaps": [
+        {
+          "answers": [
+            "vas t'évanouir",
+            "vas tomber dans les pommes",
+            "vas perdre connaissance"
+          ],
+          "rule": "futur-proche",
+          "hint": "ohnmächtig werden",
+          "tags": {
+            "tense": "futur-proche",
+            "verbType": "regular"
+          },
+          "traps": [
+            {
+              "answers": [
+                "t'évanouiras",
+                "tomberas dans les pommes",
+                "perdras connaissance"
+              ],
+              "rule": "choix-futur"
+            }
+          ]
+        }
+      ],
+      "translation": "Du bist ganz blass, setz dich schnell hin! Du siehst aus, als würdest du gleich ohnmächtig."
+    },
+    {
+      "id": "conj-147",
+      "text": "Passe-moi vite un mouchoir, je {0} !",
+      "gaps": [
+        {
+          "answers": [
+            "vais éternuer"
+          ],
+          "rule": "futur-proche",
+          "hint": "niesen",
+          "tags": {
+            "tense": "futur-proche",
+            "verbType": "regular"
+          },
+          "traps": [
+            {
+              "answers": [
+                "éternuerai"
+              ],
+              "rule": "choix-futur"
+            }
+          ]
+        }
+      ],
+      "translation": "Gib mir schnell ein Taschentuch, ich muss gleich niesen!"
+    },
+    {
+      "id": "conj-148",
+      "text": "Écoute, la clé tourne dans la serrure : les voleurs {0} !",
+      "gaps": [
+        {
+          "answers": [
+            "vont entrer",
+            "vont rentrer"
+          ],
+          "rule": "futur-proche",
+          "hint": "hereinkommen",
+          "tags": {
+            "tense": "futur-proche",
+            "verbType": "regular"
+          },
+          "traps": [
+            {
+              "answers": [
+                "entreront",
+                "rentreront"
+              ],
+              "rule": "choix-futur"
+            }
+          ]
+        }
+      ],
+      "translation": "Hör mal, der Schlüssel dreht sich im Schloss: Die Einbrecher kommen gleich herein!"
+    },
+    {
+      "id": "conj-149",
+      "text": "Vite, cachez-vous ! Papa est déjà sur le seuil, il {0} la porte !",
+      "gaps": [
+        {
+          "answers": [
+            "va ouvrir"
+          ],
+          "rule": "futur-proche",
+          "hint": "öffnen",
+          "tags": {
+            "tense": "futur-proche",
+            "verbType": "irregular"
+          },
+          "traps": [
+            {
+              "answers": [
+                "ouvrira"
+              ],
+              "rule": "choix-futur"
+            }
+          ]
+        }
+      ],
+      "translation": "Schnell, versteckt euch! Papa steht schon auf der Schwelle, er macht gleich die Tür auf!",
+      "vocab": [
+        "le seuil",
+        "la porte",
+        "cacher"
+      ]
+    },
+    {
+      "id": "conj-150",
+      "text": "Mince ! La batterie est à 1 % : mon ordinateur {0} !",
+      "gaps": [
+        {
+          "answers": [
+            "va s'éteindre"
+          ],
+          "rule": "futur-proche",
+          "hint": "ausgehen",
+          "tags": {
+            "tense": "futur-proche",
+            "verbType": "irregular"
+          },
+          "traps": [
+            {
+              "answers": [
+                "s'éteindra"
+              ],
+              "rule": "choix-futur"
+            }
+          ]
+        }
+      ],
+      "translation": "Verflixt! Der Akku ist bei 1 %: Mein Computer geht gleich aus!",
+      "vocab": [
+        "Mince !",
+        "l'ordinateur"
+      ]
+    },
+    {
+      "id": "conj-151",
+      "text": "Arrête tes blagues, je n'en peux plus, je {0} de rire !",
+      "gaps": [
+        {
+          "answers": [
+            "vais mourir"
+          ],
+          "rule": "futur-proche",
+          "hint": "sterben",
+          "tags": {
+            "tense": "futur-proche",
+            "verbType": "irregular"
+          },
+          "traps": [
+            {
+              "answers": [
+                "mourrai"
+              ],
+              "rule": "choix-futur"
+            }
+          ]
+        }
+      ],
+      "translation": "Hör auf mit deinen Witzen, ich kann nicht mehr, ich sterbe gleich vor Lachen!",
+      "vocab": [
+        "la blague"
+      ]
+    },
+    {
+      "id": "conj-152",
+      "text": "Mets-toi vite à droite, tu {0} la sortie !",
+      "gaps": [
+        {
+          "answers": [
+            "vas rater",
+            "vas louper",
+            "vas manquer"
+          ],
+          "rule": "futur-proche",
+          "hint": "verpassen",
+          "tags": {
+            "tense": "futur-proche",
+            "verbType": "regular"
+          },
+          "traps": [
+            {
+              "answers": [
+                "rateras",
+                "louperas",
+                "manqueras"
+              ],
+              "rule": "choix-futur"
+            }
+          ]
+        }
+      ],
+      "translation": "Ordne dich schnell rechts ein, du verpasst gleich die Ausfahrt!",
+      "vocab": [
+        "louper qc.",
+        "manquer"
+      ]
+    },
+    {
+      "id": "conj-153",
+      "text": "Les pompiers crient : « Reculez, le toit {0} ! »",
+      "gaps": [
+        {
+          "answers": [
+            "va s'effondrer",
+            "va s'écrouler"
+          ],
+          "rule": "futur-proche",
+          "hint": "einstürzen",
+          "tags": {
+            "tense": "futur-proche",
+            "verbType": "regular"
+          },
+          "traps": [
+            {
+              "answers": [
+                "s'effondrera",
+                "s'écroulera"
+              ],
+              "rule": "choix-futur"
+            }
+          ]
+        }
+      ],
+      "translation": "Die Feuerwehrleute rufen: „Gehen Sie zurück, das Dach stürzt gleich ein!“",
+      "vocab": [
+        "les pompiers",
+        "le toit"
+      ]
+    },
+    {
+      "id": "conj-154",
+      "text": "Regarde le visage du bébé : il {0} !",
+      "gaps": [
+        {
+          "answers": [
+            "va pleurer"
+          ],
+          "rule": "futur-proche",
+          "hint": "weinen",
+          "tags": {
+            "tense": "futur-proche",
+            "verbType": "regular"
+          },
+          "traps": [
+            {
+              "answers": [
+                "pleurera"
+              ],
+              "rule": "choix-futur"
+            }
+          ]
+        }
+      ],
+      "translation": "Schau dir das Gesicht des Babys an: Es fängt gleich an zu weinen!",
+      "vocab": [
+        "le visage",
+        "Pleurer"
+      ]
+    },
+    {
+      "id": "conj-155",
+      "text": "Attention, il prend son élan au bord de la piscine : il {0} !",
+      "gaps": [
+        {
+          "answers": [
+            "va sauter",
+            "va plonger"
+          ],
+          "rule": "futur-proche",
+          "hint": "springen",
+          "tags": {
+            "tense": "futur-proche",
+            "verbType": "regular"
+          },
+          "traps": [
+            {
+              "answers": [
+                "sautera",
+                "plongera"
+              ],
+              "rule": "choix-futur"
+            }
+          ]
+        }
+      ],
+      "translation": "Vorsicht, er nimmt am Beckenrand Anlauf: Er springt gleich!",
+      "vocab": [
+        "l'élan",
+        "sauter"
+      ]
+    },
+    {
+      "id": "conj-156",
+      "text": "Démarre, le feu est vert : les autres {0} !",
+      "gaps": [
+        {
+          "answers": [
+            "vont klaxonner"
+          ],
+          "rule": "futur-proche",
+          "hint": "hupen",
+          "tags": {
+            "tense": "futur-proche",
+            "verbType": "regular"
+          },
+          "traps": [
+            {
+              "answers": [
+                "klaxonneront"
+              ],
+              "rule": "choix-futur"
+            }
+          ]
+        }
+      ],
+      "translation": "Fahr los, es ist grün: Die anderen hupen gleich!"
+    },
+    {
+      "id": "conj-157",
+      "text": "Change de sujet, ta mère est déjà toute rouge : elle {0} !",
+      "gaps": [
+        {
+          "answers": [
+            "va exploser"
+          ],
+          "rule": "futur-proche",
+          "hint": "explodieren",
+          "tags": {
+            "tense": "futur-proche",
+            "verbType": "regular"
+          },
+          "traps": [
+            {
+              "answers": [
+                "explosera"
+              ],
+              "rule": "choix-futur"
+            }
+          ]
+        }
+      ],
+      "translation": "Wechsle das Thema, deine Mutter ist schon ganz rot: Sie explodiert gleich!"
+    },
+    {
+      "id": "conj-158",
+      "text": "Vite, une serviette ! Le chien sort du bain, il {0} !",
+      "gaps": [
+        {
+          "answers": [
+            "va se secouer",
+            "va s'ébrouer"
+          ],
+          "rule": "futur-proche",
+          "hint": "sich schütteln",
+          "tags": {
+            "tense": "futur-proche",
+            "verbType": "regular"
+          },
+          "traps": [
+            {
+              "answers": [
+                "se secouera",
+                "s'ébrouera"
+              ],
+              "rule": "choix-futur"
+            }
+          ]
+        }
+      ],
+      "translation": "Schnell, ein Handtuch! Der Hund kommt aus der Badewanne, er schüttelt sich gleich!",
+      "vocab": [
+        "la serviette"
+      ]
+    },
+    {
+      "id": "conj-159",
+      "text": "Bon, tout le monde est là ? Alors asseyez-vous, nous {0} la séance.",
+      "gaps": [
+        {
+          "answers": [
+            "allons commencer",
+            "allons débuter",
+            "allons démarrer"
+          ],
+          "rule": "futur-proche",
+          "hint": "beginnen",
+          "tags": {
+            "tense": "futur-proche",
+            "verbType": "irregular"
+          },
+          "traps": [
+            {
+              "answers": [
+                "commencerons",
+                "débuterons",
+                "démarrerons"
+              ],
+              "rule": "choix-futur"
+            }
+          ]
+        }
+      ],
+      "translation": "Gut, sind alle da? Dann setzen Sie sich, wir beginnen jetzt mit der Sitzung.",
+      "vocab": [
+        "la séance"
+      ]
+    },
+    {
+      "id": "conj-160",
+      "text": "J'ai des nausées : vite, un sac, je {0} !",
+      "gaps": [
+        {
+          "answers": [
+            "vais vomir"
+          ],
+          "rule": "futur-proche",
+          "hint": "sich übergeben",
+          "tags": {
+            "tense": "futur-proche",
+            "verbType": "regular"
+          },
+          "traps": [
+            {
+              "answers": [
+                "vomirai"
+              ],
+              "rule": "choix-futur"
+            }
+          ]
+        }
+      ],
+      "translation": "Mir ist übel: Schnell, eine Tüte, ich muss mich gleich übergeben!",
+      "vocab": [
+        "avoir des nausées"
+      ]
+    },
+    {
+      "id": "conj-161",
+      "text": "Regarde, le rideau bouge : les acteurs {0} en scène !",
+      "gaps": [
+        {
+          "answers": [
+            "vont entrer"
+          ],
+          "rule": "futur-proche",
+          "hint": "auftreten",
+          "tags": {
+            "tense": "futur-proche",
+            "verbType": "regular"
+          },
+          "traps": [
+            {
+              "answers": [
+                "entreront"
+              ],
+              "rule": "choix-futur"
+            }
+          ]
+        }
+      ],
+      "translation": "Schau, der Vorhang bewegt sich: Die Schauspieler treten gleich auf!",
+      "vocab": [
+        "le rideau",
+        "bouger"
+      ]
+    }
+  ]
+}

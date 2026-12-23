@@ -1,7 +1,7 @@
 {
   "id": "conjugation",
   "title": "Conjugaison",
-  "description": "Présent, passé composé et imparfait",
+  "description": "Présent, passé composé, imparfait, futur et conditionnel",
   "filters": [
     {
       "id": "tense",
@@ -18,6 +18,18 @@
         {
           "id": "imparfait",
           "label": "Imparfait", "gapLabel": "passé", "gapNote": "Passé : choisis entre passé composé et imparfait."
+        },
+        {
+          "id": "futur-proche",
+          "label": "Futur proche", "gapLabel": "futur", "gapNote": "Futur : choisis entre futur proche et futur simple."
+        },
+        {
+          "id": "futur-simple",
+          "label": "Futur simple", "gapLabel": "futur", "gapNote": "Futur : choisis entre futur proche et futur simple."
+        },
+        {
+          "id": "conditionnel-present",
+          "label": "Conditionnel présent", "gapLabel": "conditionnel"
         }
       ]
     },
@@ -156,6 +168,105 @@
       "explanation": {
         "fr": "Le passé composé raconte les événements : une action terminée, ponctuelle ou qui fait avancer l'histoire (hier soir, soudain, un jour, puis, pendant deux heures). L'imparfait décrit le décor : situation, état, description, habitude, ou action en cours interrompue par une autre (quand j'étais petit, autrefois, tous les samedis, pendant que).",
         "de": "Das passé composé erzählt Ereignisse: abgeschlossene, einmalige Handlungen, die die Geschichte voranbringen (hier soir, soudain, un jour, puis, pendant deux heures). Das imparfait beschreibt den Hintergrund: Situation, Zustand, Beschreibung, Gewohnheit oder eine laufende Handlung, die von einer anderen unterbrochen wird (quand j'étais petit, autrefois, tous les samedis, pendant que)."
+      }
+    },
+    {
+      "id": "futur-proche",
+      "label": {
+        "fr": "Futur proche : formation",
+        "de": "Futur proche: Bildung"
+      },
+      "explanation": {
+        "fr": "aller au présent + infinitif : je vais partir, tu vas tomber, il va pleuvoir, nous allons manger, vous allez voir, ils vont arriver. Avec un verbe pronominal, le pronom se place devant l'infinitif et s'accorde avec le sujet : je vais me lever, elle va se lever.",
+        "de": "aller im Präsens + Infinitiv: je vais partir, tu vas tomber, il va pleuvoir, nous allons manger, vous allez voir, ils vont arriver. Bei reflexiven Verben steht das Pronomen vor dem Infinitiv und richtet sich nach dem Subjekt: je vais me lever, elle va se lever."
+      }
+    },
+    {
+      "id": "futur-simple-reg",
+      "label": {
+        "fr": "Futur simple : formation",
+        "de": "Futur simple: Bildung"
+      },
+      "explanation": {
+        "fr": "Infinitif + -ai, -as, -a, -ons, -ez, -ont : je parlerai, tu finiras, ils partiront. Les verbes en -re perdent le e : prendre → je prendrai, mettre → je mettrai. Les terminaisons ressemblent à avoir au présent (seulement -ons et -ez avec nous et vous) et sont les mêmes pour tous les verbes.",
+        "de": "Infinitiv + -ai, -as, -a, -ons, -ez, -ont: je parlerai, tu finiras, ils partiront. Verben auf -re verlieren das e: prendre → je prendrai, mettre → je mettrai. Die Endungen entsprechen avoir im Präsens (avons und avez nur als -ons, -ez) und gelten ausnahmslos."
+      }
+    },
+    {
+      "id": "futur-simple-orth",
+      "label": {
+        "fr": "Futur simple : -er avec changement d'orthographe",
+        "de": "Futur simple: -er-Verben mit Schreibänderung"
+      },
+      "explanation": {
+        "fr": "Le changement du présent se retrouve à toutes les personnes, même avec nous et vous : acheter → j'achèterai, se lever → il se lèvera, appeler → nous appellerons, jeter → je jetterai, nettoyer → vous nettoierez, payer → je paierai (ou payerai). Préférer et répéter gardent é (je répéterai) ; l'orthographe de 1990 admet aussi è. Manger et commencer sont réguliers : je mangerai, je commencerai.",
+        "de": "Die Schreibänderung aus dem Präsens gilt hier für alle Personen, auch für nous und vous: acheter → j'achèterai, se lever → il se lèvera, appeler → nous appellerons, jeter → je jetterai, nettoyer → vous nettoierez, payer → je paierai (oder payerai). Préférer und répéter behalten é (je répéterai); nach der Reform von 1990 geht auch è. Manger und commencer sind regelmäßig: je mangerai, je commencerai."
+      }
+    },
+    {
+      "id": "futur-simple-irr",
+      "label": {
+        "fr": "Futur simple : radicaux irréguliers",
+        "de": "Futur simple: unregelmäßige Stämme"
+      },
+      "explanation": {
+        "fr": "Les terminaisons sont régulières, seul le radical change : être → ser-, avoir → aur-, aller → ir-, faire → fer-, pouvoir → pourr-, vouloir → voudr-, devoir → devr-, savoir → saur-, voir → verr-, envoyer → enverr-, venir → viendr-, tenir → tiendr-, recevoir → recevr-, falloir → il faudra, pleuvoir → il pleuvra.",
+        "de": "Die Endungen sind regelmäßig, nur der Stamm ändert sich: être → ser-, avoir → aur-, aller → ir-, faire → fer-, pouvoir → pourr-, vouloir → voudr-, devoir → devr-, savoir → saur-, voir → verr-, envoyer → enverr-, venir → viendr-, tenir → tiendr-, recevoir → recevr-, falloir → il faudra, pleuvoir → il pleuvra."
+      }
+    },
+    {
+      "id": "choix-futur",
+      "label": {
+        "fr": "Futur proche ou futur simple ?",
+        "de": "Futur proche oder futur simple?"
+      },
+      "explanation": {
+        "fr": "Le futur proche annonce ce qui est sur le point d'arriver ou ce qu'on voit déjà venir (attention, regarde, vite) : Attention, tu vas tomber ! Le futur simple s'emploie après quand, dès que, lorsque et tant que, et convient aux promesses, aux annonces officielles et à l'avenir lointain : Appelle-moi quand tu arriveras. Souvent, les deux sont possibles. La place des mots aide aussi : avec le futur proche, ne … pas entoure aller et le pronom suit aller (je ne vais pas l'oublier) ; avec le futur simple, tout entoure ou précède le verbe (je ne l'oublierai pas).",
+        "de": "Das futur proche kündigt an, was unmittelbar bevorsteht oder sich schon abzeichnet (attention, regarde, vite): Attention, tu vas tomber ! Das futur simple steht nach quand, dès que, lorsque und tant que und passt zu Versprechen, offiziellen Ankündigungen und ferner Zukunft: Appelle-moi quand tu arriveras. Oft geht beides. Auch die Wortstellung hilft: Beim futur proche umschließt ne … pas die Form von aller und das Pronomen folgt danach (je ne vais pas l'oublier); beim futur simple steht das Pronomen vor dem Verb und ne … pas umschließt beides (je ne l'oublierai pas)."
+      }
+    },
+    {
+      "id": "conditionnel-reg",
+      "label": {
+        "fr": "Conditionnel présent : formation",
+        "de": "Conditionnel présent: Bildung"
+      },
+      "explanation": {
+        "fr": "Radical du futur + terminaisons de l'imparfait -ais, -ais, -ait, -ions, -iez, -aient : je parlerais, tu finirais, il prendrait, nous achèterions. On l'emploie pour un conseil (à ta place, je refuserais), un souhait, une demande polie, une information non confirmée ou le futur vu du passé (il a dit qu'il appellerait).",
+        "de": "Futurstamm + Endungen des imparfait -ais, -ais, -ait, -ions, -iez, -aient: je parlerais, tu finirais, il prendrait, nous achèterions. Man braucht es für Ratschläge (à ta place, je refuserais), Wünsche, höfliche Bitten, unbestätigte Nachrichten und die Zukunft aus Sicht der Vergangenheit (il a dit qu'il appellerait)."
+      }
+    },
+    {
+      "id": "conditionnel-irr",
+      "label": {
+        "fr": "Conditionnel présent : radicaux irréguliers",
+        "de": "Conditionnel présent: unregelmäßige Stämme"
+      },
+      "explanation": {
+        "fr": "Mêmes radicaux irréguliers qu'au futur, avec les terminaisons de l'imparfait : je serais, tu aurais, il irait, nous ferions, vous pourriez, ils voudraient, je devrais, je saurais, je verrais, je viendrais, il faudrait, il vaudrait mieux.",
+        "de": "Dieselben unregelmäßigen Stämme wie im Futur, mit den Endungen des imparfait: je serais, tu aurais, il irait, nous ferions, vous pourriez, ils voudraient, je devrais, je saurais, je verrais, je viendrais, il faudrait, il vaudrait mieux."
+      }
+    },
+    {
+      "id": "conditionnel-si",
+      "label": {
+        "fr": "Hypothèse : si + imparfait → conditionnel",
+        "de": "Hypothese: si + imparfait → conditionnel"
+      },
+      "explanation": {
+        "fr": "Pour une situation imaginaire ou peu probable : si + imparfait, puis conditionnel présent dans l'autre partie : Si j'avais le temps, je viendrais. Jamais de conditionnel juste après ce si. Avec si + présent, on emploie le futur : Si j'ai le temps, je viendrai.",
+        "de": "Für eine nur gedachte oder unwahrscheinliche Situation: si + imparfait, im anderen Satzteil conditionnel présent: Si j'avais le temps, je viendrais. Direkt nach diesem si steht nie das conditionnel (anders als deutsch „wenn ich hätte“). Nach si + présent folgt das Futur: Si j'ai le temps, je viendrai."
+      }
+    },
+    {
+      "id": "choix-futur-conditionnel",
+      "label": {
+        "fr": "Futur ou conditionnel ? (-rai / -rais)",
+        "de": "Futur oder conditionnel? (-rai / -rais)"
+      },
+      "explanation": {
+        "fr": "Même radical, terminaisons différentes : futur je viendrai, tu viendras, nous viendrons ; conditionnel je viendrais, tu viendrais, nous viendrions. Le futur annonce un fait prévu, le conditionnel exprime une hypothèse, un conseil, un souhait ou une demande polie. Pour vérifier avec je, remplace par tu : tu viendras → je viendrai, tu viendrais → je viendrais.",
+        "de": "Gleicher Stamm, andere Endungen: Futur je viendrai, tu viendras, nous viendrons; conditionnel je viendrais, tu viendrais, nous viendrions. Das Futur kündigt etwas Geplantes an (ich werde), das conditionnel drückt Hypothese, Rat, Wunsch oder höfliche Bitte aus (ich würde). Probe bei je: durch tu ersetzen: tu viendras → je viendrai, tu viendrais → je viendrais."
       }
     }
   ]

@@ -1,0 +1,961 @@
+{
+  "topic": "conjugation",
+  "exercises": [
+    {
+      "id": "conj-198",
+      "text": "Si je gagnais au loto, je {0} tout de suite.",
+      "gaps": [
+        {
+          "answers": [
+            "démissionnerais"
+          ],
+          "rule": "conditionnel-si",
+          "hint": "kündigen",
+          "tags": {
+            "tense": "conditionnel-present",
+            "verbType": "regular"
+          },
+          "traps": [
+            {
+              "answers": [
+                "démissionnerai"
+              ],
+              "rule": "choix-futur-conditionnel"
+            }
+          ]
+        }
+      ],
+      "translation": "Wenn ich im Lotto gewinnen würde, würde ich sofort kündigen.",
+      "vocab": [
+        "démissionner",
+        "tout de suite"
+      ]
+    },
+    {
+      "id": "conj-199",
+      "text": "Si nous avions un potager, nous {0} moins de légumes au marché.",
+      "gaps": [
+        {
+          "answers": [
+            "achèterions"
+          ],
+          "rule": "conditionnel-si",
+          "hint": "kaufen",
+          "tags": {
+            "tense": "conditionnel-present",
+            "verbType": "irregular"
+          },
+          "traps": [
+            {
+              "answers": [
+                "achèterons"
+              ],
+              "rule": "choix-futur-conditionnel"
+            }
+          ]
+        }
+      ],
+      "translation": "Wenn wir einen Gemüsegarten hätten, würden wir weniger Gemüse auf dem Markt kaufen.",
+      "vocab": [
+        "le potager"
+      ]
+    },
+    {
+      "id": "conj-200",
+      "text": "S'il faisait moins froid, on {0} dehors.",
+      "gaps": [
+        {
+          "answers": [
+            "mangerait"
+          ],
+          "rule": "conditionnel-si",
+          "hint": "essen",
+          "tags": {
+            "tense": "conditionnel-present",
+            "verbType": "irregular"
+          },
+          "traps": [
+            {
+              "answers": [
+                "mangera"
+              ],
+              "rule": "choix-futur-conditionnel"
+            }
+          ]
+        }
+      ],
+      "translation": "Wenn es weniger kalt wäre, würden wir draußen essen."
+    },
+    {
+      "id": "conj-201",
+      "text": "Si tu te couchais plus tôt, tu {0} moins épuisé.",
+      "gaps": [
+        {
+          "answers": [
+            "serais"
+          ],
+          "rule": "conditionnel-si",
+          "hint": "sein",
+          "tags": {
+            "tense": "conditionnel-present",
+            "verbType": "irregular"
+          },
+          "traps": [
+            {
+              "answers": [
+                "seras"
+              ],
+              "rule": "choix-futur-conditionnel"
+            }
+          ]
+        }
+      ],
+      "translation": "Wenn du früher ins Bett gehen würdest, wärst du weniger erschöpft.",
+      "vocab": [
+        "épuisé",
+        "tôt"
+      ]
+    },
+    {
+      "id": "conj-202",
+      "text": "Si les trains étaient plus fiables, les gens {0} moins souvent la voiture.",
+      "gaps": [
+        {
+          "answers": [
+            "prendraient"
+          ],
+          "rule": "conditionnel-si",
+          "hint": "nehmen",
+          "tags": {
+            "tense": "conditionnel-present",
+            "verbType": "irregular"
+          },
+          "traps": [
+            {
+              "answers": [
+                "prendront"
+              ],
+              "rule": "choix-futur-conditionnel"
+            }
+          ]
+        }
+      ],
+      "translation": "Wenn die Züge zuverlässiger wären, würden die Leute seltener das Auto nehmen.",
+      "vocab": [
+        "fiable",
+        "les gens"
+      ]
+    },
+    {
+      "id": "conj-203",
+      "text": "Si vous habitiez plus près, nous {0} nous voir plus souvent.",
+      "gaps": [
+        {
+          "answers": [
+            "pourrions"
+          ],
+          "rule": "conditionnel-si",
+          "hint": "können",
+          "tags": {
+            "tense": "conditionnel-present",
+            "verbType": "irregular"
+          },
+          "traps": [
+            {
+              "answers": [
+                "pourrons"
+              ],
+              "rule": "choix-futur-conditionnel"
+            }
+          ]
+        }
+      ],
+      "translation": "Wenn ihr näher wohnen würdet, könnten wir uns öfter sehen.",
+      "vocab": [
+        "souvent"
+      ]
+    },
+    {
+      "id": "conj-204",
+      "text": "Que {0}-tu si tu trouvais un portefeuille dans la rue ?",
+      "gaps": [
+        {
+          "answers": [
+            "ferais"
+          ],
+          "rule": "conditionnel-si",
+          "hint": "machen",
+          "tags": {
+            "tense": "conditionnel-present",
+            "verbType": "irregular"
+          },
+          "traps": [
+            {
+              "answers": [
+                "feras"
+              ],
+              "rule": "choix-futur-conditionnel"
+            }
+          ]
+        }
+      ],
+      "translation": "Was würdest du tun, wenn du auf der Straße einen Geldbeutel finden würdest?"
+    },
+    {
+      "id": "conj-205",
+      "text": "S'il y avait moins de bruit dans la rue, je {0} beaucoup mieux.",
+      "gaps": [
+        {
+          "answers": [
+            "dormirais"
+          ],
+          "rule": "conditionnel-si",
+          "hint": "schlafen",
+          "tags": {
+            "tense": "conditionnel-present",
+            "verbType": "irregular"
+          },
+          "traps": [
+            {
+              "answers": [
+                "dormirai"
+              ],
+              "rule": "choix-futur-conditionnel"
+            }
+          ]
+        }
+      ],
+      "translation": "Wenn auf der Straße weniger Lärm wäre, würde ich viel besser schlafen.",
+      "vocab": [
+        "le bruit"
+      ]
+    },
+    {
+      "id": "conj-206",
+      "text": "Même si on me payait, je ne {0} pas cette soupe !",
+      "gaps": [
+        {
+          "answers": [
+            "mangerais"
+          ],
+          "rule": "conditionnel-si",
+          "hint": "essen",
+          "tags": {
+            "tense": "conditionnel-present",
+            "verbType": "irregular"
+          },
+          "traps": [
+            {
+              "answers": [
+                "mangerai"
+              ],
+              "rule": "choix-futur-conditionnel"
+            }
+          ]
+        }
+      ],
+      "translation": "Selbst wenn man mich dafür bezahlen würde, würde ich diese Suppe nicht essen!"
+    },
+    {
+      "id": "conj-207",
+      "text": "Si j'étais à ta place, je {0} ce contrat le plus vite possible.",
+      "gaps": [
+        {
+          "answers": [
+            "résilierais"
+          ],
+          "rule": "conditionnel-si",
+          "hint": "kündigen (Vertrag)",
+          "tags": {
+            "tense": "conditionnel-present",
+            "verbType": "regular"
+          },
+          "traps": [
+            {
+              "answers": [
+                "résilierai"
+              ],
+              "rule": "choix-futur-conditionnel"
+            }
+          ]
+        }
+      ],
+      "translation": "Wenn ich an deiner Stelle wäre, würde ich diesen Vertrag so schnell wie möglich kündigen.",
+      "vocab": [
+        "résilier qc."
+      ]
+    },
+    {
+      "id": "conj-208",
+      "text": "Bonjour, je {0} un café et un croissant, s'il vous plaît.",
+      "gaps": [
+        {
+          "answers": [
+            "voudrais"
+          ],
+          "rule": "conditionnel-irr",
+          "hint": "wollen",
+          "tags": {
+            "tense": "conditionnel-present",
+            "verbType": "irregular"
+          },
+          "traps": [
+            {
+              "answers": [
+                "voudrai"
+              ],
+              "rule": "choix-futur-conditionnel"
+            }
+          ]
+        }
+      ],
+      "translation": "Guten Tag, ich hätte gern einen Kaffee und ein Croissant, bitte."
+    },
+    {
+      "id": "conj-209",
+      "text": "Excusez-moi, {0}-vous parler plus lentement, s'il vous plaît ?",
+      "gaps": [
+        {
+          "answers": [
+            "pourriez"
+          ],
+          "rule": "conditionnel-irr",
+          "hint": "können",
+          "tags": {
+            "tense": "conditionnel-present",
+            "verbType": "irregular"
+          },
+          "traps": [
+            {
+              "answers": [
+                "pourrez"
+              ],
+              "rule": "choix-futur-conditionnel"
+            }
+          ]
+        }
+      ],
+      "translation": "Entschuldigung, könnten Sie bitte langsamer sprechen?"
+    },
+    {
+      "id": "conj-210",
+      "text": "Tu {0} te reposer un peu, tu as l'air surmené.",
+      "gaps": [
+        {
+          "answers": [
+            "devrais"
+          ],
+          "rule": "conditionnel-irr",
+          "hint": "sollen",
+          "tags": {
+            "tense": "conditionnel-present",
+            "verbType": "irregular"
+          },
+          "traps": [
+            {
+              "answers": [
+                "devras"
+              ],
+              "rule": "choix-futur-conditionnel"
+            }
+          ]
+        }
+      ],
+      "translation": "Du solltest dich ein bisschen ausruhen, du siehst überarbeitet aus.",
+      "vocab": [
+        "se reposer",
+        "surmené"
+      ]
+    },
+    {
+      "id": "conj-211",
+      "text": "Les freins sont usés : il {0} les changer avant de partir.",
+      "gaps": [
+        {
+          "answers": [
+            "faudrait",
+            "devrait"
+          ],
+          "rule": "conditionnel-irr",
+          "hint": "müssen",
+          "tags": {
+            "tense": "conditionnel-present",
+            "verbType": "irregular"
+          },
+          "traps": [
+            {
+              "answers": [
+                "faudra",
+                "devra"
+              ],
+              "rule": "choix-futur-conditionnel"
+            }
+          ]
+        }
+      ],
+      "translation": "Die Bremsen sind abgenutzt: Man müsste sie vor der Abfahrt wechseln.",
+      "vocab": [
+        "les freins"
+      ]
+    },
+    {
+      "id": "conj-212",
+      "text": "Selon un journal, mais rien n'est confirmé, le ministre {0} malade depuis des mois.",
+      "gaps": [
+        {
+          "answers": [
+            "serait"
+          ],
+          "rule": "conditionnel-irr",
+          "hint": "sein",
+          "tags": {
+            "tense": "conditionnel-present",
+            "verbType": "irregular"
+          },
+          "traps": [
+            {
+              "answers": [
+                "sera"
+              ],
+              "rule": "choix-futur-conditionnel"
+            }
+          ]
+        }
+      ],
+      "translation": "Laut einer Zeitung, aber bestätigt ist nichts, soll der Minister seit Monaten krank sein."
+    },
+    {
+      "id": "conj-213",
+      "text": "D'après les premières informations, il y {0} une dizaine de blessés.",
+      "gaps": [
+        {
+          "answers": [
+            "aurait"
+          ],
+          "rule": "conditionnel-irr",
+          "hint": "haben",
+          "tags": {
+            "tense": "conditionnel-present",
+            "verbType": "irregular"
+          },
+          "traps": [
+            {
+              "answers": [
+                "aura"
+              ],
+              "rule": "choix-futur-conditionnel"
+            }
+          ]
+        }
+      ],
+      "translation": "Ersten Informationen zufolge soll es etwa zehn Verletzte geben.",
+      "vocab": [
+        "une dizaine"
+      ]
+    },
+    {
+      "id": "conj-214",
+      "text": "Hier, le plombier m'a promis qu'il {0} ce matin, mais je l'attends toujours.",
+      "gaps": [
+        {
+          "answers": [
+            "viendrait"
+          ],
+          "rule": "conditionnel-irr",
+          "hint": "kommen",
+          "tags": {
+            "tense": "conditionnel-present",
+            "verbType": "irregular"
+          },
+          "traps": [
+            {
+              "answers": [
+                "viendra"
+              ],
+              "rule": "choix-futur-conditionnel"
+            }
+          ]
+        }
+      ],
+      "translation": "Gestern hat mir der Klempner versprochen, dass er heute Morgen kommt, aber ich warte immer noch auf ihn.",
+      "vocab": [
+        "promettre"
+      ]
+    },
+    {
+      "id": "conj-215",
+      "text": "Dès le début, nous savions que vous ne {0} pas finir à temps.",
+      "gaps": [
+        {
+          "answers": [
+            "pourriez"
+          ],
+          "rule": "conditionnel-irr",
+          "hint": "können",
+          "tags": {
+            "tense": "conditionnel-present",
+            "verbType": "irregular"
+          },
+          "traps": [
+            {
+              "answers": [
+                "pourrez"
+              ],
+              "rule": "choix-futur-conditionnel"
+            }
+          ]
+        }
+      ],
+      "translation": "Wir wussten von Anfang an, dass ihr nicht rechtzeitig fertig werden könntet.",
+      "vocab": [
+        "le début"
+      ]
+    },
+    {
+      "id": "conj-216",
+      "text": "L'année dernière, mes parents ont décidé qu'ils {0} vivre au Portugal après leur retraite.",
+      "gaps": [
+        {
+          "answers": [
+            "iraient",
+            "partiraient"
+          ],
+          "rule": "conditionnel-irr",
+          "hint": "gehen",
+          "tags": {
+            "tense": "conditionnel-present",
+            "verbType": "irregular"
+          },
+          "traps": [
+            {
+              "answers": [
+                "iront",
+                "partiront"
+              ],
+              "rule": "choix-futur-conditionnel"
+            }
+          ]
+        }
+      ],
+      "translation": "Letztes Jahr haben meine Eltern beschlossen, dass sie nach ihrer Pensionierung nach Portugal gehen, um dort zu leben."
+    },
+    {
+      "id": "conj-217",
+      "text": "Est-ce que ça te {0} plaisir de venir au concert avec nous ?",
+      "gaps": [
+        {
+          "answers": [
+            "ferait"
+          ],
+          "rule": "conditionnel-irr",
+          "hint": "machen",
+          "tags": {
+            "tense": "conditionnel-present",
+            "verbType": "irregular"
+          },
+          "traps": [
+            {
+              "answers": [
+                "fera"
+              ],
+              "rule": "choix-futur-conditionnel"
+            }
+          ]
+        }
+      ],
+      "translation": "Würde es dir Freude machen, mit uns ins Konzert zu kommen?"
+    },
+    {
+      "id": "conj-218",
+      "text": "À mon avis, il {0} mieux partir maintenant, avant les bouchons.",
+      "gaps": [
+        {
+          "answers": [
+            "vaudrait"
+          ],
+          "rule": "conditionnel-irr",
+          "hint": "besser sein (valoir mieux)",
+          "tags": {
+            "tense": "conditionnel-present",
+            "verbType": "irregular"
+          },
+          "traps": [
+            {
+              "answers": [
+                "vaudra"
+              ],
+              "rule": "choix-futur-conditionnel"
+            }
+          ]
+        }
+      ],
+      "translation": "Meiner Meinung nach wäre es besser, jetzt loszufahren, vor den Staus.",
+      "vocab": [
+        "à mon avis",
+        "le bouchon"
+      ]
+    },
+    {
+      "id": "conj-219",
+      "text": "Les enfants {0} tellement avoir un chien, mais notre appartement est trop petit.",
+      "gaps": [
+        {
+          "answers": [
+            "voudraient",
+            "aimeraient"
+          ],
+          "rule": "conditionnel-irr",
+          "hint": "wollen",
+          "tags": {
+            "tense": "conditionnel-present",
+            "verbType": "irregular"
+          },
+          "traps": [
+            {
+              "answers": [
+                "voudront",
+                "aimeront"
+              ],
+              "rule": "choix-futur-conditionnel"
+            }
+          ]
+        }
+      ],
+      "translation": "Die Kinder hätten so gern einen Hund, aber unsere Wohnung ist zu klein.",
+      "vocab": [
+        "tellement"
+      ]
+    },
+    {
+      "id": "conj-220",
+      "text": "Bonsoir, nous {0} réserver une table pour quatre, s'il vous plaît.",
+      "gaps": [
+        {
+          "answers": [
+            "aimerions",
+            "voudrions",
+            "souhaiterions"
+          ],
+          "rule": "conditionnel-reg",
+          "hint": "mögen",
+          "tags": {
+            "tense": "conditionnel-present",
+            "verbType": "regular"
+          },
+          "traps": [
+            {
+              "answers": [
+                "aimerons",
+                "voudrons",
+                "souhaiterons"
+              ],
+              "rule": "choix-futur-conditionnel"
+            }
+          ]
+        }
+      ],
+      "translation": "Guten Abend, wir würden gern einen Tisch für vier Personen reservieren, bitte."
+    },
+    {
+      "id": "conj-221",
+      "text": "À ta place, je {0} cette offre : le salaire est beaucoup trop bas.",
+      "gaps": [
+        {
+          "answers": [
+            "refuserais",
+            "déclinerais",
+            "rejetterais"
+          ],
+          "rule": "conditionnel-reg",
+          "hint": "ablehnen",
+          "tags": {
+            "tense": "conditionnel-present",
+            "verbType": "regular"
+          },
+          "traps": [
+            {
+              "answers": [
+                "refuserai",
+                "déclinerai",
+                "rejetterai"
+              ],
+              "rule": "choix-futur-conditionnel"
+            }
+          ]
+        }
+      ],
+      "translation": "An deiner Stelle würde ich dieses Angebot ablehnen: Das Gehalt ist viel zu niedrig.",
+      "vocab": [
+        "refuser"
+      ]
+    },
+    {
+      "id": "conj-222",
+      "text": "Mardi, la secrétaire a dit qu'elle nous {0} le lendemain, mais le téléphone n'a pas sonné.",
+      "gaps": [
+        {
+          "answers": [
+            "rappellerait"
+          ],
+          "rule": "conditionnel-reg",
+          "hint": "zurückrufen",
+          "tags": {
+            "tense": "conditionnel-present",
+            "verbType": "irregular"
+          },
+          "traps": [
+            {
+              "answers": [
+                "rappellera"
+              ],
+              "rule": "choix-futur-conditionnel"
+            }
+          ]
+        }
+      ],
+      "translation": "Am Dienstag hat die Sekretärin gesagt, dass sie uns am nächsten Tag zurückruft, aber das Telefon hat nicht geklingelt.",
+      "vocab": [
+        "le lendemain"
+      ]
+    },
+    {
+      "id": "conj-223",
+      "text": "Selon une rumeur, l'entreprise {0} bientôt la moitié des salariés.",
+      "gaps": [
+        {
+          "answers": [
+            "licencierait",
+            "renverrait",
+            "virerait"
+          ],
+          "rule": "conditionnel-reg",
+          "hint": "entlassen",
+          "tags": {
+            "tense": "conditionnel-present",
+            "verbType": "regular"
+          },
+          "traps": [
+            {
+              "answers": [
+                "licenciera",
+                "renverra",
+                "virera"
+              ],
+              "rule": "choix-futur-conditionnel"
+            }
+          ]
+        }
+      ],
+      "translation": "Einem Gerücht zufolge soll die Firma bald die Hälfte der Angestellten entlassen.",
+      "vocab": [
+        "licencier qn.",
+        "la moitié",
+        "le salarié",
+        "l'entreprise"
+      ]
+    },
+    {
+      "id": "conj-224",
+      "text": "L'an dernier, il nous a juré qu'il {0} ses dettes avant Noël, mais on attend encore.",
+      "gaps": [
+        {
+          "answers": [
+            "rembourserait"
+          ],
+          "rule": "conditionnel-reg",
+          "hint": "zurückzahlen",
+          "tags": {
+            "tense": "conditionnel-present",
+            "verbType": "regular"
+          },
+          "traps": [
+            {
+              "answers": [
+                "remboursera"
+              ],
+              "rule": "choix-futur-conditionnel"
+            }
+          ]
+        }
+      ],
+      "translation": "Letztes Jahr hat er uns geschworen, dass er seine Schulden vor Weihnachten zurückzahlt, aber wir warten immer noch.",
+      "vocab": [
+        "rembourser",
+        "la dette"
+      ]
+    },
+    {
+      "id": "conj-225",
+      "text": "Bravo ! Je savais bien que tu {0} une solution.",
+      "gaps": [
+        {
+          "answers": [
+            "trouverais"
+          ],
+          "rule": "conditionnel-reg",
+          "hint": "finden",
+          "tags": {
+            "tense": "conditionnel-present",
+            "verbType": "regular"
+          },
+          "traps": [
+            {
+              "answers": [
+                "trouveras"
+              ],
+              "rule": "choix-futur-conditionnel"
+            }
+          ]
+        }
+      ],
+      "translation": "Bravo! Ich wusste doch, dass du eine Lösung finden würdest."
+    },
+    {
+      "id": "conj-226",
+      "text": "Franchement, je ne {0} pas ma vie pour une photo, même très belle.",
+      "gaps": [
+        {
+          "answers": [
+            "risquerais"
+          ],
+          "rule": "conditionnel-reg",
+          "hint": "riskieren",
+          "tags": {
+            "tense": "conditionnel-present",
+            "verbType": "regular"
+          },
+          "traps": [
+            {
+              "answers": [
+                "risquerai"
+              ],
+              "rule": "choix-futur-conditionnel"
+            }
+          ]
+        }
+      ],
+      "translation": "Ehrlich gesagt würde ich mein Leben nicht für ein Foto riskieren, auch nicht für ein sehr schönes.",
+      "vocab": [
+        "franchement"
+      ]
+    },
+    {
+      "id": "conj-227",
+      "text": "Est-ce que vous m'{0} à porter cette valise, s'il vous plaît ? Elle est trop lourde pour moi.",
+      "gaps": [
+        {
+          "answers": [
+            "aideriez"
+          ],
+          "rule": "conditionnel-reg",
+          "hint": "helfen",
+          "tags": {
+            "tense": "conditionnel-present",
+            "verbType": "regular"
+          },
+          "traps": [
+            {
+              "answers": [
+                "aiderez"
+              ],
+              "rule": "choix-futur-conditionnel"
+            }
+          ]
+        }
+      ],
+      "translation": "Würden Sie mir bitte helfen, diesen Koffer zu tragen? Er ist zu schwer für mich.",
+      "vocab": [
+        "la valise",
+        "lourd"
+      ]
+    },
+    {
+      "id": "conj-228",
+      "text": "À votre place, nous {0} un avocat avant de signer.",
+      "gaps": [
+        {
+          "answers": [
+            "consulterions"
+          ],
+          "rule": "conditionnel-reg",
+          "hint": "konsultieren",
+          "tags": {
+            "tense": "conditionnel-present",
+            "verbType": "regular"
+          },
+          "traps": [
+            {
+              "answers": [
+                "consulterons"
+              ],
+              "rule": "choix-futur-conditionnel"
+            }
+          ]
+        }
+      ],
+      "translation": "An Ihrer Stelle würden wir vor der Unterschrift einen Anwalt konsultieren."
+    },
+    {
+      "id": "conj-229",
+      "text": "Avec un peu plus de levure, la pâte {0} mieux.",
+      "gaps": [
+        {
+          "answers": [
+            "lèverait",
+            "monterait",
+            "gonflerait"
+          ],
+          "rule": "conditionnel-reg",
+          "hint": "aufgehen",
+          "tags": {
+            "tense": "conditionnel-present",
+            "verbType": "irregular"
+          },
+          "traps": [
+            {
+              "answers": [
+                "lèvera",
+                "montera",
+                "gonflera"
+              ],
+              "rule": "choix-futur-conditionnel"
+            }
+          ]
+        }
+      ],
+      "translation": "Mit etwas mehr Hefe würde der Teig besser aufgehen.",
+      "vocab": [
+        "la levure"
+      ]
+    },
+    {
+      "id": "conj-230",
+      "text": "Heureusement que tu connais la région : sans toi, nous {0} encore notre chemin.",
+      "gaps": [
+        {
+          "answers": [
+            "chercherions"
+          ],
+          "rule": "conditionnel-reg",
+          "hint": "suchen",
+          "tags": {
+            "tense": "conditionnel-present",
+            "verbType": "regular"
+          },
+          "traps": [
+            {
+              "answers": [
+                "chercherons"
+              ],
+              "rule": "choix-futur-conditionnel"
+            }
+          ]
+        }
+      ],
+      "translation": "Zum Glück kennst du die Gegend: Ohne dich würden wir immer noch unseren Weg suchen.",
+      "vocab": [
+        "le chemin"
+      ]
+    }
+  ]
+}

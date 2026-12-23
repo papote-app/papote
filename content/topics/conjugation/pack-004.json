@@ -1,0 +1,1081 @@
+{
+  "topic": "conjugation",
+  "exercises": [
+    {
+      "id": "conj-162",
+      "text": "Appelle-moi dès que tu {0} à la gare.",
+      "gaps": [
+        {
+          "answers": [
+            "arriveras"
+          ],
+          "rule": "futur-simple-reg",
+          "hint": "ankommen",
+          "tags": {
+            "tense": "futur-simple",
+            "verbType": "regular"
+          },
+          "traps": [
+            {
+              "answers": [
+                "vas arriver"
+              ],
+              "rule": "choix-futur"
+            }
+          ]
+        }
+      ],
+      "translation": "Ruf mich an, sobald du am Bahnhof ankommst."
+    },
+    {
+      "id": "conj-163",
+      "text": "Préviens-moi quand les travaux {0} : je devrai déplacer ma voiture.",
+      "gaps": [
+        {
+          "answers": [
+            "commenceront",
+            "débuteront",
+            "démarreront"
+          ],
+          "rule": "futur-simple-reg",
+          "hint": "beginnen",
+          "tags": {
+            "tense": "futur-simple",
+            "verbType": "irregular"
+          },
+          "traps": [
+            {
+              "answers": [
+                "vont commencer",
+                "vont débuter",
+                "vont démarrer"
+              ],
+              "rule": "choix-futur"
+            }
+          ]
+        }
+      ],
+      "translation": "Sag mir Bescheid, wenn die Bauarbeiten beginnen: Ich muss dann mein Auto umparken.",
+      "vocab": [
+        "prévenir qqn"
+      ]
+    },
+    {
+      "id": "conj-164",
+      "text": "Quand je {0} vieux, je vivrai à la campagne.",
+      "gaps": [
+        {
+          "answers": [
+            "serai"
+          ],
+          "rule": "futur-simple-irr",
+          "hint": "sein",
+          "tags": {
+            "tense": "futur-simple",
+            "verbType": "irregular"
+          },
+          "traps": [
+            {
+              "answers": [
+                "vais être"
+              ],
+              "rule": "choix-futur"
+            },
+            {
+              "answers": [
+                "serais"
+              ],
+              "rule": "choix-futur-conditionnel"
+            }
+          ]
+        }
+      ],
+      "translation": "Wenn ich alt bin, werde ich auf dem Land leben.",
+      "vocab": [
+        "la campagne"
+      ]
+    },
+    {
+      "id": "conj-165",
+      "text": "Tant que vous {0} chez moi, vous respecterez mes règles !",
+      "gaps": [
+        {
+          "answers": [
+            "habiterez",
+            "vivrez",
+            "logerez"
+          ],
+          "rule": "futur-simple-reg",
+          "hint": "wohnen",
+          "tags": {
+            "tense": "futur-simple",
+            "verbType": "regular"
+          },
+          "traps": [
+            {
+              "answers": [
+                "allez habiter",
+                "allez vivre",
+                "allez loger"
+              ],
+              "rule": "choix-futur"
+            }
+          ]
+        }
+      ],
+      "translation": "Solange ihr bei mir wohnt, haltet ihr euch an meine Regeln!"
+    },
+    {
+      "id": "conj-166",
+      "text": "Lorsque le train {0} en gare, éloignez-vous du bord du quai.",
+      "gaps": [
+        {
+          "answers": [
+            "entrera"
+          ],
+          "rule": "futur-simple-reg",
+          "hint": "einfahren",
+          "tags": {
+            "tense": "futur-simple",
+            "verbType": "regular"
+          },
+          "traps": [
+            {
+              "answers": [
+                "va entrer"
+              ],
+              "rule": "choix-futur"
+            }
+          ]
+        }
+      ],
+      "translation": "Wenn der Zug einfährt, treten Sie bitte von der Bahnsteigkante zurück.",
+      "vocab": [
+        "le quai"
+      ]
+    },
+    {
+      "id": "conj-167",
+      "text": "Dès qu'il {0} beau, nous mangerons dans le jardin.",
+      "gaps": [
+        {
+          "answers": [
+            "fera"
+          ],
+          "rule": "futur-simple-irr",
+          "hint": "machen",
+          "tags": {
+            "tense": "futur-simple",
+            "verbType": "irregular"
+          },
+          "traps": [
+            {
+              "answers": [
+                "va faire"
+              ],
+              "rule": "choix-futur"
+            }
+          ]
+        }
+      ],
+      "translation": "Sobald schönes Wetter ist, essen wir im Garten."
+    },
+    {
+      "id": "conj-168",
+      "text": "Quand vous {0} Paul la semaine prochaine, dites-lui bonjour de ma part.",
+      "gaps": [
+        {
+          "answers": [
+            "verrez"
+          ],
+          "rule": "futur-simple-irr",
+          "hint": "sehen",
+          "tags": {
+            "tense": "futur-simple",
+            "verbType": "irregular"
+          },
+          "traps": [
+            {
+              "answers": [
+                "allez voir"
+              ],
+              "rule": "choix-futur"
+            }
+          ]
+        }
+      ],
+      "translation": "Wenn Sie Paul nächste Woche sehen, grüßen Sie ihn von mir."
+    },
+    {
+      "id": "conj-169",
+      "text": "Le jour où tu {0} la vérité, tu seras très surpris.",
+      "gaps": [
+        {
+          "answers": [
+            "sauras",
+            "connaîtras",
+            "connaitras"
+          ],
+          "rule": "futur-simple-irr",
+          "hint": "wissen",
+          "tags": {
+            "tense": "futur-simple",
+            "verbType": "irregular"
+          },
+          "traps": [
+            {
+              "answers": [
+                "vas savoir",
+                "vas connaître",
+                "vas connaitre"
+              ],
+              "rule": "choix-futur"
+            }
+          ]
+        }
+      ],
+      "translation": "An dem Tag, an dem du die Wahrheit weißt, wirst du sehr überrascht sein.",
+      "vocab": [
+        "la vérité"
+      ]
+    },
+    {
+      "id": "conj-170",
+      "text": "Dès que nous {0} assez d'argent, nous rachèterons la maison de nos grands-parents.",
+      "gaps": [
+        {
+          "answers": [
+            "aurons"
+          ],
+          "rule": "futur-simple-irr",
+          "hint": "haben",
+          "tags": {
+            "tense": "futur-simple",
+            "verbType": "irregular"
+          },
+          "traps": [
+            {
+              "answers": [
+                "allons avoir"
+              ],
+              "rule": "choix-futur"
+            }
+          ]
+        }
+      ],
+      "translation": "Sobald wir genug Geld haben, kaufen wir das Haus unserer Großeltern zurück.",
+      "vocab": [
+        "assez",
+        "racheter qc."
+      ]
+    },
+    {
+      "id": "conj-171",
+      "text": "Tu n'es pas pressé : tu me rembourseras quand tu {0}.",
+      "gaps": [
+        {
+          "answers": [
+            "pourras"
+          ],
+          "rule": "futur-simple-irr",
+          "hint": "können",
+          "tags": {
+            "tense": "futur-simple",
+            "verbType": "irregular"
+          },
+          "traps": [
+            {
+              "answers": [
+                "vas pouvoir"
+              ],
+              "rule": "choix-futur"
+            }
+          ]
+        }
+      ],
+      "translation": "Es eilt nicht: Du zahlst es mir zurück, wenn du kannst.",
+      "vocab": [
+        "rembourser"
+      ]
+    },
+    {
+      "id": "conj-172",
+      "text": "Demain, c'est ton anniversaire : on fera comme tu {0} !",
+      "gaps": [
+        {
+          "answers": [
+            "voudras"
+          ],
+          "rule": "futur-simple-irr",
+          "hint": "wollen",
+          "tags": {
+            "tense": "futur-simple",
+            "verbType": "irregular"
+          },
+          "traps": [
+            {
+              "answers": [
+                "vas vouloir"
+              ],
+              "rule": "choix-futur"
+            }
+          ]
+        }
+      ],
+      "translation": "Morgen ist dein Geburtstag: Wir machen es so, wie du willst!"
+    },
+    {
+      "id": "conj-173",
+      "text": "Nous t'écrirons dès que nous {0} les résultats de l'examen.",
+      "gaps": [
+        {
+          "answers": [
+            "recevrons",
+            "obtiendrons",
+            "aurons"
+          ],
+          "rule": "futur-simple-irr",
+          "hint": "bekommen",
+          "tags": {
+            "tense": "futur-simple",
+            "verbType": "irregular"
+          },
+          "traps": [
+            {
+              "answers": [
+                "allons recevoir",
+                "allons obtenir",
+                "allons avoir"
+              ],
+              "rule": "choix-futur"
+            }
+          ]
+        }
+      ],
+      "translation": "Wir schreiben dir, sobald wir die Prüfungsergebnisse bekommen."
+    },
+    {
+      "id": "conj-174",
+      "text": "Aussitôt que les enfants {0}, nous regarderons le film.",
+      "gaps": [
+        {
+          "answers": [
+            "dormiront"
+          ],
+          "rule": "futur-simple-reg",
+          "hint": "schlafen",
+          "tags": {
+            "tense": "futur-simple",
+            "verbType": "irregular"
+          },
+          "traps": [
+            {
+              "answers": [
+                "vont dormir"
+              ],
+              "rule": "choix-futur"
+            }
+          ]
+        }
+      ],
+      "translation": "Sobald die Kinder schlafen, schauen wir den Film.",
+      "vocab": [
+        "l'enfant"
+      ]
+    },
+    {
+      "id": "conj-175",
+      "text": "Quand tu {0} me voir cet été, apporte ta planche à voile !",
+      "gaps": [
+        {
+          "answers": [
+            "viendras"
+          ],
+          "rule": "futur-simple-irr",
+          "hint": "kommen",
+          "tags": {
+            "tense": "futur-simple",
+            "verbType": "irregular"
+          },
+          "traps": [
+            {
+              "answers": [
+                "vas venir"
+              ],
+              "rule": "choix-futur"
+            }
+          ]
+        }
+      ],
+      "translation": "Wenn du mich diesen Sommer besuchen kommst, bring dein Surfbrett mit!",
+      "vocab": [
+        "la planche à voile",
+        "apporter"
+      ]
+    },
+    {
+      "id": "conj-176",
+      "text": "Demain matin, dès que le soleil {0}, nous partirons en randonnée.",
+      "gaps": [
+        {
+          "answers": [
+            "se lèvera"
+          ],
+          "rule": "futur-simple-orth",
+          "hint": "aufgehen",
+          "tags": {
+            "tense": "futur-simple",
+            "verbType": "irregular"
+          },
+          "traps": [
+            {
+              "answers": [
+                "va se lever"
+              ],
+              "rule": "choix-futur"
+            }
+          ]
+        }
+      ],
+      "translation": "Morgen früh, sobald die Sonne aufgeht, brechen wir zu einer Wanderung auf.",
+      "vocab": [
+        "la randonnée"
+      ]
+    },
+    {
+      "id": "conj-177",
+      "text": "Quand tu {0} ton nouveau vélo, prends aussi un casque.",
+      "gaps": [
+        {
+          "answers": [
+            "achèteras"
+          ],
+          "rule": "futur-simple-orth",
+          "hint": "kaufen",
+          "tags": {
+            "tense": "futur-simple",
+            "verbType": "irregular"
+          },
+          "traps": [
+            {
+              "answers": [
+                "vas acheter"
+              ],
+              "rule": "choix-futur"
+            }
+          ]
+        }
+      ],
+      "translation": "Wenn du dein neues Fahrrad kaufst, nimm auch einen Helm mit."
+    },
+    {
+      "id": "conj-178",
+      "text": "Quand le vendeur m'{0}, je lui demanderai une remise.",
+      "gaps": [
+        {
+          "answers": [
+            "appellera"
+          ],
+          "rule": "futur-simple-orth",
+          "hint": "anrufen",
+          "tags": {
+            "tense": "futur-simple",
+            "verbType": "irregular"
+          },
+          "traps": [
+            {
+              "answers": [
+                "va appeler",
+                "va m'appeler"
+              ],
+              "rule": "choix-futur"
+            }
+          ]
+        }
+      ],
+      "translation": "Wenn mich der Verkäufer anruft, werde ich ihn um einen Rabatt bitten.",
+      "vocab": [
+        "le vendeur",
+        "la remise"
+      ]
+    },
+    {
+      "id": "conj-179",
+      "text": "Tant que tu ne {0} pas tes dettes, personne ne te prêtera d'argent.",
+      "gaps": [
+        {
+          "answers": [
+            "paieras",
+            "payeras",
+            "régleras",
+            "règleras"
+          ],
+          "rule": "futur-simple-orth",
+          "hint": "bezahlen",
+          "tags": {
+            "tense": "futur-simple",
+            "verbType": "irregular"
+          },
+          "traps": [
+            {
+              "answers": [
+                "vas payer",
+                "vas régler"
+              ],
+              "rule": "choix-futur"
+            }
+          ]
+        }
+      ],
+      "translation": "Solange du deine Schulden nicht bezahlst, wird dir niemand Geld leihen.",
+      "vocab": [
+        "la dette"
+      ]
+    },
+    {
+      "id": "conj-180",
+      "text": "Quand vous {0} le four, n'oubliez pas de mettre des gants.",
+      "gaps": [
+        {
+          "answers": [
+            "nettoierez"
+          ],
+          "rule": "futur-simple-orth",
+          "hint": "putzen",
+          "tags": {
+            "tense": "futur-simple",
+            "verbType": "irregular"
+          },
+          "traps": [
+            {
+              "answers": [
+                "allez nettoyer"
+              ],
+              "rule": "choix-futur"
+            }
+          ]
+        }
+      ],
+      "translation": "Wenn Sie den Ofen putzen, vergessen Sie nicht, Handschuhe anzuziehen.",
+      "vocab": [
+        "nettoyer",
+        "le four",
+        "les gants"
+      ]
+    },
+    {
+      "id": "conj-181",
+      "text": "Le jour où tu {0} enfin ces vieilles chaussures, je ferai la fête !",
+      "gaps": [
+        {
+          "answers": [
+            "jetteras"
+          ],
+          "rule": "futur-simple-orth",
+          "hint": "wegwerfen",
+          "tags": {
+            "tense": "futur-simple",
+            "verbType": "irregular"
+          },
+          "traps": [
+            {
+              "answers": [
+                "vas jeter"
+              ],
+              "rule": "choix-futur"
+            }
+          ]
+        }
+      ],
+      "translation": "An dem Tag, an dem du endlich diese alten Schuhe wegwirfst, feiere ich ein Fest!",
+      "vocab": [
+        "les chaussures",
+        "jeter qn./qc."
+      ]
+    },
+    {
+      "id": "conj-182",
+      "text": "Range ta chambre ! Je ne le {0} pas.",
+      "gaps": [
+        {
+          "answers": [
+            "répéterai",
+            "répèterai"
+          ],
+          "rule": "futur-simple-orth",
+          "hint": "wiederholen",
+          "tags": {
+            "tense": "futur-simple",
+            "verbType": "irregular"
+          },
+          "traps": [
+            {
+              "answers": [
+                "vais répéter",
+                "vais le répéter"
+              ],
+              "rule": "choix-futur"
+            },
+            {
+              "answers": [
+                "répéterais",
+                "répèterais"
+              ],
+              "rule": "choix-futur-conditionnel"
+            }
+          ]
+        }
+      ],
+      "translation": "Räum dein Zimmer auf! Ich sage es nicht noch einmal.",
+      "vocab": [
+        "ranger"
+      ]
+    },
+    {
+      "id": "conj-183",
+      "text": "Pardonne-moi ! Je te promets que je ne {0} plus jamais.",
+      "gaps": [
+        {
+          "answers": [
+            "mentirai"
+          ],
+          "rule": "futur-simple-reg",
+          "hint": "lügen",
+          "tags": {
+            "tense": "futur-simple",
+            "verbType": "irregular"
+          },
+          "traps": [
+            {
+              "answers": [
+                "vais mentir"
+              ],
+              "rule": "choix-futur"
+            },
+            {
+              "answers": [
+                "mentirais"
+              ],
+              "rule": "choix-futur-conditionnel"
+            }
+          ]
+        }
+      ],
+      "translation": "Verzeih mir! Ich verspreche dir, dass ich nie wieder lügen werde.",
+      "vocab": [
+        "promettre",
+        "mentir"
+      ]
+    },
+    {
+      "id": "conj-184",
+      "text": "Nous n'avons pas encore de nouvelles, mais nous vous {0} au courant.",
+      "gaps": [
+        {
+          "answers": [
+            "tiendrons"
+          ],
+          "rule": "futur-simple-irr",
+          "hint": "halten",
+          "tags": {
+            "tense": "futur-simple",
+            "verbType": "irregular"
+          },
+          "traps": [
+            {
+              "answers": [
+                "allons tenir",
+                "allons vous tenir"
+              ],
+              "rule": "choix-futur"
+            }
+          ]
+        }
+      ],
+      "translation": "Wir haben noch keine Neuigkeiten, aber wir halten Sie auf dem Laufenden.",
+      "vocab": [
+        "tenir qqn au courant"
+      ]
+    },
+    {
+      "id": "conj-185",
+      "text": "Merci pour ce séjour magnifique : nous ne l'{0} jamais.",
+      "gaps": [
+        {
+          "answers": [
+            "oublierons"
+          ],
+          "rule": "futur-simple-reg",
+          "hint": "vergessen",
+          "tags": {
+            "tense": "futur-simple",
+            "verbType": "regular"
+          },
+          "traps": [
+            {
+              "answers": [
+                "allons oublier",
+                "allons l'oublier"
+              ],
+              "rule": "choix-futur"
+            }
+          ]
+        }
+      ],
+      "translation": "Danke für diesen wunderbaren Aufenthalt: Wir werden ihn nie vergessen.",
+      "vocab": [
+        "le séjour",
+        "magnifique"
+      ]
+    },
+    {
+      "id": "conj-186",
+      "text": "Si tu ne travailles pas plus, tu ne {0} pas ton examen.",
+      "gaps": [
+        {
+          "answers": [
+            "réussiras"
+          ],
+          "rule": "futur-simple-reg",
+          "hint": "bestehen",
+          "tags": {
+            "tense": "futur-simple",
+            "verbType": "regular"
+          },
+          "traps": [
+            {
+              "answers": [
+                "vas réussir"
+              ],
+              "rule": "choix-futur"
+            }
+          ]
+        }
+      ],
+      "translation": "Wenn du nicht mehr lernst, wirst du deine Prüfung nicht bestehen.",
+      "vocab": [
+        "réussir"
+      ]
+    },
+    {
+      "id": "conj-187",
+      "text": "Personne ne sait si ce projet va marcher : qui vivra {0} !",
+      "gaps": [
+        {
+          "answers": [
+            "verra"
+          ],
+          "rule": "futur-simple-irr",
+          "hint": "sehen",
+          "tags": {
+            "tense": "futur-simple",
+            "verbType": "irregular"
+          },
+          "traps": [
+            {
+              "answers": [
+                "va voir"
+              ],
+              "rule": "choix-futur"
+            }
+          ]
+        }
+      ],
+      "translation": "Niemand weiß, ob dieses Projekt klappt: Man wird sehen!"
+    },
+    {
+      "id": "conj-188",
+      "text": "Un jour, tu me {0} : crois-moi, c'est la bonne décision.",
+      "gaps": [
+        {
+          "answers": [
+            "remercieras"
+          ],
+          "rule": "futur-simple-reg",
+          "hint": "danken",
+          "tags": {
+            "tense": "futur-simple",
+            "verbType": "regular"
+          },
+          "traps": [
+            {
+              "answers": [
+                "vas remercier",
+                "vas me remercier"
+              ],
+              "rule": "choix-futur"
+            }
+          ]
+        }
+      ],
+      "translation": "Eines Tages wirst du mir danken: Glaub mir, es ist die richtige Entscheidung."
+    },
+    {
+      "id": "conj-189",
+      "text": "Mesdames et messieurs, en raison de la grève, le train de 18 h 12 ne {0} pas.",
+      "gaps": [
+        {
+          "answers": [
+            "partira"
+          ],
+          "rule": "futur-simple-reg",
+          "hint": "abfahren",
+          "tags": {
+            "tense": "futur-simple",
+            "verbType": "irregular"
+          },
+          "traps": [
+            {
+              "answers": [
+                "va partir"
+              ],
+              "rule": "choix-futur"
+            }
+          ]
+        }
+      ],
+      "translation": "Meine Damen und Herren, wegen des Streiks fährt der Zug um 18:12 Uhr nicht ab.",
+      "vocab": [
+        "la grève"
+      ]
+    },
+    {
+      "id": "conj-190",
+      "text": "Dans cent ans, les gens ne {0} plus de voitures à essence.",
+      "gaps": [
+        {
+          "answers": [
+            "conduiront"
+          ],
+          "rule": "futur-simple-reg",
+          "hint": "fahren",
+          "tags": {
+            "tense": "futur-simple",
+            "verbType": "irregular"
+          },
+          "traps": [
+            {
+              "answers": [
+                "vont conduire"
+              ],
+              "rule": "choix-futur"
+            }
+          ]
+        }
+      ],
+      "translation": "In hundert Jahren werden die Leute keine Benzinautos mehr fahren.",
+      "vocab": [
+        "les gens"
+      ]
+    },
+    {
+      "id": "conj-191",
+      "text": "Je suis désolé, je ne {0} pas à ta fête samedi : je travaille toute la nuit.",
+      "gaps": [
+        {
+          "answers": [
+            "viendrai"
+          ],
+          "rule": "futur-simple-irr",
+          "hint": "kommen",
+          "tags": {
+            "tense": "futur-simple",
+            "verbType": "irregular"
+          },
+          "traps": [
+            {
+              "answers": [
+                "vais venir"
+              ],
+              "rule": "choix-futur"
+            },
+            {
+              "answers": [
+                "viendrais"
+              ],
+              "rule": "choix-futur-conditionnel"
+            }
+          ]
+        }
+      ],
+      "translation": "Es tut mir leid, ich komme am Samstag nicht zu deiner Party: Ich arbeite die ganze Nacht."
+    },
+    {
+      "id": "conj-192",
+      "text": "Si tu as besoin de nous pour le déménagement, nous t'{0}.",
+      "gaps": [
+        {
+          "answers": [
+            "aiderons"
+          ],
+          "rule": "futur-simple-reg",
+          "hint": "helfen",
+          "tags": {
+            "tense": "futur-simple",
+            "verbType": "regular"
+          },
+          "traps": [
+            {
+              "answers": [
+                "allons aider",
+                "allons t'aider"
+              ],
+              "rule": "choix-futur"
+            }
+          ]
+        }
+      ],
+      "translation": "Wenn du uns beim Umzug brauchst, helfen wir dir.",
+      "vocab": [
+        "avoir besoin de qqc"
+      ]
+    },
+    {
+      "id": "conj-193",
+      "text": "Tu te moques de moi ? Rira bien qui {0} le dernier !",
+      "gaps": [
+        {
+          "answers": [
+            "rira"
+          ],
+          "rule": "futur-simple-reg",
+          "hint": "lachen",
+          "tags": {
+            "tense": "futur-simple",
+            "verbType": "irregular"
+          },
+          "traps": [
+            {
+              "answers": [
+                "va rire"
+              ],
+              "rule": "choix-futur"
+            }
+          ]
+        }
+      ],
+      "translation": "Du machst dich über mich lustig? Wer zuletzt lacht, lacht am besten!",
+      "vocab": [
+        "se moquer de qn."
+      ]
+    },
+    {
+      "id": "conj-194",
+      "text": "Selon la prévision météo, il ne {0} pas ce week-end.",
+      "gaps": [
+        {
+          "answers": [
+            "pleuvra"
+          ],
+          "rule": "futur-simple-irr",
+          "hint": "regnen",
+          "tags": {
+            "tense": "futur-simple",
+            "verbType": "irregular"
+          },
+          "traps": [
+            {
+              "answers": [
+                "va pleuvoir"
+              ],
+              "rule": "choix-futur"
+            }
+          ]
+        }
+      ],
+      "translation": "Laut Wettervorhersage wird es dieses Wochenende nicht regnen.",
+      "vocab": [
+        "la prévision"
+      ]
+    },
+    {
+      "id": "conj-195",
+      "text": "Votre commande est prête : nous vous {0} le colis lundi.",
+      "gaps": [
+        {
+          "answers": [
+            "enverrons",
+            "expédierons"
+          ],
+          "rule": "futur-simple-irr",
+          "hint": "schicken",
+          "tags": {
+            "tense": "futur-simple",
+            "verbType": "irregular"
+          },
+          "traps": [
+            {
+              "answers": [
+                "allons envoyer",
+                "allons vous envoyer",
+                "allons expédier",
+                "allons vous expédier"
+              ],
+              "rule": "choix-futur"
+            }
+          ]
+        }
+      ],
+      "translation": "Ihre Bestellung ist fertig: Wir schicken Ihnen das Paket am Montag.",
+      "vocab": [
+        "le colis",
+        "prêt"
+      ]
+    },
+    {
+      "id": "conj-196",
+      "text": "Reste assis : quand il {0} partir, je te ferai signe.",
+      "gaps": [
+        {
+          "answers": [
+            "faudra"
+          ],
+          "rule": "futur-simple-irr",
+          "hint": "müssen",
+          "tags": {
+            "tense": "futur-simple",
+            "verbType": "irregular"
+          },
+          "traps": [
+            {
+              "answers": [
+                "va falloir"
+              ],
+              "rule": "choix-futur"
+            }
+          ]
+        }
+      ],
+      "translation": "Bleib sitzen: Wenn wir gehen müssen, gebe ich dir ein Zeichen."
+    },
+    {
+      "id": "conj-197",
+      "text": "Lorsque vous {0} prendre la parole, parlez lentement et respirez.",
+      "gaps": [
+        {
+          "answers": [
+            "devrez"
+          ],
+          "rule": "futur-simple-irr",
+          "hint": "müssen",
+          "tags": {
+            "tense": "futur-simple",
+            "verbType": "irregular"
+          },
+          "traps": [
+            {
+              "answers": [
+                "allez devoir"
+              ],
+              "rule": "choix-futur"
+            }
+          ]
+        }
+      ],
+      "translation": "Wenn Sie das Wort ergreifen müssen, sprechen Sie langsam und atmen Sie.",
+      "vocab": [
+        "prendre la parole"
+      ]
+    }
+  ]
+}
