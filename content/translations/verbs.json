@@ -10,6 +10,7 @@
   "consommer": {},
   "devoir": {"present": ["dois", "dois", "doit", "devons", "devez", "doivent"], "futur": "devr", "participle": "dû"},
   "donner": {},
+  "faire": {"present": ["fais", "fais", "fait", "faisons", "faites", "font"], "futur": "fer", "participle": "fait"},
   "fracturer": {},
   "habiter": {},
   "laisser": {},
