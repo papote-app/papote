@@ -11,6 +11,7 @@
     "test": "vitest run && go test ./...",
     "validate": "go run ./cmd/papote validate",
     "import-vocab": "go run ./cmd/papote import-vocab",
+    "corpus-count": "go run ./cmd/corpus-count",
     "serve": "go run ./cmd/papote serve"
   },
   "dependencies": {
