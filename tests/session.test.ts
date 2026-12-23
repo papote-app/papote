@@ -9,7 +9,8 @@ vi.stubGlobal('localStorage', {
   removeItem: (k: string) => void data.delete(k),
 })
 
-const { clearSession, hasSession, loadSession, saveSession } = await import('../src/lib/session')
+const { clearSession, hasSession, hasTranslationSession, loadSession, loadTranslationSession, saveSession, saveTranslationSession } =
+  await import('../src/lib/session')
 const { exercisesByTopic, topics } = await import('../src/lib/content')
 const { clearSynced, progress, replaceProgress, resetProgress, syncTopics } = await import('../src/lib/store')
 const { emptyProgress } = await import('../src/lib/storage')
@@ -122,5 +123,23 @@ describe('PracticeView', () => {
     saveSession({ ...session, exercise: 'gone', done: 10, shown: 10, checks })
     expect(await render()).toContain('Paquet terminé')
     expect(hasSession()).toBe(false)
+  })
+})
+
+describe('translation session', () => {
+  const packet = { ids: ['trad-001', 'trad-002'], percents: [80], value: 'je', checked: false }
+
+  it('round-trips and ends with the packet', () => {
+    saveTranslationSession(packet)
+    expect(loadTranslationSession()).toEqual(packet)
+    clearSession()
+    expect(hasTranslationSession()).toBe(false)
+  })
+
+  it('ignores states that cannot exist', () => {
+    for (const patch of [{ percents: [1, 2] }, { percents: [], checked: true }, { ids: [1] }, { value: 1 }]) {
+      data.set('papote:translation', JSON.stringify({ ...packet, ...patch }))
+      expect(hasTranslationSession(), JSON.stringify(patch)).toBe(false)
+    }
   })
 })

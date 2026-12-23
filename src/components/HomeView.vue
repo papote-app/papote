@@ -5,9 +5,11 @@ import { exercisesByTopic, topics } from '../lib/content'
 import { progress } from '../lib/store'
 import { buildPool, matchesFilters, ruleKey, selectedOptions } from '../lib/scheduler'
 import { MAX_BOX } from '../lib/srs'
+import { translations } from '../lib/translate'
+import { TRANSLATIONS_PER_PACKET } from '../lib/session'
 import StreakCard from './StreakCard.vue'
 
-const emit = defineEmits<{ start: [] }>()
+const emit = defineEmits<{ start: []; translate: [] }>()
 const sizes = [10, 20, 30, 50]
 
 function toggleTopic(id: string) {
@@ -95,5 +97,13 @@ const poolSize = computed(() => buildPool(topics, exercisesByTopic, progress).le
 
     <p v-if="poolSize === 0" class="warn-text">Aucun exercice ne correspond à cette sélection.</p>
     <button class="primary big" :disabled="poolSize === 0" @click="emit('start')">C'est parti&nbsp;!</button>
+
+    <div class="translate-entry">
+      <strong>Traduire des phrases</strong>
+      <span class="muted small">
+        De l'allemand au français · {{ translations.length }} phrases · des points même si tout n'est pas juste
+      </span>
+      <button class="ghost" @click="emit('translate')">Traduire {{ TRANSLATIONS_PER_PACKET }} phrases</button>
+    </div>
   </section>
 </template>

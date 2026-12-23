@@ -217,3 +217,22 @@ button.primary.big { width: 100%; padding: 0.9rem; font-size: 1.1rem; margin-top
 .account .offline { color: var(--warn); }
 .account-actions { display: flex; flex-wrap: wrap; gap: 0.5rem; }
 .form-error { color: var(--bad); margin: 0; }
+
+.translate-entry { display: grid; gap: 0.35rem; margin-top: 1.5rem; background: var(--card); border: 2px solid var(--line); border-radius: var(--radius); padding: 1rem; }
+.translate-entry .ghost { margin-top: 0.4rem; }
+.source { font-family: Georgia, serif; font-size: 1.3rem; line-height: 1.5; margin: 0 0 0.75rem; }
+.translate-input {
+  width: 100%; box-sizing: border-box; resize: vertical; font-family: Georgia, serif; font-size: 1.15rem; line-height: 1.5; color: inherit;
+  padding: 0.6rem 0.75rem; border: 1px solid var(--line); border-bottom: 2px solid var(--navy); border-radius: 8px; background: var(--bg);
+}
+.percent { font-size: 1.6rem; font-weight: 700; margin: 0; }
+.solution-line { font-family: Georgia, serif; font-size: 1.2rem; line-height: 1.7; margin: 0; }
+.solution-line { white-space: pre-wrap; }
+.solution-line span { border-radius: 4px; }
+.part-ok { color: var(--ok); }
+.part-half { color: var(--warn); background: var(--warn-bg); }
+.part-wrong { color: var(--bad); background: var(--bad-bg); text-decoration: underline; }
+.parts { list-style: none; margin: 0; padding: 0; display: grid; gap: 0.35rem; font-size: 0.95rem; }
+.parts li { border-left: 3px solid var(--bad); padding: 0.1rem 0.6rem; }
+.parts li.half { border-color: var(--warn); }
+.other-solutions { margin: 0; padding-left: 1.1rem; font-family: Georgia, serif; color: var(--muted); }

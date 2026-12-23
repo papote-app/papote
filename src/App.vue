@@ -1,17 +1,18 @@
 <script setup lang="ts">
 import { ref } from 'vue'
 import { topics } from './lib/content'
-import { clearSession, hasSession } from './lib/session'
+import { clearSession, hasSession, hasTranslationSession } from './lib/session'
 import { syncTopics } from './lib/store'
 import { access, startSync, user } from './lib/sync'
 import NameView from './components/NameView.vue'
 import HomeView from './components/HomeView.vue'
 import PracticeView from './components/PracticeView.vue'
+import TranslateView from './components/TranslateView.vue'
 import ProgressView from './components/ProgressView.vue'
 import UserAvatar from './components/UserAvatar.vue'
 
-type View = 'home' | 'practice' | 'progress'
-const view = ref<View>(hasSession() ? 'practice' : 'home')
+type View = 'home' | 'practice' | 'translate' | 'progress'
+const view = ref<View>(hasSession() ? 'practice' : hasTranslationSession() ? 'translate' : 'home')
 
 function leaveTo(target: View) {
   clearSession()
@@ -33,8 +34,9 @@ startSync()
   </header>
   <main>
     <NameView v-if="!user.name || access.needed" />
-    <HomeView v-else-if="view === 'home'" @start="view = 'practice'" />
+    <HomeView v-else-if="view === 'home'" @start="view = 'practice'" @translate="view = 'translate'" />
     <PracticeView v-else-if="view === 'practice'" @exit="leaveTo('home')" />
+    <TranslateView v-else-if="view === 'translate'" @exit="leaveTo('home')" />
     <ProgressView v-else />
   </main>
 </template>
