@@ -2,6 +2,11 @@
 
 Personal French grammar trainer (PWA, Vite + Vue 3 + TS) with a small Go backend that stores learning progress per user. Content is pre-generated JSON, bundled at build time.
 
+## Hard constraints (user's decisions)
+
+- No AI integration in the app, neither in the client nor in the backend: no LLM calls for checking answers, explanations or anything else. Answers are checked by deterministic code against bundled content.
+- The app must keep working fully offline, permanently. Only sync and the access code may use the network, and no feature may depend on it.
+
 ## Users and sync
 
 - The only "authentication" is a name the user types (user's explicit decision; the UI says so). Names are matched case-insensitively after whitespace trimming; stored as `data/<sha256(lowercase name)>.json`. `--max-users` (default 50) caps account creation.
