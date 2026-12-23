@@ -2,6 +2,9 @@
 
 French grammar practice as a PWA for desktop and mobile. Learning progress is kept in the browser and synced to the server per user name, so it follows you across devices.
 
+> [!NOTE]
+> This app is built entirely with Claude. The generated code is not read or reviewed by the maintainer.
+
 <p>
   <img src="docs/screenshots/home.png" alt="Start screen with streak, topics and filters" width="30%">
   <img src="docs/screenshots/exercise.png" alt="Exercise with feedback and rule explanation" width="30%">
