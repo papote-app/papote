@@ -1,0 +1,139 @@
+{
+  "id": "determinants",
+  "title": "Déterminants : du, de, des, son, leur, ce",
+  "description": "Articles, possessifs, démonstratifs et le pronom lui / leur",
+  "rules": [
+    {
+      "id": "partitif",
+      "label": {
+        "fr": "du / de la / de l' / des : quantité indéterminée",
+        "de": "du / de la / de l' / des: unbestimmte Menge"
+      },
+      "explanation": {
+        "fr": "Pour une quantité non précisée, le français met un article là où l'allemand n'en met pas : du pain (m.), de la farine (f.), de l'eau (voyelle), des pâtes (pluriel). Souvent après il y a, il faut, avoir, faire, manger, boire : avoir de la chance, faire du bruit.",
+        "de": "Bei unbestimmter Menge steht im Französischen ein Artikel, wo im Deutschen keiner steht: du pain (m.), de la farine (f.), de l'eau (Vokal), des pâtes (Plural). Oft nach il y a, il faut, avoir, faire, manger, boire: avoir de la chance, faire du bruit."
+      }
+    },
+    {
+      "id": "article-general",
+      "label": {
+        "fr": "le / la / les : généralités et goûts",
+        "de": "le / la / les: Allgemeines und Vorlieben"
+      },
+      "explanation": {
+        "fr": "Quand on parle d'une chose en général, on utilise l'article défini : Le sommeil est important. Toujours après aimer, adorer, détester, préférer, même à la forme négative : Je n'aime pas le café. Comparez : je bois du café (une quantité).",
+        "de": "Spricht man über etwas im Allgemeinen, steht der bestimmte Artikel, anders als meist im Deutschen: Le sommeil est important. Immer nach aimer, adorer, détester, préférer, auch verneint: Je n'aime pas le café. Vergleiche: je bois du café (eine Menge)."
+      }
+    },
+    {
+      "id": "de-negation",
+      "label": {
+        "fr": "de / d' après une négation",
+        "de": "de / d' nach einer Verneinung"
+      },
+      "explanation": {
+        "fr": "Après pas, plus, jamais, les articles un, une, du, de la, des deviennent de (d' devant une voyelle) : J'ai du temps → je n'ai pas de temps. Exception : avec être, l'article reste : Ce n'est pas du sucre, c'est du sel. L'article défini ne change pas non plus : Je n'aime pas le sel.",
+        "de": "Nach pas, plus, jamais werden un, une, du, de la, des zu de (d' vor Vokal): J'ai du temps → je n'ai pas de temps. Ausnahme: Bei être bleibt der Artikel: Ce n'est pas du sucre, c'est du sel. Auch der bestimmte Artikel bleibt: Je n'aime pas le sel."
+      }
+    },
+    {
+      "id": "de-quantite",
+      "label": {
+        "fr": "de / d' après une quantité",
+        "de": "de / d' nach einer Mengenangabe"
+      },
+      "explanation": {
+        "fr": "Après une expression de quantité, on met de sans article : beaucoup de temps, trop de bruit, assez de pâtes, un kilo de farine, une dizaine d'œufs. Exception : la plupart prend du ou des : la plupart des gens, la plupart du temps.",
+        "de": "Nach Mengenangaben steht de ohne Artikel: beaucoup de temps, trop de bruit, assez de pâtes, un kilo de farine, une dizaine d'œufs. Ausnahme: la plupart steht mit du oder des: la plupart des gens, la plupart du temps."
+      }
+    },
+    {
+      "id": "de-adjectif-pluriel",
+      "label": {
+        "fr": "de + adjectif + nom au pluriel",
+        "de": "de + Adjektiv + Nomen im Plural"
+      },
+      "explanation": {
+        "fr": "Quand un adjectif précède un nom au pluriel, des devient de (d' devant une voyelle) : de belles maisons, d'autres projets. Si l'adjectif suit le nom, on garde des : des maisons anciennes. À l'oral, on entend souvent « des belles maisons », mais de est la forme soignée ; d'autres est obligatoire.",
+        "de": "Steht ein Adjektiv vor einem Nomen im Plural, wird des zu de (d' vor Vokal): de belles maisons, d'autres projets. Steht das Adjektiv dahinter, bleibt des: des maisons anciennes. Gesprochen hört man oft « des belles maisons », korrekt geschrieben ist de; d'autres ist immer Pflicht."
+      }
+    },
+    {
+      "id": "contraction-de",
+      "label": {
+        "fr": "du / des = de + le / les",
+        "de": "du / des = de + le / les"
+      },
+      "explanation": {
+        "fr": "La préposition de se contracte avec le et les : de + le = du, de + les = des. de la et de l' ne changent pas. On la trouve pour l'appartenance (le toit du voisin) et après certains verbes et expressions : parler de, s'occuper de, avoir horreur de, jouer de (jouer du piano), à cause de.",
+        "de": "Die Präposition de verschmilzt mit le und les: de + le = du, de + les = des. de la und de l' bleiben. Sie steht bei Zugehörigkeit (le toit du voisin) und nach bestimmten Verben und Ausdrücken: parler de, s'occuper de, avoir horreur de, jouer de (jouer du piano), à cause de."
+      }
+    },
+    {
+      "id": "son-sa-ses",
+      "label": {
+        "fr": "son / sa / ses : accord avec la chose possédée",
+        "de": "son / sa / ses: richtet sich nach dem Besitz"
+      },
+      "explanation": {
+        "fr": "son, sa, ses s'accordent avec la chose possédée, pas avec la personne. son sac = le sac de Marie ou de Paul ; sa veste (la veste) ; ses clés (pluriel). La différence entre « sein » et « ihr » n'existe pas en français.",
+        "de": "son, sa, ses richten sich nach dem Besitz, nicht nach der Person. son sac = Maries oder Pauls Tasche (le sac); sa veste (la veste); ses clés (Plural). Den Unterschied zwischen „sein“ und „ihr“ gibt es im Französischen nicht."
+      }
+    },
+    {
+      "id": "mon-ton-son-voyelle",
+      "label": {
+        "fr": "mon / ton / son devant une voyelle",
+        "de": "mon / ton / son vor Vokal"
+      },
+      "explanation": {
+        "fr": "Devant un mot féminin qui commence par une voyelle ou un h muet, ma, ta, sa deviennent mon, ton, son : mon amie, ton histoire, son entreprise. C'est le mot suivant qui compte : mon amie, mais ma meilleure amie ; ma voisine, mais mon ancienne voisine.",
+        "de": "Vor einem weiblichen Wort mit Vokal oder stummem h am Anfang werden ma, ta, sa zu mon, ton, son: mon amie, ton histoire, son entreprise. Es zählt das direkt folgende Wort: mon amie, aber ma meilleure amie; ma voisine, aber mon ancienne voisine."
+      }
+    },
+    {
+      "id": "notre-votre-leur",
+      "label": {
+        "fr": "notre / votre / leur ou nos / vos / leurs",
+        "de": "notre / votre / leur oder nos / vos / leurs"
+      },
+      "explanation": {
+        "fr": "Une seule chose : notre, votre, leur (masculin et féminin). Plusieurs choses : nos, vos, leurs. Le nombre de possesseurs ne joue aucun rôle ici : les voisins et leur maison (une maison), leurs voitures (plusieurs).",
+        "de": "Eine Sache: notre, votre, leur (männlich wie weiblich). Mehrere Sachen: nos, vos, leurs. Entscheidend ist die Zahl der Dinge, nicht der Besitzer: les voisins et leur maison (ein Haus), leurs voitures (mehrere)."
+      }
+    },
+    {
+      "id": "lui-leur",
+      "label": {
+        "fr": "lui / leur : à qui ? (pronom)",
+        "de": "lui / leur: wem? (Pronomen)"
+      },
+      "explanation": {
+        "fr": "À côté d'un verbe, lui = à lui ou à elle, leur = à eux ou à elles : Je leur téléphone. Ce pronom ne prend jamais de -s. Devant un nom, leur est un possessif et peut prendre un -s : Je leur rends leurs clés.",
+        "de": "Beim Verb heißt lui „ihm“ oder „ihr“ und leur „ihnen“: Je leur téléphone. Dieses Pronomen bekommt nie ein -s. Vor einem Nomen ist leur dagegen Possessiv und kann ein -s haben: Je leur rends leurs clés."
+      }
+    },
+    {
+      "id": "ce-cet-cette-ces",
+      "label": {
+        "fr": "ce / cet / cette / ces",
+        "de": "ce / cet / cette / ces"
+      },
+      "explanation": {
+        "fr": "ce + masculin (ce matelas), cet + masculin devant une voyelle ou un h muet (cet hôtel), cette + féminin (cette armoire), ces + pluriel. C'est le mot suivant qui compte : cet escalier, mais ce vieil escalier. Devant un h aspiré : ce haut-parleur.",
+        "de": "ce + männlich (ce matelas), cet + männlich vor Vokal oder stummem h (cet hôtel), cette + weiblich (cette armoire), ces + Plural. Es zählt das direkt folgende Wort: cet escalier, aber ce vieil escalier. Vor h aspiré: ce haut-parleur."
+      }
+    },
+    {
+      "id": "ces-ses",
+      "label": {
+        "fr": "ces ou ses ?",
+        "de": "ces oder ses?"
+      },
+      "explanation": {
+        "fr": "ces montre quelque chose (pluriel de ce / cette) : ces gens, là-bas. ses indique à qui c'est (pluriel de son / sa) : Paul cherche ses clés. Test : au singulier, est-ce ce / cette ou son / sa ? Avec -là ou -ci après le nom, c'est toujours ces : ces gants-là.",
+        "de": "ces zeigt auf etwas (Plural von ce / cette): ces gens, là-bas. ses sagt, wem etwas gehört (Plural von son / sa): Paul cherche ses clés. Test: Heißt es im Singular ce / cette oder son / sa? Mit -là oder -ci nach dem Nomen immer ces: ces gants-là."
+      }
+    }
+  ]
+}

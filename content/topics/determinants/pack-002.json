@@ -1,0 +1,1136 @@
+{
+  "topic": "determinants",
+  "exercises": [
+    {
+      "id": "det-057",
+      "text": "Je me suis réveillé au milieu {0} nuit à cause {1} moustiques.",
+      "gaps": [
+        {
+          "answers": [
+            "de la"
+          ],
+          "rule": "contraction-de"
+        },
+        {
+          "answers": [
+            "des"
+          ],
+          "rule": "contraction-de"
+        }
+      ],
+      "translation": "Ich bin mitten in der Nacht wegen der Mücken aufgewacht.",
+      "vocab": [
+        "se réveiller",
+        "le moustique"
+      ]
+    },
+    {
+      "id": "det-058",
+      "text": "À la maison, il s'occupe {0} ménage et elle s'occupe {1} courses.",
+      "gaps": [
+        {
+          "answers": [
+            "du"
+          ],
+          "rule": "contraction-de"
+        },
+        {
+          "answers": [
+            "des"
+          ],
+          "rule": "contraction-de"
+        }
+      ],
+      "translation": "Zu Hause kümmert er sich um den Haushalt und sie sich um die Einkäufe.",
+      "vocab": [
+        "le ménage",
+        "les courses"
+      ]
+    },
+    {
+      "id": "det-059",
+      "text": "La clé {0} grenier est accrochée à côté {1} porte.",
+      "gaps": [
+        {
+          "answers": [
+            "du"
+          ],
+          "rule": "contraction-de"
+        },
+        {
+          "answers": [
+            "de la"
+          ],
+          "rule": "contraction-de"
+        }
+      ],
+      "translation": "Der Schlüssel zum Dachboden hängt neben der Tür.",
+      "vocab": [
+        "le grenier",
+        "la porte"
+      ]
+    },
+    {
+      "id": "det-060",
+      "text": "Il se moque complètement de l'avis {0} autres.",
+      "gaps": [
+        {
+          "answers": [
+            "des"
+          ],
+          "rule": "contraction-de"
+        }
+      ],
+      "translation": "Ihm ist die Meinung der anderen völlig egal.",
+      "vocab": [
+        "se moquer de qn."
+      ]
+    },
+    {
+      "id": "det-061",
+      "text": "Marie a oublié {0} sac et {1} veste dans le train.",
+      "gaps": [
+        {
+          "answers": [
+            "son"
+          ],
+          "rule": "son-sa-ses",
+          "hint": "ihr"
+        },
+        {
+          "answers": [
+            "sa"
+          ],
+          "rule": "son-sa-ses",
+          "hint": "ihr"
+        }
+      ],
+      "translation": "Marie hat ihre Tasche und ihre Jacke im Zug vergessen."
+    },
+    {
+      "id": "det-062",
+      "text": "Paul est venu à la fête avec {0} femme et {1} trois enfants.",
+      "gaps": [
+        {
+          "answers": [
+            "sa"
+          ],
+          "rule": "son-sa-ses",
+          "hint": "sein"
+        },
+        {
+          "answers": [
+            "ses"
+          ],
+          "rule": "son-sa-ses",
+          "hint": "sein"
+        }
+      ],
+      "translation": "Paul ist mit seiner Frau und seinen drei Kindern zum Fest gekommen.",
+      "vocab": [
+        "l'enfant"
+      ]
+    },
+    {
+      "id": "det-063",
+      "text": "Elle a perdu {0} stylo préféré et {1} lunettes.",
+      "gaps": [
+        {
+          "answers": [
+            "son"
+          ],
+          "rule": "son-sa-ses",
+          "hint": "ihr"
+        },
+        {
+          "answers": [
+            "ses"
+          ],
+          "rule": "son-sa-ses",
+          "hint": "ihr"
+        }
+      ],
+      "translation": "Sie hat ihren Lieblingsstift und ihre Brille verloren.",
+      "vocab": [
+        "le stylo",
+        "les lunettes",
+        "perdre"
+      ]
+    },
+    {
+      "id": "det-064",
+      "text": "Julien cherche {0} serviette, mais c'est Claire qui l'a prise pour sécher {1} cheveux.",
+      "gaps": [
+        {
+          "answers": [
+            "sa"
+          ],
+          "rule": "son-sa-ses",
+          "hint": "sein"
+        },
+        {
+          "answers": [
+            "ses"
+          ],
+          "rule": "son-sa-ses",
+          "hint": "ihr"
+        }
+      ],
+      "translation": "Julien sucht sein Handtuch, aber Claire hat es genommen, um ihre Haare zu trocknen.",
+      "vocab": [
+        "la serviette",
+        "les cheveux"
+      ]
+    },
+    {
+      "id": "det-065",
+      "text": "Anne a réparé {0} vélo sans l'aide de {1} frère.",
+      "gaps": [
+        {
+          "answers": [
+            "son"
+          ],
+          "rule": "son-sa-ses",
+          "hint": "ihr"
+        },
+        {
+          "answers": [
+            "son"
+          ],
+          "rule": "son-sa-ses",
+          "hint": "ihr"
+        }
+      ],
+      "translation": "Anne hat ihr Fahrrad ohne die Hilfe ihres Bruders repariert."
+    },
+    {
+      "id": "det-066",
+      "text": "Le témoin a donné {0} version des faits.",
+      "gaps": [
+        {
+          "answers": [
+            "sa"
+          ],
+          "rule": "son-sa-ses",
+          "hint": "sein"
+        }
+      ],
+      "translation": "Der Zeuge hat seine Version der Ereignisse geschildert.",
+      "vocab": [
+        "le témoin"
+      ]
+    },
+    {
+      "id": "det-067",
+      "text": "Il a vendu {0} maison à la campagne pour rembourser {1} dettes.",
+      "gaps": [
+        {
+          "answers": [
+            "sa"
+          ],
+          "rule": "son-sa-ses",
+          "hint": "sein"
+        },
+        {
+          "answers": [
+            "ses"
+          ],
+          "rule": "son-sa-ses",
+          "hint": "sein"
+        }
+      ],
+      "translation": "Er hat sein Haus auf dem Land verkauft, um seine Schulden zurückzuzahlen.",
+      "vocab": [
+        "la campagne",
+        "la dette",
+        "rembourser"
+      ]
+    },
+    {
+      "id": "det-068",
+      "text": "Elle adore {0} boulot, mais {1} collègue Julie est insupportable.",
+      "gaps": [
+        {
+          "answers": [
+            "son"
+          ],
+          "rule": "son-sa-ses",
+          "hint": "ihr"
+        },
+        {
+          "answers": [
+            "sa"
+          ],
+          "rule": "son-sa-ses",
+          "hint": "ihr"
+        }
+      ],
+      "translation": "Sie liebt ihren Job, aber ihre Kollegin Julie ist unerträglich.",
+      "vocab": [
+        "le boulot"
+      ]
+    },
+    {
+      "id": "det-069",
+      "text": "{0} armoire est trop petite pour tous mes vêtements.",
+      "gaps": [
+        {
+          "answers": [
+            "Mon"
+          ],
+          "rule": "mon-ton-son-voyelle",
+          "hint": "mein"
+        }
+      ],
+      "translation": "Mein Schrank ist zu klein für all meine Kleider.",
+      "vocab": [
+        "l'armoire",
+        "les vêtements"
+      ]
+    },
+    {
+      "id": "det-070",
+      "text": "Elle est venue avec {0} amie Claire et {1} cousine Léa.",
+      "gaps": [
+        {
+          "answers": [
+            "son"
+          ],
+          "rule": "mon-ton-son-voyelle",
+          "hint": "ihr"
+        },
+        {
+          "answers": [
+            "sa"
+          ],
+          "rule": "son-sa-ses",
+          "hint": "ihr"
+        }
+      ],
+      "translation": "Sie ist mit ihrer Freundin Claire und ihrer Cousine Léa gekommen."
+    },
+    {
+      "id": "det-071",
+      "text": "C'est {0} écharpe ou la mienne ?",
+      "gaps": [
+        {
+          "answers": [
+            "ton"
+          ],
+          "rule": "mon-ton-son-voyelle",
+          "hint": "dein"
+        }
+      ],
+      "translation": "Ist das dein Schal oder meiner?"
+    },
+    {
+      "id": "det-072",
+      "text": "J'ai passé toute {0} enfance à la campagne.",
+      "gaps": [
+        {
+          "answers": [
+            "mon"
+          ],
+          "rule": "mon-ton-son-voyelle",
+          "hint": "mein"
+        }
+      ],
+      "translation": "Ich habe meine ganze Kindheit auf dem Land verbracht.",
+      "vocab": [
+        "la campagne"
+      ]
+    },
+    {
+      "id": "det-073",
+      "text": "Je te donne {0} nouvelle adresse, car {1} ancienne adresse n'est plus valable.",
+      "gaps": [
+        {
+          "answers": [
+            "ma"
+          ],
+          "rule": "mon-ton-son-voyelle",
+          "hint": "mein"
+        },
+        {
+          "answers": [
+            "mon"
+          ],
+          "rule": "mon-ton-son-voyelle",
+          "hint": "mein"
+        }
+      ],
+      "translation": "Ich gebe dir meine neue Adresse, denn meine alte Adresse ist nicht mehr gültig.",
+      "vocab": [
+        "ancien",
+        "car"
+      ]
+    },
+    {
+      "id": "det-074",
+      "text": "Elle a créé {0} entreprise sans demander un euro à {1} famille.",
+      "gaps": [
+        {
+          "answers": [
+            "son"
+          ],
+          "rule": "mon-ton-son-voyelle",
+          "hint": "ihr"
+        },
+        {
+          "answers": [
+            "sa"
+          ],
+          "rule": "son-sa-ses",
+          "hint": "ihr"
+        }
+      ],
+      "translation": "Sie hat ihre Firma gegründet, ohne ihre Familie um einen Euro zu bitten.",
+      "vocab": [
+        "l'entreprise",
+        "créer"
+      ]
+    },
+    {
+      "id": "det-075",
+      "text": "Franchement, quelle est {0} opinion sur cette loi ?",
+      "gaps": [
+        {
+          "answers": [
+            "ton"
+          ],
+          "rule": "mon-ton-son-voyelle",
+          "hint": "dein"
+        }
+      ],
+      "translation": "Ehrlich gesagt, was ist deine Meinung zu diesem Gesetz?",
+      "vocab": [
+        "franchement",
+        "la loi"
+      ]
+    },
+    {
+      "id": "det-076",
+      "text": "Je te rends {0} échelle, elle m'a bien servi pour réparer le toit.",
+      "gaps": [
+        {
+          "answers": [
+            "ton"
+          ],
+          "rule": "mon-ton-son-voyelle",
+          "hint": "dein"
+        }
+      ],
+      "translation": "Ich gebe dir deine Leiter zurück, sie war mir beim Reparieren des Dachs sehr nützlich.",
+      "vocab": [
+        "l'échelle",
+        "le toit"
+      ]
+    },
+    {
+      "id": "det-077",
+      "text": "Les voisins ont vendu {0} maison et {1} deux voitures.",
+      "gaps": [
+        {
+          "answers": [
+            "leur"
+          ],
+          "rule": "notre-votre-leur",
+          "hint": "ihr"
+        },
+        {
+          "answers": [
+            "leurs"
+          ],
+          "rule": "notre-votre-leur",
+          "hint": "ihr"
+        }
+      ],
+      "translation": "Die Nachbarn haben ihr Haus und ihre beiden Autos verkauft.",
+      "vocab": [
+        "le voisin"
+      ]
+    },
+    {
+      "id": "det-078",
+      "text": "Nous avons laissé {0} valises dans {1} chambre d'hôtel.",
+      "gaps": [
+        {
+          "answers": [
+            "nos"
+          ],
+          "rule": "notre-votre-leur",
+          "hint": "unser"
+        },
+        {
+          "answers": [
+            "notre"
+          ],
+          "rule": "notre-votre-leur",
+          "hint": "unser"
+        }
+      ],
+      "translation": "Wir haben unsere Koffer in unserem Hotelzimmer gelassen.",
+      "vocab": [
+        "la valise"
+      ]
+    },
+    {
+      "id": "det-079",
+      "text": "Madame, n'oubliez pas {0} clés ni {1} parapluie !",
+      "gaps": [
+        {
+          "answers": [
+            "vos"
+          ],
+          "rule": "notre-votre-leur",
+          "hint": "Ihr"
+        },
+        {
+          "answers": [
+            "votre"
+          ],
+          "rule": "notre-votre-leur",
+          "hint": "Ihr"
+        }
+      ],
+      "translation": "Vergessen Sie Ihre Schlüssel und Ihren Regenschirm nicht!"
+    },
+    {
+      "id": "det-080",
+      "text": "Mes parents adorent {0} chien, mais {1} deux chats sont insupportables.",
+      "gaps": [
+        {
+          "answers": [
+            "leur"
+          ],
+          "rule": "notre-votre-leur",
+          "hint": "ihr"
+        },
+        {
+          "answers": [
+            "leurs"
+          ],
+          "rule": "notre-votre-leur",
+          "hint": "ihr"
+        }
+      ],
+      "translation": "Meine Eltern lieben ihren Hund, aber ihre beiden Katzen sind unerträglich."
+    },
+    {
+      "id": "det-081",
+      "text": "Après une longue grève, les salariés ont enfin obtenu {0} augmentation.",
+      "gaps": [
+        {
+          "answers": [
+            "leur"
+          ],
+          "rule": "notre-votre-leur",
+          "hint": "ihr"
+        }
+      ],
+      "translation": "Nach einem langen Streik haben die Angestellten endlich ihre Gehaltserhöhung bekommen.",
+      "vocab": [
+        "la grève",
+        "le salarié",
+        "obtenir"
+      ]
+    },
+    {
+      "id": "det-082",
+      "text": "Merci pour {0} message et pour toutes {1} remarques.",
+      "gaps": [
+        {
+          "answers": [
+            "votre"
+          ],
+          "rule": "notre-votre-leur",
+          "hint": "Ihr / euer"
+        },
+        {
+          "answers": [
+            "vos"
+          ],
+          "rule": "notre-votre-leur",
+          "hint": "Ihr / euer"
+        }
+      ],
+      "translation": "Danke für Ihre Nachricht und für all Ihre Anmerkungen.",
+      "vocab": [
+        "la remarque"
+      ]
+    },
+    {
+      "id": "det-083",
+      "text": "Les pompiers ont risqué {0} vie pour sauver des inconnus.",
+      "gaps": [
+        {
+          "answers": [
+            "leur"
+          ],
+          "rule": "notre-votre-leur",
+          "hint": "ihr"
+        }
+      ],
+      "translation": "Die Feuerwehrleute haben ihr Leben riskiert, um Unbekannte zu retten.",
+      "vocab": [
+        "les pompiers",
+        "sauver",
+        "l'inconnu"
+      ]
+    },
+    {
+      "id": "det-084",
+      "text": "Nos amis nous ont prêté {0} roulotte et même {1} sacs de couchage.",
+      "gaps": [
+        {
+          "answers": [
+            "leur"
+          ],
+          "rule": "notre-votre-leur",
+          "hint": "ihr"
+        },
+        {
+          "answers": [
+            "leurs"
+          ],
+          "rule": "notre-votre-leur",
+          "hint": "ihr"
+        }
+      ],
+      "translation": "Unsere Freunde haben uns ihren Wohnwagen und sogar ihre Schlafsäcke geliehen.",
+      "vocab": [
+        "la roulotte",
+        "le sac de couchage"
+      ]
+    },
+    {
+      "id": "det-085",
+      "text": "J'ai vu mes parents hier et je {0} ai annoncé la nouvelle.",
+      "gaps": [
+        {
+          "answers": [
+            "leur"
+          ],
+          "rule": "lui-leur"
+        }
+      ],
+      "translation": "Ich habe gestern meine Eltern gesehen und ihnen die Neuigkeit mitgeteilt."
+    },
+    {
+      "id": "det-086",
+      "text": "Si tu vois Sophie, dis-{0} que je serai en retard.",
+      "gaps": [
+        {
+          "answers": [
+            "lui"
+          ],
+          "rule": "lui-leur"
+        }
+      ],
+      "translation": "Wenn du Sophie siehst, sag ihr, dass ich mich verspäten werde.",
+      "vocab": [
+        "le retard"
+      ]
+    },
+    {
+      "id": "det-087",
+      "text": "Les voisins reviennent ce soir, je vais {0} rendre {1} clés.",
+      "gaps": [
+        {
+          "answers": [
+            "leur"
+          ],
+          "rule": "lui-leur",
+          "hint": "ihnen"
+        },
+        {
+          "answers": [
+            "leurs"
+          ],
+          "rule": "notre-votre-leur",
+          "hint": "ihr"
+        }
+      ],
+      "translation": "Die Nachbarn kommen heute Abend zurück, ich werde ihnen ihre Schlüssel zurückgeben.",
+      "vocab": [
+        "le voisin",
+        "Revenir"
+      ]
+    },
+    {
+      "id": "det-088",
+      "text": "Paul était inquiet, alors je {0} ai promis de l'appeler tous les jours.",
+      "gaps": [
+        {
+          "answers": [
+            "lui"
+          ],
+          "rule": "lui-leur"
+        }
+      ],
+      "translation": "Paul war beunruhigt, deshalb habe ich ihm versprochen, ihn jeden Tag anzurufen.",
+      "vocab": [
+        "promettre"
+      ]
+    },
+    {
+      "id": "det-089",
+      "text": "Les enfants ont soif, donne-{0} à boire.",
+      "gaps": [
+        {
+          "answers": [
+            "leur"
+          ],
+          "rule": "lui-leur"
+        }
+      ],
+      "translation": "Die Kinder haben Durst, gib ihnen etwas zu trinken.",
+      "vocab": [
+        "avoir soif",
+        "l'enfant"
+      ]
+    },
+    {
+      "id": "det-090",
+      "text": "Mes grands-parents se sentent seuls, alors je {0} téléphone souvent.",
+      "gaps": [
+        {
+          "answers": [
+            "leur"
+          ],
+          "rule": "lui-leur"
+        }
+      ],
+      "translation": "Meine Großeltern fühlen sich einsam, deshalb rufe ich sie oft an.",
+      "vocab": [
+        "souvent"
+      ]
+    },
+    {
+      "id": "det-091",
+      "text": "Pour remercier leur colocataire, ils {0} ont offert un hamac.",
+      "gaps": [
+        {
+          "answers": [
+            "lui"
+          ],
+          "rule": "lui-leur"
+        }
+      ],
+      "translation": "Um sich bei ihrem Mitbewohner zu bedanken, haben sie ihm eine Hängematte geschenkt.",
+      "vocab": [
+        "le/la colocataire",
+        "le hamac"
+      ]
+    },
+    {
+      "id": "det-092",
+      "text": "Ma sœur déménage samedi, je {0} ai proposé mon aide.",
+      "gaps": [
+        {
+          "answers": [
+            "lui"
+          ],
+          "rule": "lui-leur"
+        }
+      ],
+      "translation": "Meine Schwester zieht am Samstag um, ich habe ihr meine Hilfe angeboten.",
+      "vocab": [
+        "déménager"
+      ]
+    },
+    {
+      "id": "det-093",
+      "text": "Les témoins sont arrivés, le juge va {0} poser quelques questions.",
+      "gaps": [
+        {
+          "answers": [
+            "leur"
+          ],
+          "rule": "lui-leur"
+        }
+      ],
+      "translation": "Die Zeugen sind da, der Richter wird ihnen einige Fragen stellen.",
+      "vocab": [
+        "le témoin",
+        "le/la juge"
+      ]
+    },
+    {
+      "id": "det-094",
+      "text": "Les élèves ont montré {0} dessins à la maîtresse, qui {1} a donné une bonne note.",
+      "gaps": [
+        {
+          "answers": [
+            "leurs"
+          ],
+          "rule": "notre-votre-leur",
+          "hint": "ihr"
+        },
+        {
+          "answers": [
+            "leur"
+          ],
+          "rule": "lui-leur",
+          "hint": "ihnen"
+        }
+      ],
+      "translation": "Die Schüler haben der Lehrerin ihre Zeichnungen gezeigt, und sie hat ihnen eine gute Note gegeben.",
+      "vocab": [
+        "l'élève",
+        "montrer"
+      ]
+    },
+    {
+      "id": "det-095",
+      "text": "{0} hôtel est complet, mais {1} auberge a encore des chambres libres.",
+      "gaps": [
+        {
+          "answers": [
+            "Cet"
+          ],
+          "rule": "ce-cet-cette-ces",
+          "hint": "dieser"
+        },
+        {
+          "answers": [
+            "cette"
+          ],
+          "rule": "ce-cet-cette-ces",
+          "hint": "dieser"
+        }
+      ],
+      "translation": "Dieses Hotel ist ausgebucht, aber dieser Gasthof hat noch freie Zimmer.",
+      "vocab": [
+        "encore"
+      ]
+    },
+    {
+      "id": "det-096",
+      "text": "Combien coûte {0} armoire ?",
+      "gaps": [
+        {
+          "answers": [
+            "cette"
+          ],
+          "rule": "ce-cet-cette-ces",
+          "hint": "dieser"
+        }
+      ],
+      "translation": "Wie viel kostet dieser Schrank?",
+      "vocab": [
+        "l'armoire"
+      ]
+    },
+    {
+      "id": "det-097",
+      "text": "Je ne comprends pas {0} exercice, il est trop difficile.",
+      "gaps": [
+        {
+          "answers": [
+            "cet"
+          ],
+          "rule": "ce-cet-cette-ces",
+          "hint": "dieser"
+        }
+      ],
+      "translation": "Ich verstehe diese Übung nicht, sie ist zu schwierig.",
+      "vocab": [
+        "l'exercice"
+      ]
+    },
+    {
+      "id": "det-098",
+      "text": "{0} aspirateur est hors service.",
+      "gaps": [
+        {
+          "answers": [
+            "Cet"
+          ],
+          "rule": "ce-cet-cette-ces",
+          "hint": "dieser"
+        }
+      ],
+      "translation": "Dieser Staubsauger ist kaputt.",
+      "vocab": [
+        "l'aspirateur",
+        "hors service"
+      ]
+    },
+    {
+      "id": "det-099",
+      "text": "Tu connais {0} blague ? Elle est vraiment marrante.",
+      "gaps": [
+        {
+          "answers": [
+            "cette"
+          ],
+          "rule": "ce-cet-cette-ces",
+          "hint": "dieser"
+        }
+      ],
+      "translation": "Kennst du diesen Witz? Er ist wirklich lustig.",
+      "vocab": [
+        "la blague",
+        "marrant"
+      ]
+    },
+    {
+      "id": "det-100",
+      "text": "{0} matelas est trop dur, j'ai mal au dos.",
+      "gaps": [
+        {
+          "answers": [
+            "Ce"
+          ],
+          "rule": "ce-cet-cette-ces",
+          "hint": "dieser"
+        }
+      ],
+      "translation": "Diese Matratze ist zu hart, ich habe Rückenschmerzen.",
+      "vocab": [
+        "le matelas",
+        "le dos"
+      ]
+    },
+    {
+      "id": "det-101",
+      "text": "Qui a écrit {0} articles et {1} commentaire ?",
+      "gaps": [
+        {
+          "answers": [
+            "ces"
+          ],
+          "rule": "ce-cet-cette-ces",
+          "hint": "dieser"
+        },
+        {
+          "answers": [
+            "ce"
+          ],
+          "rule": "ce-cet-cette-ces",
+          "hint": "dieser"
+        }
+      ],
+      "translation": "Wer hat diese Artikel und diesen Kommentar geschrieben?",
+      "vocab": [
+        "le commentaire",
+        "écrire"
+      ]
+    },
+    {
+      "id": "det-102",
+      "text": "{0} arbre a plus de cent ans, et {1} vieil escalier aussi.",
+      "gaps": [
+        {
+          "answers": [
+            "Cet"
+          ],
+          "rule": "ce-cet-cette-ces",
+          "hint": "dieser"
+        },
+        {
+          "answers": [
+            "ce"
+          ],
+          "rule": "ce-cet-cette-ces",
+          "hint": "dieser"
+        }
+      ],
+      "translation": "Dieser Baum ist über hundert Jahre alt, und diese alte Treppe auch.",
+      "vocab": [
+        "l'arbre",
+        "l'escalier"
+      ]
+    },
+    {
+      "id": "det-103",
+      "text": "{0} haut-parleur marche mal, le son est horrible.",
+      "gaps": [
+        {
+          "answers": [
+            "Ce"
+          ],
+          "rule": "ce-cet-cette-ces",
+          "hint": "dieser"
+        }
+      ],
+      "translation": "Dieser Lautsprecher funktioniert schlecht, der Klang ist schrecklich.",
+      "vocab": [
+        "le haut-parleur",
+        "le son"
+      ]
+    },
+    {
+      "id": "det-104",
+      "text": "Regarde {0} nuages, là-bas : une tempête arrive.",
+      "gaps": [
+        {
+          "answers": [
+            "ces"
+          ],
+          "rule": "ces-ses",
+          "hint": "dieser"
+        }
+      ],
+      "translation": "Schau dir diese Wolken da drüben an: Ein Sturm zieht auf.",
+      "vocab": [
+        "le nuage",
+        "la tempête"
+      ]
+    },
+    {
+      "id": "det-105",
+      "text": "Léa cherche {0} gants partout, elle les a peut-être laissés au bureau.",
+      "gaps": [
+        {
+          "answers": [
+            "ses"
+          ],
+          "rule": "ces-ses",
+          "hint": "ihr"
+        }
+      ],
+      "translation": "Léa sucht überall ihre Handschuhe, vielleicht hat sie sie im Büro gelassen.",
+      "vocab": [
+        "les gants"
+      ]
+    },
+    {
+      "id": "det-106",
+      "text": "Qui sont {0} gens, là-bas, devant la porte ?",
+      "gaps": [
+        {
+          "answers": [
+            "ces"
+          ],
+          "rule": "ces-ses",
+          "hint": "dieser"
+        }
+      ],
+      "translation": "Wer sind diese Leute dort vor der Tür?",
+      "vocab": [
+        "les gens",
+        "la porte",
+        "devant"
+      ]
+    },
+    {
+      "id": "det-107",
+      "text": "Mon frère a encore perdu {0} clés.",
+      "gaps": [
+        {
+          "answers": [
+            "ses"
+          ],
+          "rule": "ces-ses",
+          "hint": "sein"
+        }
+      ],
+      "translation": "Mein Bruder hat schon wieder seine Schlüssel verloren.",
+      "vocab": [
+        "encore",
+        "perdre"
+      ]
+    },
+    {
+      "id": "det-108",
+      "text": "Le suspect est revenu sur {0} aveux.",
+      "gaps": [
+        {
+          "answers": [
+            "ses"
+          ],
+          "rule": "ces-ses",
+          "hint": "sein"
+        }
+      ],
+      "translation": "Der Verdächtige hat sein Geständnis widerrufen.",
+      "vocab": [
+        "les aveux"
+      ]
+    },
+    {
+      "id": "det-109",
+      "text": "Je voudrais essayer {0} lunettes-là, s'il vous plaît.",
+      "gaps": [
+        {
+          "answers": [
+            "ces"
+          ],
+          "rule": "ces-ses"
+        }
+      ],
+      "translation": "Ich würde gern die Brille da anprobieren, bitte.",
+      "vocab": [
+        "les lunettes"
+      ]
+    },
+    {
+      "id": "det-110",
+      "text": "Elle a oublié {0} lunettes, alors elle ne peut pas lire {1} petites lettres.",
+      "gaps": [
+        {
+          "answers": [
+            "ses"
+          ],
+          "rule": "ces-ses",
+          "hint": "ihr"
+        },
+        {
+          "answers": [
+            "ces"
+          ],
+          "rule": "ces-ses",
+          "hint": "dieser"
+        }
+      ],
+      "translation": "Sie hat ihre Brille vergessen, deshalb kann sie diese kleinen Buchstaben nicht lesen.",
+      "vocab": [
+        "les lunettes",
+        "lire"
+      ]
+    },
+    {
+      "id": "det-111",
+      "text": "{0} jours-ci, je suis complètement surmené.",
+      "gaps": [
+        {
+          "answers": [
+            "Ces"
+          ],
+          "rule": "ces-ses"
+        }
+      ],
+      "translation": "In diesen Tagen bin ich völlig überarbeitet.",
+      "vocab": [
+        "surmené"
+      ]
+    },
+    {
+      "id": "det-112",
+      "text": "Tous {0} cartons-là sont à Marie, elle y garde {1} vieux livres.",
+      "gaps": [
+        {
+          "answers": [
+            "ces"
+          ],
+          "rule": "ces-ses",
+          "hint": "dieser"
+        },
+        {
+          "answers": [
+            "ses"
+          ],
+          "rule": "ces-ses",
+          "hint": "ihr"
+        }
+      ],
+      "translation": "All diese Kartons da gehören Marie, darin bewahrt sie ihre alten Bücher auf.",
+      "vocab": [
+        "le livre",
+        "Garder"
+      ]
+    }
+  ]
+}

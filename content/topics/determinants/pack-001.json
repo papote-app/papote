@@ -1,0 +1,1085 @@
+{
+  "topic": "determinants",
+  "exercises": [
+    {
+      "id": "det-001",
+      "text": "Tu as eu {0} chance : les pompiers sont arrivés en cinq minutes.",
+      "gaps": [
+        {
+          "answers": [
+            "de la"
+          ],
+          "rule": "partitif"
+        }
+      ],
+      "translation": "Du hast Glück gehabt: Die Feuerwehr war in fünf Minuten da.",
+      "vocab": [
+        "les pompiers"
+      ]
+    },
+    {
+      "id": "det-002",
+      "text": "Pour gagner {0}argent, il travaille le week-end dans une épicerie.",
+      "gaps": [
+        {
+          "answers": [
+            "de l'"
+          ],
+          "rule": "partitif"
+        }
+      ],
+      "translation": "Um Geld zu verdienen, arbeitet er am Wochenende in einem Lebensmittelladen.",
+      "vocab": [
+        "l'épicerie",
+        "gagner"
+      ]
+    },
+    {
+      "id": "det-003",
+      "text": "Dès que je fais {0} bruit, le chien du voisin aboie.",
+      "gaps": [
+        {
+          "answers": [
+            "du"
+          ],
+          "rule": "partitif"
+        }
+      ],
+      "translation": "Sobald ich Lärm mache, bellt der Hund des Nachbarn.",
+      "vocab": [
+        "le bruit",
+        "le voisin"
+      ]
+    },
+    {
+      "id": "det-004",
+      "text": "Il y a {0} gens qui mentent sans même s'en rendre compte.",
+      "gaps": [
+        {
+          "answers": [
+            "des"
+          ],
+          "rule": "partitif"
+        }
+      ],
+      "translation": "Es gibt Leute, die lügen, ohne es überhaupt zu merken.",
+      "vocab": [
+        "les gens",
+        "mentir",
+        "se rendre compte"
+      ]
+    },
+    {
+      "id": "det-005",
+      "text": "Il faut {0} courage pour démissionner sans avoir trouvé un autre travail.",
+      "gaps": [
+        {
+          "answers": [
+            "du"
+          ],
+          "rule": "partitif"
+        }
+      ],
+      "translation": "Man braucht Mut, um zu kündigen, ohne eine andere Arbeit gefunden zu haben.",
+      "vocab": [
+        "démissionner"
+      ]
+    },
+    {
+      "id": "det-006",
+      "text": "Il a {0}humour et beaucoup {1}autodérision, alors tout le monde l'aime bien.",
+      "gaps": [
+        {
+          "answers": [
+            "de l'"
+          ],
+          "rule": "partitif"
+        },
+        {
+          "answers": [
+            "d'"
+          ],
+          "rule": "de-quantite"
+        }
+      ],
+      "translation": "Er hat Humor und viel Selbstironie, deshalb mögen ihn alle.",
+      "vocab": [
+        "l'autodérision"
+      ]
+    },
+    {
+      "id": "det-007",
+      "text": "Pour faire du pain, il faut {0} farine, {1}eau, {2} sel et un peu de levure.",
+      "gaps": [
+        {
+          "answers": [
+            "de la"
+          ],
+          "rule": "partitif"
+        },
+        {
+          "answers": [
+            "de l'"
+          ],
+          "rule": "partitif"
+        },
+        {
+          "answers": [
+            "du"
+          ],
+          "rule": "partitif"
+        }
+      ],
+      "translation": "Um Brot zu backen, braucht man Mehl, Wasser, Salz und ein bisschen Hefe.",
+      "vocab": [
+        "la farine",
+        "la levure"
+      ]
+    },
+    {
+      "id": "det-008",
+      "text": "Quand il y a {0} monde sur le quai, je préfère attendre le prochain métro.",
+      "gaps": [
+        {
+          "answers": [
+            "du"
+          ],
+          "rule": "partitif"
+        }
+      ],
+      "translation": "Wenn viele Leute auf dem Bahnsteig sind, warte ich lieber auf die nächste U-Bahn.",
+      "vocab": [
+        "le quai"
+      ]
+    },
+    {
+      "id": "det-009",
+      "text": "Le week-end, mon voisin fait {0} bricolage, et moi, je fais {1} natation.",
+      "gaps": [
+        {
+          "answers": [
+            "du"
+          ],
+          "rule": "partitif"
+        },
+        {
+          "answers": [
+            "de la"
+          ],
+          "rule": "partitif"
+        }
+      ],
+      "translation": "Am Wochenende werkelt mein Nachbar im Haus, und ich gehe schwimmen.",
+      "vocab": [
+        "le bricolage",
+        "le voisin"
+      ]
+    },
+    {
+      "id": "det-010",
+      "text": "Tu as {0} farine sur le nez !",
+      "gaps": [
+        {
+          "answers": [
+            "de la"
+          ],
+          "rule": "partitif"
+        }
+      ],
+      "translation": "Du hast Mehl auf der Nase!",
+      "vocab": [
+        "la farine",
+        "le nez"
+      ]
+    },
+    {
+      "id": "det-011",
+      "text": "C'est bien connu : {0} moustiques sont attirés par {1} chaleur.",
+      "gaps": [
+        {
+          "answers": [
+            "les"
+          ],
+          "rule": "article-general"
+        },
+        {
+          "answers": [
+            "la"
+          ],
+          "rule": "article-general"
+        }
+      ],
+      "translation": "Das ist allgemein bekannt: Mücken werden von Wärme angezogen.",
+      "vocab": [
+        "le moustique",
+        "la chaleur"
+      ]
+    },
+    {
+      "id": "det-012",
+      "text": "Je n'ai jamais aimé {0} café : le matin, je ne bois que {1} thé.",
+      "gaps": [
+        {
+          "answers": [
+            "le"
+          ],
+          "rule": "article-general"
+        },
+        {
+          "answers": [
+            "du"
+          ],
+          "rule": "partitif"
+        }
+      ],
+      "translation": "Ich habe Kaffee nie gemocht: Morgens trinke ich nur Tee.",
+      "vocab": [
+        "ne ... que"
+      ]
+    },
+    {
+      "id": "det-013",
+      "text": "Nous ne buvons jamais {0}alcool : nous n'aimons ni {1} bière ni {2} vin.",
+      "gaps": [
+        {
+          "answers": [
+            "d'"
+          ],
+          "rule": "de-negation"
+        },
+        {
+          "answers": [
+            "la"
+          ],
+          "rule": "article-general"
+        },
+        {
+          "answers": [
+            "le"
+          ],
+          "rule": "article-general"
+        }
+      ],
+      "translation": "Wir trinken nie Alkohol: Wir mögen weder Bier noch Wein."
+    },
+    {
+      "id": "det-014",
+      "text": "{0}argent ne fait pas {1} bonheur.",
+      "gaps": [
+        {
+          "answers": [
+            "L'"
+          ],
+          "rule": "article-general"
+        },
+        {
+          "answers": [
+            "le"
+          ],
+          "rule": "article-general"
+        }
+      ],
+      "translation": "Geld allein macht nicht glücklich.",
+      "vocab": [
+        "le bonheur"
+      ]
+    },
+    {
+      "id": "det-015",
+      "text": "Mon fils ne mange presque jamais {0} légumes, il aime surtout {1} pâtes et {2} fromage.",
+      "gaps": [
+        {
+          "answers": [
+            "de"
+          ],
+          "rule": "de-negation"
+        },
+        {
+          "answers": [
+            "les"
+          ],
+          "rule": "article-general"
+        },
+        {
+          "answers": [
+            "le"
+          ],
+          "rule": "article-general"
+        }
+      ],
+      "translation": "Mein Sohn isst fast nie Gemüse, er mag vor allem Nudeln und Käse.",
+      "vocab": [
+        "les pâtes",
+        "presque",
+        "surtout",
+        "le fils"
+      ]
+    },
+    {
+      "id": "det-016",
+      "text": "En général, {0} gens n'aiment pas se plaindre en public.",
+      "gaps": [
+        {
+          "answers": [
+            "les"
+          ],
+          "rule": "article-general"
+        }
+      ],
+      "translation": "Im Allgemeinen beschweren sich die Leute nicht gern in der Öffentlichkeit.",
+      "vocab": [
+        "les gens",
+        "se plaindre"
+      ]
+    },
+    {
+      "id": "det-017",
+      "text": "Au lycée, ma fille se passionne pour {0}histoire et {1} géographie.",
+      "gaps": [
+        {
+          "answers": [
+            "l'"
+          ],
+          "rule": "article-general"
+        },
+        {
+          "answers": [
+            "la"
+          ],
+          "rule": "article-general"
+        }
+      ],
+      "translation": "Im Gymnasium begeistert sich meine Tochter für Geschichte und Geografie.",
+      "vocab": [
+        "la fille"
+      ]
+    },
+    {
+      "id": "det-018",
+      "text": "Selon une nouvelle étude, {0} chocolat noir est bon pour la santé.",
+      "gaps": [
+        {
+          "answers": [
+            "le"
+          ],
+          "rule": "article-general"
+        }
+      ],
+      "translation": "Laut einer neuen Studie ist dunkle Schokolade gut für die Gesundheit.",
+      "vocab": [
+        "l'étude",
+        "D'après / selon ..."
+      ]
+    },
+    {
+      "id": "det-019",
+      "text": "En général, {0} chats dorment plus que {1} chiens.",
+      "gaps": [
+        {
+          "answers": [
+            "les"
+          ],
+          "rule": "article-general"
+        },
+        {
+          "answers": [
+            "les"
+          ],
+          "rule": "article-general"
+        }
+      ],
+      "translation": "Im Allgemeinen schlafen Katzen mehr als Hunde."
+    },
+    {
+      "id": "det-020",
+      "text": "Nous n'avons plus {0} farine, il faut passer à l'épicerie.",
+      "gaps": [
+        {
+          "answers": [
+            "de"
+          ],
+          "rule": "de-negation"
+        }
+      ],
+      "translation": "Wir haben kein Mehl mehr, wir müssen beim Lebensmittelladen vorbei.",
+      "vocab": [
+        "la farine",
+        "l'épicerie"
+      ]
+    },
+    {
+      "id": "det-021",
+      "text": "Il n'y a pas {0}ascenseur dans l'immeuble, il faut prendre l'escalier.",
+      "gaps": [
+        {
+          "answers": [
+            "d'"
+          ],
+          "rule": "de-negation"
+        }
+      ],
+      "translation": "Es gibt keinen Aufzug im Haus, man muss die Treppe nehmen.",
+      "vocab": [
+        "l'escalier"
+      ]
+    },
+    {
+      "id": "det-022",
+      "text": "Il n'y a plus {0} place dans l'armoire, alors j'ai mis les serviettes à la cave.",
+      "gaps": [
+        {
+          "answers": [
+            "de"
+          ],
+          "rule": "de-negation"
+        }
+      ],
+      "translation": "Im Schrank ist kein Platz mehr, deshalb habe ich die Handtücher in den Keller gebracht.",
+      "vocab": [
+        "l'armoire",
+        "la serviette",
+        "la cave"
+      ]
+    },
+    {
+      "id": "det-023",
+      "text": "Elle ne mange jamais {0} viande, mais elle mange souvent {1} poisson.",
+      "gaps": [
+        {
+          "answers": [
+            "de"
+          ],
+          "rule": "de-negation"
+        },
+        {
+          "answers": [
+            "du"
+          ],
+          "rule": "partitif"
+        }
+      ],
+      "translation": "Sie isst nie Fleisch, aber sie isst oft Fisch.",
+      "vocab": [
+        "souvent"
+      ]
+    },
+    {
+      "id": "det-024",
+      "text": "Ils n'ont pas {0}enfants, mais ils ont {1} animaux : deux chèvres et un mouton.",
+      "gaps": [
+        {
+          "answers": [
+            "d'"
+          ],
+          "rule": "de-negation"
+        },
+        {
+          "answers": [
+            "des"
+          ],
+          "rule": "partitif"
+        }
+      ],
+      "translation": "Sie haben keine Kinder, aber sie haben Tiere: zwei Ziegen und ein Schaf.",
+      "vocab": [
+        "le mouton"
+      ]
+    },
+    {
+      "id": "det-025",
+      "text": "Nous n'avons plus {0} nouvelles de lui depuis son déménagement.",
+      "gaps": [
+        {
+          "answers": [
+            "de"
+          ],
+          "rule": "de-negation"
+        }
+      ],
+      "translation": "Seit seinem Umzug haben wir nichts mehr von ihm gehört."
+    },
+    {
+      "id": "det-026",
+      "text": "Beurk ! Ce n'est pas {0} sucre que tu as mis dans mon café, c'est {1} sel !",
+      "gaps": [
+        {
+          "answers": [
+            "du"
+          ],
+          "rule": "de-negation"
+        },
+        {
+          "answers": [
+            "du"
+          ],
+          "rule": "partitif"
+        }
+      ],
+      "translation": "Igitt! Das ist kein Zucker, was du in meinen Kaffee getan hast, das ist Salz!"
+    },
+    {
+      "id": "det-027",
+      "text": "Cette bague est fausse : ce n'est pas {0}or, c'est {1} plastique peint.",
+      "gaps": [
+        {
+          "answers": [
+            "de l'"
+          ],
+          "rule": "de-negation"
+        },
+        {
+          "answers": [
+            "du"
+          ],
+          "rule": "partitif"
+        }
+      ],
+      "translation": "Dieser Ring ist unecht: Das ist kein Gold, das ist bemaltes Plastik.",
+      "vocab": [
+        "faux"
+      ]
+    },
+    {
+      "id": "det-028",
+      "text": "Ce n'est pas {0} piège, tu peux répondre franchement.",
+      "gaps": [
+        {
+          "answers": [
+            "un"
+          ],
+          "rule": "de-negation"
+        }
+      ],
+      "translation": "Das ist keine Falle, du kannst ehrlich antworten.",
+      "vocab": [
+        "le piège",
+        "franchement"
+      ]
+    },
+    {
+      "id": "det-029",
+      "text": "Les gens qui tiennent la buvette ne sont pas {0} salariés, ce sont {1} bénévoles.",
+      "gaps": [
+        {
+          "answers": [
+            "des"
+          ],
+          "rule": "de-negation"
+        },
+        {
+          "answers": [
+            "des"
+          ],
+          "rule": "partitif"
+        }
+      ],
+      "translation": "Die Leute, die den Imbissstand betreiben, sind keine Angestellten, sondern Ehrenamtliche.",
+      "vocab": [
+        "la buvette",
+        "le salarié",
+        "être bénévole",
+        "les gens"
+      ]
+    },
+    {
+      "id": "det-030",
+      "text": "Il reste un kilo {0} farine et deux litres {1} lait, c'est assez pour les crêpes.",
+      "gaps": [
+        {
+          "answers": [
+            "de"
+          ],
+          "rule": "de-quantite"
+        },
+        {
+          "answers": [
+            "de"
+          ],
+          "rule": "de-quantite"
+        }
+      ],
+      "translation": "Es sind noch ein Kilo Mehl und zwei Liter Milch da, das reicht für die Crêpes.",
+      "vocab": [
+        "la farine",
+        "assez"
+      ]
+    },
+    {
+      "id": "det-031",
+      "text": "On a perdu beaucoup {0} temps dans les bouchons ce matin.",
+      "gaps": [
+        {
+          "answers": [
+            "de"
+          ],
+          "rule": "de-quantite"
+        }
+      ],
+      "translation": "Wir haben heute Morgen viel Zeit im Stau verloren.",
+      "vocab": [
+        "le bouchon",
+        "perdre"
+      ]
+    },
+    {
+      "id": "det-032",
+      "text": "Il y avait trop {0} monde dans la navette, je suis venu à pied.",
+      "gaps": [
+        {
+          "answers": [
+            "de"
+          ],
+          "rule": "de-quantite"
+        }
+      ],
+      "translation": "Es waren zu viele Leute im Shuttle, ich bin zu Fuß gekommen.",
+      "vocab": [
+        "la navette"
+      ]
+    },
+    {
+      "id": "det-033",
+      "text": "Je voudrais juste une tranche {0} pain et un peu {1}eau.",
+      "gaps": [
+        {
+          "answers": [
+            "de"
+          ],
+          "rule": "de-quantite"
+        },
+        {
+          "answers": [
+            "d'"
+          ],
+          "rule": "de-quantite"
+        }
+      ],
+      "translation": "Ich möchte nur eine Scheibe Brot und ein bisschen Wasser.",
+      "vocab": [
+        "la tranche"
+      ]
+    },
+    {
+      "id": "det-034",
+      "text": "Tu crois qu'on a assez {0} pâtes pour six personnes ?",
+      "gaps": [
+        {
+          "answers": [
+            "de"
+          ],
+          "rule": "de-quantite"
+        }
+      ],
+      "translation": "Glaubst du, wir haben genug Nudeln für sechs Personen?",
+      "vocab": [
+        "les pâtes",
+        "assez",
+        "croire"
+      ]
+    },
+    {
+      "id": "det-035",
+      "text": "Combien {0}œufs faut-il pour ce gâteau ?",
+      "gaps": [
+        {
+          "answers": [
+            "d'"
+          ],
+          "rule": "de-quantite"
+        }
+      ],
+      "translation": "Wie viele Eier braucht man für diesen Kuchen?",
+      "vocab": [
+        "le gâteau"
+      ]
+    },
+    {
+      "id": "det-036",
+      "text": "Pour la fête, elle a apporté une caisse {0} bière et une bouteille {1} vin.",
+      "gaps": [
+        {
+          "answers": [
+            "de"
+          ],
+          "rule": "de-quantite"
+        },
+        {
+          "answers": [
+            "de"
+          ],
+          "rule": "de-quantite"
+        }
+      ],
+      "translation": "Zum Fest hat sie einen Kasten Bier und eine Flasche Wein mitgebracht.",
+      "vocab": [
+        "la caisse de bière",
+        "apporter"
+      ]
+    },
+    {
+      "id": "det-037",
+      "text": "La plupart {0} gens préfèrent vivre à la campagne plutôt que dans une ville bruyante.",
+      "gaps": [
+        {
+          "answers": [
+            "des"
+          ],
+          "rule": "de-quantite"
+        }
+      ],
+      "translation": "Die meisten Leute leben lieber auf dem Land als in einer lauten Stadt.",
+      "vocab": [
+        "les gens",
+        "la campagne",
+        "plutôt",
+        "bruyant"
+      ]
+    },
+    {
+      "id": "det-038",
+      "text": "La plupart {0} temps, je travaille chez moi, au rez-de-chaussée.",
+      "gaps": [
+        {
+          "answers": [
+            "du"
+          ],
+          "rule": "de-quantite"
+        }
+      ],
+      "translation": "Die meiste Zeit arbeite ich zu Hause, im Erdgeschoss.",
+      "vocab": [
+        "la plupart du temps",
+        "le rez-de-chaussée"
+      ]
+    },
+    {
+      "id": "det-039",
+      "text": "Les salariés demandent davantage {0} temps libre.",
+      "gaps": [
+        {
+          "answers": [
+            "de"
+          ],
+          "rule": "de-quantite"
+        }
+      ],
+      "translation": "Die Angestellten fordern mehr Freizeit.",
+      "vocab": [
+        "le salarié",
+        "davantage de"
+      ]
+    },
+    {
+      "id": "det-040",
+      "text": "Il me faut une boîte {0} haricots et une douzaine {1}œufs.",
+      "gaps": [
+        {
+          "answers": [
+            "de"
+          ],
+          "rule": "de-quantite"
+        },
+        {
+          "answers": [
+            "d'"
+          ],
+          "rule": "de-quantite"
+        }
+      ],
+      "translation": "Ich brauche eine Dose Bohnen und ein Dutzend Eier.",
+      "vocab": [
+        "la boîte"
+      ]
+    },
+    {
+      "id": "det-041",
+      "text": "Dans ce quartier, il y a {0} belles maisons avec des cours intérieures.",
+      "gaps": [
+        {
+          "answers": [
+            "de"
+          ],
+          "rule": "de-adjectif-pluriel"
+        }
+      ],
+      "translation": "In diesem Viertel gibt es schöne Häuser mit Innenhöfen.",
+      "vocab": [
+        "la cour intérieure"
+      ]
+    },
+    {
+      "id": "det-042",
+      "text": "À la brocante, on trouve toujours {0} vieux meubles à bas prix.",
+      "gaps": [
+        {
+          "answers": [
+            "de"
+          ],
+          "rule": "de-adjectif-pluriel"
+        }
+      ],
+      "translation": "Auf dem Flohmarkt findet man immer alte Möbel zu niedrigen Preisen.",
+      "vocab": [
+        "la brocante"
+      ]
+    },
+    {
+      "id": "det-043",
+      "text": "Désolé, je ne peux pas venir, j'ai {0}autres projets pour ce week-end.",
+      "gaps": [
+        {
+          "answers": [
+            "d'"
+          ],
+          "rule": "de-adjectif-pluriel"
+        }
+      ],
+      "translation": "Tut mir leid, ich kann nicht kommen, ich habe andere Pläne für dieses Wochenende."
+    },
+    {
+      "id": "det-044",
+      "text": "Votre bébé a {0} beaux yeux bleus.",
+      "gaps": [
+        {
+          "answers": [
+            "de"
+          ],
+          "rule": "de-adjectif-pluriel"
+        }
+      ],
+      "translation": "Ihr Baby hat schöne blaue Augen.",
+      "vocab": [
+        "l'oeil"
+      ]
+    },
+    {
+      "id": "det-045",
+      "text": "L'entreprise a {0} graves difficultés financières et licencie {1} centaines de salariés.",
+      "gaps": [
+        {
+          "answers": [
+            "de"
+          ],
+          "rule": "de-adjectif-pluriel"
+        },
+        {
+          "answers": [
+            "des"
+          ],
+          "rule": "partitif"
+        }
+      ],
+      "translation": "Die Firma hat ernste finanzielle Schwierigkeiten und entlässt Hunderte von Angestellten.",
+      "vocab": [
+        "l'entreprise",
+        "licencier qn.",
+        "le salarié"
+      ]
+    },
+    {
+      "id": "det-046",
+      "text": "Nous avons passé {0} bonnes vacances malgré la canicule.",
+      "gaps": [
+        {
+          "answers": [
+            "de"
+          ],
+          "rule": "de-adjectif-pluriel"
+        }
+      ],
+      "translation": "Wir hatten trotz der Hitzewelle einen schönen Urlaub.",
+      "vocab": [
+        "la canicule"
+      ]
+    },
+    {
+      "id": "det-047",
+      "text": "Dans cette région, il y a {0} petits villages et {1} paysages magnifiques.",
+      "gaps": [
+        {
+          "answers": [
+            "de"
+          ],
+          "rule": "de-adjectif-pluriel"
+        },
+        {
+          "answers": [
+            "des"
+          ],
+          "rule": "partitif"
+        }
+      ],
+      "translation": "In dieser Gegend gibt es kleine Dörfer und wunderschöne Landschaften.",
+      "vocab": [
+        "magnifique"
+      ]
+    },
+    {
+      "id": "det-048",
+      "text": "Il fait {0} gros efforts pour s'entendre avec ses colocataires.",
+      "gaps": [
+        {
+          "answers": [
+            "de"
+          ],
+          "rule": "de-adjectif-pluriel"
+        }
+      ],
+      "translation": "Er gibt sich große Mühe, mit seinen Mitbewohnern auszukommen.",
+      "vocab": [
+        "le/la colocataire",
+        "gros"
+      ]
+    },
+    {
+      "id": "det-049",
+      "text": "Il a fallu {0} longues discussions pour parvenir à un consensus.",
+      "gaps": [
+        {
+          "answers": [
+            "de"
+          ],
+          "rule": "de-adjectif-pluriel"
+        }
+      ],
+      "translation": "Es waren lange Diskussionen nötig, um zu einem Konsens zu kommen.",
+      "vocab": [
+        "parvenir à qc.",
+        "le consensus"
+      ]
+    },
+    {
+      "id": "det-050",
+      "text": "Nous avons longtemps parlé {0} décès de son père.",
+      "gaps": [
+        {
+          "answers": [
+            "du"
+          ],
+          "rule": "contraction-de"
+        }
+      ],
+      "translation": "Wir haben lange über den Tod seines Vaters gesprochen.",
+      "vocab": [
+        "le décès"
+      ]
+    },
+    {
+      "id": "det-051",
+      "text": "Le prix {0} logements a encore augmenté cette année.",
+      "gaps": [
+        {
+          "answers": [
+            "des"
+          ],
+          "rule": "contraction-de"
+        }
+      ],
+      "translation": "Der Preis der Wohnungen ist dieses Jahr wieder gestiegen.",
+      "vocab": [
+        "le logement",
+        "encore"
+      ]
+    },
+    {
+      "id": "det-052",
+      "text": "Elle a horreur {0} mensonge et {1}hypocrisie.",
+      "gaps": [
+        {
+          "answers": [
+            "du"
+          ],
+          "rule": "contraction-de"
+        },
+        {
+          "answers": [
+            "de l'"
+          ],
+          "rule": "contraction-de"
+        }
+      ],
+      "translation": "Sie verabscheut Lügen und Heuchelei.",
+      "vocab": [
+        "la mensonge"
+      ]
+    },
+    {
+      "id": "det-053",
+      "text": "Le bureau {0} directeur est au bout {1} couloir, à gauche.",
+      "gaps": [
+        {
+          "answers": [
+            "du"
+          ],
+          "rule": "contraction-de"
+        },
+        {
+          "answers": [
+            "du"
+          ],
+          "rule": "contraction-de"
+        }
+      ],
+      "translation": "Das Büro des Direktors ist am Ende des Flurs links.",
+      "vocab": [
+        "le bout"
+      ]
+    },
+    {
+      "id": "det-054",
+      "text": "Tu te souviens {0} nom de ce hameau ?",
+      "gaps": [
+        {
+          "answers": [
+            "du"
+          ],
+          "rule": "contraction-de"
+        }
+      ],
+      "translation": "Erinnerst du dich an den Namen dieses Weilers?",
+      "vocab": [
+        "se souvenir",
+        "le hameau"
+      ]
+    },
+    {
+      "id": "det-055",
+      "text": "Dans leur groupe, elle joue {0} piano et son frère joue {1} guitare.",
+      "gaps": [
+        {
+          "answers": [
+            "du"
+          ],
+          "rule": "contraction-de"
+        },
+        {
+          "answers": [
+            "de la"
+          ],
+          "rule": "contraction-de"
+        }
+      ],
+      "translation": "In ihrer Band spielt sie Klavier und ihr Bruder Gitarre.",
+      "vocab": [
+        "jouer"
+      ]
+    },
+    {
+      "id": "det-056",
+      "text": "Avec l'arrivée {0} printemps, on peut enfin travailler dans le potager.",
+      "gaps": [
+        {
+          "answers": [
+            "du"
+          ],
+          "rule": "contraction-de"
+        }
+      ],
+      "translation": "Mit der Ankunft des Frühlings kann man endlich im Gemüsegarten arbeiten.",
+      "vocab": [
+        "le printemps",
+        "le potager"
+      ]
+    }
+  ]
+}

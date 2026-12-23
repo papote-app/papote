@@ -1,0 +1,1770 @@
+{
+  "topic": "pronoms-relatifs",
+  "exercises": [
+    {
+      "id": "rel-001",
+      "text": "Le poêle à bois {0} chauffe le salon date des années 50.",
+      "gaps": [
+        {
+          "answers": [
+            "qui"
+          ],
+          "rule": "qui-sujet"
+        }
+      ],
+      "translation": "Der Holzofen, der das Wohnzimmer heizt, stammt aus den 50er-Jahren.",
+      "vocab": [
+        "le poêle à bois"
+      ]
+    },
+    {
+      "id": "rel-002",
+      "text": "C'est ma voisine {0} m'a prévenu de la fuite d'eau.",
+      "gaps": [
+        {
+          "answers": [
+            "qui"
+          ],
+          "rule": "qui-sujet"
+        }
+      ],
+      "translation": "Meine Nachbarin hat mir wegen des Wasserlecks Bescheid gesagt.",
+      "vocab": [
+        "prévenir qqn"
+      ]
+    },
+    {
+      "id": "rel-003",
+      "text": "J'ai acheté un aspirateur {0} ne fait presque pas de bruit.",
+      "gaps": [
+        {
+          "answers": [
+            "qui"
+          ],
+          "rule": "qui-sujet"
+        }
+      ],
+      "translation": "Ich habe einen Staubsauger gekauft, der fast keinen Lärm macht.",
+      "vocab": [
+        "l'aspirateur",
+        "presque",
+        "le bruit"
+      ]
+    },
+    {
+      "id": "rel-004",
+      "text": "C'est toi {0} as laissé la fenêtre ouverte ?",
+      "gaps": [
+        {
+          "answers": [
+            "qui"
+          ],
+          "rule": "qui-sujet"
+        }
+      ],
+      "translation": "Hast du das Fenster offen gelassen?",
+      "vocab": [
+        "la fenêtre"
+      ]
+    },
+    {
+      "id": "rel-005",
+      "text": "Prends la route {0} longe le fleuve, puis tourne à gauche au rond-point.",
+      "gaps": [
+        {
+          "answers": [
+            "qui"
+          ],
+          "rule": "qui-sujet"
+        }
+      ],
+      "translation": "Nimm die Straße, die am Fluss entlangführt, und bieg dann am Kreisverkehr links ab.",
+      "vocab": [
+        "le fleuve",
+        "le rond-point"
+      ]
+    },
+    {
+      "id": "rel-006",
+      "text": "Le colis {0} est arrivé ce matin n'est pas celui {1} j'attendais.",
+      "gaps": [
+        {
+          "answers": [
+            "qui"
+          ],
+          "rule": "qui-sujet"
+        },
+        {
+          "answers": [
+            "que"
+          ],
+          "rule": "que-objet"
+        }
+      ],
+      "translation": "Das Paket, das heute Morgen angekommen ist, ist nicht das, auf das ich gewartet habe.",
+      "vocab": [
+        "le colis"
+      ]
+    },
+    {
+      "id": "rel-007",
+      "text": "Il y a des gens {0} papotent pendant tout le film, et c'est quelque chose {1} je ne supporte pas.",
+      "gaps": [
+        {
+          "answers": [
+            "qui"
+          ],
+          "rule": "qui-sujet"
+        },
+        {
+          "answers": [
+            "que"
+          ],
+          "rule": "que-objet"
+        }
+      ],
+      "translation": "Es gibt Leute, die während des ganzen Films quatschen, und das ist etwas, was ich nicht ertrage.",
+      "vocab": [
+        "les gens",
+        "papoter",
+        "pendant"
+      ]
+    },
+    {
+      "id": "rel-008",
+      "text": "J'ai parlé à un vendeur {0} connaissait bien l'appareil {1} nous cherchions.",
+      "gaps": [
+        {
+          "answers": [
+            "qui"
+          ],
+          "rule": "qui-sujet"
+        },
+        {
+          "answers": [
+            "que"
+          ],
+          "rule": "que-objet"
+        }
+      ],
+      "translation": "Ich habe mit einem Verkäufer gesprochen, der das Gerät, das wir suchten, gut kannte.",
+      "vocab": [
+        "le vendeur",
+        "l'appareil"
+      ]
+    },
+    {
+      "id": "rel-009",
+      "text": "La blague {0}il a racontée n'a fait rire personne.",
+      "gaps": [
+        {
+          "answers": [
+            "qu'"
+          ],
+          "rule": "que-objet"
+        }
+      ],
+      "translation": "Der Witz, den er erzählt hat, hat niemanden zum Lachen gebracht.",
+      "vocab": [
+        "la blague",
+        "raconter qqc"
+      ]
+    },
+    {
+      "id": "rel-010",
+      "text": "Le gâteau {0} tu as préparé était délicieux.",
+      "gaps": [
+        {
+          "answers": [
+            "que"
+          ],
+          "rule": "que-objet"
+        }
+      ],
+      "translation": "Der Kuchen, den du gemacht hast, war köstlich.",
+      "vocab": [
+        "le gâteau"
+      ]
+    },
+    {
+      "id": "rel-011",
+      "text": "La formation {0} Lucie a suivie a duré six mois.",
+      "gaps": [
+        {
+          "answers": [
+            "que"
+          ],
+          "rule": "que-objet"
+        }
+      ],
+      "translation": "Die Ausbildung, die Lucie gemacht hat, hat sechs Monate gedauert.",
+      "vocab": [
+        "la formation",
+        "suivre",
+        "durer"
+      ]
+    },
+    {
+      "id": "rel-012",
+      "text": "Où sont les lunettes {0} j'avais posées sur l'étagère ?",
+      "gaps": [
+        {
+          "answers": [
+            "que"
+          ],
+          "rule": "que-objet"
+        }
+      ],
+      "translation": "Wo ist die Brille, die ich auf das Regal gelegt hatte?",
+      "vocab": [
+        "les lunettes",
+        "l'étagère"
+      ]
+    },
+    {
+      "id": "rel-013",
+      "text": "La maison {0} louent nos voisins a une cour intérieure.",
+      "gaps": [
+        {
+          "answers": [
+            "que"
+          ],
+          "rule": "que-objet"
+        }
+      ],
+      "translation": "Das Haus, das unsere Nachbarn mieten, hat einen Innenhof.",
+      "vocab": [
+        "louer",
+        "la cour intérieure",
+        "le voisin"
+      ]
+    },
+    {
+      "id": "rel-014",
+      "text": "C'est la première fois {0} je dors dans un hamac.",
+      "gaps": [
+        {
+          "answers": [
+            "que"
+          ],
+          "rule": "que-objet"
+        }
+      ],
+      "translation": "Es ist das erste Mal, dass ich in einer Hängematte schlafe.",
+      "vocab": [
+        "le hamac"
+      ]
+    },
+    {
+      "id": "rel-015",
+      "text": "L'association {0}elle a créée compte déjà cent adhérents.",
+      "gaps": [
+        {
+          "answers": [
+            "qu'"
+          ],
+          "rule": "que-objet"
+        }
+      ],
+      "translation": "Der Verein, den sie gegründet hat, zählt schon hundert Mitglieder.",
+      "vocab": [
+        "créer",
+        "compter",
+        "déjà",
+        "l'adhérent"
+      ]
+    },
+    {
+      "id": "rel-016",
+      "text": "La ville {0} je suis né a beaucoup changé.",
+      "gaps": [
+        {
+          "answers": [
+            "où",
+            "dans laquelle"
+          ],
+          "rule": "ou-lieu-temps"
+        }
+      ],
+      "translation": "Die Stadt, in der ich geboren bin, hat sich sehr verändert."
+    },
+    {
+      "id": "rel-017",
+      "text": "Le jour {0} Claire a démissionné, elle s'est sentie soulagée.",
+      "gaps": [
+        {
+          "answers": [
+            "où"
+          ],
+          "rule": "ou-lieu-temps"
+        }
+      ],
+      "translation": "An dem Tag, an dem Claire gekündigt hat, fühlte sie sich erleichtert.",
+      "vocab": [
+        "démissionner",
+        "soulagé"
+      ]
+    },
+    {
+      "id": "rel-018",
+      "text": "Au moment {0} le train entrait en gare, mon téléphone a sonné.",
+      "gaps": [
+        {
+          "answers": [
+            "où"
+          ],
+          "rule": "ou-lieu-temps"
+        }
+      ],
+      "translation": "In dem Moment, als der Zug in den Bahnhof einfuhr, klingelte mein Telefon."
+    },
+    {
+      "id": "rel-019",
+      "text": "Voici le grenier {0} mes parents gardent leurs vieux meubles.",
+      "gaps": [
+        {
+          "answers": [
+            "où",
+            "dans lequel"
+          ],
+          "rule": "ou-lieu-temps"
+        }
+      ],
+      "translation": "Das ist der Dachboden, auf dem meine Eltern ihre alten Möbel aufbewahren.",
+      "vocab": [
+        "le grenier",
+        "Garder"
+      ]
+    },
+    {
+      "id": "rel-020",
+      "text": "Je te retrouve là {0} nous avons garé la voiture.",
+      "gaps": [
+        {
+          "answers": [
+            "où"
+          ],
+          "rule": "ou-lieu-temps"
+        }
+      ],
+      "translation": "Ich treffe dich dort, wo wir das Auto geparkt haben.",
+      "vocab": [
+        "retrouver"
+      ]
+    },
+    {
+      "id": "rel-021",
+      "text": "Partout {0} nous sommes allés, les gens étaient chaleureux.",
+      "gaps": [
+        {
+          "answers": [
+            "où"
+          ],
+          "rule": "ou-lieu-temps"
+        }
+      ],
+      "translation": "Überall, wo wir hingegangen sind, waren die Leute herzlich.",
+      "vocab": [
+        "les gens",
+        "chaleureux"
+      ]
+    },
+    {
+      "id": "rel-022",
+      "text": "Les jours {0} je suis épuisé, je me couche tôt.",
+      "gaps": [
+        {
+          "answers": [
+            "où"
+          ],
+          "rule": "ou-lieu-temps"
+        }
+      ],
+      "translation": "An den Tagen, an denen ich erschöpft bin, gehe ich früh ins Bett.",
+      "vocab": [
+        "épuisé",
+        "tôt"
+      ]
+    },
+    {
+      "id": "rel-023",
+      "text": "Le quai {0} part notre train est de l'autre côté de la gare.",
+      "gaps": [
+        {
+          "answers": [
+            "d'où",
+            "duquel",
+            "dont"
+          ],
+          "rule": "ou-lieu-temps"
+        }
+      ],
+      "translation": "Der Bahnsteig, von dem unser Zug abfährt, ist auf der anderen Seite des Bahnhofs.",
+      "vocab": [
+        "le quai",
+        "partir"
+      ]
+    },
+    {
+      "id": "rel-024",
+      "text": "Le hameau {0} vivent mes grands-parents est entouré de champs {1} personne ne cultive plus.",
+      "gaps": [
+        {
+          "answers": [
+            "où",
+            "dans lequel"
+          ],
+          "rule": "ou-lieu-temps"
+        },
+        {
+          "answers": [
+            "que"
+          ],
+          "rule": "que-objet"
+        }
+      ],
+      "translation": "Der Weiler, in dem meine Großeltern leben, ist von Feldern umgeben, die niemand mehr bestellt.",
+      "vocab": [
+        "le hameau",
+        "le champ"
+      ]
+    },
+    {
+      "id": "rel-025",
+      "text": "Je me souviens du jour {0} nous nous sommes rencontrés et de la première chose {1} tu m'as dite.",
+      "gaps": [
+        {
+          "answers": [
+            "où"
+          ],
+          "rule": "ou-lieu-temps"
+        },
+        {
+          "answers": [
+            "que"
+          ],
+          "rule": "que-objet"
+        }
+      ],
+      "translation": "Ich erinnere mich an den Tag, an dem wir uns kennengelernt haben, und an das Erste, was du zu mir gesagt hast.",
+      "vocab": [
+        "se souvenir de quelque chose",
+        "rencontrer"
+      ]
+    },
+    {
+      "id": "rel-026",
+      "text": "Le film {0} tout le monde parle ne m'intéresse pas.",
+      "gaps": [
+        {
+          "answers": [
+            "dont",
+            "duquel"
+          ],
+          "rule": "dont-verbe"
+        }
+      ],
+      "translation": "Der Film, über den alle reden, interessiert mich nicht."
+    },
+    {
+      "id": "rel-027",
+      "text": "As-tu les outils {0} nous avons besoin pour réparer le toit ?",
+      "gaps": [
+        {
+          "answers": [
+            "dont",
+            "desquels"
+          ],
+          "rule": "dont-verbe"
+        }
+      ],
+      "translation": "Hast du die Werkzeuge, die wir brauchen, um das Dach zu reparieren?",
+      "vocab": [
+        "avoir besoin de qqc",
+        "le toit"
+      ]
+    },
+    {
+      "id": "rel-028",
+      "text": "C'est une décision {0} ma sœur est très fière.",
+      "gaps": [
+        {
+          "answers": [
+            "dont",
+            "de laquelle"
+          ],
+          "rule": "dont-verbe"
+        }
+      ],
+      "translation": "Das ist eine Entscheidung, auf die meine Schwester sehr stolz ist.",
+      "vocab": [
+        "fier"
+      ]
+    },
+    {
+      "id": "rel-029",
+      "text": "L'appareil {0} je me sers pour numériser mes photos est en panne.",
+      "gaps": [
+        {
+          "answers": [
+            "dont",
+            "duquel"
+          ],
+          "rule": "dont-verbe"
+        }
+      ],
+      "translation": "Das Gerät, das ich zum Einscannen meiner Fotos benutze, ist kaputt.",
+      "vocab": [
+        "l'appareil",
+        "numériser qc."
+      ]
+    },
+    {
+      "id": "rel-030",
+      "text": "Les vacances {0} je me souviens le mieux, ce sont celles de 2015.",
+      "gaps": [
+        {
+          "answers": [
+            "dont",
+            "desquelles"
+          ],
+          "rule": "dont-verbe"
+        }
+      ],
+      "translation": "Der Urlaub, an den ich mich am besten erinnere, ist der von 2015.",
+      "vocab": [
+        "se souvenir"
+      ]
+    },
+    {
+      "id": "rel-031",
+      "text": "Les araignées {0} mon fils a si peur sont pourtant minuscules.",
+      "gaps": [
+        {
+          "answers": [
+            "dont",
+            "desquelles"
+          ],
+          "rule": "dont-verbe"
+        }
+      ],
+      "translation": "Die Spinnen, vor denen mein Sohn solche Angst hat, sind doch winzig.",
+      "vocab": [
+        "l'araignée",
+        "minuscule",
+        "le fils"
+      ]
+    },
+    {
+      "id": "rel-032",
+      "text": "Il m'a présenté la femme {0} il est amoureux.",
+      "gaps": [
+        {
+          "answers": [
+            "dont",
+            "de qui",
+            "de laquelle"
+          ],
+          "rule": "dont-verbe"
+        }
+      ],
+      "translation": "Er hat mir die Frau vorgestellt, in die er verliebt ist.",
+      "vocab": [
+        "présenter"
+      ]
+    },
+    {
+      "id": "rel-033",
+      "text": "La maladie {0} souffre mon oncle se soigne bien.",
+      "gaps": [
+        {
+          "answers": [
+            "dont",
+            "de laquelle"
+          ],
+          "rule": "dont-verbe"
+        }
+      ],
+      "translation": "Die Krankheit, an der mein Onkel leidet, lässt sich gut behandeln.",
+      "vocab": [
+        "la maladie",
+        "souffrir"
+      ]
+    },
+    {
+      "id": "rel-034",
+      "text": "C'est la maison {0} le toit est rouge, juste après l'église.",
+      "gaps": [
+        {
+          "answers": [
+            "dont"
+          ],
+          "rule": "dont-nom"
+        }
+      ],
+      "translation": "Es ist das Haus, dessen Dach rot ist, gleich hinter der Kirche.",
+      "vocab": [
+        "le toit"
+      ]
+    },
+    {
+      "id": "rel-035",
+      "text": "J'ai un ami {0} la sœur travaille chez les pompiers.",
+      "gaps": [
+        {
+          "answers": [
+            "dont"
+          ],
+          "rule": "dont-nom"
+        }
+      ],
+      "translation": "Ich habe einen Freund, dessen Schwester bei der Feuerwehr arbeitet.",
+      "vocab": [
+        "les pompiers"
+      ]
+    },
+    {
+      "id": "rel-036",
+      "text": "L'entreprise {0} mon frère est le directeur emploie vingt salariés.",
+      "gaps": [
+        {
+          "answers": [
+            "dont",
+            "de laquelle"
+          ],
+          "rule": "dont-nom"
+        }
+      ],
+      "translation": "Das Unternehmen, dessen Leiter mein Bruder ist, beschäftigt zwanzig Angestellte.",
+      "vocab": [
+        "l'entreprise",
+        "le salarié"
+      ]
+    },
+    {
+      "id": "rel-037",
+      "text": "Je n'aime pas la façon {0} ton chef te parle.",
+      "gaps": [
+        {
+          "answers": [
+            "dont"
+          ],
+          "rule": "dont-nom"
+        }
+      ],
+      "translation": "Ich mag die Art nicht, wie dein Chef mit dir spricht.",
+      "vocab": [
+        "la façon"
+      ]
+    },
+    {
+      "id": "rel-038",
+      "text": "La manière {0} vous avez géré cette crise était très efficace.",
+      "gaps": [
+        {
+          "answers": [
+            "dont"
+          ],
+          "rule": "dont-nom"
+        }
+      ],
+      "translation": "Die Art, wie ihr diese Krise bewältigt habt, war sehr effektiv.",
+      "vocab": [
+        "gérer",
+        "efficace"
+      ]
+    },
+    {
+      "id": "rel-039",
+      "text": "Ils ont trois enfants, {0} deux habitent à l'étranger.",
+      "gaps": [
+        {
+          "answers": [
+            "dont",
+            "parmi lesquels"
+          ],
+          "rule": "dont-nom"
+        }
+      ],
+      "translation": "Sie haben drei Kinder, von denen zwei im Ausland leben.",
+      "vocab": [
+        "l'enfant"
+      ]
+    },
+    {
+      "id": "rel-040",
+      "text": "Les arbres {0} les racines abîment le mur seront coupés.",
+      "gaps": [
+        {
+          "answers": [
+            "dont"
+          ],
+          "rule": "dont-nom"
+        }
+      ],
+      "translation": "Die Bäume, deren Wurzeln die Mauer beschädigen, werden gefällt.",
+      "vocab": [
+        "l'arbre",
+        "la racine",
+        "le mur"
+      ]
+    },
+    {
+      "id": "rel-041",
+      "text": "C'est un restaurant {0} j'oublie toujours le nom, mais {1} nous mangeons souvent.",
+      "gaps": [
+        {
+          "answers": [
+            "dont",
+            "duquel"
+          ],
+          "rule": "dont-nom"
+        },
+        {
+          "answers": [
+            "où",
+            "dans lequel"
+          ],
+          "rule": "ou-lieu-temps"
+        }
+      ],
+      "translation": "Das ist ein Restaurant, dessen Namen ich immer vergesse, in dem wir aber oft essen.",
+      "vocab": [
+        "souvent"
+      ]
+    },
+    {
+      "id": "rel-042",
+      "text": "La voisine {0} le chien aboie la nuit est aussi celle {1} se plaint du bruit.",
+      "gaps": [
+        {
+          "answers": [
+            "dont"
+          ],
+          "rule": "dont-nom"
+        },
+        {
+          "answers": [
+            "qui"
+          ],
+          "rule": "qui-sujet"
+        }
+      ],
+      "translation": "Die Nachbarin, deren Hund nachts bellt, ist auch die, die sich über den Lärm beschwert.",
+      "vocab": [
+        "se plaindre",
+        "le bruit"
+      ]
+    },
+    {
+      "id": "rel-043",
+      "text": "Le canapé sur {0} tu es assis appartenait à ma grand-mère.",
+      "gaps": [
+        {
+          "answers": [
+            "lequel"
+          ],
+          "rule": "prep-lequel"
+        }
+      ],
+      "translation": "Das Sofa, auf dem du sitzt, gehörte meiner Großmutter.",
+      "vocab": [
+        "le canapé",
+        "appartenir"
+      ]
+    },
+    {
+      "id": "rel-044",
+      "text": "La chaise sur {0} le chat dort est cassée.",
+      "gaps": [
+        {
+          "answers": [
+            "laquelle"
+          ],
+          "rule": "prep-lequel"
+        }
+      ],
+      "translation": "Der Stuhl, auf dem die Katze schläft, ist kaputt.",
+      "vocab": [
+        "la chaise",
+        "cassé"
+      ]
+    },
+    {
+      "id": "rel-045",
+      "text": "Les raisons pour {0} il a démissionné restent floues.",
+      "gaps": [
+        {
+          "answers": [
+            "lesquelles"
+          ],
+          "rule": "prep-lequel"
+        }
+      ],
+      "translation": "Die Gründe, aus denen er gekündigt hat, bleiben unklar.",
+      "vocab": [
+        "la raison",
+        "démissionner",
+        "flou"
+      ]
+    },
+    {
+      "id": "rel-046",
+      "text": "Voilà le stylo avec {0} j'ai signé le contrat.",
+      "gaps": [
+        {
+          "answers": [
+            "lequel"
+          ],
+          "rule": "prep-lequel"
+        }
+      ],
+      "translation": "Das ist der Stift, mit dem ich den Vertrag unterschrieben habe.",
+      "vocab": [
+        "le stylo"
+      ]
+    },
+    {
+      "id": "rel-047",
+      "text": "Les gants avec {0} je jardine sont troués.",
+      "gaps": [
+        {
+          "answers": [
+            "lesquels"
+          ],
+          "rule": "prep-lequel"
+        }
+      ],
+      "translation": "Die Handschuhe, mit denen ich gärtnere, haben Löcher.",
+      "vocab": [
+        "les gants"
+      ]
+    },
+    {
+      "id": "rel-048",
+      "text": "La boîte dans {0} elle cachait ses lettres a disparu.",
+      "gaps": [
+        {
+          "answers": [
+            "laquelle"
+          ],
+          "rule": "prep-lequel"
+        }
+      ],
+      "translation": "Die Schachtel, in der sie ihre Briefe versteckte, ist verschwunden.",
+      "vocab": [
+        "la boîte",
+        "cacher",
+        "Disparaître"
+      ]
+    },
+    {
+      "id": "rel-049",
+      "text": "L'association pour {0} je travaille organise une brocante.",
+      "gaps": [
+        {
+          "answers": [
+            "laquelle"
+          ],
+          "rule": "prep-lequel"
+        }
+      ],
+      "translation": "Der Verein, für den ich arbeite, organisiert einen Flohmarkt.",
+      "vocab": [
+        "la brocante"
+      ]
+    },
+    {
+      "id": "rel-050",
+      "text": "J'ai reçu beaucoup de commentaires, parmi {0} plusieurs étaient méchants.",
+      "gaps": [
+        {
+          "answers": [
+            "lesquels"
+          ],
+          "rule": "prep-lequel"
+        }
+      ],
+      "translation": "Ich habe viele Kommentare bekommen, von denen mehrere gemein waren.",
+      "vocab": [
+        "le commentaire",
+        "méchant"
+      ]
+    },
+    {
+      "id": "rel-051",
+      "text": "La fenêtre par {0} le voleur est entré donne sur la cour intérieure.",
+      "gaps": [
+        {
+          "answers": [
+            "laquelle"
+          ],
+          "rule": "prep-lequel"
+        }
+      ],
+      "translation": "Das Fenster, durch das der Dieb eingestiegen ist, geht zum Innenhof hinaus.",
+      "vocab": [
+        "la fenêtre",
+        "la cour intérieure"
+      ]
+    },
+    {
+      "id": "rel-052",
+      "text": "La tasse dans {0} tu bois est celle {1} Paul m'a offerte.",
+      "gaps": [
+        {
+          "answers": [
+            "laquelle"
+          ],
+          "rule": "prep-lequel"
+        },
+        {
+          "answers": [
+            "que"
+          ],
+          "rule": "que-objet"
+        }
+      ],
+      "translation": "Die Tasse, aus der du trinkst, ist die, die Paul mir geschenkt hat."
+    },
+    {
+      "id": "rel-053",
+      "text": "C'est un détail {0} je n'avais pas pensé.",
+      "gaps": [
+        {
+          "answers": [
+            "auquel"
+          ],
+          "rule": "auquel"
+        }
+      ],
+      "translation": "Das ist ein Detail, an das ich nicht gedacht hatte."
+    },
+    {
+      "id": "rel-054",
+      "text": "La réunion {0} j'ai assisté hier a duré trois heures.",
+      "gaps": [
+        {
+          "answers": [
+            "à laquelle"
+          ],
+          "rule": "auquel"
+        }
+      ],
+      "translation": "Die Besprechung, an der ich gestern teilgenommen habe, hat drei Stunden gedauert.",
+      "vocab": [
+        "durer"
+      ]
+    },
+    {
+      "id": "rel-055",
+      "text": "Les examens {0} elle se prépare auront lieu en juin.",
+      "gaps": [
+        {
+          "answers": [
+            "auxquels"
+          ],
+          "rule": "auquel"
+        }
+      ],
+      "translation": "Die Prüfungen, auf die sie sich vorbereitet, finden im Juni statt.",
+      "vocab": [
+        "juin"
+      ]
+    },
+    {
+      "id": "rel-056",
+      "text": "Les questions {0} vous devez répondre sont au verso.",
+      "gaps": [
+        {
+          "answers": [
+            "auxquelles"
+          ],
+          "rule": "auquel"
+        }
+      ],
+      "translation": "Die Fragen, die Sie beantworten müssen, stehen auf der Rückseite."
+    },
+    {
+      "id": "rel-057",
+      "text": "C'est une tradition {0} ma famille tient beaucoup.",
+      "gaps": [
+        {
+          "answers": [
+            "à laquelle"
+          ],
+          "rule": "auquel"
+        }
+      ],
+      "translation": "Das ist eine Tradition, an der meine Familie sehr hängt."
+    },
+    {
+      "id": "rel-058",
+      "text": "Le groupe {0} j'ai adhéré se réunit chaque lundi.",
+      "gaps": [
+        {
+          "answers": [
+            "auquel"
+          ],
+          "rule": "auquel"
+        }
+      ],
+      "translation": "Die Gruppe, der ich beigetreten bin, trifft sich jeden Montag.",
+      "vocab": [
+        "adhérer à un groupe"
+      ]
+    },
+    {
+      "id": "rel-059",
+      "text": "Il y a des habitudes {0} on ne renonce pas facilement.",
+      "gaps": [
+        {
+          "answers": [
+            "auxquelles"
+          ],
+          "rule": "auquel"
+        }
+      ],
+      "translation": "Es gibt Gewohnheiten, auf die man nicht so leicht verzichtet."
+    },
+    {
+      "id": "rel-060",
+      "text": "L'échec {0} il a dû faire face l'a rendu plus fort.",
+      "gaps": [
+        {
+          "answers": [
+            "auquel"
+          ],
+          "rule": "auquel"
+        }
+      ],
+      "translation": "Der Misserfolg, dem er sich stellen musste, hat ihn stärker gemacht.",
+      "vocab": [
+        "l'échec",
+        "faire face à qc."
+      ]
+    },
+    {
+      "id": "rel-061",
+      "text": "Le projet {0} je m'intéresse est celui {1} on a parlé à la réunion.",
+      "gaps": [
+        {
+          "answers": [
+            "auquel"
+          ],
+          "rule": "auquel"
+        },
+        {
+          "answers": [
+            "dont",
+            "duquel"
+          ],
+          "rule": "dont-verbe"
+        }
+      ],
+      "translation": "Das Projekt, für das ich mich interessiere, ist das, über das in der Besprechung geredet wurde."
+    },
+    {
+      "id": "rel-062",
+      "text": "Le parc à côté {0} nous habitons ferme à 20 heures.",
+      "gaps": [
+        {
+          "answers": [
+            "duquel"
+          ],
+          "rule": "duquel"
+        }
+      ],
+      "translation": "Der Park, neben dem wir wohnen, schließt um 20 Uhr."
+    },
+    {
+      "id": "rel-063",
+      "text": "La table autour {0} nous étions assis était trop petite.",
+      "gaps": [
+        {
+          "answers": [
+            "de laquelle"
+          ],
+          "rule": "duquel"
+        }
+      ],
+      "translation": "Der Tisch, um den wir herum saßen, war zu klein."
+    },
+    {
+      "id": "rel-064",
+      "text": "Le lac au bord {0} nous avons campé est magnifique.",
+      "gaps": [
+        {
+          "answers": [
+            "duquel"
+          ],
+          "rule": "duquel"
+        }
+      ],
+      "translation": "Der See, an dessen Ufer wir gezeltet haben, ist wunderschön.",
+      "vocab": [
+        "magnifique"
+      ]
+    },
+    {
+      "id": "rel-065",
+      "text": "La séance au cours {0} elle a pris la parole a été enregistrée.",
+      "gaps": [
+        {
+          "answers": [
+            "de laquelle"
+          ],
+          "rule": "duquel"
+        }
+      ],
+      "translation": "Die Sitzung, in deren Verlauf sie das Wort ergriffen hat, wurde aufgezeichnet.",
+      "vocab": [
+        "la séance",
+        "prendre la parole"
+      ]
+    },
+    {
+      "id": "rel-066",
+      "text": "Les travaux à cause {0} la rue est fermée dureront jusqu'en mars.",
+      "gaps": [
+        {
+          "answers": [
+            "desquels"
+          ],
+          "rule": "duquel"
+        }
+      ],
+      "translation": "Die Bauarbeiten, aufgrund derer die Straße gesperrt ist, dauern bis März.",
+      "vocab": [
+        "durer"
+      ]
+    },
+    {
+      "id": "rel-067",
+      "text": "Les montagnes près {0} il a grandi lui manquent.",
+      "gaps": [
+        {
+          "answers": [
+            "desquelles"
+          ],
+          "rule": "duquel"
+        }
+      ],
+      "translation": "Die Berge, in deren Nähe er aufgewachsen ist, fehlen ihm.",
+      "vocab": [
+        "grandir",
+        "manquer"
+      ]
+    },
+    {
+      "id": "rel-068",
+      "text": "C'est une rue au bout {0} se trouve une petite épicerie.",
+      "gaps": [
+        {
+          "answers": [
+            "de laquelle"
+          ],
+          "rule": "duquel"
+        }
+      ],
+      "translation": "Das ist eine Straße, an deren Ende sich ein kleiner Lebensmittelladen befindet.",
+      "vocab": [
+        "le bout",
+        "l'épicerie"
+      ]
+    },
+    {
+      "id": "rel-069",
+      "text": "L'église à côté {0} se trouve le restaurant {1} nous avons mangé hier date du Moyen Âge.",
+      "gaps": [
+        {
+          "answers": [
+            "de laquelle"
+          ],
+          "rule": "duquel"
+        },
+        {
+          "answers": [
+            "où",
+            "dans lequel"
+          ],
+          "rule": "ou-lieu-temps"
+        }
+      ],
+      "translation": "Die Kirche, neben der das Restaurant liegt, in dem wir gestern gegessen haben, stammt aus dem Mittelalter."
+    },
+    {
+      "id": "rel-070",
+      "text": "La collègue {0} j'ai prêté mon vélo ne me l'a pas rendu.",
+      "gaps": [
+        {
+          "answers": [
+            "à qui",
+            "à laquelle"
+          ],
+          "rule": "prep-qui"
+        }
+      ],
+      "translation": "Die Kollegin, der ich mein Fahrrad geliehen habe, hat es mir nicht zurückgegeben."
+    },
+    {
+      "id": "rel-071",
+      "text": "C'est quelqu'un sur {0} tu peux compter.",
+      "gaps": [
+        {
+          "answers": [
+            "qui",
+            "lequel"
+          ],
+          "rule": "prep-qui"
+        }
+      ],
+      "translation": "Das ist jemand, auf den du zählen kannst.",
+      "vocab": [
+        "compter"
+      ]
+    },
+    {
+      "id": "rel-072",
+      "text": "Le médecin chez {0} je vais est toujours en retard.",
+      "gaps": [
+        {
+          "answers": [
+            "qui",
+            "lequel"
+          ],
+          "rule": "prep-qui"
+        }
+      ],
+      "translation": "Der Arzt, zu dem ich gehe, ist immer zu spät dran."
+    },
+    {
+      "id": "rel-073",
+      "text": "L'homme à côté {0} j'étais assis dans l'avion a ronflé pendant tout le vol.",
+      "gaps": [
+        {
+          "answers": [
+            "de qui",
+            "duquel"
+          ],
+          "rule": "prep-qui"
+        }
+      ],
+      "translation": "Der Mann, neben dem ich im Flugzeug saß, hat während des ganzen Fluges geschnarcht.",
+      "vocab": [
+        "l'avion",
+        "pendant"
+      ]
+    },
+    {
+      "id": "rel-074",
+      "text": "Les voisins {0} nous avons confié nos clés sont très gentils.",
+      "gaps": [
+        {
+          "answers": [
+            "à qui",
+            "auxquels"
+          ],
+          "rule": "prep-qui"
+        }
+      ],
+      "translation": "Die Nachbarn, denen wir unsere Schlüssel anvertraut haben, sind sehr nett.",
+      "vocab": [
+        "le voisin",
+        "gentil"
+      ]
+    },
+    {
+      "id": "rel-075",
+      "text": "La colocataire avec {0} je m'entends le mieux déménage en juin.",
+      "gaps": [
+        {
+          "answers": [
+            "qui",
+            "laquelle"
+          ],
+          "rule": "prep-qui"
+        }
+      ],
+      "translation": "Die Mitbewohnerin, mit der ich mich am besten verstehe, zieht im Juni aus.",
+      "vocab": [
+        "le/la colocataire",
+        "déménager",
+        "juin"
+      ]
+    },
+    {
+      "id": "rel-076",
+      "text": "Ma grand-mère est la personne {0} je ressemble le plus.",
+      "gaps": [
+        {
+          "answers": [
+            "à qui",
+            "à laquelle"
+          ],
+          "rule": "prep-qui"
+        }
+      ],
+      "translation": "Meine Großmutter ist die Person, der ich am ähnlichsten bin."
+    },
+    {
+      "id": "rel-077",
+      "text": "L'ami chez {0} j'ai dormi m'a prêté le sac de couchage {1} j'avais besoin.",
+      "gaps": [
+        {
+          "answers": [
+            "qui",
+            "lequel"
+          ],
+          "rule": "prep-qui"
+        },
+        {
+          "answers": [
+            "dont",
+            "duquel"
+          ],
+          "rule": "dont-verbe"
+        }
+      ],
+      "translation": "Der Freund, bei dem ich übernachtet habe, hat mir den Schlafsack geliehen, den ich brauchte.",
+      "vocab": [
+        "l'ami / le copain",
+        "le sac de couchage",
+        "avoir besoin de qqc"
+      ]
+    },
+    {
+      "id": "rel-078",
+      "text": "Tout {0}il raconte est faux.",
+      "gaps": [
+        {
+          "answers": [
+            "ce qu'"
+          ],
+          "rule": "ce-qui-ce-que"
+        }
+      ],
+      "translation": "Alles, was er erzählt, ist falsch.",
+      "vocab": [
+        "raconter qqc",
+        "faux"
+      ]
+    },
+    {
+      "id": "rel-079",
+      "text": "{0} m'énerve le plus, ce sont les bouchons du matin.",
+      "gaps": [
+        {
+          "answers": [
+            "Ce qui"
+          ],
+          "rule": "ce-qui-ce-que"
+        }
+      ],
+      "translation": "Was mich am meisten nervt, sind die Staus am Morgen.",
+      "vocab": [
+        "le bouchon"
+      ]
+    },
+    {
+      "id": "rel-080",
+      "text": "Elle a enfin déménagé, {0} a rassuré ses parents.",
+      "gaps": [
+        {
+          "answers": [
+            "ce qui"
+          ],
+          "rule": "ce-qui-ce-que"
+        }
+      ],
+      "translation": "Sie ist endlich umgezogen, was ihre Eltern beruhigt hat.",
+      "vocab": [
+        "déménager",
+        "rassurer"
+      ]
+    },
+    {
+      "id": "rel-081",
+      "text": "{0} j'apprécie chez lui, c'est son autodérision.",
+      "gaps": [
+        {
+          "answers": [
+            "Ce que"
+          ],
+          "rule": "ce-qui-ce-que"
+        }
+      ],
+      "translation": "Was ich an ihm schätze, ist seine Selbstironie.",
+      "vocab": [
+        "apprécier qn./qc.",
+        "l'autodérision"
+      ]
+    },
+    {
+      "id": "rel-082",
+      "text": "Raconte-moi tout {0} tu as vu pendant ton séjour.",
+      "gaps": [
+        {
+          "answers": [
+            "ce que"
+          ],
+          "rule": "ce-qui-ce-que"
+        }
+      ],
+      "translation": "Erzähl mir alles, was du während deines Aufenthalts gesehen hast.",
+      "vocab": [
+        "raconter qqc",
+        "pendant",
+        "le séjour"
+      ]
+    },
+    {
+      "id": "rel-083",
+      "text": "Il a menti à la police, {0} personne n'avait prévu.",
+      "gaps": [
+        {
+          "answers": [
+            "ce que"
+          ],
+          "rule": "ce-qui-ce-que"
+        }
+      ],
+      "translation": "Er hat die Polizei angelogen, was niemand vorhergesehen hatte.",
+      "vocab": [
+        "mentir",
+        "prévoir qc."
+      ]
+    },
+    {
+      "id": "rel-084",
+      "text": "Tout {0} est sale va dans la machine à laver.",
+      "gaps": [
+        {
+          "answers": [
+            "ce qui"
+          ],
+          "rule": "ce-qui-ce-que"
+        }
+      ],
+      "translation": "Alles, was schmutzig ist, kommt in die Waschmaschine.",
+      "vocab": [
+        "sale"
+      ]
+    },
+    {
+      "id": "rel-085",
+      "text": "{0} compte, ce n'est pas {1} tu dis, c'est {2} tu fais.",
+      "gaps": [
+        {
+          "answers": [
+            "Ce qui"
+          ],
+          "rule": "ce-qui-ce-que"
+        },
+        {
+          "answers": [
+            "ce que"
+          ],
+          "rule": "ce-qui-ce-que"
+        },
+        {
+          "answers": [
+            "ce que"
+          ],
+          "rule": "ce-qui-ce-que"
+        }
+      ],
+      "translation": "Was zählt, ist nicht, was du sagst, sondern was du tust.",
+      "vocab": [
+        "compter"
+      ]
+    },
+    {
+      "id": "rel-086",
+      "text": "Prends tout {0} tu as besoin.",
+      "gaps": [
+        {
+          "answers": [
+            "ce dont"
+          ],
+          "rule": "ce-dont-ce-a-quoi"
+        }
+      ],
+      "translation": "Nimm alles, was du brauchst.",
+      "vocab": [
+        "avoir besoin de qqc"
+      ]
+    },
+    {
+      "id": "rel-087",
+      "text": "{0} j'ai envie, c'est d'une longue randonnée.",
+      "gaps": [
+        {
+          "answers": [
+            "Ce dont"
+          ],
+          "rule": "ce-dont-ce-a-quoi"
+        }
+      ],
+      "translation": "Worauf ich Lust habe, ist eine lange Wanderung.",
+      "vocab": [
+        "la randonnée"
+      ]
+    },
+    {
+      "id": "rel-088",
+      "text": "{0} je tiens le plus, c'est ma liberté.",
+      "gaps": [
+        {
+          "answers": [
+            "Ce à quoi"
+          ],
+          "rule": "ce-dont-ce-a-quoi"
+        }
+      ],
+      "translation": "Woran mir am meisten liegt, ist meine Freiheit."
+    },
+    {
+      "id": "rel-089",
+      "text": "Ce n'est pas du tout {0} je m'attendais.",
+      "gaps": [
+        {
+          "answers": [
+            "ce à quoi",
+            "à quoi"
+          ],
+          "rule": "ce-dont-ce-a-quoi"
+        }
+      ],
+      "translation": "Das ist überhaupt nicht das, was ich erwartet hatte."
+    },
+    {
+      "id": "rel-090",
+      "text": "Nous avons enfin abordé tout {0} nous n'avions jamais osé parler.",
+      "gaps": [
+        {
+          "answers": [
+            "ce dont"
+          ],
+          "rule": "ce-dont-ce-a-quoi"
+        }
+      ],
+      "translation": "Wir haben endlich alles angesprochen, worüber wir uns nie zu reden getraut hatten.",
+      "vocab": [
+        "aborder qc./qn."
+      ]
+    },
+    {
+      "id": "rel-091",
+      "text": "Fais une liste de tout {0} nous devons penser avant le départ.",
+      "gaps": [
+        {
+          "answers": [
+            "ce à quoi"
+          ],
+          "rule": "ce-dont-ce-a-quoi"
+        }
+      ],
+      "translation": "Mach eine Liste von allem, woran wir vor der Abreise denken müssen."
+    },
+    {
+      "id": "rel-092",
+      "text": "{0} je m'intéresse en ce moment, c'est la menuiserie.",
+      "gaps": [
+        {
+          "answers": [
+            "Ce à quoi"
+          ],
+          "rule": "ce-dont-ce-a-quoi"
+        }
+      ],
+      "translation": "Wofür ich mich im Moment interessiere, ist das Tischlern.",
+      "vocab": [
+        "la menuiserie"
+      ]
+    },
+    {
+      "id": "rel-093",
+      "text": "{0} mon père est le plus fier, c'est son potager.",
+      "gaps": [
+        {
+          "answers": [
+            "Ce dont"
+          ],
+          "rule": "ce-dont-ce-a-quoi"
+        }
+      ],
+      "translation": "Worauf mein Vater am stolzesten ist, ist sein Gemüsegarten.",
+      "vocab": [
+        "fier",
+        "le potager"
+      ]
+    },
+    {
+      "id": "rel-094",
+      "text": "Il a arrêté de fumer, {0} toute la famille se réjouit.",
+      "gaps": [
+        {
+          "answers": [
+            "ce dont"
+          ],
+          "rule": "ce-dont-ce-a-quoi"
+        }
+      ],
+      "translation": "Er hat mit dem Rauchen aufgehört, worüber sich die ganze Familie freut.",
+      "vocab": [
+        "se réjouir de qqc."
+      ]
+    },
+    {
+      "id": "rel-095",
+      "text": "Il a démissionné du jour au lendemain, {0} personne ne s'attendait.",
+      "gaps": [
+        {
+          "answers": [
+            "ce à quoi"
+          ],
+          "rule": "ce-dont-ce-a-quoi"
+        }
+      ],
+      "translation": "Er hat von heute auf morgen gekündigt, womit niemand gerechnet hatte.",
+      "vocab": [
+        "démissionner"
+      ]
+    },
+    {
+      "id": "rel-096",
+      "text": "{0} tu as besoin, ce n'est pas toujours {1} tu veux.",
+      "gaps": [
+        {
+          "answers": [
+            "Ce dont"
+          ],
+          "rule": "ce-dont-ce-a-quoi"
+        },
+        {
+          "answers": [
+            "ce que"
+          ],
+          "rule": "ce-qui-ce-que"
+        }
+      ],
+      "translation": "Was du brauchst, ist nicht immer das, was du willst.",
+      "vocab": [
+        "avoir besoin de qqc"
+      ]
+    },
+    {
+      "id": "rel-097",
+      "text": "{0} de ces deux chaises est cassée ?",
+      "gaps": [
+        {
+          "answers": [
+            "Laquelle"
+          ],
+          "rule": "lequel-question"
+        }
+      ],
+      "translation": "Welcher dieser beiden Stühle ist kaputt?",
+      "vocab": [
+        "la chaise",
+        "cassé"
+      ]
+    },
+    {
+      "id": "rel-098",
+      "text": "J'ai trouvé deux canapés d'occasion. {0} des deux préfères-tu ?",
+      "gaps": [
+        {
+          "answers": [
+            "Lequel"
+          ],
+          "rule": "lequel-question"
+        }
+      ],
+      "translation": "Ich habe zwei gebrauchte Sofas gefunden. Welches von beiden gefällt dir besser?",
+      "vocab": [
+        "le canapé"
+      ]
+    },
+    {
+      "id": "rel-099",
+      "text": "{0} de ces livres as-tu déjà lus ?",
+      "gaps": [
+        {
+          "answers": [
+            "Lesquels"
+          ],
+          "rule": "lequel-question"
+        }
+      ],
+      "translation": "Welche dieser Bücher hast du schon gelesen?",
+      "vocab": [
+        "le livre",
+        "déjà",
+        "lire"
+      ]
+    },
+    {
+      "id": "rel-100",
+      "text": "{0} de ces photos sont floues ?",
+      "gaps": [
+        {
+          "answers": [
+            "Lesquelles"
+          ],
+          "rule": "lequel-question"
+        }
+      ],
+      "translation": "Welche dieser Fotos sind unscharf?",
+      "vocab": [
+        "flou"
+      ]
+    },
+    {
+      "id": "rel-101",
+      "text": "Il y a deux concerts samedi. {0} des deux veux-tu assister ?",
+      "gaps": [
+        {
+          "answers": [
+            "Auquel"
+          ],
+          "rule": "lequel-question"
+        }
+      ],
+      "translation": "Am Samstag gibt es zwei Konzerte. Welches von beiden willst du besuchen?"
+    },
+    {
+      "id": "rel-102",
+      "text": "Ces deux chemins mènent au lac, mais je ne sais pas {0} des deux est le plus court.",
+      "gaps": [
+        {
+          "answers": [
+            "lequel"
+          ],
+          "rule": "lequel-question"
+        }
+      ],
+      "translation": "Diese beiden Wege führen zum See, aber ich weiß nicht, welcher von beiden kürzer ist.",
+      "vocab": [
+        "le chemin"
+      ]
+    },
+    {
+      "id": "rel-103",
+      "text": "J'ai lu ses deux romans. {0} des deux veux-tu parler ?",
+      "gaps": [
+        {
+          "answers": [
+            "Duquel"
+          ],
+          "rule": "lequel-question"
+        }
+      ],
+      "translation": "Ich habe seine beiden Romane gelesen. Über welchen von beiden möchtest du sprechen?",
+      "vocab": [
+        "lire"
+      ]
+    }
+  ]
+}

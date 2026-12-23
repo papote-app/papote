@@ -1,0 +1,139 @@
+{
+  "id": "pronoms-relatifs",
+  "title": "Pronoms relatifs : qui, que, dont, où, lequel",
+  "description": "Relier deux phrases : dont, auquel, laquelle, duquel, ce qui, ce dont, ce à quoi",
+  "rules": [
+    {
+      "id": "qui-sujet",
+      "label": {
+        "fr": "qui : sujet",
+        "de": "qui: Subjekt"
+      },
+      "explanation": {
+        "fr": "qui est le sujet du verbe qui suit ; il remplace une personne ou une chose. Signal : le verbe vient juste après, sans autre sujet : la voisine qui habite ici, le train qui part. qui ne s'élide jamais : le colis qui est arrivé. Le verbe s'accorde avec l'antécédent : c'est toi qui as raison.",
+        "de": "qui ist Subjekt des folgenden Verbs und steht für Personen und Sachen. Signal: Danach kommt direkt das Verb, ohne anderes Subjekt: la voisine qui habite ici, le train qui part. qui wird nie verkürzt: le colis qui est arrivé. Das Verb richtet sich nach dem Bezugswort: c'est toi qui as raison."
+      }
+    },
+    {
+      "id": "que-objet",
+      "label": {
+        "fr": "que / qu' : objet direct",
+        "de": "que / qu': direktes Objekt"
+      },
+      "explanation": {
+        "fr": "que est le complément d'objet direct du verbe. Signal : un sujet suit : le livre que je lis, la maison qu'elle loue. Le participe passé s'accorde avec l'antécédent : la lettre que j'ai écrite. On dit aussi la première fois que, chaque fois que (jamais « où »).",
+        "de": "que ist direktes Objekt des Verbs. Signal: Danach folgt ein Subjekt: le livre que je lis, la maison qu'elle loue. Das Partizip richtet sich nach dem Bezugswort: la lettre que j'ai écrite. Auch: la première fois que, chaque fois que (nie « où »)."
+      }
+    },
+    {
+      "id": "ou-lieu-temps",
+      "label": {
+        "fr": "où : lieu et moment",
+        "de": "où: Ort und Zeitpunkt"
+      },
+      "explanation": {
+        "fr": "où remplace un complément de lieu ou de temps : la ville où j'habite, le jour où il est parti, au moment où tu as appelé. Pour le temps, « quand » est impossible ici. Origine : d'où (le pays d'où elle vient). Pour un lieu fermé, dans lequel / dans laquelle est aussi correct.",
+        "de": "où steht für eine Orts- oder Zeitangabe: la ville où j'habite, le jour où il est parti, au moment où tu as appelé. Bei der Zeit geht hier kein « quand » (der Tag, an dem / als). Herkunft: d'où (le pays d'où elle vient). Bei Räumen ist auch dans lequel / dans laquelle richtig."
+      }
+    },
+    {
+      "id": "dont-verbe",
+      "label": {
+        "fr": "dont : verbe ou adjectif + de",
+        "de": "dont: Verb oder Adjektiv + de"
+      },
+      "explanation": {
+        "fr": "dont remplace de + nom après un verbe ou un adjectif construit avec de : parler de → le film dont je parle ; avoir besoin de, se souvenir de, se servir de, être fier de, avoir peur de. duquel / de laquelle (ou de qui pour une personne) est possible, mais beaucoup plus rare.",
+        "de": "dont ersetzt de + Nomen bei Verben und Adjektiven mit de: parler de → le film dont je parle; avoir besoin de, se souvenir de, se servir de, être fier de, avoir peur de. duquel / de laquelle (bei Personen de qui) ist möglich, aber viel seltener."
+      }
+    },
+    {
+      "id": "dont-nom",
+      "label": {
+        "fr": "dont : nom + de (dessen, deren)",
+        "de": "dont: Nomen + de (dessen, deren)"
+      },
+      "explanation": {
+        "fr": "dont remplace aussi le complément d'un nom : le toit de la maison → la maison dont le toit est rouge. Le nom garde son article (dont le, dont la), jamais de possessif. Aussi : la façon / la manière dont, et dont = parmi lesquels : trois enfants, dont deux filles.",
+        "de": "dont ersetzt auch die Ergänzung eines Nomens: le toit de la maison → la maison dont le toit est rouge (deren Dach). Das Nomen behält den Artikel (dont le, dont la), kein Possessivbegleiter. Auch: la façon / la manière dont (die Art, wie) und dont = darunter: trois enfants, dont deux filles."
+      }
+    },
+    {
+      "id": "prep-lequel",
+      "label": {
+        "fr": "préposition + lequel, laquelle…",
+        "de": "Präposition + lequel, laquelle…"
+      },
+      "explanation": {
+        "fr": "Après une préposition (sur, dans, avec, pour, sans, par…), une chose est reprise par lequel, laquelle, lesquels ou lesquelles, selon le genre et le nombre : la chaise sur laquelle je suis assis, les raisons pour lesquelles il part. Après parmi et entre, aussi pour les personnes.",
+        "de": "Nach einer Präposition (sur, dans, avec, pour, sans, par…) steht bei Sachen lequel, laquelle, lesquels oder lesquelles, je nach Genus und Numerus: la chaise sur laquelle je suis assis, les raisons pour lesquelles il part. Nach parmi und entre auch bei Personen."
+      }
+    },
+    {
+      "id": "auquel",
+      "label": {
+        "fr": "auquel, à laquelle, auxquels, auxquelles",
+        "de": "auquel, à laquelle, auxquels, auxquelles"
+      },
+      "explanation": {
+        "fr": "Avec un verbe construit avec à (penser à, participer à, répondre à, s'intéresser à, tenir à), à + lequel se contracte : auquel, auxquels, auxquelles, mais à laquelle : le projet auquel je pense, la réunion à laquelle j'assiste.",
+        "de": "Bei Verben mit à (penser à, participer à, répondre à, s'intéresser à, tenir à) verschmilzt à + lequel: auquel, auxquels, auxquelles, aber à laquelle: le projet auquel je pense, la réunion à laquelle j'assiste."
+      }
+    },
+    {
+      "id": "duquel",
+      "label": {
+        "fr": "duquel, de laquelle… : après à côté de, près de",
+        "de": "duquel, de laquelle…: nach à côté de, près de"
+      },
+      "explanation": {
+        "fr": "Après une locution qui finit par de (à côté de, près de, autour de, au cours de, à cause de, au bout de), « dont » est impossible. On utilise duquel, de laquelle, desquels, desquelles : le parc à côté duquel j'habite, la table autour de laquelle nous mangeons.",
+        "de": "Nach Wendungen, die auf de enden (à côté de, près de, autour de, au cours de, à cause de, au bout de), geht kein « dont ». Es steht duquel, de laquelle, desquels, desquelles: le parc à côté duquel j'habite, la table autour de laquelle nous mangeons."
+      }
+    },
+    {
+      "id": "prep-qui",
+      "label": {
+        "fr": "préposition + qui : personnes",
+        "de": "Präposition + qui: Personen"
+      },
+      "explanation": {
+        "fr": "Pour une personne, on utilise de préférence qui après une préposition : l'ami avec qui je pars, la collègue à qui je parle, les gens chez qui je loge. La forme avec lequel est aussi correcte (avec lequel, à laquelle). Pour une chose, qui est impossible.",
+        "de": "Bei Personen steht nach einer Präposition bevorzugt qui: l'ami avec qui je pars, la collègue à qui je parle, les gens chez qui je loge. Die Form mit lequel ist auch richtig (avec lequel, à laquelle). Bei Sachen geht qui nicht."
+      }
+    },
+    {
+      "id": "ce-qui-ce-que",
+      "label": {
+        "fr": "ce qui, ce que : « was »",
+        "de": "ce qui, ce que: „was“"
+      },
+      "explanation": {
+        "fr": "Sans nom antécédent, on ajoute ce : ce qui est sujet (ce qui compte), ce que est objet direct (ce que tu dis, ce qu'il veut). Toujours après tout : tout ce que je sais. Aussi pour reprendre toute une phrase : Il est en retard, ce qui m'énerve.",
+        "de": "Ohne Nomen als Bezugswort steht ce davor: ce qui ist Subjekt (ce qui compte), ce que direktes Objekt (ce que tu dis, ce qu'il veut). Immer nach tout: tout ce que je sais. Auch mit Bezug auf einen ganzen Satz: Il est en retard, ce qui m'énerve."
+      }
+    },
+    {
+      "id": "ce-dont-ce-a-quoi",
+      "label": {
+        "fr": "ce dont, ce à quoi : « was » avec de / à",
+        "de": "ce dont, ce à quoi: „was“ bei Verben mit de / à"
+      },
+      "explanation": {
+        "fr": "Sans nom antécédent, la construction du verbe décide : avec de → ce dont (avoir besoin de : ce dont j'ai besoin), avec à → ce à quoi (penser à : ce à quoi je pense). Aussi après tout et pour reprendre une phrase : …, ce à quoi je ne m'attendais pas.",
+        "de": "Ohne Nomen als Bezugswort entscheidet das Verb: mit de → ce dont (avoir besoin de: ce dont j'ai besoin), mit à → ce à quoi (penser à: ce à quoi je pense). Auch nach tout und mit Bezug auf einen ganzen Satz: …, ce à quoi je ne m'attendais pas."
+      }
+    },
+    {
+      "id": "lequel-question",
+      "label": {
+        "fr": "lequel ? : choisir dans un groupe",
+        "de": "lequel?: welcher von mehreren"
+      },
+      "explanation": {
+        "fr": "Pour demander un choix dans un groupe, sans répéter le nom : lequel, laquelle, lesquels, lesquelles, souvent suivi de de : Laquelle de ces robes préfères-tu ? Avec à et de, contraction : Auquel des deux penses-tu ? Duquel parles-tu ?",
+        "de": "Fragt nach einer Auswahl aus einer Gruppe, ohne das Nomen zu wiederholen: lequel, laquelle, lesquels, lesquelles, oft mit de: Laquelle de ces robes préfères-tu ? Mit à und de verschmolzen: Auquel des deux penses-tu ? Duquel parles-tu ?"
+      }
+    }
+  ]
+}
