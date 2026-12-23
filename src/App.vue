@@ -7,6 +7,7 @@ import NameView from './components/NameView.vue'
 import HomeView from './components/HomeView.vue'
 import PracticeView from './components/PracticeView.vue'
 import ProgressView from './components/ProgressView.vue'
+import UserAvatar from './components/UserAvatar.vue'
 
 type View = 'home' | 'practice' | 'progress'
 const view = ref<View>('home')
@@ -21,6 +22,7 @@ startSync()
       <button :class="{ active: view === 'home' }" @click="view = 'home'">Thèmes</button>
       <button :class="{ active: view === 'progress' }" @click="view = 'progress'">Progrès</button>
     </nav>
+    <UserAvatar v-if="user.name && !access.needed" :name="user.name" @click="view = 'progress'" />
   </header>
   <main>
     <NameView v-if="!user.name || access.needed" />
