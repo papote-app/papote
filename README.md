@@ -31,8 +31,29 @@ npm run dev                                              # development server, r
 npm run build                                            # validate content, type-check, build to dist/
 npm test                                                 # vitest + go test
 npm run import-vocab -- --dry-run import/export.csv      # import vocabulary (writes only without --dry-run)
+npm run corpus-count -- "à vélo" "en vélo"               # count phrases in French text collections (see below)
 npm run serve                                            # serve dist/ and the API on :8080, user data in ./data (no access code)
 ```
+
+## Where the French comes from
+
+All sentences, answers, German translations and grammar explanations are written by Claude, an AI model, following the writing rules in `AGENTS.md`. They are not taken from a textbook. Where possible the sentences use words from the maintainer's own vocabulary list. The content is generated once and stored as JSON files in `content/`; the app itself contains no AI and works offline. Answers are checked by fixed program code against those files.
+
+What is done to keep the French correct:
+
+- **Automatic checks** on every build: the files are complete and consistent, every rule has enough exercises, and every stored translation solution scores 100 %. These checks find broken files, not bad French.
+- **Review by AI**: in December 2026 several Claude agents read every exercise and explanation, looking for wrong forms, answers that were missing although correct, unnatural sentences and wrong German translations. The clear findings were fixed.
+- **Counting in human-written text**: when two phrasings compete, `npm run corpus-count` counts how often each occurs in large collections of French written or translated by people, and the more common one wins. Example: « prévisions météo » occurs 166 times, « prévision météo » 33 times.
+
+What is not done: no native speaker has read the content. Expect occasional sentences that are correct but sound constructed, and gaps where a second answer would also be right.
+
+The text collections are downloaded on first use into `corpus/` (about 1.1 GB, not part of the repository or the app) and are only used during development:
+
+- [Tatoeba](https://tatoeba.org): everyday sentences written by volunteers
+- [TED2020](https://opus.nlpl.eu/datasets/TED2020): subtitles of TED talks, translated by volunteers
+- [OpenSubtitles](https://opus.nlpl.eu/datasets/OpenSubtitles): film and series subtitles, colloquial, of mixed quality
+
+The last two come from the [OPUS](https://opus.nlpl.eu) collection.
 
 ## Container
 

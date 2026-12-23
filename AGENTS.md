@@ -37,6 +37,7 @@ UI language is French throughout. Exceptions on purpose: the German sentence `tr
 - `cmd/papote` + `internal/`: Go 1.24 binary with `serve` (static files from `dist/` plus `/api/sync`, CSP + cache headers; `--data` dir for user files), `validate` (content checks, strict JSON) and `import-vocab`. Keep dependencies at versions that support Go 1.24 (installed via Debian); run Go with `GOTOOLCHAIN=local` so no newer toolchain gets downloaded.
 - `Containerfile`: node build → go build/test → scratch image, runs as nobody on :8080. HTTPS must come from a reverse proxy (needed for the PWA on phones).
 - `.github/workflows/container.yml` runs vitest, then builds the image (which runs `go test` and `validate`) on every push and PR and publishes it to `ghcr.io/papote-app/papote` from `main` (`latest`) and `v*` tags (amd64 only). Dependabot PRs are squash-merged automatically when both jobs are green (user's decision, majors included); the job then starts the `main` build itself, because merges done with `GITHUB_TOKEN` do not trigger push workflows.
+- `cmd/corpus-count` + `internal/corpus`: development tool, not part of the shipped binary or the app. Counts phrases in human-written French corpora (Tatoeba, TED2020, OpenSubtitles; about 1.1 GB, downloaded once into `corpus/`, gitignored). To add a corpus, extend `Sources` in `internal/corpus/corpus.go`.
 - `review-notes/` (gitignored, local only): open points from content reviews, i.e. doubtful cases that were deliberately not fixed and are worth showing to a native speaker. Fixed findings are not kept there, git history has them.
 - `.github/dependabot.yml`: weekly updates (Sunday, 7-day cooldown) for npm, gomod, Docker and Actions; Go-1.24-incompatible versions (golang image ≥ 1.25, x/text ≥ 0.35) are ignored, adjust when moving to a newer Go.
 
@@ -65,6 +66,7 @@ Rules for writing exercises:
   - If the German `hint` maps to two common French verbs (`warnen` → avertir/prévenir, `anfangen` → commencer/se mettre à), list both in `answers` (and `traps`) or pick another verb.
   - An elided pronoun before the gap (`m'{0}`, `t'{0}`) gives the form away, just like `j'`.
   - Check collocations with a second preposition (« prévu pour juin », « papoter avec », « sur la terrasse », « pendant les années 70 ») before accepting only one.
+- When two phrasings compete (« prévisions météo » or « prévision météo », `à` or `en`), count both with `npm run corpus-count` and keep the clearly more frequent one; accept both when the counts are close. Use it only for such A-or-B questions with phrases of 2–4 words: scanning whole sentences for unattested word groups was tried and mostly flags correct French, and counts below about 20 decide nothing.
 - Write normal spaces before `? ! : ;` (French style); the UI turns them into non-breaking spaces (`src/lib/typography.ts`).
 - New topic = new folder with `topic.json` (rule ids are kebab-case, stable forever: progress is keyed on them).
 - Run `npm run validate` and `npm test` after every content change.
@@ -73,6 +75,7 @@ Rules for writing exercises:
 
 - `npm run dev` / `npm run build` (validate + vue-tsc + vite) / `npm test` (vitest + go test)
 - `npm run import-vocab -- [--dry-run] import/<export>.csv` (flags before the file)
+- `npm run corpus-count -- "à vélo" "en vélo"` counts phrases in the corpora (or one phrase per line on stdin, `#` lines are skipped); about 40 s per run, any number of phrases
 - `npm run serve` serves `dist/` and the API on :8080 (user data in `./data`, gitignored); `npm run dev` proxies `/api` to it
 
 ## Commits
