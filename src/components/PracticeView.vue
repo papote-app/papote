@@ -16,6 +16,7 @@ const pool = buildPool(topics, exercisesByTopic, progress)
 const current = ref<LoadedExercise | undefined>()
 const values = ref<string[]>([])
 const checks = ref<GapCheck[] | null>(null)
+const revealed = ref(false)
 const round = ref(0)
 const done = ref(0)
 const shown = ref(0)
@@ -36,6 +37,7 @@ function save() {
     missed: missed.value,
     values: values.value,
     checks: checks.value,
+    revealed: revealed.value,
   })
 }
 
@@ -64,6 +66,7 @@ function resume() {
     current.value = ex
     values.value = s.values
     checks.value = s.checks
+    revealed.value = s.revealed ?? false
   } else if (s.checks) next()
   else pick()
 }
@@ -73,10 +76,15 @@ function onTyped(typed: string[]) {
   save()
 }
 
+function onReveal() {
+  revealed.value = true
+  save()
+}
+
 function onAnswered(answered: GapCheck[]) {
   const ex = current.value
   if (!ex) return
-  recordAnswer(ex, answered)
+  recordAnswer(ex, answered, revealed.value)
   checks.value = answered
   done.value++
   gapsTotal.value += answered.length
@@ -103,6 +111,7 @@ function pick() {
   current.value = pickExercise(pool, progress, Date.now())
   values.value = current.value?.gaps.map(() => '') ?? []
   checks.value = null
+  revealed.value = false
   round.value++
   save()
 }
@@ -157,7 +166,9 @@ resume()
       :exercise="current"
       :initial-values="values"
       :initial-checks="checks"
+      :revealed="revealed"
       @typed="onTyped"
+      @reveal="onReveal"
       @answered="onAnswered"
       @next="next"
     />

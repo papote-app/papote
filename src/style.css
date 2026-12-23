@@ -150,6 +150,7 @@ button.primary.big { width: 100%; padding: 0.9rem; font-size: 1.1rem; margin-top
 .accent-bar button:active { background: var(--line); box-shadow: none; transform: translateY(1px); }
 
 .tense-note { color: var(--muted); font-size: 0.9rem; margin: 0.25rem 0 0; }
+.reveal { border: 0; background: none; padding: 0.5rem 0; color: var(--muted); font-size: 0.85rem; text-decoration: underline; touch-action: manipulation; }
 
 .translation { color: var(--muted); font-style: italic; margin: 0.5rem 0; }
 
@@ -158,7 +159,7 @@ button.primary.big { width: 100%; padding: 0.9rem; font-size: 1.1rem; margin-top
 .feedback .warn { color: var(--warn); font-weight: 600; margin: 0; }
 .rule { border-left: 4px solid var(--bad); background: var(--bad-bg); padding: 0.6rem 0.8rem; border-radius: 0 8px 8px 0; }
 .rule.accent, .rule.trap { border-color: var(--warn); background: var(--warn-bg); }
-.rule p { margin: 0.25rem 0 0; }
+.rule p { margin: 0.25rem 0 0; white-space: pre-line; }
 
 .actions { display: flex; justify-content: flex-end; gap: 0.5rem; margin-top: 1rem; }
 

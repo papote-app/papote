@@ -13,6 +13,7 @@ export interface Session {
   missed: Record<string, number>
   values: string[]
   checks: GapCheck[] | null
+  revealed?: boolean
 }
 
 const isObject = (v: unknown): v is Record<string, unknown> => typeof v === 'object' && v !== null && !Array.isArray(v)
@@ -27,6 +28,7 @@ function isSession(s: unknown): s is Session {
   if (!isObject(s)) return false
   if (![s.size, s.done, s.shown, s.gapsTotal, s.gapsCorrect].every(isCount)) return false
   if (typeof s.exercise !== 'string') return false
+  if (s.revealed !== undefined && typeof s.revealed !== 'boolean') return false
   if (!isObject(s.missed) || !Object.values(s.missed).every(isCount)) return false
   if (!Array.isArray(s.values) || !s.values.every((v) => typeof v === 'string')) return false
   const [size, done] = [s.size as number, s.done as number]

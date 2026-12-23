@@ -1,19 +1,20 @@
 <script setup lang="ts">
 import { computed, nextTick, onMounted, ref, watch } from 'vue'
 import type { GapCheck, LoadedExercise } from '../types'
-import { exerciseNotes, findRule, gapHint, parseText } from '../lib/content'
+import { exerciseNotes, findRule, gapHint, hasTenseChoice, parseText } from '../lib/content'
 import { checkGap, COMPOUND_RULES, compoundMessage, diagnoseCompound, ruleToReview } from '../lib/checker'
 import { ruleText } from '../lib/store'
 import { frenchSpacing } from '../lib/typography'
 import AccentBar from './AccentBar.vue'
 import LangToggle from './LangToggle.vue'
 
-const props = defineProps<{ exercise: LoadedExercise; initialValues: string[]; initialChecks: GapCheck[] | null }>()
-const emit = defineEmits<{ typed: [values: string[]]; answered: [checks: GapCheck[]]; next: [] }>()
+const props = defineProps<{ exercise: LoadedExercise; initialValues: string[]; initialChecks: GapCheck[] | null; revealed: boolean }>()
+const emit = defineEmits<{ typed: [values: string[]]; reveal: []; answered: [checks: GapCheck[]]; next: [] }>()
 
 const segments = computed(() => parseText(props.exercise.text))
-const hints = computed(() => props.exercise.gaps.map((_, i) => gapHint(props.exercise, i)))
+const hints = computed(() => props.exercise.gaps.map((_, i) => gapHint(props.exercise, i, props.revealed)))
 const notes = computed(() => exerciseNotes(props.exercise))
+const tenseChoice = computed(() => props.exercise.gaps.some((_, i) => hasTenseChoice(props.exercise, i)))
 const values = ref<string[]>([...props.initialValues])
 const checks = ref<GapCheck[] | null>(props.initialChecks)
 const results = computed(() => checks.value?.map((c) => c.result) ?? null)
@@ -45,6 +46,11 @@ function onEnter(index: number) {
   if (results.value) return emit('next')
   if (index < props.exercise.gaps.length - 1) focusGap(index + 1)
   else check()
+}
+
+function reveal() {
+  emit('reveal')
+  focusGap(active.value)
 }
 
 function insert(char: string) {
@@ -120,7 +126,11 @@ const hasTrap = computed(() => results.value?.includes('trap') ?? false)
         <span v-if="seg.kind === 'gap' && hints[seg.index]" class="hint">({{ hints[seg.index] }})</span>
       </template>
     </p>
-    <p v-for="n in notes" :key="n" class="tense-note">{{ n }}</p>
+    <p v-if="revealed" class="tense-note">Temps affiché&nbsp;: seule la conjugaison compte.</p>
+    <template v-else>
+      <p v-for="n in notes" :key="n" class="tense-note">{{ n }}</p>
+      <button v-if="tenseChoice && !results" type="button" class="reveal" @click="reveal">Afficher le temps</button>
+    </template>
 
     <AccentBar v-if="!results" @insert="insert" />
 

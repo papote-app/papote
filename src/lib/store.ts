@@ -3,6 +3,7 @@ import type { GapCheck, LoadedExercise, Localized, Progress, SyncedProgress } fr
 import { emptyProgress, getDeviceId, loadProgress, saveProgress } from './storage'
 import { applyResult } from './srs'
 import { ruleKey } from './scheduler'
+import { hasTenseChoice } from './content'
 import { frenchSpacing } from './typography'
 import { dayKey } from './streak'
 import { clearSession } from './session'
@@ -29,11 +30,15 @@ export function syncTopics(topicIds: string[]): void {
   }
 }
 
-export function recordAnswer(ex: LoadedExercise, checks: GapCheck[], now = Date.now()): void {
+export function recordAnswer(ex: LoadedExercise, checks: GapCheck[], revealed = false, now = Date.now()): void {
   ex.gaps.forEach((gap, i) => {
     const { result, trap } = checks[i]
-    const key = ruleKey(ex.topic, result === 'trap' && trap ? trap.rule : gap.rule)
-    progress.rules[key] = applyResult(progress.rules[key], result, ex.id, now)
+    const rules = new Set([result === 'trap' && trap ? trap.rule : gap.rule])
+    if (result === 'correct' && !(revealed && hasTenseChoice(ex, i))) gap.traps?.forEach((t) => rules.add(t.rule))
+    for (const rule of rules) {
+      const key = ruleKey(ex.topic, rule)
+      progress.rules[key] = applyResult(progress.rules[key], result, ex.id, now)
+    }
   })
   const today = dayKey(new Date(now))
   const device = getDeviceId()

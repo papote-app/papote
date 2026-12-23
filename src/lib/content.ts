@@ -22,8 +22,15 @@ function gapOptions(ex: LoadedExercise, gapIndex: number) {
   return filters.flatMap((f) => f.options.filter((o) => tags[f.id] === o.id))
 }
 
-export function gapHint(ex: LoadedExercise, gapIndex: number): string {
-  const labels = gapOptions(ex, gapIndex).flatMap((o) => (o.gapLabel ? [o.gapLabel] : []))
+export function hasTenseChoice(ex: LoadedExercise, gapIndex: number): boolean {
+  return gapOptions(ex, gapIndex).some((o) => o.gapNote)
+}
+
+export function gapHint(ex: LoadedExercise, gapIndex: number, revealed = false): string {
+  const labels = gapOptions(ex, gapIndex).flatMap((o) => {
+    const label = revealed && o.gapNote ? o.label.toLowerCase() : o.gapLabel
+    return label ? [label] : []
+  })
   return [ex.gaps[gapIndex]?.hint, ...labels].filter(Boolean).join(' · ')
 }
 
