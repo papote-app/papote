@@ -37,6 +37,7 @@ UI language is French throughout. Exceptions on purpose: the German sentence `tr
 - `cmd/papote` + `internal/`: Go 1.24 binary with `serve` (static files from `dist/` plus `/api/sync`, CSP + cache headers; `--data` dir for user files), `validate` (content checks, strict JSON) and `import-vocab`. Keep dependencies at versions that support Go 1.24 (installed via Debian); run Go with `GOTOOLCHAIN=local` so no newer toolchain gets downloaded.
 - `Containerfile`: node build → go build/test → scratch image, runs as nobody on :8080. HTTPS must come from a reverse proxy (needed for the PWA on phones).
 - `.github/workflows/container.yml` builds the image on every push and PR and publishes it to `ghcr.io/papote-app/papote` from `main` (`latest`) and `v*` tags (amd64 only).
+- `review-notes/` (gitignored, local only): open points from content reviews, i.e. doubtful cases that were deliberately not fixed and are worth showing to a native speaker. Fixed findings are not kept there, git history has them.
 - `.github/dependabot.yml`: weekly updates (Sunday, 7-day cooldown) for npm, gomod, Docker and Actions; Go-1.24-incompatible versions (golang image ≥ 1.25, x/text ≥ 0.35) are ignored, adjust when moving to a newer Go.
 
 ## Generating content (main recurring task)
@@ -58,6 +59,12 @@ Rules for writing exercises:
 - Prefer words from `content/vocab/vocab.json` (aim: at least half of the sentences use one or more listed words, record them exactly as their `fr` value in `vocab`; validate warns on unknown ones), but freely mix in other vocabulary — the list only contains actively learned words, not basics. Prefer recently `added` words. The list contains user typos and some wrong genders (e.g. "la mensonge", "la refus", "le chèvre" for the animal): never copy a misspelling, and verify gender yourself instead of trusting `gender`.
 - Every rule needs at least 4 exercises (SRS promotion requires different sentences).
 - German translation in `translation`.
+- Ambiguity traps found in the December 2026 review (the German `translation` is hidden until the user answers, so it never disambiguates a gap):
+  - `rentrer`/`revenir` + country fits both `de` and `en`/`au`: add context that forces the origin (« où elle a vécu dix ans », « je vais la chercher à l'aéroport »).
+  - A bounded time frame alone (« samedi dernier », « la semaine dernière ») does not force the imparfait for weather or states: use `comme`, `quand` + event or an interruption.
+  - If the German `hint` maps to two common French verbs (`warnen` → avertir/prévenir, `anfangen` → commencer/se mettre à), list both in `answers` (and `traps`) or pick another verb.
+  - An elided pronoun before the gap (`m'{0}`, `t'{0}`) gives the form away, just like `j'`.
+  - Check collocations with a second preposition (« prévu pour juin », « papoter avec », « sur la terrasse », « pendant les années 70 ») before accepting only one.
 - Write normal spaces before `? ! : ;` (French style); the UI turns them into non-breaking spaces (`src/lib/typography.ts`).
 - New topic = new folder with `topic.json` (rule ids are kebab-case, stable forever: progress is keyed on them).
 - Run `npm run validate` and `npm test` after every content change.
