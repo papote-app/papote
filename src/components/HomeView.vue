@@ -63,7 +63,7 @@ const poolSize = computed(() => buildPool(topics, exercisesByTopic, progress).le
                 v-for="o in f.options"
                 :key="o.id"
                 type="button"
-                class="chip"
+                class="chip small-chip"
                 :class="{ on: selectedOptions(t, f.id, progress).includes(o.id) }"
                 :aria-pressed="selectedOptions(t, f.id, progress).includes(o.id)"
                 @click="toggleOption(t, f.id, o.id)"

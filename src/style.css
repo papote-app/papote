@@ -12,6 +12,8 @@
   --warn: #b7791f;
   --warn-bg: #fdf4e3;
   --line: #e3dfd6;
+  --tray: #ebe8e0;
+  --key: #ffffff;
   --radius: 14px;
   font-family: system-ui, -apple-system, 'Segoe UI', Roboto, sans-serif;
   color: var(--ink);
@@ -30,6 +32,8 @@
     --bad-bg: #3a1c20;
     --warn-bg: #3a2e16;
     --line: #2f353e;
+    --tray: #14171c;
+    --key: #343b46;
     --ok: #5fd08e;
     --bad: #ff7a85;
     --warn: #f0b54f;
@@ -43,15 +47,27 @@ button { cursor: pointer; }
 
 .topbar {
   position: sticky; top: 0; z-index: 10;
-  display: flex; align-items: center; justify-content: space-between;
+  display: flex; align-items: center; gap: 0.5rem;
   padding: calc(env(safe-area-inset-top) + 0.5rem) 1rem 0.5rem;
   background: var(--navy); color: #fff;
 }
 @media (prefers-color-scheme: dark) { .topbar { background: #0f1b2d; } }
 .topbar .brand { background: none; border: 0; color: #fff; font-family: Georgia, serif; font-weight: 700; font-size: 1.35rem; padding: 0.25rem 0; }
-.topbar nav { display: flex; gap: 0.25rem; }
+.topbar nav { display: flex; gap: 0.25rem; margin-left: auto; }
 .topbar nav button { background: none; border: 0; color: #fff; opacity: 0.7; padding: 0.5rem 0.75rem; border-radius: 8px; }
 .topbar nav button.active { opacity: 1; background: rgba(255, 255, 255, 0.12); }
+.avatar {
+  position: relative; flex: none; width: 2.1rem; height: 2.1rem; padding: 0;
+  display: grid; place-items: center;
+  border: 0; border-radius: 50%; background: #f6f4ef; color: #1d3557;
+  font-size: 0.85rem; font-weight: 700; line-height: 1;
+}
+.avatar::after { content: ''; position: absolute; inset: -0.35rem; }
+.avatar:focus-visible { outline: 2px solid #fff; outline-offset: 2px; }
+@media (max-width: 359px) {
+  .topbar { padding-left: 0.75rem; padding-right: 0.75rem; }
+  .topbar nav button { padding: 0.5rem; }
+}
 
 main { max-width: 760px; margin: 0 auto; padding: 1rem 1rem calc(env(safe-area-inset-bottom) + 2rem); }
 h1 { font-family: Georgia, serif; font-size: 1.6rem; margin: 0.5rem 0 1rem; }
@@ -77,6 +93,11 @@ button.primary.big { width: 100%; padding: 0.9rem; font-size: 1.1rem; margin-top
 .chip { border: 1px solid var(--line); background: var(--bg); border-radius: 999px; padding: 0.4rem 0.9rem; font-size: 0.95rem; }
 .chip.on { background: var(--navy); border-color: var(--navy); color: #fff; }
 @media (prefers-color-scheme: dark) { .chip.on { color: #0f1b2d; } }
+.filters .filter-label { font-size: 0.75rem; }
+.filters .chips { gap: 0.6rem 0.35rem; }
+.small-chip { position: relative; padding: 0.2rem 0.6rem; font-size: 0.8rem; line-height: 1.3; background: transparent; color: var(--muted); }
+.small-chip::after { content: ''; position: absolute; inset: -0.35rem -0.2rem; }
+.small-chip.on { background: color-mix(in srgb, var(--navy) 12%, transparent); color: var(--navy); }
 .session-size { margin-top: 1.25rem; }
 .warn-text { color: var(--warn); margin: 1rem 0 0; }
 .topic-body { display: grid; gap: 0.25rem; }
@@ -110,19 +131,23 @@ button.primary.big { width: 100%; padding: 0.9rem; font-size: 1.1rem; margin-top
 
 .accents { margin: 0.6rem 0; }
 .accent-toggle {
+  display: inline-flex; align-items: center; gap: 0.4rem;
   border: 0; background: none; padding: 0.6rem 0.75rem; margin: -0.6rem -0.75rem; color: var(--muted);
   -webkit-tap-highlight-color: transparent;
   font-size: 0.85rem; touch-action: manipulation; user-select: none; -webkit-user-select: none;
 }
-.accent-toggle[aria-expanded="true"] { color: var(--text); }
-.accent-bar { display: flex; flex-wrap: wrap; gap: 0.35rem; margin-top: 0.35rem; }
+.accent-icon { width: 1.35rem; height: 0.9rem; fill: none; stroke: currentColor; stroke-width: 1.6; stroke-linecap: round; }
+.accent-bar {
+  display: grid; grid-template-columns: repeat(7, 1fr); gap: 0.3rem; max-width: 22rem;
+  margin-top: 0.35rem; padding: 0.4rem; border-radius: 8px; background: var(--tray);
+}
 .accent-bar button {
-  min-width: 2.6rem; height: 2.6rem; border-radius: 8px;
-  border: 1px solid var(--line); background: var(--bg); font-size: 1.15rem;
+  height: 2.3rem; padding: 0; border: 0; border-radius: 5px;
+  background: var(--key); box-shadow: 0 1px 0 rgba(0, 0, 0, 0.35); font-size: 1rem;
   touch-action: manipulation; user-select: none; -webkit-user-select: none;
   -webkit-tap-highlight-color: transparent;
 }
-.accent-bar button:active { background: var(--line); }
+.accent-bar button:active { background: var(--line); box-shadow: none; transform: translateY(1px); }
 
 .tense-note { color: var(--muted); font-size: 0.9rem; margin: 0.25rem 0 0; }
 
