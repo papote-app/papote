@@ -30,6 +30,7 @@ UI language is French throughout. Exceptions on purpose: the German sentence `tr
 - `src/lib/scheduler.ts`: pool = selected topics filtered by topic `filters` (gap `tags`, all gaps must match); weighted random pick over gap rules and trap rules; due/new rules weight 1, mastered rules 0.12/box; recently shown exercises blocked
 - Sessions ("paquets"): user picks topics, filter options and size (10/20/30/50, default 20); choices persist in `progress.settings`. Topics not in `settings.seenTopics` get auto-selected once.
 - `src/lib/session.ts`: the running packet (exercise, typed values, checks, counters) lives in its own localStorage key, so a reload resumes exactly there and never books an answered exercise twice. `App.vue` opens it on start and ends it on every explicit way out (`leaveTo`); never clear it on unmount, the access-code form unmounts the practice view.
+- `src/lib/translate.ts` + `src/lib/verbs.ts`, `TranslateView.vue`: translating whole sentences (German → French) in packets of 10, own localStorage key `papote:translation`. Partial points: small word 1, noun/adjective/adverb 2, verb 4 (1 verb, 1 tense, 2 form); typo, agreement, elision or wrong place = half; each extra word −1; shown as percent. A slip that yields another known French form is a mistake, not a typo. The input is scored against every stored solution and the best one counts. Translations only promote grammar rules, never demote them (user's decision). There is no "my version is right too" button (user rejected it, learners cannot know): store more solutions instead.
 - `src/lib/streak.ts`: a day counts when ≥ 10 exercises were answered across all devices (`progress.days[date][deviceId]`, local date). Up to 2 missed days per Mon–Sun week are frozen automatically; frozen days keep the streak but don't count. Today never breaks the streak while pending.
 - `cmd/papote` + `internal/`: Go 1.24 binary with `serve` (static files from `dist/` plus `/api/sync`, CSP + cache headers; `--data` dir for user files), `validate` (content checks, strict JSON) and `import-vocab`. Keep dependencies at versions that support Go 1.24 (installed via Debian); run Go with `GOTOOLCHAIN=local` so no newer toolchain gets downloaded.
 - `Containerfile`: node build → go build/test → scratch image, runs as nobody on :8080. HTTPS must come from a reverse proxy (needed for the PWA on phones).
@@ -68,6 +69,14 @@ Rules for writing exercises:
 ## Commits
 
 - Commit finished changes directly, without asking, once `npm test` and `npm run build` pass. Small thematic commits on `main`, short messages, no `Co-Authored-By` line. Push only when the user asks for it.
+
+## Translation conventions
+
+- `content/translations/pack-NNN.json`, 5–10 words per sentence. `solutions`: patterns with `[a|b|]` for alternatives (not nested), `{0}` for `verbs[0]`, `/n` noun, `/a` adjective or adverb, no suffix = small word; commas stay attached to the word. `je ne que me te se de` elide automatically, write `l'` and `c'` yourself.
+- `verbs[i]` lists interchangeable verbs (`lemma`, `tense`, `person` 1–6; `agree` for the passé composé with être, `insert` for words between auxiliary and main verb). New lemmas go into `verbs.json`; only irregular parts are listed, `{}` = regular -er or -re verb.
+- Collect every natural solution: synonyms, word order, nous/on, feminine speaker, futur proche/simple/présent for the future. Rewrite the German sentence if too many translations are possible. Imperatives are plain `/a` words, passé composé with negation needs `insert`.
+- `rules` maps a word (or two words, `en italie`) to a grammar rule that is promoted when it is right; verb rules are derived automatically.
+- `tests/translate.test.ts` checks that every expanded solution scores 100 % (at most 200 per sentence).
 
 ## Conjugation topic conventions
 
