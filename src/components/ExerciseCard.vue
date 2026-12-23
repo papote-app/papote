@@ -2,8 +2,9 @@
 import { computed, nextTick, onMounted, ref } from 'vue'
 import type { GapCheck, LoadedExercise } from '../types'
 import { exerciseNotes, findRule, gapHint, parseText } from '../lib/content'
-import { checkGap } from '../lib/checker'
+import { checkGap, COMPOUND_RULES, compoundMessage, diagnoseCompound, ruleToReview } from '../lib/checker'
 import { ruleText } from '../lib/store'
+import { frenchSpacing } from '../lib/typography'
 import AccentBar from './AccentBar.vue'
 import LangToggle from './LangToggle.vue'
 
@@ -62,13 +63,22 @@ const feedback = computed(() => {
   if (!checks.value) return []
   const seen = new Set<string>()
   return checks.value
-    .map((c, i) => ({ result: c.result, rule: c.trap?.rule ?? props.exercise.gaps[i].rule }))
+    .map((c, i) => ({ result: c.result, rule: ruleToReview(values.value[i], props.exercise.gaps[i], c) }))
     .filter(({ result, rule }) => {
       if (result === 'correct' || seen.has(rule)) return false
       seen.add(rule)
       return true
     })
-    .map(({ result, rule }) => ({ result, rule: findRule(props.exercise.topic, rule) }))
+    .map(({ result, rule }) => ({ result, rule: COMPOUND_RULES[rule] ?? findRule(props.exercise.topic, rule) }))
+})
+
+const compoundMessages = computed(() => {
+  if (!checks.value) return []
+  const messages = checks.value.flatMap((c, i) => {
+    const diagnosis = c.result === 'wrong' ? diagnoseCompound(values.value[i], props.exercise.gaps[i]) : undefined
+    return diagnosis ? [frenchSpacing(compoundMessage(diagnosis))] : []
+  })
+  return [...new Set(messages)]
 })
 
 const allCorrect = computed(() => results.value?.every((r) => r === 'correct') ?? false)
@@ -118,6 +128,7 @@ const hasTrap = computed(() => results.value?.includes('trap') ?? false)
       <p v-if="allCorrect" class="ok">Parfait&nbsp;!</p>
       <p v-if="hasTrap" class="warn">Bonne forme, mais pas le bon temps. Ça compte comme une erreur.</p>
       <p v-if="hasAccentIssue" class="warn">Presque&nbsp;: seuls les accents sont faux. Ça compte quand même comme une erreur.</p>
+      <p v-for="m in compoundMessages" :key="m" class="warn">{{ m }}</p>
       <template v-if="feedback.length">
         <LangToggle />
         <div v-for="(f, i) in feedback" :key="i" class="rule" :class="f.result">
