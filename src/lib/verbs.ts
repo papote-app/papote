@@ -73,7 +73,7 @@ function paradigm(base: string): Paradigm {
 
 function agreeing(participle: string, agree: Agreement): string {
   if (agree === 'm') return participle
-  if (agree === 'mp') return participle.endsWith('s') ? participle : `${participle}s`
+  if (agree === 'mp') return participle.endsWith('s') ? participle : `${participle.replace('û', 'u')}s`
   return participle.replace('û', 'u') + (agree === 'f' ? 'e' : 'es')
 }
 
