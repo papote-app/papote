@@ -393,8 +393,7 @@
         {
           "answers": [
             "d'où",
-            "duquel",
-            "dont"
+            "duquel"
           ],
           "rule": "ou-lieu-temps"
         }
@@ -1088,7 +1087,7 @@
           "rule": "duquel"
         }
       ],
-      "translation": "Der Tisch, um den wir herum saßen, war zu klein."
+      "translation": "Der Tisch, um den wir herumsaßen, war zu klein."
     },
     {
       "id": "rel-064",

@@ -131,7 +131,8 @@
       "gaps": [
         {
           "answers": [
-            "entrera"
+            "entrera",
+            "arrivera"
           ],
           "rule": "futur-simple-reg",
           "hint": "einfahren",
@@ -142,7 +143,8 @@
           "traps": [
             {
               "answers": [
-                "va entrer"
+                "va entrer",
+                "va arriver"
               ],
               "rule": "choix-futur"
             }
@@ -271,7 +273,7 @@
     },
     {
       "id": "conj-171",
-      "text": "Tu n'es pas pressé : tu me rembourseras quand tu {0}.",
+      "text": "Rien ne presse : tu me rembourseras quand tu {0}.",
       "gaps": [
         {
           "answers": [
@@ -407,7 +409,7 @@
           ]
         }
       ],
-      "translation": "Wenn du mich diesen Sommer besuchen kommst, bring dein Surfbrett mit!",
+      "translation": "Wenn du mich diesen Sommer besuchen kommst, bring dein Windsurfbrett mit!",
       "vocab": [
         "la planche à voile",
         "apporter"
@@ -508,7 +510,8 @@
             "paieras",
             "payeras",
             "régleras",
-            "règleras"
+            "règleras",
+            "rembourseras"
           ],
           "rule": "futur-simple-orth",
           "hint": "bezahlen",
@@ -520,7 +523,8 @@
             {
               "answers": [
                 "vas payer",
-                "vas régler"
+                "vas régler",
+                "vas rembourser"
               ],
               "rule": "choix-futur"
             }
@@ -961,7 +965,7 @@
     },
     {
       "id": "conj-194",
-      "text": "Selon la prévision météo, il ne {0} pas ce week-end.",
+      "text": "Selon les prévisions météo, il ne {0} pas ce week-end.",
       "gaps": [
         {
           "answers": [

@@ -333,7 +333,9 @@
       "gaps": [
         {
           "answers": [
-            "dans les"
+            "dans les",
+            "pendant les",
+            "durant les"
           ],
           "rule": "dans-annees"
         },
@@ -457,7 +459,7 @@
     },
     {
       "id": "prep-029",
-      "text": "Il est rentré {0} Philippines la semaine dernière, complètement épuisé.",
+      "text": "Il a passé un mois en Asie : il est rentré {0} Philippines la semaine dernière, complètement épuisé.",
       "gaps": [
         {
           "answers": [
@@ -466,7 +468,7 @@
           "rule": "de-origine"
         }
       ],
-      "translation": "Er ist letzte Woche völlig erschöpft von den Philippinen zurückgekommen."
+      "translation": "Er war einen Monat in Asien: Letzte Woche ist er völlig erschöpft von den Philippinen zurückgekommen."
     },
     {
       "id": "prep-030",
@@ -1016,7 +1018,9 @@
       "gaps": [
         {
           "answers": [
-            "dans les"
+            "dans les",
+            "pendant les",
+            "durant les"
           ],
           "rule": "dans-annees"
         }
@@ -1166,7 +1170,7 @@
     },
     {
       "id": "prep-077",
-      "text": "Ma voisine vient de rentrer {0} Chine après dix ans d'absence.",
+      "text": "Ma voisine vient de rentrer {0} Chine, où elle a vécu dix ans.",
       "gaps": [
         {
           "answers": [
@@ -1175,7 +1179,7 @@
           "rule": "de-origine"
         }
       ],
-      "translation": "Meine Nachbarin ist nach zehn Jahren gerade aus China zurückgekommen."
+      "translation": "Meine Nachbarin ist gerade aus China zurückgekommen, wo sie zehn Jahre gelebt hat."
     },
     {
       "id": "prep-078",
@@ -1299,7 +1303,9 @@
       "gaps": [
         {
           "answers": [
-            "Dans les"
+            "Dans les",
+            "Pendant les",
+            "Durant les"
           ],
           "rule": "dans-annees"
         }

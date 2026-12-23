@@ -476,7 +476,7 @@
     },
     {
       "id": "conj-241",
-      "text": "Au Nouvel An dernier, mon voisin m'{0} qu'il {1} de fumer, mais il fume toujours autant.",
+      "text": "Au dernier Nouvel An, mon voisin {0} à sa femme qu'il {1} de fumer, mais il fume toujours autant.",
       "gaps": [
         {
           "answers": [
@@ -519,7 +519,7 @@
           ]
         }
       ],
-      "translation": "Letztes Neujahr hat mir mein Nachbar versprochen, dass er mit dem Rauchen aufhört, aber er raucht immer noch genauso viel.",
+      "translation": "Letztes Neujahr hat mein Nachbar seiner Frau versprochen, dass er mit dem Rauchen aufhört, aber er raucht immer noch genauso viel.",
       "vocab": [
         "promettre",
         "le voisin"

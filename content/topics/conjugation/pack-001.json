@@ -411,14 +411,14 @@
             "ralentissent"
           ],
           "rule": "present-ir",
-          "hint": "langsamer fahren",
+          "hint": "abbremsen",
           "tags": {
             "tense": "present",
             "verbType": "regular"
           }
         }
       ],
-      "translation": "Die Autos fahren vor der Schule immer langsamer, das ist Pflicht.",
+      "translation": "Vor der Schule bremsen die Autos immer ab, das ist Pflicht.",
       "vocab": [
         "ralentir"
       ]
@@ -1015,7 +1015,8 @@
       "gaps": [
         {
           "answers": [
-            "a averti"
+            "a averti",
+            "a prévenu"
           ],
           "rule": "pc-avoir",
           "hint": "warnen",
@@ -1026,7 +1027,8 @@
           "traps": [
             {
               "answers": [
-                "avertissait"
+                "avertissait",
+                "prévenait"
               ],
               "rule": "choix-pc-imparfait"
             }
@@ -1511,7 +1513,7 @@
             "se déplaçaient"
           ],
           "rule": "imparfait",
-          "hint": "unterwegs sein",
+          "hint": "sich fortbewegen",
           "tags": {
             "tense": "imparfait",
             "verbType": "irregular"
@@ -1830,7 +1832,7 @@
           ]
         }
       ],
-      "translation": "Es war 30 Grad, und alle schwitzten.",
+      "translation": "Es waren 30 Grad, und alle schwitzten.",
       "vocab": [
         "transpirer"
       ]
@@ -1930,7 +1932,7 @@
     },
     {
       "id": "conj-081",
-      "text": "Samedi dernier, il {0} très fort, alors nous {1} à la maison.",
+      "text": "Samedi dernier, comme il {0} très fort, nous {1} à la maison.",
       "gaps": [
         {
           "answers": [
@@ -1972,7 +1974,7 @@
           ]
         }
       ],
-      "translation": "Letzten Samstag regnete es sehr stark, also sind wir zu Hause geblieben."
+      "translation": "Da es letzten Samstag sehr stark regnete, sind wir zu Hause geblieben."
     },
     {
       "id": "conj-082",
@@ -2021,7 +2023,7 @@
     },
     {
       "id": "conj-083",
-      "text": "Hier soir, pendant que je {0} la vaisselle, mon colocataire {1} le salon.",
+      "text": "Hier soir, quand le téléphone a sonné, je {0} la vaisselle et mon colocataire {1} le salon.",
       "gaps": [
         {
           "answers": [
@@ -2062,7 +2064,7 @@
           ]
         }
       ],
-      "translation": "Während ich gestern Abend abwusch, räumte mein Mitbewohner das Wohnzimmer auf.",
+      "translation": "Als gestern Abend das Telefon klingelte, wusch ich gerade ab und mein Mitbewohner räumte das Wohnzimmer auf.",
       "vocab": [
         "le/la colocataire"
       ]
@@ -2092,7 +2094,8 @@
         },
         {
           "answers": [
-            "a commencé"
+            "a commencé",
+            "s'est mis"
           ],
           "rule": "pc-avoir",
           "hint": "anfangen",
@@ -2103,7 +2106,8 @@
           "traps": [
             {
               "answers": [
-                "commençait"
+                "commençait",
+                "se mettait"
               ],
               "rule": "choix-pc-imparfait"
             }
@@ -2346,7 +2350,7 @@
     },
     {
       "id": "conj-090",
-      "text": "La semaine dernière, elle {0} très malade, alors nous {1} le médecin.",
+      "text": "La semaine dernière, comme elle {0} très malade, nous {1} le médecin.",
       "gaps": [
         {
           "answers": [
@@ -2387,7 +2391,7 @@
           ]
         }
       ],
-      "translation": "Letzte Woche war sie sehr krank, also haben wir den Arzt benachrichtigt.",
+      "translation": "Da sie letzte Woche sehr krank war, haben wir den Arzt benachrichtigt.",
       "vocab": [
         "prévenir qqn"
       ]
@@ -2511,7 +2515,7 @@
             "sont partis"
           ],
           "rule": "pc-etre",
-          "hint": "wegziehen",
+          "hint": "weggehen",
           "tags": {
             "tense": "passe-compose",
             "verbType": "irregular"
@@ -2526,7 +2530,7 @@
           ]
         }
       ],
-      "translation": "Letztes Jahr haben sie ihr Haus verkauft und sind in den Süden gezogen."
+      "translation": "Letztes Jahr haben sie ihr Haus verkauft und sind in den Süden gegangen."
     },
     {
       "id": "conj-094",

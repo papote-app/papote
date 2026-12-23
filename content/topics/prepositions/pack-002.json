@@ -356,7 +356,7 @@
           "rule": "a-lieu"
         }
       ],
-      "translation": "Nach dem Spiel treffen sich die Fans am Imbissstand.",
+      "translation": "Nach dem Spiel treffen sich die Fans am Getränkestand.",
       "vocab": [
         "la buvette"
       ]
@@ -417,7 +417,9 @@
       "gaps": [
         {
           "answers": [
-            "Dans les"
+            "Dans les",
+            "Pendant les",
+            "Durant les"
           ],
           "rule": "dans-annees"
         }
@@ -433,7 +435,9 @@
       "gaps": [
         {
           "answers": [
-            "dans les"
+            "dans les",
+            "pendant les",
+            "durant les"
           ],
           "rule": "dans-annees"
         }
@@ -449,7 +453,9 @@
       "gaps": [
         {
           "answers": [
-            "Dans les"
+            "Dans les",
+            "Pendant les",
+            "Durant les"
           ],
           "rule": "dans-annees"
         }
@@ -495,7 +501,7 @@
     },
     {
       "id": "prep-117",
-      "text": "Elle est enceinte et l'accouchement est prévu {0} juin.",
+      "text": "Elle est enceinte et l'accouchement aura lieu {0} juin.",
       "gaps": [
         {
           "answers": [
@@ -504,7 +510,7 @@
           "rule": "en-moment"
         }
       ],
-      "translation": "Sie ist schwanger, und die Geburt ist für Juni geplant.",
+      "translation": "Sie ist schwanger, und die Entbindung ist im Juni.",
       "vocab": [
         "être enceinte",
         "l'accouchement"
@@ -560,7 +566,7 @@
     },
     {
       "id": "prep-121",
-      "text": "Range tes gants {0} ton sac, il va faire froid.",
+      "text": "Mets tes gants {0} ton sac, il va faire froid.",
       "gaps": [
         {
           "answers": [
@@ -789,7 +795,7 @@
     },
     {
       "id": "prep-134",
-      "text": "Elle s'est plongée {0} son livre pendant tout le trajet.",
+      "text": "Elle est restée plongée {0} son livre pendant tout le trajet.",
       "gaps": [
         {
           "answers": [
@@ -798,7 +804,7 @@
           "rule": "dans-interieur"
         }
       ],
-      "translation": "Sie hat sich während der ganzen Fahrt in ihr Buch vertieft.",
+      "translation": "Sie war die ganze Fahrt über in ihr Buch vertieft.",
       "vocab": [
         "se plonger dans qqc",
         "le trajet"
@@ -826,7 +832,8 @@
       "gaps": [
         {
           "answers": [
-            "en"
+            "en",
+            "sur la"
           ],
           "rule": "en-expression"
         }
@@ -1001,7 +1008,7 @@
           "rule": "au-printemps-siecle"
         }
       ],
-      "translation": "Dieses Schloss ist im 16. Jahrhundert abgebrannt und wurde dann wieder aufgebaut.",
+      "translation": "Dieses Schloss wurde im 16. Jahrhundert niedergebrannt und dann wieder aufgebaut.",
       "vocab": [
         "incendié"
       ]
@@ -1118,7 +1125,7 @@
     },
     {
       "id": "prep-152",
-      "text": "On va papoter {0} Julie ce soir ?",
+      "text": "On va papoter {0} Julie ce soir ? Chez moi, c'est trop petit.",
       "gaps": [
         {
           "answers": [
@@ -1127,7 +1134,7 @@
           "rule": "chez-personne"
         }
       ],
-      "translation": "Wollen wir heute Abend bei Julie quatschen?",
+      "translation": "Wollen wir heute Abend bei Julie quatschen? Bei mir ist es zu klein.",
       "vocab": [
         "papoter"
       ]
@@ -1174,7 +1181,7 @@
     },
     {
       "id": "prep-155",
-      "text": "Ma colocataire rentre {0} Maroc demain soir.",
+      "text": "Ma colocataire rentre {0} Maroc demain soir : je vais la chercher à l'aéroport.",
       "gaps": [
         {
           "answers": [
@@ -1183,7 +1190,7 @@
           "rule": "de-origine"
         }
       ],
-      "translation": "Meine Mitbewohnerin kommt morgen Abend aus Marokko zurück.",
+      "translation": "Meine Mitbewohnerin kommt morgen Abend aus Marokko zurück: Ich hole sie vom Flughafen ab.",
       "vocab": [
         "le/la colocataire"
       ]
@@ -1221,7 +1228,7 @@
           "rule": "en-expression"
         }
       ],
-      "translation": "Die Vorstellung beginnt pünktlich um 20 Uhr: Seien Sie nicht zu spät!",
+      "translation": "Die Vorstellung beginnt pünktlich um 20 Uhr: Kommen Sie nicht zu spät!",
       "vocab": [
         "la séance",
         "le retard"
@@ -1303,7 +1310,7 @@
           "rule": "dans-delai"
         }
       ],
-      "translation": "Beeil dich, der Imbissstand schließt in einer Viertelstunde!",
+      "translation": "Beeil dich, der Getränkestand schließt in einer Viertelstunde!",
       "vocab": [
         "la buvette"
       ]

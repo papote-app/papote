@@ -159,7 +159,7 @@
     },
     {
       "id": "det-064",
-      "text": "Julien cherche {0} serviette, mais c'est Claire qui l'a prise pour sécher {1} cheveux.",
+      "text": "Julien cherche {0} serviette, mais c'est Claire qui l'a prise pour {1} cours de natation.",
       "gaps": [
         {
           "answers": [
@@ -170,16 +170,15 @@
         },
         {
           "answers": [
-            "ses"
+            "son"
           ],
           "rule": "son-sa-ses",
           "hint": "ihr"
         }
       ],
-      "translation": "Julien sucht sein Handtuch, aber Claire hat es genommen, um ihre Haare zu trocknen.",
+      "translation": "Julien sucht sein Handtuch, aber Claire hat es für ihren Schwimmkurs genommen.",
       "vocab": [
-        "la serviette",
-        "les cheveux"
+        "la serviette"
       ]
     },
     {
@@ -402,7 +401,7 @@
           "hint": "dein"
         }
       ],
-      "translation": "Ehrlich gesagt, was ist deine Meinung zu diesem Gesetz?",
+      "translation": "Mal ehrlich, was ist deine Meinung zu diesem Gesetz?",
       "vocab": [
         "franchement",
         "la loi"
@@ -493,7 +492,7 @@
           "hint": "Ihr"
         }
       ],
-      "translation": "Vergessen Sie Ihre Schlüssel und Ihren Regenschirm nicht!"
+      "translation": "Vergessen Sie Ihre Schlüssel und Ihren Regenschirm nicht, Madame!"
     },
     {
       "id": "det-080",

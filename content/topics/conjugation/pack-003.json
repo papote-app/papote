@@ -508,7 +508,7 @@
     },
     {
       "id": "conj-148",
-      "text": "Écoute, la clé tourne dans la serrure : les voleurs {0} !",
+      "text": "Écoute, la clé tourne dans la serrure : tes parents {0} !",
       "gaps": [
         {
           "answers": [
@@ -532,7 +532,7 @@
           ]
         }
       ],
-      "translation": "Hör mal, der Schlüssel dreht sich im Schloss: Die Einbrecher kommen gleich herein!"
+      "translation": "Hör mal, der Schlüssel dreht sich im Schloss: Deine Eltern kommen gleich herein!"
     },
     {
       "id": "conj-149",
@@ -842,7 +842,6 @@
         {
           "answers": [
             "allons commencer",
-            "allons débuter",
             "allons démarrer"
           ],
           "rule": "futur-proche",
@@ -855,7 +854,6 @@
             {
               "answers": [
                 "commencerons",
-                "débuterons",
                 "démarrerons"
               ],
               "rule": "choix-futur"
