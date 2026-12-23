@@ -100,25 +100,27 @@ const hasTrap = computed(() => results.value?.includes('trap') ?? false)
       <template v-for="(seg, si) in segments" :key="si">
         <span v-if="seg.kind === 'text'">{{ seg.value }}</span>
         <span v-else class="gap-wrap">
-          <input
-            ref="inputs"
-            v-model="values[seg.index]"
-            :data-gap="seg.index"
-            class="gap"
-            :class="results ? results[seg.index] : ''"
-            :style="{ width: Math.max(4, values[seg.index].length + 1.5) + 'ch' }"
-            :readonly="!!results"
-            type="text"
-            inputmode="text"
-            autocomplete="off"
-            autocorrect="off"
-            autocapitalize="off"
-            spellcheck="false"
-            :enterkeyhint="seg.index < exercise.gaps.length - 1 ? 'next' : 'done'"
-            :aria-label="`Trou ${seg.index + 1}`"
-            @focus="active = seg.index"
-            @keydown.enter.prevent="onEnter(seg.index)"
-          />
+          <span class="gap-box">
+            <span class="gap-size" aria-hidden="true">{{ values[seg.index] }}</span>
+            <input
+              ref="inputs"
+              v-model="values[seg.index]"
+              :data-gap="seg.index"
+              class="gap"
+              :class="results ? results[seg.index] : ''"
+              :readonly="!!results"
+              type="text"
+              inputmode="text"
+              autocomplete="off"
+              autocorrect="off"
+              autocapitalize="off"
+              spellcheck="false"
+              :enterkeyhint="seg.index < exercise.gaps.length - 1 ? 'next' : 'done'"
+              :aria-label="`Trou ${seg.index + 1}`"
+              @focus="active = seg.index"
+              @keydown.enter.prevent="onEnter(seg.index)"
+            />
+          </span>
           <span v-if="results && results[seg.index] !== 'correct'" class="solution">
             {{ exercise.gaps[seg.index].answers.join(' / ') }}
           </span>
