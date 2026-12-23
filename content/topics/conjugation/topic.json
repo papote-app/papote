@@ -56,8 +56,8 @@
         "de": "Präsens: Verben auf -er"
       },
       "explanation": {
-        "fr": "Radical + -e, -es, -e, -ons, -ez, -ent : je parle, tu parles, il parle, nous parlons, vous parlez, ils parlent. Les terminaisons -e, -es et -ent ne s'entendent pas.",
-        "de": "Stamm + -e, -es, -e, -ons, -ez, -ent: je parle, tu parles, il parle, nous parlons, vous parlez, ils parlent. -e, -es und -ent hört man nicht."
+        "fr": "Radical + -e, -es, -e, -ons, -ez, -ent : je parle, tu parles, il parle, nous parlons, vous parlez, ils parlent. Les terminaisons -e, -es et -ent ne s'entendent pas.\nÀ comparer : parler → nous parlons, ils parlent, mais finir → nous finissons, ils finissent.",
+        "de": "Stamm + -e, -es, -e, -ons, -ez, -ent: je parle, tu parles, il parle, nous parlons, vous parlez, ils parlent. -e, -es und -ent hört man nicht.\nZum Vergleich: parler → nous parlons, ils parlent, aber finir → nous finissons, ils finissent."
       }
     },
     {
@@ -67,8 +67,8 @@
         "de": "Präsens: -er-Verben mit Schreibänderung"
       },
       "explanation": {
-        "fr": "Certains verbes en -er changent d'orthographe : manger → nous mangeons, commencer → nous commençons, acheter → j'achète, préférer → je préfère, appeler → j'appelle, payer → je paie (ou paye), envoyer → j'envoie. Le changement touche je, tu, il et ils, ou seulement nous pour les verbes en -ger et -cer.",
-        "de": "Manche -er-Verben ändern die Schreibung: manger → nous mangeons, commencer → nous commençons, acheter → j'achète, préférer → je préfère, appeler → j'appelle, payer → je paie (oder paye), envoyer → j'envoie. Betroffen sind je, tu, il und ils, bei -ger und -cer nur nous."
+        "fr": "Certains verbes en -er changent d'orthographe : manger → nous mangeons, commencer → nous commençons, acheter → j'achète, préférer → je préfère, appeler → j'appelle, payer → je paie (ou paye), envoyer → j'envoie. Le changement touche je, tu, il et ils, ou seulement nous pour les verbes en -ger et -cer.\nÀ comparer : j'achète, mais nous achetons ; nous mangeons, mais je mange.",
+        "de": "Manche -er-Verben ändern die Schreibung: manger → nous mangeons, commencer → nous commençons, acheter → j'achète, préférer → je préfère, appeler → j'appelle, payer → je paie (oder paye), envoyer → j'envoie. Betroffen sind je, tu, il und ils, bei -ger und -cer nur nous.\nZum Vergleich: j'achète, aber nous achetons; nous mangeons, aber je mange."
       }
     },
     {
@@ -78,8 +78,8 @@
         "de": "Präsens: Verben auf -ir (2. Gruppe)"
       },
       "explanation": {
-        "fr": "-is, -is, -it, -issons, -issez, -issent : je finis, nous finissons, ils finissent. Même modèle : choisir, remplir, ralentir, nourrir, fournir, bâtir.",
-        "de": "-is, -is, -it, -issons, -issez, -issent: je finis, nous finissons, ils finissent. Genauso: choisir, remplir, ralentir, nourrir, fournir, bâtir."
+        "fr": "-is, -is, -it, -issons, -issez, -issent : je finis, nous finissons, ils finissent. Même modèle : choisir, remplir, ralentir, nourrir, fournir, bâtir.\nÀ comparer : finir → nous finissons, mais partir → nous partons, dormir → nous dormons (3e groupe).",
+        "de": "-is, -is, -it, -issons, -issez, -issent: je finis, nous finissons, ils finissent. Genauso: choisir, remplir, ralentir, nourrir, fournir, bâtir.\nZum Vergleich: finir → nous finissons, aber partir → nous partons, dormir → nous dormons (3. Gruppe)."
       }
     },
     {
@@ -111,8 +111,8 @@
         "de": "Passé composé mit avoir"
       },
       "explanation": {
-        "fr": "avoir au présent + participe passé : il a parlé, nous avons fini, ils ont vendu. Participes réguliers : -er → -é, -ir (2e groupe) → -i, -re → -u. Avec avoir, le participe ne s'accorde pas avec le sujet.",
-        "de": "avoir im Präsens + Partizip: il a parlé, nous avons fini, ils ont vendu. Regelmäßige Partizipien: -er → -é, -ir (2. Gruppe) → -i, -re → -u. Mit avoir wird das Partizip nicht an das Subjekt angeglichen."
+        "fr": "avoir au présent + participe passé : il a parlé, nous avons fini, ils ont vendu. Participes réguliers : -er → -é, -ir (2e groupe) → -i, -re → -u. Avec avoir, le participe ne s'accorde pas avec le sujet.\nÀ comparer : elle a mangé (avoir), mais elle est partie (être : mouvement), elle s'est levée (être : pronominal).",
+        "de": "avoir im Präsens + Partizip: il a parlé, nous avons fini, ils ont vendu. Regelmäßige Partizipien: -er → -é, -ir (2. Gruppe) → -i, -re → -u. Mit avoir wird das Partizip nicht an das Subjekt angeglichen.\nZum Vergleich: elle a mangé (avoir), aber elle est partie (être: Bewegung), elle s'est levée (être: reflexiv)."
       }
     },
     {
@@ -122,8 +122,8 @@
         "de": "Passé composé mit être"
       },
       "explanation": {
-        "fr": "Les verbes de mouvement et de changement d'état prennent être : aller, venir, arriver, partir, entrer, sortir, monter, descendre, passer, rester, tomber, naître, mourir, rentrer, retourner, devenir, revenir. Le participe s'accorde avec le sujet : elle est partie, ils sont arrivés.",
-        "de": "Verben der Bewegung und Zustandsänderung bilden das passé composé mit être: aller, venir, arriver, partir, entrer, sortir, monter, descendre, passer, rester, tomber, naître, mourir, rentrer, retourner, devenir, revenir. Das Partizip richtet sich nach dem Subjekt: elle est partie, ils sont arrivés."
+        "fr": "Les verbes de mouvement et de changement d'état prennent être : aller, venir, arriver, partir, entrer, sortir, monter, descendre, passer, rester, tomber, naître, mourir, rentrer, retourner, devenir, revenir. Le participe s'accorde avec le sujet : elle est partie, ils sont arrivés.\nÀ comparer : elle est partie, mais elle a marché, elle a couru (avoir) ; elle est sortie, mais elle a sorti le chien (avec un objet direct : avoir).",
+        "de": "Verben der Bewegung und Zustandsänderung bilden das passé composé mit être: aller, venir, arriver, partir, entrer, sortir, monter, descendre, passer, rester, tomber, naître, mourir, rentrer, retourner, devenir, revenir. Das Partizip richtet sich nach dem Subjekt: elle est partie, ils sont arrivés.\nZum Vergleich: elle est partie, aber elle a marché, elle a couru (avoir); elle est sortie, aber elle a sorti le chien (mit direktem Objekt: avoir)."
       }
     },
     {
@@ -133,8 +133,8 @@
         "de": "Passé composé reflexiver Verben"
       },
       "explanation": {
-        "fr": "Les verbes pronominaux prennent toujours être, et le pronom se place devant : elle s'est levée, ils se sont réconciliés, nous nous sommes perdus. En général, le participe s'accorde avec le sujet.",
-        "de": "Reflexive Verben bilden das passé composé immer mit être, das Pronomen steht davor: elle s'est levée, ils se sont réconciliés, nous nous sommes perdus. Meist richtet sich das Partizip nach dem Subjekt."
+        "fr": "Les verbes pronominaux prennent toujours être, et le pronom se place devant : elle s'est levée, ils se sont réconciliés, nous nous sommes perdus. En général, le participe s'accorde avec le sujet.\nÀ comparer : elle s'est réveillée (pronominal : être), mais elle a réveillé son fils (avec avoir).",
+        "de": "Reflexive Verben bilden das passé composé immer mit être, das Pronomen steht davor: elle s'est levée, ils se sont réconciliés, nous nous sommes perdus. Meist richtet sich das Partizip nach dem Subjekt.\nZum Vergleich: elle s'est réveillée (reflexiv: être), aber elle a réveillé son fils (mit avoir)."
       }
     },
     {
@@ -155,8 +155,8 @@
         "de": "Imparfait: Bildung"
       },
       "explanation": {
-        "fr": "Radical du présent à « nous » + -ais, -ais, -ait, -ions, -iez, -aient : nous finissons → je finissais, nous prenons → il prenait, nous faisons → il faisait. Les verbes en -ger et -cer gardent le e ou le ç devant a : il mangeait, elle commençait. Seule exception : être → j'étais.",
-        "de": "Stamm der nous-Form im Präsens + -ais, -ais, -ait, -ions, -iez, -aient: nous finissons → je finissais, nous prenons → il prenait, nous faisons → il faisait. Verben auf -ger und -cer behalten vor a das e bzw. ç: il mangeait, elle commençait. Einzige Ausnahme: être → j'étais."
+        "fr": "Radical du présent à « nous » + -ais, -ais, -ait, -ions, -iez, -aient : nous finissons → je finissais, nous prenons → il prenait, nous faisons → il faisait. Les verbes en -ger et -cer gardent le e ou le ç devant a : il mangeait, elle commençait. Seule exception : être → j'étais.\nÀ comparer : je parlais (imparfait), mais je parlerais (conditionnel, avec -r-), j'ai parlé (passé composé).",
+        "de": "Stamm der nous-Form im Präsens + -ais, -ais, -ait, -ions, -iez, -aient: nous finissons → je finissais, nous prenons → il prenait, nous faisons → il faisait. Verben auf -ger und -cer behalten vor a das e bzw. ç: il mangeait, elle commençait. Einzige Ausnahme: être → j'étais.\nZum Vergleich: je parlais (imparfait), aber je parlerais (conditionnel, mit -r-), j'ai parlé (passé composé)."
       }
     },
     {
@@ -166,8 +166,8 @@
         "de": "Passé composé oder imparfait?"
       },
       "explanation": {
-        "fr": "Le passé composé raconte les événements : une action terminée, ponctuelle ou qui fait avancer l'histoire (hier soir, soudain, un jour, puis, pendant deux heures). L'imparfait décrit le décor : situation, état, description, habitude, ou action en cours interrompue par une autre (quand j'étais petit, autrefois, tous les samedis, pendant que).",
-        "de": "Das passé composé erzählt Ereignisse: abgeschlossene, einmalige Handlungen, die die Geschichte voranbringen (hier soir, soudain, un jour, puis, pendant deux heures). Das imparfait beschreibt den Hintergrund: Situation, Zustand, Beschreibung, Gewohnheit oder eine laufende Handlung, die von einer anderen unterbrochen wird (quand j'étais petit, autrefois, tous les samedis, pendant que)."
+        "fr": "Le passé composé raconte les événements : une action terminée, ponctuelle ou qui fait avancer l'histoire (hier soir, soudain, un jour, puis, pendant deux heures). L'imparfait décrit le décor : situation, état, description, habitude, ou action en cours interrompue par une autre (quand j'étais petit, autrefois, tous les samedis, pendant que).\nÀ comparer : Je dormais (décor) quand le téléphone a sonné (événement).",
+        "de": "Das passé composé erzählt Ereignisse: abgeschlossene, einmalige Handlungen, die die Geschichte voranbringen (hier soir, soudain, un jour, puis, pendant deux heures). Das imparfait beschreibt den Hintergrund: Situation, Zustand, Beschreibung, Gewohnheit oder eine laufende Handlung, die von einer anderen unterbrochen wird (quand j'étais petit, autrefois, tous les samedis, pendant que).\nZum Vergleich: Je dormais (Hintergrund) quand le téléphone a sonné (Ereignis)."
       }
     },
     {
@@ -177,8 +177,8 @@
         "de": "Futur proche: Bildung"
       },
       "explanation": {
-        "fr": "aller au présent + infinitif : je vais partir, tu vas tomber, il va pleuvoir, nous allons manger, vous allez voir, ils vont arriver. Avec un verbe pronominal, le pronom se place devant l'infinitif et s'accorde avec le sujet : je vais me lever, elle va se lever.",
-        "de": "aller im Präsens + Infinitiv: je vais partir, tu vas tomber, il va pleuvoir, nous allons manger, vous allez voir, ils vont arriver. Bei reflexiven Verben steht das Pronomen vor dem Infinitiv und richtet sich nach dem Subjekt: je vais me lever, elle va se lever."
+        "fr": "aller au présent + infinitif : je vais partir, tu vas tomber, il va pleuvoir, nous allons manger, vous allez voir, ils vont arriver. Avec un verbe pronominal, le pronom se place devant l'infinitif et s'accorde avec le sujet : je vais me lever, elle va se lever.\nÀ comparer : je vais partir (futur proche), mais je partirai (futur simple).",
+        "de": "aller im Präsens + Infinitiv: je vais partir, tu vas tomber, il va pleuvoir, nous allons manger, vous allez voir, ils vont arriver. Bei reflexiven Verben steht das Pronomen vor dem Infinitiv und richtet sich nach dem Subjekt: je vais me lever, elle va se lever.\nZum Vergleich: je vais partir (futur proche), aber je partirai (futur simple)."
       }
     },
     {
@@ -188,8 +188,8 @@
         "de": "Futur simple: Bildung"
       },
       "explanation": {
-        "fr": "Infinitif + -ai, -as, -a, -ons, -ez, -ont : je parlerai, tu finiras, ils partiront. Les verbes en -re perdent le e : prendre → je prendrai, mettre → je mettrai. Les terminaisons ressemblent à avoir au présent (seulement -ons et -ez avec nous et vous) et sont les mêmes pour tous les verbes.",
-        "de": "Infinitiv + -ai, -as, -a, -ons, -ez, -ont: je parlerai, tu finiras, ils partiront. Verben auf -re verlieren das e: prendre → je prendrai, mettre → je mettrai. Die Endungen entsprechen avoir im Präsens (avons und avez nur als -ons, -ez) und gelten ausnahmslos."
+        "fr": "Infinitif + -ai, -as, -a, -ons, -ez, -ont : je parlerai, tu finiras, ils partiront. Les verbes en -re perdent le e : prendre → je prendrai, mettre → je mettrai. Les terminaisons ressemblent à avoir au présent (seulement -ons et -ez avec nous et vous) et sont les mêmes pour tous les verbes.\nÀ comparer : je parlerai (futur simple), mais je vais parler (futur proche), je parlerais (conditionnel).",
+        "de": "Infinitiv + -ai, -as, -a, -ons, -ez, -ont: je parlerai, tu finiras, ils partiront. Verben auf -re verlieren das e: prendre → je prendrai, mettre → je mettrai. Die Endungen entsprechen avoir im Präsens (avons und avez nur als -ons, -ez) und gelten ausnahmslos.\nZum Vergleich: je parlerai (futur simple), aber je vais parler (futur proche), je parlerais (conditionnel)."
       }
     },
     {
@@ -210,8 +210,8 @@
         "de": "Futur simple: unregelmäßige Stämme"
       },
       "explanation": {
-        "fr": "Les terminaisons sont régulières, seul le radical change : être → ser-, avoir → aur-, aller → ir-, faire → fer-, pouvoir → pourr-, vouloir → voudr-, devoir → devr-, savoir → saur-, voir → verr-, envoyer → enverr-, venir → viendr-, tenir → tiendr-, recevoir → recevr-, falloir → il faudra, pleuvoir → il pleuvra.",
-        "de": "Die Endungen sind regelmäßig, nur der Stamm ändert sich: être → ser-, avoir → aur-, aller → ir-, faire → fer-, pouvoir → pourr-, vouloir → voudr-, devoir → devr-, savoir → saur-, voir → verr-, envoyer → enverr-, venir → viendr-, tenir → tiendr-, recevoir → recevr-, falloir → il faudra, pleuvoir → il pleuvra."
+        "fr": "Les terminaisons sont régulières, seul le radical change : être → ser-, avoir → aur-, aller → ir-, faire → fer-, pouvoir → pourr-, vouloir → voudr-, devoir → devr-, savoir → saur-, voir → verr-, envoyer → enverr-, venir → viendr-, tenir → tiendr-, recevoir → recevr-, falloir → il faudra, pleuvoir → il pleuvra.\nÀ comparer : je serai (futur simple), mais je vais être (futur proche), je serais (conditionnel).",
+        "de": "Die Endungen sind regelmäßig, nur der Stamm ändert sich: être → ser-, avoir → aur-, aller → ir-, faire → fer-, pouvoir → pourr-, vouloir → voudr-, devoir → devr-, savoir → saur-, voir → verr-, envoyer → enverr-, venir → viendr-, tenir → tiendr-, recevoir → recevr-, falloir → il faudra, pleuvoir → il pleuvra.\nZum Vergleich: je serai (futur simple), aber je vais être (futur proche), je serais (conditionnel)."
       }
     },
     {
@@ -232,8 +232,8 @@
         "de": "Conditionnel présent: Bildung"
       },
       "explanation": {
-        "fr": "Radical du futur + terminaisons de l'imparfait -ais, -ais, -ait, -ions, -iez, -aient : je parlerais, tu finirais, il prendrait, nous achèterions. On l'emploie pour un conseil (à ta place, je refuserais), un souhait, une demande polie, une information non confirmée ou le futur vu du passé (il a dit qu'il appellerait).",
-        "de": "Futurstamm + Endungen des imparfait -ais, -ais, -ait, -ions, -iez, -aient: je parlerais, tu finirais, il prendrait, nous achèterions. Man braucht es für Ratschläge (à ta place, je refuserais), Wünsche, höfliche Bitten, unbestätigte Nachrichten und die Zukunft aus Sicht der Vergangenheit (il a dit qu'il appellerait)."
+        "fr": "Radical du futur + terminaisons de l'imparfait -ais, -ais, -ait, -ions, -iez, -aient : je parlerais, tu finirais, il prendrait, nous achèterions. On l'emploie pour un conseil (à ta place, je refuserais), un souhait, une demande polie, une information non confirmée ou le futur vu du passé (il a dit qu'il appellerait).\nÀ comparer : je parlerais (conditionnel), mais je parlerai (futur), je parlais (imparfait, sans -r-).",
+        "de": "Futurstamm + Endungen des imparfait -ais, -ais, -ait, -ions, -iez, -aient: je parlerais, tu finirais, il prendrait, nous achèterions. Man braucht es für Ratschläge (à ta place, je refuserais), Wünsche, höfliche Bitten, unbestätigte Nachrichten und die Zukunft aus Sicht der Vergangenheit (il a dit qu'il appellerait).\nZum Vergleich: je parlerais (conditionnel), aber je parlerai (Futur), je parlais (imparfait, ohne -r-)."
       }
     },
     {
@@ -243,8 +243,8 @@
         "de": "Conditionnel présent: unregelmäßige Stämme"
       },
       "explanation": {
-        "fr": "Mêmes radicaux irréguliers qu'au futur, avec les terminaisons de l'imparfait : je serais, tu aurais, il irait, nous ferions, vous pourriez, ils voudraient, je devrais, je saurais, je verrais, je viendrais, il faudrait, il vaudrait mieux.",
-        "de": "Dieselben unregelmäßigen Stämme wie im Futur, mit den Endungen des imparfait: je serais, tu aurais, il irait, nous ferions, vous pourriez, ils voudraient, je devrais, je saurais, je verrais, je viendrais, il faudrait, il vaudrait mieux."
+        "fr": "Mêmes radicaux irréguliers qu'au futur, avec les terminaisons de l'imparfait : je serais, tu aurais, il irait, nous ferions, vous pourriez, ils voudraient, je devrais, je saurais, je verrais, je viendrais, il faudrait, il vaudrait mieux.\nÀ comparer : je serais (conditionnel), mais je serai (futur), j'étais (imparfait).",
+        "de": "Dieselben unregelmäßigen Stämme wie im Futur, mit den Endungen des imparfait: je serais, tu aurais, il irait, nous ferions, vous pourriez, ils voudraient, je devrais, je saurais, je verrais, je viendrais, il faudrait, il vaudrait mieux.\nZum Vergleich: je serais (conditionnel), aber je serai (Futur), j'étais (imparfait)."
       }
     },
     {

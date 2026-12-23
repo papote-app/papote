@@ -10,8 +10,8 @@
         "de": "du / de la / de l' / des: unbestimmte Menge"
       },
       "explanation": {
-        "fr": "Pour une quantité non précisée, le français met un article là où l'allemand n'en met pas : du pain (m.), de la farine (f.), de l'eau (voyelle), des pâtes (pluriel). Souvent après il y a, il faut, avoir, faire, manger, boire : avoir de la chance, faire du bruit.",
-        "de": "Bei unbestimmter Menge steht im Französischen ein Artikel, wo im Deutschen keiner steht: du pain (m.), de la farine (f.), de l'eau (Vokal), des pâtes (Plural). Oft nach il y a, il faut, avoir, faire, manger, boire: avoir de la chance, faire du bruit."
+        "fr": "Pour une quantité non précisée, le français met un article là où l'allemand n'en met pas : du pain (m.), de la farine (f.), de l'eau (voyelle), des pâtes (pluriel). Souvent après il y a, il faut, avoir, faire, manger, boire : avoir de la chance, faire du bruit.\nÀ comparer : j'achète du pain, mais je n'achète pas de pain (négation), beaucoup de pain (quantité), j'aime le pain (goût).",
+        "de": "Bei unbestimmter Menge steht im Französischen ein Artikel, wo im Deutschen keiner steht: du pain (m.), de la farine (f.), de l'eau (Vokal), des pâtes (Plural). Oft nach il y a, il faut, avoir, faire, manger, boire: avoir de la chance, faire du bruit.\nZum Vergleich: j'achète du pain, aber je n'achète pas de pain (Verneinung), beaucoup de pain (Menge), j'aime le pain (Vorliebe)."
       }
     },
     {
@@ -43,8 +43,8 @@
         "de": "de / d' nach einer Mengenangabe"
       },
       "explanation": {
-        "fr": "Après une expression de quantité, on met de sans article : beaucoup de temps, trop de bruit, assez de pâtes, un kilo de farine, une dizaine d'œufs. Exception : la plupart prend du ou des : la plupart des gens, la plupart du temps.",
-        "de": "Nach Mengenangaben steht de ohne Artikel: beaucoup de temps, trop de bruit, assez de pâtes, un kilo de farine, une dizaine d'œufs. Ausnahme: la plupart steht mit du oder des: la plupart des gens, la plupart du temps."
+        "fr": "Après une expression de quantité, on met de sans article : beaucoup de temps, trop de bruit, assez de pâtes, un kilo de farine, une dizaine d'œufs. Exception : la plupart prend du ou des : la plupart des gens, la plupart du temps.\nÀ comparer : beaucoup de pain (quantité), mais j'achète du pain (sans précision), j'aime le pain (goût).",
+        "de": "Nach Mengenangaben steht de ohne Artikel: beaucoup de temps, trop de bruit, assez de pâtes, un kilo de farine, une dizaine d'œufs. Ausnahme: la plupart steht mit du oder des: la plupart des gens, la plupart du temps.\nZum Vergleich: beaucoup de pain (Mengenangabe), aber j'achète du pain (ohne Angabe), j'aime le pain (Vorliebe)."
       }
     },
     {
@@ -65,8 +65,8 @@
         "de": "du / des = de + le / les"
       },
       "explanation": {
-        "fr": "La préposition de se contracte avec le et les : de + le = du, de + les = des. de la et de l' ne changent pas. On la trouve pour l'appartenance (le toit du voisin) et après certains verbes et expressions : parler de, s'occuper de, avoir horreur de, jouer de (jouer du piano), à cause de.",
-        "de": "Die Präposition de verschmilzt mit le und les: de + le = du, de + les = des. de la und de l' bleiben. Sie steht bei Zugehörigkeit (le toit du voisin) und nach bestimmten Verben und Ausdrücken: parler de, s'occuper de, avoir horreur de, jouer de (jouer du piano), à cause de."
+        "fr": "La préposition de se contracte avec le et les : de + le = du, de + les = des. de la et de l' ne changent pas. On la trouve pour l'appartenance (le toit du voisin) et après certains verbes et expressions : parler de, s'occuper de, avoir horreur de, jouer de (jouer du piano), à cause de.\nÀ comparer : jouer du piano (de, instrument), mais jouer au foot (à, sport) ; le toit du voisin (masculin), mais le toit de la voisine (féminin).",
+        "de": "Die Präposition de verschmilzt mit le und les: de + le = du, de + les = des. de la und de l' bleiben. Sie steht bei Zugehörigkeit (le toit du voisin) und nach bestimmten Verben und Ausdrücken: parler de, s'occuper de, avoir horreur de, jouer de (jouer du piano), à cause de.\nZum Vergleich: jouer du piano (de, Instrument), aber jouer au foot (à, Sport); le toit du voisin (männlich), aber le toit de la voisine (weiblich)."
       }
     },
     {
@@ -109,8 +109,8 @@
         "de": "lui / leur: wem? (Pronomen)"
       },
       "explanation": {
-        "fr": "À côté d'un verbe, lui = à lui ou à elle, leur = à eux ou à elles : Je leur téléphone. Ce pronom ne prend jamais de -s. Devant un nom, leur est un possessif et peut prendre un -s : Je leur rends leurs clés.",
-        "de": "Beim Verb heißt lui „ihm“ oder „ihr“ und leur „ihnen“: Je leur téléphone. Dieses Pronomen bekommt nie ein -s. Vor einem Nomen ist leur dagegen Possessiv und kann ein -s haben: Je leur rends leurs clés."
+        "fr": "À côté d'un verbe, lui = à lui ou à elle, leur = à eux ou à elles : Je leur téléphone. Ce pronom ne prend jamais de -s. Devant un nom, leur est un possessif et peut prendre un -s : Je leur rends leurs clés.\nÀ comparer : je leur parle (parler à quelqu'un), mais je les vois (voir quelqu'un) ; je lui parle, mais je le / la vois.",
+        "de": "Beim Verb heißt lui „ihm“ oder „ihr“ und leur „ihnen“: Je leur téléphone. Dieses Pronomen bekommt nie ein -s. Vor einem Nomen ist leur dagegen Possessiv und kann ein -s haben: Je leur rends leurs clés.\nZum Vergleich: je leur parle (parler à quelqu'un), aber je les vois (voir quelqu'un); je lui parle, aber je le / la vois."
       }
     },
     {
