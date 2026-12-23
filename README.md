@@ -1,5 +1,8 @@
 # papote
 
+> [!NOTE]
+> This app is built entirely with Claude. The generated code is not read or reviewed by the maintainer.
+
 French grammar practice as a PWA for desktop and mobile. Learning progress is kept in the browser and synced to the server per user name, so it follows you across devices.
 
 Exercises so far (fill-in-the-gap sentences, every answer is typed; UI in French, explanations in French or German):
@@ -9,9 +12,6 @@ Exercises so far (fill-in-the-gap sentences, every answer is typed; UI in French
 - **Determiners**: articles, possessives, demonstratives, lui / leur
 - **Relative pronouns**: qui, que, dont, où, lequel
 - **Translation**: whole sentences from German to French
-
-> [!NOTE]
-> This app is built entirely with Claude. The generated code is not read or reviewed by the maintainer.
 
 <p>
   <img src="docs/screenshots/home.png" alt="Start screen with streak, topics and filters" width="30%">
