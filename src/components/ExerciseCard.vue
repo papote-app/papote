@@ -43,11 +43,12 @@ onMounted(() => nextTick(() => (checks.value ? nextBtn.value?.focus() : focusGap
 
 watch(values, (v) => emit('typed', [...v]), { deep: true, flush: 'sync' })
 
-function check(fromButton = false) {
+function check() {
   if (checks.value) return
   checks.value = props.exercise.gaps.map((g, i) => checkGap(values.value[i], g))
   emit('answered', checks.value)
-  if (fromButton) nextTick(() => nextBtn.value?.focus())
+  // iOS keeps the keyboard open for a focused input that turns readonly, it would cover the explanation.
+  nextTick(() => nextBtn.value?.focus())
 }
 
 function onEnter(index: number) {
@@ -173,7 +174,7 @@ const hasTrap = computed(() => results.value?.includes('trap') ?? false)
         <button type="button" class="ghost" @click="showTranslation = !showTranslation">
           {{ showTranslation ? 'Masquer la traduction' : 'Traduction' }}
         </button>
-        <button type="button" class="primary" @click="check(true)">Vérifier</button>
+        <button type="button" class="primary" @click="check">Vérifier</button>
       </template>
       <button v-else ref="nextBtn" type="button" class="primary" @click="emit('next')">{{ nextLabel ?? 'Suivant ↵' }}</button>
     </div>
