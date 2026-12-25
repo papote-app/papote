@@ -1,5 +1,5 @@
 <script setup lang="ts">
-import { computed, ref } from 'vue'
+import { computed, nextTick, ref } from 'vue'
 import type { GapCheck, LoadedExercise } from '../types'
 import { exercisesByTopic, findRule, topics } from '../lib/content'
 import {
@@ -166,6 +166,11 @@ function startDrill(rule: string) {
 
 const reviewed = computed(() => previous.value && findExercise(previous.value.exercise, previous.value.values.length))
 
+function review() {
+  reviewing.value = true
+  nextTick(() => window.scrollTo(0, 0))
+}
+
 const missedList = computed(() =>
   Object.entries(missed.value)
     .sort((a, b) => b[1] - a[1])
@@ -182,7 +187,7 @@ resume()
   <section class="practice">
     <div class="session-bar">
       <button class="ghost" @click="emit('exit')">← Thèmes</button>
-      <button v-if="reviewed && !reviewing" class="ghost" @click="reviewing = true">Revoir la dernière</button>
+      <button v-if="reviewed && !reviewing" class="ghost" @click="review">Précédent</button>
       <span class="muted">{{ shown }} / {{ size }}</span>
     </div>
     <div class="session-progress" aria-hidden="true">

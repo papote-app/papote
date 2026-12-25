@@ -146,10 +146,10 @@ describe('PracticeView', () => {
   it('offers the previous exercise only while it exists', async () => {
     const previous = { exercise: ex.id, values: ['x'], checks: [{ result: 'wrong' as const }], revealed: true }
     saveSession({ ...session, previous })
-    expect(await render()).toContain('Revoir la dernière')
+    expect(await render()).toContain('Précédent')
     expect(loadSession()!.previous).toEqual(previous)
     saveSession({ ...session, previous: { ...previous, exercise: 'gone' } })
-    expect(await render()).not.toContain('Revoir la dernière')
+    expect(await render()).not.toContain('Précédent')
   })
   it('continues a drill after a reload, then the packet', async () => {
     const [a, b] = exercisesByTopic.determinants

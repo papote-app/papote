@@ -188,7 +188,6 @@ button.primary.big { width: 100%; padding: 0.9rem; font-size: 1.1rem; margin-top
 .drills button { border: 0; background: none; padding: 0.5rem 0; color: var(--muted); font-size: 0.85rem; text-align: left; text-decoration: underline; touch-action: manipulation; }
 
 .actions { display: flex; flex-wrap: wrap; justify-content: flex-end; gap: 0.5rem; margin-top: 1rem; }
-.actions .back { margin-right: auto; }
 
 .progress-topic ul { list-style: none; padding: 0; margin: 0; display: grid; gap: 0.4rem; }
 .progress-topic li { display: grid; grid-template-columns: 1fr auto; gap: 0.15rem 0.75rem; background: var(--card); padding: 0.6rem 0.8rem; border-radius: 10px; }

@@ -138,6 +138,7 @@ onMounted(() => (checked.value ? nextBtn.value?.focus() : input.value?.focus()))
   <section class="practice">
     <div class="session-bar">
       <button class="ghost" @click="emit('exit')">← Thèmes</button>
+      <button v-if="previous !== undefined && !reviewing" class="ghost" @click="review">Précédent</button>
       <span class="muted">{{ Math.min(index + 1, ids.length) }} / {{ ids.length }}</span>
     </div>
     <div class="session-progress" aria-hidden="true">
@@ -149,7 +150,6 @@ onMounted(() => (checked.value ? nextBtn.value?.focus() : input.value?.focus()))
       <p class="score">{{ average }}&nbsp;% en moyenne</p>
       <StreakCard compact />
       <div class="actions">
-        <button type="button" class="ghost back" @click="review">← Précédent</button>
         <button type="button" class="ghost" @click="emit('exit')">Thèmes</button>
         <button type="button" class="primary" @click="start">Encore {{ progress.settings.translationSize }} phrases</button>
       </div>
@@ -224,8 +224,7 @@ onMounted(() => (checked.value ? nextBtn.value?.focus() : input.value?.focus()))
       </div>
 
       <div class="actions">
-        <button v-if="previous !== undefined && !reviewing" type="button" class="ghost back" @click="review">← Précédent</button>
-        <button v-if="reviewing" ref="nextBtn" type="button" class="primary" @click="resume">Revenir</button>
+        <button v-if="reviewing" ref="nextBtn" type="button" class="primary" @click="resume">{{ finished ? 'Retour au bilan' : 'Retour à la phrase' }}</button>
         <button v-else-if="!checked" type="button" class="primary" @click="check">Vérifier</button>
         <button v-else ref="nextBtn" type="button" class="primary" @click="next">Suivant ↵</button>
       </div>

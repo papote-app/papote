@@ -39,7 +39,7 @@ function focusGap(index: number) {
   inputFor(index)?.focus()
 }
 
-onMounted(() => nextTick(() => (checks.value ? nextBtn.value?.focus() : focusGap(0))))
+onMounted(() => nextTick(() => (checks.value ? nextBtn.value?.focus({ preventScroll: !!props.nextLabel }) : focusGap(0))))
 
 watch(values, (v) => emit('typed', [...v]), { deep: true, flush: 'sync' })
 
