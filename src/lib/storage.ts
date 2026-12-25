@@ -45,7 +45,7 @@ export function emptyProgress(): Progress {
     exercises: {},
     recent: [],
     selectedTopics: [],
-    settings: { explanationLang: 'fr', sessionSize: 20, translationSize: 10, filters: {}, seenTopics: [], showAccents: false },
+    settings: { explanationLang: 'fr', sessionSize: 20, filters: {}, seenTopics: [], showAccents: false },
     days: {},
     resetAt: 0,
   }

@@ -3,20 +3,26 @@ import { computed, nextTick, ref } from 'vue'
 import type { GapCheck, LoadedExercise } from '../types'
 import { exercisesByTopic, findRule, topics } from '../lib/content'
 import {
-  buildPool, copyScope, DRILL_SIZE, drillCandidates, drillRules, pickDrill, pickExercise, ruleKey, type Scope,
+  buildPool, copyScope, DRILL_SIZE, drillCandidates, drillRules, isTranslationTurn, pickDrill, pickExercise, ruleKey, type Scope,
 } from '../lib/scheduler'
-import { progress, recordAnswer, ruleText } from '../lib/store'
+import { progress, recordAnswer, recordTranslation, ruleText } from '../lib/store'
 import { COMPOUND_RULES, ruleToReview } from '../lib/checker'
-import { clearPracticeSession, loadSession, saveSession, type Answered, type DrillItem } from '../lib/session'
+import { findTranslation, pickTranslations, type Evaluation, type Translation } from '../lib/translate'
+import { clearSession, loadSession, saveSession, type Answered, type DrillItem } from '../lib/session'
 import ExerciseCard from './ExerciseCard.vue'
 import StreakCard from './StreakCard.vue'
+import TranslationCard from './TranslationCard.vue'
 
+const props = defineProps<{ only?: string }>()
 const emit = defineEmits<{ exit: [] }>()
 
 const size = ref(progress.settings.sessionSize)
 const scope = ref<Scope>(copyScope(progress))
+const only = ref(props.only)
 const pool = computed(() => buildPool(topics, exercisesByTopic, scope.value))
 const current = ref<LoadedExercise | undefined>()
+const sentence = ref<Translation | undefined>()
+const currentId = computed(() => (sentence.value ?? current.value)?.id)
 const values = ref<string[]>([])
 const checks = ref<GapCheck[] | null>(null)
 const revealed = ref(false)
@@ -26,6 +32,7 @@ const shown = ref(0)
 const gapsTotal = ref(0)
 const gapsCorrect = ref(0)
 const missed = ref<Record<string, number>>({})
+const percents = ref<number[]>([])
 const finished = ref(false)
 const previous = ref<Answered>()
 const reviewing = ref(false)
@@ -38,10 +45,10 @@ function findExercise(id: string, gaps?: number) {
 }
 
 function save() {
-  if (!current.value) return clearPracticeSession()
+  if (!currentId.value) return clearSession()
   saveSession({
     size: size.value,
-    exercise: current.value.id,
+    exercise: currentId.value,
     done: done.value,
     shown: shown.value,
     gapsTotal: gapsTotal.value,
@@ -54,17 +61,20 @@ function save() {
     previous: previous.value,
     queue: queue.value,
     drill: drill.value,
+    only: only.value,
+    percents: percents.value,
   })
 }
 
 function start() {
-  scope.value = copyScope(progress)
+  scope.value = copyScope(only.value ? { ...progress, selectedTopics: [only.value] } : progress)
   size.value = progress.settings.sessionSize
   done.value = 0
   shown.value = 1
   gapsTotal.value = 0
   gapsCorrect.value = 0
   missed.value = {}
+  percents.value = []
   finished.value = false
   previous.value = undefined
   queue.value = []
@@ -83,9 +93,13 @@ function resume() {
   if (s.scope) scope.value = s.scope
   previous.value = s.previous
   queue.value = s.queue ?? []
+  only.value = s.only
+  percents.value = s.percents ?? []
   const ex = findExercise(s.exercise, s.values.length)
-  if (ex) {
+  const translation = findTranslation(s.exercise)
+  if (ex || translation) {
     current.value = ex
+    sentence.value = translation
     values.value = s.values
     checks.value = s.checks
     revealed.value = s.revealed ?? false
@@ -120,13 +134,22 @@ function onAnswered(answered: GapCheck[]) {
   save()
 }
 
+function onTranslated(evaluation: Evaluation) {
+  if (!sentence.value) return
+  recordTranslation(sentence.value.id, evaluation.rules)
+  checks.value = [{ result: evaluation.percent === 100 ? 'correct' : 'wrong' }]
+  done.value++
+  percents.value.push(evaluation.percent)
+  save()
+}
+
 function next() {
-  if (current.value && checks.value) {
-    previous.value = { exercise: current.value.id, values: values.value, checks: checks.value, revealed: revealed.value }
+  if (currentId.value && checks.value) {
+    previous.value = { exercise: currentId.value, values: values.value, checks: checks.value, revealed: revealed.value }
   }
   if (done.value >= size.value) {
     finished.value = true
-    clearPracticeSession()
+    clearSession()
     return
   }
   shown.value++
@@ -137,8 +160,10 @@ function pick() {
   const item = queue.value.shift()
   const drilled = item && findExercise(item.exercise)
   drill.value = drilled && item.rule
-  current.value = drilled ?? pickExercise(pool.value, progress, Date.now())
-  values.value = current.value?.gaps.map(() => '') ?? []
+  const translate = !drilled && isTranslationTurn(scope.value, pool.value.length)
+  sentence.value = translate ? findTranslation(pickTranslations(progress.exercises, 1)[0]) : undefined
+  current.value = translate ? undefined : (drilled ?? pickExercise(pool.value, progress, Date.now()))
+  values.value = translate ? [''] : (current.value?.gaps.map(() => '') ?? [])
   checks.value = null
   revealed.value = false
   round.value++
@@ -165,6 +190,10 @@ function startDrill(rule: string) {
 }
 
 const reviewed = computed(() => previous.value && findExercise(previous.value.exercise, previous.value.values.length))
+const reviewedSentence = computed(() => previous.value && findTranslation(previous.value.exercise))
+const reviewLabel = computed(() => (finished.value ? 'Retour au bilan' : "Retour à l'exercice"))
+const average = computed(() => Math.round(percents.value.reduce((a, b) => a + b, 0) / percents.value.length))
+const flawless = computed(() => !missedList.value.length && percents.value.every((p) => p === 100))
 
 function review() {
   reviewing.value = true
@@ -187,30 +216,40 @@ resume()
   <section class="practice">
     <div class="session-bar">
       <button class="ghost" @click="emit('exit')">← Thèmes</button>
-      <button v-if="reviewed && !reviewing" class="ghost" @click="review">Précédent</button>
+      <button v-if="(reviewed || reviewedSentence) && !reviewing" class="ghost" @click="review">Précédent</button>
       <span class="muted">{{ shown }} / {{ size }}</span>
     </div>
     <div class="session-progress" aria-hidden="true">
       <div :style="{ width: `${(done / size) * 100}%` }" />
     </div>
 
-    <template v-if="reviewing && reviewed && previous">
+    <template v-if="reviewing && previous">
       <p class="muted review-note">Exercice précédent, en lecture seule</p>
+      <TranslationCard
+        v-if="reviewedSentence"
+        :translation="reviewedSentence"
+        :initial-value="previous.values[0]"
+        initial-checked
+        :next-label="reviewLabel"
+        @next="reviewing = false"
+      />
       <ExerciseCard
+        v-else-if="reviewed"
         :exercise="reviewed"
         :initial-values="previous.values"
         :initial-checks="previous.checks"
         :revealed="previous.revealed ?? false"
-        :next-label="finished ? 'Retour au bilan' : 'Retour à l\'exercice'"
+        :next-label="reviewLabel"
         @next="reviewing = false"
       />
     </template>
     <article v-else-if="finished" class="card summary">
       <h2>Paquet terminé&nbsp;!</h2>
-      <div class="tally">
+      <div v-if="gapsTotal" class="tally">
         <div class="right"><strong>{{ gapsCorrect }}</strong><span>réponses justes</span></div>
         <div class="wrong"><strong>{{ gapsTotal - gapsCorrect }}</strong><span>réponses fausses</span></div>
       </div>
+      <p v-if="percents.length" class="score">Traductions&nbsp;: {{ average }}&nbsp;% en moyenne</p>
       <template v-if="missedList.length">
         <p class="muted">À revoir&nbsp;:</p>
         <ul class="missed">
@@ -220,13 +259,23 @@ resume()
           </li>
         </ul>
       </template>
-      <p v-else class="ok">Sans faute, bravo&nbsp;!</p>
+      <p v-else-if="flawless" class="ok">Sans faute, bravo&nbsp;!</p>
       <StreakCard compact />
       <div class="actions">
         <button type="button" class="ghost" @click="emit('exit')">Thèmes</button>
         <button type="button" class="primary" @click="start">Nouveau paquet</button>
       </div>
     </article>
+    <TranslationCard
+      v-else-if="sentence"
+      :key="`${sentence.id}-${round}`"
+      :translation="sentence"
+      :initial-value="values[0]"
+      :initial-checked="!!checks"
+      @typed="onTyped([$event])"
+      @answered="onTranslated"
+      @next="next"
+    />
     <ExerciseCard
       v-else-if="current"
       :key="`${current.id}-${round}`"

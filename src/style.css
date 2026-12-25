@@ -121,6 +121,8 @@ button.primary.big { width: 100%; padding: 0.9rem; font-size: 1.1rem; margin-top
 .small-chip { position: relative; padding: 0.2rem 0.6rem; font-size: 0.8rem; line-height: 1.3; background: transparent; color: var(--muted); }
 .small-chip::after { content: ''; position: absolute; inset: -0.35rem -0.2rem; }
 .small-chip.on { background: color-mix(in srgb, var(--navy) 12%, transparent); color: var(--navy); }
+button.only { margin: 0.7rem 0 0 1.95rem; }
+button.only:disabled { opacity: 0.4; cursor: default; }
 .session-size { margin-top: 1.25rem; }
 .warn-text { color: var(--warn); margin: 1rem 0 0; }
 .topic-body { display: grid; gap: 0.25rem; }
@@ -253,8 +255,6 @@ button.primary.big { width: 100%; padding: 0.9rem; font-size: 1.1rem; margin-top
 .account-actions { display: flex; flex-wrap: wrap; gap: 0.5rem; }
 .form-error { color: var(--bad); margin: 0; }
 
-.translate-entry { display: grid; gap: 0.35rem; margin-top: 1.5rem; background: var(--card); border: 2px solid var(--line); border-radius: var(--radius); padding: 1rem; }
-.translate-entry .ghost { margin-top: 0.4rem; }
 .source { font-family: Georgia, serif; font-size: 1.3rem; line-height: 1.5; margin: 0 0 0.75rem; }
 .translate-input {
   width: 100%; box-sizing: border-box; resize: vertical; font-family: Georgia, serif; font-size: 1.15rem; line-height: 1.5; color: inherit;

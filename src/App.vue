@@ -1,34 +1,31 @@
 <script setup lang="ts">
 import { ref, watch } from 'vue'
 import { topics } from './lib/content'
-import { clearPracticeSession, clearTranslationSession, initialView, saveView, type View } from './lib/session'
+import { clearSession, initialView, saveView, type View } from './lib/session'
+import { TRANSLATION_TOPIC } from './lib/scheduler'
 import { syncTopics } from './lib/store'
 import { access, startSync, user } from './lib/sync'
 import NameView from './components/NameView.vue'
 import HomeView from './components/HomeView.vue'
 import PracticeView from './components/PracticeView.vue'
-import TranslateView from './components/TranslateView.vue'
 import ProgressView from './components/ProgressView.vue'
 import UserMenu from './components/UserMenu.vue'
 
 const view = ref<View>(initialView())
+const only = ref<string>()
 watch(view, saveView)
 
 function leaveTo(target: View) {
   view.value = target
 }
 
-function startPractice() {
-  clearPracticeSession()
+function startPractice(topic?: string) {
+  clearSession()
+  only.value = topic
   view.value = 'practice'
 }
 
-function startTranslation() {
-  clearTranslationSession()
-  view.value = 'translate'
-}
-
-syncTopics(topics.map((t) => t.id))
+syncTopics([...topics.map((t) => t.id), TRANSLATION_TOPIC])
 startSync()
 </script>
 
@@ -46,12 +43,9 @@ startSync()
     <HomeView
       v-else-if="view === 'home'"
       @start="startPractice"
-      @translate="startTranslation"
       @resume="view = 'practice'"
-      @resume-translation="view = 'translate'"
     />
-    <PracticeView v-else-if="view === 'practice'" @exit="leaveTo('home')" />
-    <TranslateView v-else-if="view === 'translate'" @exit="leaveTo('home')" />
+    <PracticeView v-else-if="view === 'practice'" :only="only" @exit="leaveTo('home')" />
     <ProgressView v-else />
   </main>
 </template>

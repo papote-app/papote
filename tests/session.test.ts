@@ -10,15 +10,13 @@ vi.stubGlobal('localStorage', {
 })
 
 const {
-  clearPracticeSession, clearSession, clearTranslationSession, hasSession, hasTranslationSession, initialView,
-  loadSession, loadTranslationSession, saveSession, saveTranslationSession, saveView,
+  clearSession, hasSession, initialView, loadSession, saveSession, saveView,
 } = await import('../src/lib/session')
-const { copyScope } = await import('../src/lib/scheduler')
+const { copyScope, isTranslationTurn, TRANSLATION_TOPIC } = await import('../src/lib/scheduler')
 const { exercisesByTopic, topics } = await import('../src/lib/content')
 const { clearSynced, progress, replaceProgress, resetProgress, syncTopics } = await import('../src/lib/store')
-const { emptyProgress, parseProgress } = await import('../src/lib/storage')
+const { emptyProgress } = await import('../src/lib/storage')
 const PracticeView = (await import('../src/components/PracticeView.vue')).default
-const TranslateView = (await import('../src/components/TranslateView.vue')).default
 
 const KEY = 'papote:session'
 const ex = exercisesByTopic.conjugation.find((e) => e.gaps.length === 1)!
@@ -33,7 +31,7 @@ const session = {
   values: ['brouillon'],
   checks: null,
 }
-const render = () => renderToString(createSSRApp(PracticeView))
+const render = (only?: string) => renderToString(createSSRApp(PracticeView, { only }))
 
 beforeEach(() => {
   data.clear()
@@ -68,6 +66,8 @@ describe('session storage', () => {
         { previous: { exercise: 'x', values: ['a'], checks: [] } },
         { queue: ['x'] },
         { drill: 1 },
+        { only: 1 },
+        { percents: ['x'] },
       ].map((patch) => JSON.stringify({ ...session, ...patch })),
     ]
     for (const raw of bad) {
@@ -167,33 +167,14 @@ describe('PracticeView', () => {
 })
 
 describe('pending packets', () => {
-  const translation = { ids: ['trad-001'], percents: [], value: '', checked: false }
-
-  it('are cleared separately', () => {
-    saveSession(session)
-    saveTranslationSession(translation)
-    clearPracticeSession()
-    expect([hasSession(), hasTranslationSession()]).toEqual([false, true])
-    saveSession(session)
-    clearTranslationSession()
-    expect([hasSession(), hasTranslationSession()]).toEqual([true, false])
-  })
   it('reopen only if the user was in them', () => {
     expect(initialView()).toBe('home')
     saveSession(session)
-    saveTranslationSession(translation)
     expect(initialView()).toBe('practice')
-    for (const [stored, expected] of [
-      ['home', 'home'],
-      ['progress', 'home'],
-      ['practice', 'practice'],
-      ['translate', 'translate'],
-    ] as const) {
+    for (const [stored, expected] of [['home', 'home'], ['progress', 'home'], ['practice', 'practice']] as const) {
       saveView(stored)
       expect(initialView()).toBe(expected)
     }
-    clearTranslationSession()
-    expect(initialView()).toBe('home')
   })
   it('do not follow later changes of the selection', () => {
     const scope = copyScope(progress)
@@ -203,55 +184,58 @@ describe('pending packets', () => {
   })
 })
 
-describe('translation session', () => {
-  const packet = { ids: ['trad-001', 'trad-002'], percents: [80], value: 'je', checked: false }
-  const renderTranslate = () => renderToString(createSSRApp(TranslateView))
+describe('translations in a packet', () => {
+  const scope = { selectedTopics: [TRANSLATION_TOPIC], settings: { filters: {} } }
+  const packet = {
+    ...session, exercise: 'trad-002', values: ['je'], gapsTotal: 0, gapsCorrect: 0, missed: {}, percents: [80, 100, 60], scope,
+  }
 
-  it('round-trips and ends with the packet', () => {
-    saveTranslationSession(packet)
-    expect(loadTranslationSession()).toEqual(packet)
-    clearSession()
-    expect(hasTranslationSession()).toBe(false)
+  it('get the share of one topic, and everything if nothing else fits', () => {
+    const mixed = { ...scope, selectedTopics: ['a', 'b', 'c', TRANSLATION_TOPIC] }
+    expect(isTranslationTurn(mixed, 50, () => 0.24)).toBe(true)
+    expect(isTranslationTurn(mixed, 50, () => 0.26)).toBe(false)
+    expect(isTranslationTurn(mixed, 0, () => 0.9)).toBe(true)
+    expect(isTranslationTurn(scope, 0, () => 0.9)).toBe(true)
+    expect(isTranslationTurn({ ...scope, selectedTopics: ['a'] }, 0, () => 0)).toBe(false)
   })
-
-  it('keeps the previous answer and offers to look at it again', async () => {
-    saveTranslationSession(packet)
-    expect(await renderTranslate()).not.toContain('Précédent')
-    for (const state of [
-      { ...packet, previous: '' },
-      { ...packet, percents: [80, 0], checked: true, previous: "j'ai oublié" },
-    ]) {
-      saveTranslationSession(state)
-      const before = JSON.stringify(progress)
-      const html = await renderTranslate()
-      expect(html).toContain('Précédent')
-      expect(html).toContain('2 / 2')
-      expect(loadTranslationSession()).toEqual(state)
-      expect(JSON.stringify(progress)).toBe(before)
-    }
+  it('resume with the typed text', async () => {
+    saveSession(packet)
+    const html = await render()
+    expect(html).toContain('4 / 10')
+    expect(html).toContain('je</textarea>')
+    expect(loadSession()).toEqual(packet)
   })
-
-  it('takes the size from the settings, a running packet keeps its own', async () => {
-    progress.settings.translationSize = 5
-    expect(await renderTranslate()).toContain('1 / 5')
-    progress.settings.translationSize = 20
-    expect(await renderTranslate()).toContain('1 / 5')
-    clearSession()
-    expect(await renderTranslate()).toContain('1 / 20')
+  it('are not booked again after a reload', async () => {
+    const checked = { ...packet, done: 4, percents: [80, 100, 60, 0], checks: [{ result: 'wrong' as const }] }
+    saveSession(checked)
+    const before = JSON.stringify(progress)
+    expect(await render()).toContain('Suivant')
+    expect(JSON.stringify(progress)).toBe(before)
+    expect(loadSession()).toEqual(checked)
   })
-
-  it('defaults to 10 sentences in saves without the setting', () => {
-    const { translationSize, ...settings } = { ...emptyProgress().settings, sessionSize: 30 }
-    expect(translationSize).toBe(10)
-    const old = parseProgress(JSON.stringify({ ...emptyProgress(), settings }))
-    expect(old.settings).toMatchObject({ sessionSize: 30, translationSize: 10 })
+  it('can be looked at again', async () => {
+    saveSession({ ...session, previous: { exercise: 'trad-001', values: ['x'], checks: [{ result: 'wrong' }] } })
+    expect(await render()).toContain('Précédent')
   })
+  it('show their average instead of a gap tally', async () => {
+    saveSession({ ...packet, exercise: 'gone', done: 10, shown: 10, checks: [{ result: 'wrong' }] })
+    const html = await render()
+    expect(html).toContain('80\u00a0% en moyenne')
+    expect(html).not.toContain('class="tally"')
+    expect(html).not.toContain('Sans faute')
+  })
+})
 
-  it('ignores states that cannot exist', () => {
-    for (const patch of [{ percents: [1, 2] }, { percents: [], checked: true }, { ids: [1] }, { value: 1 },
-      { previous: 1 }, { previous: 'x', percents: [] }, { previous: 'x', checked: true }]) {
-      data.set('papote:translation', JSON.stringify({ ...packet, ...patch }))
-      expect(hasTranslationSession(), JSON.stringify(patch)).toBe(false)
-    }
+describe('packet for a single topic', () => {
+  it('ignores the selection and leaves it alone', async () => {
+    const selected = [...progress.selectedTopics]
+    await render('pronoms-relatifs')
+    expect(loadSession()).toMatchObject({ only: 'pronoms-relatifs', scope: { selectedTopics: ['pronoms-relatifs'] } })
+    expect(loadSession()!.exercise).toMatch(/^rel-/)
+    expect(progress.selectedTopics).toEqual(selected)
+  })
+  it('works for translations', async () => {
+    await render(TRANSLATION_TOPIC)
+    expect(loadSession()!.exercise).toMatch(/^trad-/)
   })
 })

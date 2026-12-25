@@ -421,6 +421,8 @@ export function otherSolutions(ex: Translation, shown: string, limit = 3): strin
   return [...new Set(all)].filter((s) => s !== shown).slice(0, limit)
 }
 
+export const findTranslation = (id: string) => translations.find((t) => t.id === id)
+
 export function pickTranslations(
   seen: Record<string, { seen: number; lastSeen: number }>,
   count: number,

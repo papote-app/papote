@@ -4,6 +4,8 @@ import { rulePriority } from './srs'
 
 export const RECENT_LIMIT = 25
 export const DRILL_SIZE = 5
+/** Whole sentences are selected like a topic, but have no rules or filters of their own. */
+export const TRANSLATION_TOPIC = 'traduction'
 
 /** The part of the progress that decides which exercises a packet draws from. */
 export interface Scope {
@@ -55,6 +57,12 @@ export function buildPool(
   return topics
     .filter((t) => scope.selectedTopics.includes(t.id))
     .flatMap((t) => (exercisesByTopic[t.id] ?? []).filter((ex) => matchesFilters(ex, t, scope)))
+}
+
+/** Translations get the same share of a mixed packet as each selected topic. */
+export function isTranslationTurn(scope: Scope, poolSize: number, random: () => number = Math.random): boolean {
+  if (!scope.selectedTopics.includes(TRANSLATION_TOPIC)) return false
+  return poolSize === 0 || random() * scope.selectedTopics.length < 1
 }
 
 export function pickExercise(

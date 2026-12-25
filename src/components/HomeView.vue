@@ -3,17 +3,15 @@ import { computed } from 'vue'
 import type { Topic } from '../types'
 import { exercisesByTopic, topics } from '../lib/content'
 import { progress } from '../lib/store'
-import { buildPool, matchesFilters, ruleKey, selectedOptions } from '../lib/scheduler'
+import { buildPool, matchesFilters, ruleKey, selectedOptions, TRANSLATION_TOPIC } from '../lib/scheduler'
 import { MAX_BOX } from '../lib/srs'
 import { translations } from '../lib/translate'
-import { loadSession, loadTranslationSession } from '../lib/session'
+import { loadSession } from '../lib/session'
 import StreakCard from './StreakCard.vue'
 
-const emit = defineEmits<{ start: []; translate: []; resume: []; resumeTranslation: [] }>()
-const sizes = [10, 20, 30, 50]
+const emit = defineEmits<{ start: [only?: string]; resume: [] }>()
+const sizes = [5, 10, 20, 30, 50]
 const packet = loadSession()
-const translation = loadTranslationSession()
-const translationSizes = [5, 10, 20]
 
 function toggleTopic(id: string) {
   const i = progress.selectedTopics.indexOf(id)
@@ -40,27 +38,27 @@ function stats(topic: Topic) {
   return { due, mastered, total: topic.rules.length, available }
 }
 
-const poolSize = computed(() => buildPool(topics, exercisesByTopic, progress).length)
+const isSelected = (id: string) => progress.selectedTopics.includes(id)
+const translated = computed(() => translations.filter((t) => progress.exercises[t.id]?.seen).length)
+const isEmpty = computed(
+  () => !isSelected(TRANSLATION_TOPIC) && buildPool(topics, exercisesByTopic, progress).length === 0,
+)
 </script>
 
 <template>
   <section class="home">
     <StreakCard />
-    <div v-if="packet || translation" class="resume">
-      <button v-if="packet" type="button" @click="emit('resume')">
+    <div v-if="packet" class="resume">
+      <button type="button" @click="emit('resume')">
         <strong>Continuer le paquet</strong>
         <span class="muted">{{ packet.shown }} / {{ packet.size }}</span>
-      </button>
-      <button v-if="translation" type="button" @click="emit('resumeTranslation')">
-        <strong>Continuer les traductions</strong>
-        <span class="muted">{{ translation.percents.length + (translation.checked ? 0 : 1) }} / {{ translation.ids.length }}</span>
       </button>
     </div>
     <h1>On révise quoi aujourd'hui&nbsp;?</h1>
     <ul class="topics">
-      <li v-for="t in topics" :key="t.id" class="topic" :class="{ selected: progress.selectedTopics.includes(t.id) }">
+      <li v-for="t in topics" :key="t.id" class="topic" :class="{ selected: isSelected(t.id) }">
         <label class="topic-head">
-          <input type="checkbox" :checked="progress.selectedTopics.includes(t.id)" @change="toggleTopic(t.id)" />
+          <input type="checkbox" :checked="isSelected(t.id)" @change="toggleTopic(t.id)" />
           <span class="topic-body">
             <strong>{{ t.title }}</strong>
             <span class="muted">{{ t.description }}</span>
@@ -70,7 +68,7 @@ const poolSize = computed(() => buildPool(topics, exercisesByTopic, progress).le
             </span>
           </span>
         </label>
-        <div v-if="t.filters?.length && progress.selectedTopics.includes(t.id)" class="filters">
+        <div v-if="t.filters?.length && isSelected(t.id)" class="filters">
           <div v-for="f in t.filters" :key="f.id" class="filter">
             <span class="filter-label">{{ f.label }}</span>
             <div class="chips">
@@ -88,6 +86,33 @@ const poolSize = computed(() => buildPool(topics, exercisesByTopic, progress).le
             </div>
           </div>
         </div>
+        <button
+          type="button"
+          class="chip small-chip only"
+          :disabled="stats(t).available === 0"
+          :aria-label="`Seulement ce thème : ${t.title}`"
+          @click="emit('start', t.id)"
+        >
+          Seulement ce thème →
+        </button>
+      </li>
+      <li class="topic" :class="{ selected: isSelected(TRANSLATION_TOPIC) }">
+        <label class="topic-head">
+          <input type="checkbox" :checked="isSelected(TRANSLATION_TOPIC)" @change="toggleTopic(TRANSLATION_TOPIC)" />
+          <span class="topic-body">
+            <strong>Traduire des phrases</strong>
+            <span class="muted">De l'allemand au français, avec des points même si tout n'est pas juste</span>
+            <span class="topic-stats">{{ translations.length }} phrases · {{ translated }} déjà traduites</span>
+          </span>
+        </label>
+        <button
+          type="button"
+          class="chip small-chip only"
+          aria-label="Seulement ce thème : Traduire des phrases"
+          @click="emit('start', TRANSLATION_TOPIC)"
+        >
+          Seulement ce thème →
+        </button>
       </li>
     </ul>
 
@@ -108,31 +133,7 @@ const poolSize = computed(() => buildPool(topics, exercisesByTopic, progress).le
       </div>
     </div>
 
-    <p v-if="poolSize === 0" class="warn-text">Aucun exercice ne correspond à cette sélection.</p>
-    <button class="primary big" :disabled="poolSize === 0" @click="emit('start')">C'est parti&nbsp;!</button>
-
-    <div class="translate-entry">
-      <strong>Traduire des phrases</strong>
-      <span class="muted small">
-        De l'allemand au français · {{ translations.length }} phrases · des points même si tout n'est pas juste
-      </span>
-      <div class="filter">
-        <span class="filter-label">Phrases par paquet</span>
-        <div class="chips">
-          <button
-            v-for="n in translationSizes"
-            :key="n"
-            type="button"
-            class="chip"
-            :class="{ on: progress.settings.translationSize === n }"
-            :aria-pressed="progress.settings.translationSize === n"
-            @click="progress.settings.translationSize = n"
-          >
-            {{ n }}
-          </button>
-        </div>
-      </div>
-      <button class="ghost" @click="emit('translate')">Traduire {{ progress.settings.translationSize }} phrases</button>
-    </div>
+    <p v-if="isEmpty" class="warn-text">Aucun exercice ne correspond à cette sélection.</p>
+    <button class="primary big" :disabled="isEmpty" @click="emit('start')">C'est parti&nbsp;!</button>
   </section>
 </template>
