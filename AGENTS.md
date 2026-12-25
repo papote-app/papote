@@ -106,6 +106,10 @@ Rules for writing exercises:
 ## Determinants and relative pronouns conventions
 
 - No traps in `determinants` and `pronoms-relatifs`: the trap message talks about tenses.
+- `determinants` has one filter, `rubrique` (quantite, de, zero, contractions, possessifs, demonstratifs). The tag follows from the gap's rule, one rubrique per rule (`tests/determinants.test.ts`); a new rule needs one too. No `gapLabel`/`gapNote`, they would give the answer away. Prefer gaps of one rubrique per sentence, mixed sentences only appear when all their rubriques are selected.
+- « No article » cannot be an empty answer: in the rubrique `zero` every gap covers the noun as well and the bare French noun is the `hint` (`avec {0}`, hint `patience`). Do it also where an article is needed (`le samedi`, `une patience`), otherwise the hint gives the answer away.
+- Article gaps are ambiguous by default, so force one answer: a repeated weekday needs « d'habitude », « toute l'année » (then also list `les lundis`, `chaque lundi`, `tous les lundis`), a single one `prochain` or `dernier`. Colour of eyes or hair also allows `des`: list both, or use a state (`les yeux fermés`).
+- `negation-etre` (ce n'est pas du …) and `quantite-article` (la plupart des, la moitié du) are the exceptions to `de-negation` and `de-quantite`; book such gaps there. `contraction-a` covers games, pain, ingredients and features, places belong to `prepositions`.
 - `determinants`: possessive and demonstrative gaps carry an uninflected German cue as `hint` (`sein`, `ihr`, `unser`, `dieser`). `des` before adjective + plural noun counts as wrong (rule `de-adjectif-pluriel`).
 - `pronoms-relatifs`: `à` and `de` belong in the gap (`à laquelle`, `duquel`), other prepositions stay in the text. List all valid forms, most natural first: persons `à qui` / `auquel`, places `où` / `dans lequel`, `dont` / `duquel` after verbs. Avoid `ce qui`/`ce que` with verbs that also allow `ce qu'il` (rester, se passer, plaire).
 
