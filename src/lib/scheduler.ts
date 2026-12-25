@@ -68,13 +68,19 @@ export function isTranslationTurn(scope: Scope, poolSize: number, random: () => 
   return poolSize === 0 || random() * scope.selectedTopics.length < 1
 }
 
-/** Missed exercises that may come back, longest waiting first, as long as one of their rules is still unlearned. */
-function missedExercises(pool: LoadedExercise[], progress: Progress): LoadedExercise[] {
+/** A missed exercise or badly translated sentence that should come back now, longest waiting first. */
+export function pickMissed(
+  pool: LoadedExercise[],
+  translationIds: string[],
+  progress: Progress,
+  random: () => number = Math.random,
+): string | undefined {
   const justSeen = progress.recent.slice(-RETRY_GAP)
-  return progress.retry
-    .filter((id) => !justSeen.includes(id))
-    .flatMap((id) => pool.find((ex) => ex.id === id) ?? [])
-    .filter((ex) => exerciseRules(ex).some((r) => !progress.rules[ruleKey(ex.topic, r)]?.box))
+  const unlearned = (ex: LoadedExercise) => exerciseRules(ex).some((r) => !progress.rules[ruleKey(ex.topic, r)]?.box)
+  const missed = progress.retry.find(
+    (id) => !justSeen.includes(id) && (translationIds.includes(id) || pool.some((ex) => ex.id === id && unlearned(ex))),
+  )
+  return missed !== undefined && random() < RETRY_CHANCE ? missed : undefined
 }
 
 export function pickExercise(
@@ -84,8 +90,6 @@ export function pickExercise(
   random: () => number = Math.random,
 ): LoadedExercise | undefined {
   if (pool.length === 0) return undefined
-  const missed = missedExercises(pool, progress)
-  if (missed.length > 0 && random() < RETRY_CHANCE) return missed[0]
   const ids = new Set(pool.map((ex) => ex.id))
   const window = Math.min(RECENT_LIMIT, Math.floor(pool.length / 2))
   const recentInPool = progress.recent.filter((id) => ids.has(id))

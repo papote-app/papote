@@ -85,7 +85,7 @@ export interface Progress {
   rules: Record<string, RuleState>
   exercises: Record<string, ExerciseState>
   recent: string[]
-  /** exercises answered wrong while their rule is not learned yet, oldest first */
+  /** exercises answered wrong while their rule is not learned yet and badly translated sentences, oldest first */
   retry: string[]
   selectedTopics: string[]
   settings: Settings

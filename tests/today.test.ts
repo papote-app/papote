@@ -34,14 +34,14 @@ afterEach(() => stop())
 
 describe('points of the day', () => {
   it('gives a translation one point, even without a correct rule', () => {
-    recordTranslation('trad-001', [])
+    recordTranslation('trad-001', [], 0)
     expect(streak.value.todayCount).toBe(1)
   })
   it('reaches the goal with exercises, translations and other devices together', () => {
     progress.days['2026-12-23'] = { phone: DAILY_GOAL - 2 }
     answer()
     expect(streak.value).toMatchObject({ count: 1, todayDone: false })
-    recordTranslation('trad-001', [])
+    recordTranslation('trad-001', [], 0)
     expect(streak.value).toMatchObject({ count: 2, todayCount: DAILY_GOAL, todayDone: true })
   })
 })

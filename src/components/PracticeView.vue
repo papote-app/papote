@@ -3,11 +3,12 @@ import { computed, nextTick, ref } from 'vue'
 import type { GapCheck, LoadedExercise } from '../types'
 import { exercisesByTopic, findExercise, findRule, topics } from '../lib/content'
 import {
-  buildPool, copyScope, DRILL_SIZE, drillCandidates, drillRules, isTranslationTurn, pickDrill, pickExercise, ruleKey, type Scope,
+  buildPool, copyScope, DRILL_SIZE, drillCandidates, drillRules, isTranslationTurn, pickDrill, pickExercise, pickMissed,
+  ruleKey, TRANSLATION_TOPIC, type Scope,
 } from '../lib/scheduler'
 import { progress, recordAnswer, recordTranslation, ruleText } from '../lib/store'
 import { COMPOUND_RULES, ruleToReview } from '../lib/checker'
-import { findTranslation, pickTranslations, type Evaluation, type Translation } from '../lib/translate'
+import { findTranslation, pickTranslations, translations, type Evaluation, type Translation } from '../lib/translate'
 import { clearSession, loadSession, saveSession, type Answered, type DrillItem } from '../lib/session'
 import ExerciseCard from './ExerciseCard.vue'
 import StreakCard from './StreakCard.vue'
@@ -136,7 +137,7 @@ function onAnswered(answered: GapCheck[]) {
 
 function onTranslated(evaluation: Evaluation) {
   if (!sentence.value) return
-  recordTranslation(sentence.value.id, evaluation.rules)
+  recordTranslation(sentence.value.id, evaluation.rules, evaluation.percent)
   checks.value = [{ result: evaluation.percent === 100 ? 'correct' : 'wrong' }]
   done.value++
   percents.value.push(evaluation.percent)
@@ -156,14 +157,22 @@ function next() {
   pick()
 }
 
+function pickId(): string | undefined {
+  const sentences = scope.value.selectedTopics.includes(TRANSLATION_TOPIC) ? translations.map((t) => t.id) : []
+  const missedId = pickMissed(pool.value, sentences, progress)
+  if (missedId) return missedId
+  if (isTranslationTurn(scope.value, pool.value.length)) return pickTranslations(progress.exercises, 1)[0]
+  return pickExercise(pool.value, progress, Date.now())?.id
+}
+
 function pick() {
   const item = queue.value.shift()
   const drilled = item && findExercise(item.exercise)
   drill.value = drilled && item.rule
-  const translate = !drilled && isTranslationTurn(scope.value, pool.value.length)
-  sentence.value = translate ? findTranslation(pickTranslations(progress.exercises, 1)[0]) : undefined
-  current.value = translate ? undefined : (drilled ?? pickExercise(pool.value, progress, Date.now()))
-  values.value = translate ? [''] : (current.value?.gaps.map(() => '') ?? [])
+  const id = drilled ? drilled.id : pickId()
+  sentence.value = id ? findTranslation(id) : undefined
+  current.value = id ? findExercise(id) : undefined
+  values.value = sentence.value ? [''] : (current.value?.gaps.map(() => '') ?? [])
   checks.value = null
   revealed.value = false
   round.value++

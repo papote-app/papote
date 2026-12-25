@@ -9,6 +9,8 @@ import { dayKey } from './streak'
 import { clearSession } from './session'
 
 const RECENT_KEEP = 100
+/** Sentences translated worse than this (in percent) come back soon. */
+export const TRANSLATION_PASS = 60
 
 export const progress = reactive<Progress>(loadProgress())
 
@@ -38,6 +40,13 @@ function countAnswer(id: string, now: number): void {
   progress.exercises[id] = { seen: st.seen + 1, lastSeen: now }
 }
 
+function remember(id: string, retry: boolean): void {
+  progress.retry = progress.retry.filter((r) => r !== id)
+  if (retry) progress.retry.push(id)
+  progress.recent.push(id)
+  if (progress.recent.length > RECENT_KEEP) progress.recent.splice(0, progress.recent.length - RECENT_KEEP)
+}
+
 /** In a drill the rule is fresh in mind, so right answers leave the drilled rule untouched; mistakes still count. */
 export function recordAnswer(
   ex: LoadedExercise,
@@ -58,18 +67,16 @@ export function recordAnswer(
       if (result !== 'correct' && progress.rules[key].box === 0) retry = true
     }
   })
-  progress.retry = progress.retry.filter((id) => id !== ex.id)
-  if (retry) progress.retry.push(ex.id)
   countAnswer(ex.id, now)
-  progress.recent.push(ex.id)
-  if (progress.recent.length > RECENT_KEEP) progress.recent.splice(0, progress.recent.length - RECENT_KEEP)
+  remember(ex.id, retry)
   revision.value++
 }
 
 /** Translations only ever promote rules: mistakes there cost points, not progress. */
-export function recordTranslation(id: string, correctRules: string[], now = Date.now()): void {
+export function recordTranslation(id: string, correctRules: string[], percent: number, now = Date.now()): void {
   for (const key of correctRules) progress.rules[key] = applyResult(progress.rules[key], 'correct', id, now)
   countAnswer(id, now)
+  remember(id, percent < TRANSLATION_PASS)
   revision.value++
 }
 
@@ -101,7 +108,7 @@ export function resetRules(keys: string[], now = Date.now()): void {
   const reset = new Set(keys)
   progress.retry = progress.retry.filter((id) => {
     const ex = findExercise(id)
-    return ex && !exerciseRules(ex).some((r) => reset.has(ruleKey(ex.topic, r)))
+    return !ex || !exerciseRules(ex).some((r) => reset.has(ruleKey(ex.topic, r)))
   })
   revision.value++
 }

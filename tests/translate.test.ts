@@ -131,10 +131,10 @@ describe('progress', () => {
   it('credits right parts and never lowers a rule', () => {
     resetProgress()
     const e = evaluate("J'ai oublié ma clé dans le train", key)
-    recordTranslation(key.id, e.rules)
+    recordTranslation(key.id, e.rules, e.percent)
     expect(progress.rules['conjugation:pc-avoir'].box).toBe(1)
     const before = JSON.stringify(progress.rules)
-    recordTranslation(key.id, evaluate('bla bla', key).rules)
+    recordTranslation(key.id, evaluate('bla bla', key).rules, 0)
     expect(JSON.stringify(progress.rules)).toBe(before)
     expect(progress.exercises[key.id].seen).toBe(2)
   })
