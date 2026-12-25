@@ -12,6 +12,7 @@ Exercises so far (fill-in-the-gap sentences, every answer is typed; UI in French
 - **Determiners**: articles, possessives, demonstratives, lui / leur
 - **Relative pronouns**: qui, que, dont, où, lequel
 - **Question words**: qui, que, quoi, où, quand, comment, pourquoi, combien, quel
+- **Adverbs**: formation in -ment, adjective or adverb, très / beaucoup, position, comparison
 - **Translation**: whole sentences from German to French
 
 <p>

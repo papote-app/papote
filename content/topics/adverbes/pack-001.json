@@ -1,0 +1,977 @@
+{
+  "topic": "adverbes",
+  "exercises": [
+    {
+      "id": "adv-001",
+      "text": "Ferme la porte {0}, le bébé dort enfin.",
+      "gaps": [
+        {
+          "answers": [
+            "doucement"
+          ],
+          "rule": "adverbe-feminin",
+          "hint": "doux"
+        }
+      ],
+      "translation": "Mach die Tür leise zu, das Baby schläft endlich.",
+      "vocab": [
+        "la porte",
+        "doucement"
+      ]
+    },
+    {
+      "id": "adv-002",
+      "text": "Tu penses {0} que je vais croire à cette histoire ?",
+      "gaps": [
+        {
+          "answers": [
+            "sérieusement"
+          ],
+          "rule": "adverbe-feminin",
+          "hint": "sérieux"
+        }
+      ],
+      "translation": "Denkst du ernsthaft, dass ich diese Geschichte glaube?",
+      "vocab": [
+        "croire"
+      ]
+    },
+    {
+      "id": "adv-003",
+      "text": "{0}, les pompiers sont arrivés en moins de dix minutes.",
+      "gaps": [
+        {
+          "answers": [
+            "Heureusement"
+          ],
+          "rule": "adverbe-feminin",
+          "hint": "heureux"
+        }
+      ],
+      "translation": "Zum Glück war die Feuerwehr in weniger als zehn Minuten da.",
+      "vocab": [
+        "les pompiers",
+        "heureux",
+        "moins"
+      ]
+    },
+    {
+      "id": "adv-004",
+      "text": "{0}, ton canapé est moche, mais il est confortable.",
+      "gaps": [
+        {
+          "answers": [
+            "Franchement"
+          ],
+          "rule": "adverbe-feminin",
+          "hint": "franc"
+        }
+      ],
+      "translation": "Ehrlich gesagt ist dein Sofa hässlich, aber es ist bequem.",
+      "vocab": [
+        "le canapé",
+        "franchement"
+      ]
+    },
+    {
+      "id": "adv-005",
+      "text": "On entre {0} au musée le premier dimanche du mois.",
+      "gaps": [
+        {
+          "answers": [
+            "gratuitement"
+          ],
+          "rule": "adverbe-feminin",
+          "hint": "gratuit"
+        }
+      ],
+      "translation": "Am ersten Sonntag im Monat kommt man kostenlos ins Museum.",
+      "vocab": [
+        "le mois"
+      ]
+    },
+    {
+      "id": "adv-006",
+      "text": "Mon entretien d'embauche m'est {0} sorti de la tête !",
+      "gaps": [
+        {
+          "answers": [
+            "complètement"
+          ],
+          "rule": "adverbe-feminin",
+          "hint": "complet"
+        }
+      ],
+      "translation": "Ich habe mein Vorstellungsgespräch komplett vergessen!",
+      "vocab": [
+        "l'entretien d'embauche"
+      ]
+    },
+    {
+      "id": "adv-007",
+      "text": "Nous nous sommes perdus deux fois, mais nous avons {0} trouvé le hameau.",
+      "gaps": [
+        {
+          "answers": [
+            "finalement"
+          ],
+          "rule": "adverbe-feminin",
+          "hint": "final"
+        }
+      ],
+      "translation": "Wir haben uns zweimal verirrt, aber schließlich haben wir den Weiler gefunden.",
+      "vocab": [
+        "se perdre",
+        "le hameau"
+      ]
+    },
+    {
+      "id": "adv-008",
+      "text": "Le feu rouge dure {0} longtemps à ce carrefour.",
+      "gaps": [
+        {
+          "answers": [
+            "particulièrement"
+          ],
+          "rule": "adverbe-feminin",
+          "hint": "particulier"
+        }
+      ],
+      "translation": "An dieser Kreuzung ist die Ampel besonders lange rot.",
+      "vocab": [
+        "le feu rouge",
+        "durer"
+      ]
+    },
+    {
+      "id": "adv-009",
+      "text": "Je suis {0} désolée, j'ai oublié de rapporter ton livre.",
+      "gaps": [
+        {
+          "answers": [
+            "vraiment"
+          ],
+          "rule": "adverbe-voyelle",
+          "hint": "vrai"
+        }
+      ],
+      "translation": "Es tut mir wirklich leid, ich habe vergessen, dein Buch zurückzubringen.",
+      "vocab": [
+        "le livre"
+      ]
+    },
+    {
+      "id": "adv-010",
+      "text": "Le vendeur insistait, alors j'ai refusé {0} et je suis sorti.",
+      "gaps": [
+        {
+          "answers": [
+            "poliment"
+          ],
+          "rule": "adverbe-voyelle",
+          "hint": "poli"
+        }
+      ],
+      "translation": "Der Verkäufer ließ nicht locker, also habe ich höflich abgelehnt und bin gegangen.",
+      "vocab": [
+        "le vendeur",
+        "refuser",
+        "sortir"
+      ]
+    },
+    {
+      "id": "adv-011",
+      "text": "Je n'ai {0} rien entendu cette nuit, je dormais trop bien.",
+      "gaps": [
+        {
+          "answers": [
+            "absolument"
+          ],
+          "rule": "adverbe-voyelle",
+          "hint": "absolu"
+        }
+      ],
+      "translation": "Ich habe heute Nacht überhaupt nichts gehört, ich habe zu gut geschlafen.",
+      "vocab": [
+        "entendre"
+      ]
+    },
+    {
+      "id": "adv-012",
+      "text": "Nous vous remercions {0} de votre soutien.",
+      "gaps": [
+        {
+          "answers": [
+            "infiniment"
+          ],
+          "rule": "adverbe-voyelle",
+          "hint": "infini"
+        }
+      ],
+      "translation": "Wir danken Ihnen unendlich für Ihre Unterstützung.",
+      "vocab": [
+        "le soutien"
+      ]
+    },
+    {
+      "id": "adv-013",
+      "text": "Nous sommes venus ensemble, mais nous aimerions payer {0}.",
+      "gaps": [
+        {
+          "answers": [
+            "séparément"
+          ],
+          "rule": "adverbe-voyelle",
+          "hint": "séparé"
+        }
+      ],
+      "translation": "Wir sind zusammen gekommen, aber wir würden gern getrennt zahlen."
+    },
+    {
+      "id": "adv-014",
+      "text": "Quand la vieille dame est tombée dans l'escalier, plusieurs voisins l'ont {0} aidée.",
+      "gaps": [
+        {
+          "answers": [
+            "spontanément"
+          ],
+          "rule": "adverbe-voyelle",
+          "hint": "spontané"
+        }
+      ],
+      "translation": "Als die alte Dame auf der Treppe stürzte, halfen ihr mehrere Nachbarn spontan.",
+      "vocab": [
+        "tomber",
+        "l'escalier",
+        "le voisin"
+      ]
+    },
+    {
+      "id": "adv-015",
+      "text": "Elle a {0} décoré le grenier avec de vieilles photos.",
+      "gaps": [
+        {
+          "answers": [
+            "joliment"
+          ],
+          "rule": "adverbe-voyelle",
+          "hint": "joli"
+        }
+      ],
+      "translation": "Sie hat den Dachboden hübsch mit alten Fotos dekoriert.",
+      "vocab": [
+        "le grenier",
+        "joli"
+      ]
+    },
+    {
+      "id": "adv-016",
+      "text": "Un logement plus cher n'est pas {0} plus agréable.",
+      "gaps": [
+        {
+          "answers": [
+            "forcément"
+          ],
+          "rule": "adverbe-voyelle",
+          "hint": "forcé"
+        }
+      ],
+      "translation": "Eine teurere Wohnung ist nicht zwangsläufig angenehmer.",
+      "vocab": [
+        "le logement",
+        "agréable"
+      ]
+    },
+    {
+      "id": "adv-017",
+      "text": "{0}, je n'ai pas de chance : j'ai encore loupé mon bus !",
+      "gaps": [
+        {
+          "answers": [
+            "Décidément"
+          ],
+          "rule": "adverbe-voyelle",
+          "hint": "décidé"
+        }
+      ],
+      "translation": "Ich habe aber auch wirklich kein Glück: Ich habe schon wieder meinen Bus verpasst!",
+      "vocab": [
+        "louper qc.",
+        "encore"
+      ]
+    },
+    {
+      "id": "adv-018",
+      "text": "Tes blagues me manquent {0} depuis ton départ.",
+      "gaps": [
+        {
+          "answers": [
+            "énormément"
+          ],
+          "rule": "adverbe-ement",
+          "hint": "énorme"
+        }
+      ],
+      "translation": "Deine Witze fehlen mir unglaublich, seit du weg bist.",
+      "vocab": [
+        "la blague",
+        "manquer"
+      ]
+    },
+    {
+      "id": "adv-019",
+      "text": "Ce vieux poêle à bois est joli, mais il consomme {0}.",
+      "gaps": [
+        {
+          "answers": [
+            "énormément"
+          ],
+          "rule": "adverbe-ement",
+          "hint": "énorme"
+        }
+      ],
+      "translation": "Dieser alte Holzofen ist hübsch, aber er verbraucht enorm viel.",
+      "vocab": [
+        "le poêle à bois",
+        "joli"
+      ]
+    },
+    {
+      "id": "adv-020",
+      "text": "Tes remarques l'ont {0} blessée, tu devrais t'excuser.",
+      "gaps": [
+        {
+          "answers": [
+            "profondément"
+          ],
+          "rule": "adverbe-ement",
+          "hint": "profond"
+        }
+      ],
+      "translation": "Deine Bemerkungen haben sie tief verletzt, du solltest dich entschuldigen.",
+      "vocab": [
+        "la remarque",
+        "blesser"
+      ]
+    },
+    {
+      "id": "adv-021",
+      "text": "Allonge-toi sur le dos, ferme les yeux et respire {0}.",
+      "gaps": [
+        {
+          "answers": [
+            "profondément"
+          ],
+          "rule": "adverbe-ement",
+          "hint": "profond"
+        }
+      ],
+      "translation": "Leg dich auf den Rücken, schließ die Augen und atme tief ein und aus.",
+      "vocab": [
+        "le dos"
+      ]
+    },
+    {
+      "id": "adv-022",
+      "text": "Dis-moi {0} où tu as perdu tes gants.",
+      "gaps": [
+        {
+          "answers": [
+            "précisément"
+          ],
+          "rule": "adverbe-ement",
+          "hint": "précis"
+        }
+      ],
+      "translation": "Sag mir genau, wo du deine Handschuhe verloren hast.",
+      "vocab": [
+        "perdre",
+        "les gants"
+      ]
+    },
+    {
+      "id": "adv-023",
+      "text": "Sur le quai, un inconnu la regardait {0}.",
+      "gaps": [
+        {
+          "answers": [
+            "intensément"
+          ],
+          "rule": "adverbe-ement",
+          "hint": "intense"
+        }
+      ],
+      "translation": "Auf dem Bahnsteig sah ein Unbekannter sie eindringlich an.",
+      "vocab": [
+        "le quai",
+        "l'inconnu"
+      ]
+    },
+    {
+      "id": "adv-024",
+      "text": "Il fait {0} confiance à son comptable, et c'est une erreur.",
+      "gaps": [
+        {
+          "answers": [
+            "aveuglément"
+          ],
+          "rule": "adverbe-ement",
+          "hint": "aveugle"
+        }
+      ],
+      "translation": "Er vertraut seinem Buchhalter blind, und das ist ein Fehler.",
+      "vocab": [
+        "faire confiance"
+      ]
+    },
+    {
+      "id": "adv-025",
+      "text": "J'avais trois ans, je me souviens {0} de cette maison.",
+      "gaps": [
+        {
+          "answers": [
+            "confusément"
+          ],
+          "rule": "adverbe-ement",
+          "hint": "confus"
+        }
+      ],
+      "translation": "Ich war drei, ich erinnere mich nur verschwommen an dieses Haus.",
+      "vocab": [
+        "se souvenir"
+      ]
+    },
+    {
+      "id": "adv-026",
+      "text": "Après deux ans à Lisbonne, elle parle {0} portugais.",
+      "gaps": [
+        {
+          "answers": [
+            "couramment"
+          ],
+          "rule": "adverbe-amment-emment",
+          "hint": "courant"
+        }
+      ],
+      "translation": "Nach zwei Jahren in Lissabon spricht sie fließend Portugiesisch."
+    },
+    {
+      "id": "adv-027",
+      "text": "En hiver, ce train a {0} du retard.",
+      "gaps": [
+        {
+          "answers": [
+            "fréquemment"
+          ],
+          "rule": "adverbe-amment-emment",
+          "hint": "fréquent"
+        }
+      ],
+      "translation": "Im Winter hat dieser Zug häufig Verspätung.",
+      "vocab": [
+        "le retard"
+      ]
+    },
+    {
+      "id": "adv-028",
+      "text": "Le seul jour où je sors sans parapluie, il pleut, {0} !",
+      "gaps": [
+        {
+          "answers": [
+            "évidemment"
+          ],
+          "rule": "adverbe-amment-emment",
+          "hint": "évident"
+        }
+      ],
+      "translation": "An dem einzigen Tag, an dem ich ohne Schirm rausgehe, regnet es natürlich!",
+      "vocab": [
+        "sortir"
+      ]
+    },
+    {
+      "id": "adv-029",
+      "text": "Descends {0}, l'échelle est abîmée.",
+      "gaps": [
+        {
+          "answers": [
+            "prudemment"
+          ],
+          "rule": "adverbe-amment-emment",
+          "hint": "prudent"
+        }
+      ],
+      "translation": "Steig vorsichtig herunter, die Leiter ist beschädigt.",
+      "vocab": [
+        "descendre",
+        "l'échelle",
+        "abîmé",
+        "prudent"
+      ]
+    },
+    {
+      "id": "adv-030",
+      "text": "Les clients attendaient {0} leur tour devant la buvette.",
+      "gaps": [
+        {
+          "answers": [
+            "patiemment"
+          ],
+          "rule": "adverbe-amment-emment",
+          "hint": "patient"
+        }
+      ],
+      "translation": "Die Kunden warteten geduldig vor dem Getränkestand, bis sie an der Reihe waren.",
+      "vocab": [
+        "la buvette"
+      ]
+    },
+    {
+      "id": "adv-031",
+      "text": "Une amie m'a {0} parlé de cette brocante.",
+      "gaps": [
+        {
+          "answers": [
+            "récemment"
+          ],
+          "rule": "adverbe-amment-emment",
+          "hint": "récent"
+        }
+      ],
+      "translation": "Eine Freundin hat mir neulich von diesem Flohmarkt erzählt.",
+      "vocab": [
+        "la brocante"
+      ]
+    },
+    {
+      "id": "adv-032",
+      "text": "Au cinéma, mon voisin mangeait {0} ses chips.",
+      "gaps": [
+        {
+          "answers": [
+            "bruyamment"
+          ],
+          "rule": "adverbe-amment-emment",
+          "hint": "bruyant"
+        }
+      ],
+      "translation": "Im Kino aß mein Sitznachbar geräuschvoll seine Chips.",
+      "vocab": [
+        "le voisin",
+        "bruyant"
+      ]
+    },
+    {
+      "id": "adv-033",
+      "text": "Il fait {0} chaud pour un mois d'octobre.",
+      "gaps": [
+        {
+          "answers": [
+            "étonnamment"
+          ],
+          "rule": "adverbe-amment-emment",
+          "hint": "étonnant"
+        }
+      ],
+      "translation": "Für Oktober ist es erstaunlich warm.",
+      "vocab": [
+        "le mois"
+      ]
+    },
+    {
+      "id": "adv-034",
+      "text": "Pourquoi tu me réponds si {0} ? Je voulais juste te rassurer.",
+      "gaps": [
+        {
+          "answers": [
+            "méchamment"
+          ],
+          "rule": "adverbe-amment-emment",
+          "hint": "méchant"
+        }
+      ],
+      "translation": "Warum antwortest du mir so gemein? Ich wollte dich nur beruhigen.",
+      "vocab": [
+        "méchant",
+        "juste",
+        "rassurer"
+      ]
+    },
+    {
+      "id": "adv-035",
+      "text": "Tu n'as pas {0} dormi, va te reposer.",
+      "gaps": [
+        {
+          "answers": [
+            "suffisamment"
+          ],
+          "rule": "adverbe-amment-emment",
+          "hint": "suffisant"
+        }
+      ],
+      "translation": "Du hast nicht genug geschlafen, ruh dich aus.",
+      "vocab": [
+        "se reposer"
+      ]
+    },
+    {
+      "id": "adv-036",
+      "text": "Le frigo ferme {0}, il faut pousser la porte très fort.",
+      "gaps": [
+        {
+          "answers": [
+            "mal"
+          ],
+          "rule": "adverbe-irregulier",
+          "hint": "mauvais"
+        }
+      ],
+      "translation": "Der Kühlschrank schließt schlecht, man muss die Tür sehr fest zudrücken.",
+      "vocab": [
+        "le frigo",
+        "pousser",
+        "la porte"
+      ]
+    },
+    {
+      "id": "adv-037",
+      "text": "Ta sœur nage {0} : elle a déjà gagné deux médailles.",
+      "gaps": [
+        {
+          "answers": [
+            "bien"
+          ],
+          "rule": "adverbe-irregulier",
+          "hint": "bon"
+        }
+      ],
+      "translation": "Deine Schwester schwimmt gut: Sie hat schon zwei Medaillen gewonnen.",
+      "vocab": [
+        "nager",
+        "gagner",
+        "déjà"
+      ]
+    },
+    {
+      "id": "adv-038",
+      "text": "Ce chandail te va {0}, tu devrais le mettre plus souvent.",
+      "gaps": [
+        {
+          "answers": [
+            "bien"
+          ],
+          "rule": "adverbe-irregulier",
+          "hint": "bon"
+        }
+      ],
+      "translation": "Dieser Pullover steht dir gut, du solltest ihn öfter anziehen.",
+      "vocab": [
+        "le chandail",
+        "souvent"
+      ]
+    },
+    {
+      "id": "adv-039",
+      "text": "Viens {0}, le film commence !",
+      "gaps": [
+        {
+          "answers": [
+            "vite",
+            "rapidement"
+          ],
+          "rule": "adverbe-irregulier",
+          "hint": "rapide"
+        }
+      ],
+      "translation": "Komm schnell, der Film fängt an!"
+    },
+    {
+      "id": "adv-040",
+      "text": "Le temps passe {0} quand on papote entre amis.",
+      "gaps": [
+        {
+          "answers": [
+            "vite",
+            "rapidement"
+          ],
+          "rule": "adverbe-irregulier",
+          "hint": "rapide"
+        }
+      ],
+      "translation": "Die Zeit vergeht schnell, wenn man mit Freunden plaudert.",
+      "vocab": [
+        "papoter"
+      ]
+    },
+    {
+      "id": "adv-041",
+      "text": "Mon voisin arrose {0} mes plantes quand je suis en vacances.",
+      "gaps": [
+        {
+          "answers": [
+            "gentiment"
+          ],
+          "rule": "adverbe-irregulier",
+          "hint": "gentil"
+        }
+      ],
+      "translation": "Mein Nachbar gießt netterweise meine Pflanzen, wenn ich im Urlaub bin.",
+      "vocab": [
+        "le voisin",
+        "arroser",
+        "gentil"
+      ]
+    },
+    {
+      "id": "adv-042",
+      "text": "Une élève nous a {0} montré le chemin de la cantine.",
+      "gaps": [
+        {
+          "answers": [
+            "gentiment"
+          ],
+          "rule": "adverbe-irregulier",
+          "hint": "gentil"
+        }
+      ],
+      "translation": "Eine Schülerin hat uns freundlicherweise den Weg zur Kantine gezeigt.",
+      "vocab": [
+        "l'élève",
+        "montrer",
+        "le chemin",
+        "gentil"
+      ]
+    },
+    {
+      "id": "adv-043",
+      "text": "Le directeur a {0} évoqué la grève, puis il a changé de sujet.",
+      "gaps": [
+        {
+          "answers": [
+            "brièvement"
+          ],
+          "rule": "adverbe-irregulier",
+          "hint": "bref"
+        }
+      ],
+      "translation": "Der Direktor hat den Streik kurz erwähnt, dann hat er das Thema gewechselt.",
+      "vocab": [
+        "évoquer qc.",
+        "la grève"
+      ]
+    },
+    {
+      "id": "adv-044",
+      "text": "Présentez {0} votre projet, nous n'avons que cinq minutes.",
+      "gaps": [
+        {
+          "answers": [
+            "brièvement"
+          ],
+          "rule": "adverbe-irregulier",
+          "hint": "bref"
+        }
+      ],
+      "translation": "Stellen Sie Ihr Projekt kurz vor, wir haben nur fünf Minuten.",
+      "vocab": [
+        "présenter",
+        "ne ... que"
+      ]
+    },
+    {
+      "id": "adv-045",
+      "text": "Cet ordinateur est {0} : il démarre si {1} que j'ai le temps de faire un café.",
+      "gaps": [
+        {
+          "answers": [
+            "lent"
+          ],
+          "rule": "adjectif-ou-adverbe",
+          "hint": "lent"
+        },
+        {
+          "answers": [
+            "lentement"
+          ],
+          "rule": "adjectif-ou-adverbe",
+          "hint": "lent"
+        }
+      ],
+      "translation": "Dieser Computer ist langsam: Er startet so langsam, dass ich Zeit habe, Kaffee zu kochen.",
+      "vocab": [
+        "l'ordinateur"
+      ]
+    },
+    {
+      "id": "adv-046",
+      "text": "Les filles sont {0} ce soir, elles dessinent {1} dans la cuisine.",
+      "gaps": [
+        {
+          "answers": [
+            "calmes"
+          ],
+          "rule": "adjectif-ou-adverbe",
+          "hint": "calme"
+        },
+        {
+          "answers": [
+            "calmement"
+          ],
+          "rule": "adjectif-ou-adverbe",
+          "hint": "calme"
+        }
+      ],
+      "translation": "Die Mädchen sind heute Abend ruhig, sie zeichnen friedlich in der Küche.",
+      "vocab": [
+        "la fille",
+        "dessiner"
+      ]
+    },
+    {
+      "id": "adv-047",
+      "text": "Ton gâteau est {0}, tu cuisines vraiment {1} !",
+      "gaps": [
+        {
+          "answers": [
+            "bon"
+          ],
+          "rule": "adjectif-ou-adverbe",
+          "hint": "bon"
+        },
+        {
+          "answers": [
+            "bien"
+          ],
+          "rule": "adjectif-ou-adverbe",
+          "hint": "bon"
+        }
+      ],
+      "translation": "Dein Kuchen ist gut, du kochst wirklich gut!",
+      "vocab": [
+        "le gâteau"
+      ]
+    },
+    {
+      "id": "adv-048",
+      "text": "Elle a fait un {0} rêve et elle a {1} dormi.",
+      "gaps": [
+        {
+          "answers": [
+            "mauvais"
+          ],
+          "rule": "adjectif-ou-adverbe",
+          "hint": "mauvais"
+        },
+        {
+          "answers": [
+            "mal"
+          ],
+          "rule": "adjectif-ou-adverbe",
+          "hint": "mauvais"
+        }
+      ],
+      "translation": "Sie hatte einen schlechten Traum und hat schlecht geschlafen.",
+      "vocab": [
+        "le rêve"
+      ]
+    },
+    {
+      "id": "adv-049",
+      "text": "Les élèves sont {0} aujourd'hui, ils écoutent {1} le récit du témoin.",
+      "gaps": [
+        {
+          "answers": [
+            "attentifs"
+          ],
+          "rule": "adjectif-ou-adverbe",
+          "hint": "attentif"
+        },
+        {
+          "answers": [
+            "attentivement"
+          ],
+          "rule": "adjectif-ou-adverbe",
+          "hint": "attentif"
+        }
+      ],
+      "translation": "Die Schüler sind heute aufmerksam, sie hören dem Bericht des Zeugen aufmerksam zu.",
+      "vocab": [
+        "l'élève",
+        "le récit",
+        "le témoin"
+      ]
+    },
+    {
+      "id": "adv-050",
+      "text": "Depuis que j'ai un nouveau matelas, je dors {0} et je suis de {1} humeur.",
+      "gaps": [
+        {
+          "answers": [
+            "mieux"
+          ],
+          "rule": "adjectif-ou-adverbe",
+          "hint": "+ bon"
+        },
+        {
+          "answers": [
+            "meilleure"
+          ],
+          "rule": "adjectif-ou-adverbe",
+          "hint": "+ bon"
+        }
+      ],
+      "translation": "Seit ich eine neue Matratze habe, schlafe ich besser und habe bessere Laune.",
+      "vocab": [
+        "le matelas"
+      ]
+    },
+    {
+      "id": "adv-051",
+      "text": "Elle fait du sport {0} : une activité {1} est bonne pour le cœur.",
+      "gaps": [
+        {
+          "answers": [
+            "régulièrement"
+          ],
+          "rule": "adjectif-ou-adverbe",
+          "hint": "régulier"
+        },
+        {
+          "answers": [
+            "régulière"
+          ],
+          "rule": "adjectif-ou-adverbe",
+          "hint": "régulier"
+        }
+      ],
+      "translation": "Sie treibt regelmäßig Sport: Regelmäßige Bewegung ist gut für das Herz.",
+      "vocab": [
+        "le cœur"
+      ]
+    },
+    {
+      "id": "adv-052",
+      "text": "L'ambiance était {0} : tout le village nous a accueillis {1}.",
+      "gaps": [
+        {
+          "answers": [
+            "chaleureuse"
+          ],
+          "rule": "adjectif-ou-adverbe",
+          "hint": "chaleureux"
+        },
+        {
+          "answers": [
+            "chaleureusement"
+          ],
+          "rule": "adjectif-ou-adverbe",
+          "hint": "chaleureux"
+        }
+      ],
+      "translation": "Die Stimmung war herzlich: Das ganze Dorf hat uns herzlich empfangen.",
+      "vocab": [
+        "chaleureux"
+      ]
+    }
+  ]
+}

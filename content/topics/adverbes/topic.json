@@ -1,0 +1,139 @@
+{
+  "id": "adverbes",
+  "title": "Adverbes : bien, vite, vraiment, mieux",
+  "description": "Formation en -ment, adjectif ou adverbe, très ou beaucoup, place et comparaison",
+  "rules": [
+    {
+      "id": "adverbe-feminin",
+      "label": {
+        "fr": "adjectif au féminin + -ment",
+        "de": "weibliches Adjektiv + -ment"
+      },
+      "explanation": {
+        "fr": "On forme la plupart des adverbes avec le féminin de l'adjectif + -ment : léger → légère → légèrement, actif → active → activement, sec → sèche → sèchement. L'adverbe est invariable.\nÀ comparer : après une voyelle, on part du masculin : vrai → vraiment ; et -ant / -ent donnent -amment / -emment : brillant → brillamment.",
+        "de": "Die meisten Adverbien bildet man aus der weiblichen Form des Adjektivs + -ment: léger → légère → légèrement, actif → active → activement, sec → sèche → sèchement. Das Adverb ist unveränderlich.\nZum Vergleich: Nach einem Vokal nimmt man die männliche Form: vrai → vraiment; und aus -ant / -ent wird -amment / -emment: brillant → brillamment."
+      }
+    },
+    {
+      "id": "adverbe-voyelle",
+      "label": {
+        "fr": "adjectif en -ai, -é, -i, -u : masculin + -ment",
+        "de": "Adjektiv auf -ai, -é, -i, -u: männliche Form + -ment"
+      },
+      "explanation": {
+        "fr": "Quand l'adjectif masculin se termine par une voyelle prononcée (-ai, -é, -i, -u), on ajoute -ment directement au masculin, sans -e : vrai → vraiment, aisé → aisément, hardi → hardiment, résolu → résolument. Exceptions : gai → gaiement, fou → follement, nouveau → nouvellement, et un accent circonflexe dans quelques mots : assidu → assidûment.\nÀ comparer : après une consonne, on passe par le féminin : léger → légère → légèrement.",
+        "de": "Endet das männliche Adjektiv auf einen gesprochenen Vokal (-ai, -é, -i, -u), hängt man -ment direkt an die männliche Form, ohne -e: vrai → vraiment, aisé → aisément, hardi → hardiment, résolu → résolument. Ausnahmen: gai → gaiement, fou → follement, nouveau → nouvellement und ein Zirkumflex in einigen Wörtern: assidu → assidûment.\nZum Vergleich: Nach einem Konsonanten geht man über die weibliche Form: léger → légère → légèrement."
+      }
+    },
+    {
+      "id": "adverbe-ement",
+      "label": {
+        "fr": "adverbes en -ément : énormément",
+        "de": "Adverbien auf -ément: énormément"
+      },
+      "explanation": {
+        "fr": "Quelques adjectifs prennent -ément au lieu de -ement : énorme → énormément, profond → profondément, précis → précisément, intense → intensément, confus → confusément, aveugle → aveuglément. L'accent s'entend. Il n'y a pas de règle sûre, il faut les apprendre.\nÀ comparer : la forme normale n'a pas d'accent : large → largement, doux → doucement.",
+        "de": "Einige Adjektive bekommen -ément statt -ement: énorme → énormément, profond → profondément, précis → précisément, intense → intensément, confus → confusément, aveugle → aveuglément. Den Akzent hört man. Eine sichere Regel gibt es nicht, man muss sie lernen.\nZum Vergleich: Die normale Form hat keinen Akzent: large → largement, doux → doucement."
+      }
+    },
+    {
+      "id": "adverbe-amment-emment",
+      "label": {
+        "fr": "-ant → -amment, -ent → -emment",
+        "de": "-ant → -amment, -ent → -emment"
+      },
+      "explanation": {
+        "fr": "Les adjectifs en -ant donnent -amment (brillant → brillamment), les adjectifs en -ent donnent -emment (violent → violemment). Il y a toujours deux m, et les deux terminaisons se prononcent pareil : « amant ». C'est la lettre de l'adjectif qui décide : a ou e.\nÀ comparer : lent est une exception : lentement.",
+        "de": "Aus Adjektiven auf -ant wird -amment (brillant → brillamment), aus Adjektiven auf -ent wird -emment (violent → violemment). Immer mit zwei m, und beide Endungen klingen gleich: „amant“. Der Buchstabe im Adjektiv entscheidet: a oder e.\nZum Vergleich: lent ist eine Ausnahme: lentement."
+      }
+    },
+    {
+      "id": "adverbe-irregulier",
+      "label": {
+        "fr": "adverbes irréguliers : bien, mal, vite, gentiment, brièvement",
+        "de": "unregelmäßige Adverbien: bien, mal, vite, gentiment, brièvement"
+      },
+      "explanation": {
+        "fr": "À apprendre par cœur : bon → bien, mauvais → mal, rapide → vite (ou rapidement), gentil → gentiment, bref → brièvement. vite est seulement un adverbe : un train rapide, mais le train roule vite.\nÀ comparer : une bonne nageuse (adjectif avec un nom), mais elle nage bien (adverbe avec un verbe).",
+        "de": "Auswendig zu lernen: bon → bien, mauvais → mal, rapide → vite (oder rapidement), gentil → gentiment, bref → brièvement. vite ist nur Adverb: un train rapide, aber le train roule vite.\nZum Vergleich: une bonne nageuse (Adjektiv beim Nomen), aber elle nage bien (Adverb beim Verb)."
+      }
+    },
+    {
+      "id": "adjectif-ou-adverbe",
+      "label": {
+        "fr": "adjectif ou adverbe ?",
+        "de": "Adjektiv oder Adverb?"
+      },
+      "explanation": {
+        "fr": "L'adjectif décrit une personne ou une chose, avec un nom ou après être, et il s'accorde : une rue calme, elles sont calmes. L'adverbe dit comment on fait quelque chose, avec un verbe, et il ne change jamais : elles parlent calmement. L'allemand n'a souvent qu'une seule forme (« ruhig »).\nÀ comparer : bon / meilleur et mauvais sont des adjectifs, bien / mieux et mal des adverbes : un meilleur vin, mais on mange mieux ici.",
+        "de": "Das Adjektiv beschreibt eine Person oder Sache, bei einem Nomen oder nach être, und wird angeglichen: une rue calme, elles sont calmes. Das Adverb sagt, wie man etwas tut, steht beim Verb und ändert sich nie: elles parlent calmement. Im Deutschen ist es oft dieselbe Form („ruhig“).\nZum Vergleich: bon / meilleur und mauvais sind Adjektive, bien / mieux und mal Adverbien: un meilleur vin, aber on mange mieux ici."
+      }
+    },
+    {
+      "id": "adjectif-invariable",
+      "label": {
+        "fr": "coûter cher, parler fort, sentir bon : adjectif invariable",
+        "de": "coûter cher, parler fort, sentir bon: Adjektiv statt Adverb"
+      },
+      "explanation": {
+        "fr": "Dans certaines expressions, l'adjectif masculin joue le rôle de l'adverbe et reste invariable, sans -ment : coûter cher, parler fort / bas, sentir bon / mauvais, chanter faux / juste, travailler dur, voir clair, peser lourd, aller tout droit. Cette soupe sent bon.\nÀ comparer : avec être, l'adjectif s'accorde : cette montre est chère, mais elle coûte cher.",
+        "de": "In bestimmten Wendungen übernimmt das männliche Adjektiv die Rolle des Adverbs und bleibt unverändert, ohne -ment: coûter cher, parler fort / bas (laut / leise), sentir bon / mauvais (gut / schlecht riechen), chanter faux / juste, travailler dur, voir clair, peser lourd, aller tout droit. Cette soupe sent bon.\nZum Vergleich: Mit être wird das Adjektiv angeglichen: cette montre est chère, aber elle coûte cher."
+      }
+    },
+    {
+      "id": "tres-beaucoup",
+      "label": {
+        "fr": "très ou beaucoup ?",
+        "de": "très oder beaucoup?"
+      },
+      "explanation": {
+        "fr": "très se place devant un adjectif ou un adverbe : très content, très tôt. Aussi dans avoir très faim, très soif, très peur, très mal. beaucoup accompagne un verbe : il voyage beaucoup, il a beaucoup voyagé. Devant trop, plus, moins et mieux, c'est aussi beaucoup : beaucoup trop, beaucoup mieux. On ne dit jamais « très beaucoup ».\nÀ comparer : il est très gourmand (adjectif), mais il mange beaucoup (verbe).",
+        "de": "très steht vor einem Adjektiv oder Adverb: très content, très tôt. Auch in avoir très faim, très soif, très peur, très mal. beaucoup steht beim Verb: il voyage beaucoup, il a beaucoup voyagé. Auch vor trop, plus, moins und mieux steht beaucoup: beaucoup trop (viel zu), beaucoup mieux (viel besser). « très beaucoup » gibt es nicht.\nZum Vergleich: il est très gourmand (Adjektiv), aber il mange beaucoup (Verb, im Deutschen „viel“ oder „sehr“)."
+      }
+    },
+    {
+      "id": "place-adverbe",
+      "label": {
+        "fr": "place de l'adverbe : j'ai bien dormi",
+        "de": "Stellung des Adverbs: j'ai bien dormi"
+      },
+      "explanation": {
+        "fr": "À un temps simple, l'adverbe suit le verbe : il cuisine bien. À un temps composé, les adverbes courts comme bien, mal, déjà, trop, beaucoup se placent entre l'auxiliaire et le participe : elle a bien joué. Avec un infinitif, bien et mal se placent en général devant : tu vas bien rire. Les adverbes de lieu et tôt, tard suivent le participe : on a dormi dehors, il est parti tôt. Beaucoup d'adverbes en -ment vont aux deux places : il a parlé lentement, il a lentement ouvert la porte.\nÀ comparer : elle a bien joué (manière), mais elle a joué ici (lieu).",
+        "de": "In einfachen Zeiten steht das Adverb hinter dem Verb: il cuisine bien. In zusammengesetzten Zeiten stehen kurze Adverbien wie bien, mal, déjà, trop, beaucoup zwischen Hilfsverb und Partizip: elle a bien joué. Beim Infinitiv stehen bien und mal in der Regel davor: tu vas bien rire. Ortsadverbien sowie tôt und tard stehen nach dem Partizip: on a dormi dehors, il est parti tôt. Viele Adverbien auf -ment können an beiden Stellen stehen: il a parlé lentement, il a lentement ouvert la porte.\nZum Vergleich: elle a bien joué (Art und Weise), aber elle a joué ici (Ort)."
+      }
+    },
+    {
+      "id": "comparaison-adverbe",
+      "label": {
+        "fr": "plus / moins / aussi … que, le plus, le moins",
+        "de": "plus / moins / aussi … que, le plus, le moins: Steigerung"
+      },
+      "explanation": {
+        "fr": "Pour comparer : plus (+), moins (−) ou aussi (=) + adverbe + que : il se lève plus tôt que moi. Pour le superlatif : le plus (++) ou le moins (−−) + adverbe : c'est elle qui se lève le plus tôt. Devant un adverbe, le ne change jamais.\nÀ comparer : avec un adjectif, l'article s'accorde : elle est la plus rapide, mais elle répond le plus vite.",
+        "de": "Zum Vergleichen: plus (+), moins (−) oder aussi (=) + Adverb + que: il se lève plus tôt que moi. Für den Superlativ („am frühesten“): le plus (++) oder le moins (−−) + Adverb: c'est elle qui se lève le plus tôt. Vor einem Adverb bleibt le immer gleich.\nZum Vergleich: Beim Adjektiv wird der Artikel angeglichen: elle est la plus rapide, aber elle répond le plus vite."
+      }
+    },
+    {
+      "id": "mieux-plus",
+      "label": {
+        "fr": "mieux, plus mal, plus : comparaisons irrégulières",
+        "de": "mieux, plus mal, plus: unregelmäßige Steigerung"
+      },
+      "explanation": {
+        "fr": "bien (+) → mieux (++) → le mieux ; beaucoup (+) → plus (++) → le plus : elle sort plus que moi. « plus bien » et « plus beaucoup » n'existent pas. Pour mal, on dit aujourd'hui plus mal, le plus mal. L'ancienne forme pis survit surtout dans tant pis et de mal en pis. Les autres degrés sont réguliers : aussi bien, moins bien ; mais beaucoup → autant (=), moins (−).\nÀ comparer : mieux est un adverbe (il joue mieux), meilleur un adjectif (un meilleur joueur).",
+        "de": "bien (+) → mieux (++) → le mieux; beaucoup (+) → plus (++) → le plus: elle sort plus que moi. « plus bien » und « plus beaucoup » gibt es nicht. Bei mal sagt man heute plus mal, le plus mal. Die alte Form pis lebt vor allem in tant pis (Pech gehabt) und de mal en pis (immer schlimmer) weiter. Die übrigen Stufen sind regelmäßig: aussi bien, moins bien; aber beaucoup → autant (=), moins (−).\nZum Vergleich: mieux ist Adverb (il joue mieux), meilleur ist Adjektiv (un meilleur joueur)."
+      }
+    },
+    {
+      "id": "d-une-facon",
+      "label": {
+        "fr": "d'une façon / d'une manière + adjectif",
+        "de": "d'une façon / d'une manière + Adjektiv"
+      },
+      "explanation": {
+        "fr": "Certains adjectifs n'ont pas d'adverbe courant en -ment : rassurant, amusant, original… On dit alors d'une façon ou d'une manière + adjectif au féminin : elle parle d'une façon rassurante. Sans article, c'est aussi correct : de façon rassurante, de manière rassurante.\nÀ comparer : quand l'adverbe est courant, il suffit : il répond poliment.",
+        "de": "Manche Adjektive haben kein gebräuchliches Adverb auf -ment: rassurant, amusant, original … Dann sagt man d'une façon oder d'une manière + weibliches Adjektiv: elle parle d'une façon rassurante. Ohne Artikel ist es auch richtig: de façon rassurante, de manière rassurante.\nZum Vergleich: Gibt es ein gebräuchliches Adverb, genügt es: il répond poliment."
+      }
+    }
+  ]
+}
