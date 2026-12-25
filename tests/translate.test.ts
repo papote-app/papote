@@ -46,6 +46,12 @@ describe('translation content', () => {
     for (const r of Object.values(t.rules ?? {})) expect(ruleKeys).toContain(r)
     for (const v of t.verbs.flat()) for (const r of rulesFor(v.lemma, v.tense)) expect(ruleKeys).toContain(`conjugation:${r}`)
   })
+
+  it('books the conditionnel of -er verbs like their futur', () => {
+    expect(rulesFor('acheter', 'conditionnel-present')).toEqual(['conditionnel-orth'])
+    expect(rulesFor('parler', 'conditionnel-present')).toEqual(['conditionnel-reg'])
+    expect(rulesFor('venir', 'conditionnel-present')).toEqual(['conditionnel-irr'])
+  })
 })
 
 describe('partial points', () => {
