@@ -43,12 +43,15 @@ export interface TranslationSession {
   percents: number[]
   value: string
   checked: boolean
+  /** typed answer of the sentence before the current one */
+  previous?: string
 }
 
 function isTranslationSession(s: unknown): s is TranslationSession {
   if (!isObject(s) || typeof s.value !== 'string' || typeof s.checked !== 'boolean') return false
   if (!Array.isArray(s.ids) || !s.ids.every((id) => typeof id === 'string')) return false
   if (!Array.isArray(s.percents) || !s.percents.every(isCount)) return false
+  if (s.previous !== undefined && (typeof s.previous !== 'string' || s.percents.length <= (s.checked ? 1 : 0))) return false
   return s.checked ? s.percents.length > 0 && s.percents.length <= s.ids.length : s.percents.length < s.ids.length
 }
 

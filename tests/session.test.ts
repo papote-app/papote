@@ -138,6 +138,23 @@ describe('translation session', () => {
     expect(hasTranslationSession()).toBe(false)
   })
 
+  it('keeps the previous answer and offers to look at it again', async () => {
+    saveTranslationSession(packet)
+    expect(await renderTranslate()).not.toContain('Précédent')
+    for (const state of [
+      { ...packet, previous: '' },
+      { ...packet, percents: [80, 0], checked: true, previous: "j'ai oublié" },
+    ]) {
+      saveTranslationSession(state)
+      const before = JSON.stringify(progress)
+      const html = await renderTranslate()
+      expect(html).toContain('Précédent')
+      expect(html).toContain('2 / 2')
+      expect(loadTranslationSession()).toEqual(state)
+      expect(JSON.stringify(progress)).toBe(before)
+    }
+  })
+
   it('takes the size from the settings, a running packet keeps its own', async () => {
     progress.settings.translationSize = 5
     expect(await renderTranslate()).toContain('1 / 5')
@@ -155,7 +172,8 @@ describe('translation session', () => {
   })
 
   it('ignores states that cannot exist', () => {
-    for (const patch of [{ percents: [1, 2] }, { percents: [], checked: true }, { ids: [1] }, { value: 1 }]) {
+    for (const patch of [{ percents: [1, 2] }, { percents: [], checked: true }, { ids: [1] }, { value: 1 },
+      { previous: 1 }, { previous: 'x', percents: [] }, { previous: 'x', checked: true }]) {
       data.set('papote:translation', JSON.stringify({ ...packet, ...patch }))
       expect(hasTranslationSession(), JSON.stringify(patch)).toBe(false)
     }
