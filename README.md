@@ -9,7 +9,7 @@ Exercises so far (fill-in-the-gap sentences, every answer is typed; UI in French
 
 - **Conjugation**: présent, passé composé, imparfait, futur proche, futur simple, conditionnel présent
 - **Prepositions**: à, en, au, dans, sur, chez
-- **Determiners**: articles, possessives, demonstratives, lui / leur
+- **Determiners**: articles (including where French has none), possessives, demonstratives, lui / leur; each area can be switched on and off
 - **Relative pronouns**: qui, que, dont, où, lequel
 - **Question words**: qui, que, quoi, où, quand, comment, pourquoi, combien, quel
 - **Adverbs**: formation in -ment, adjective or adverb, très / beaucoup, position, comparison
