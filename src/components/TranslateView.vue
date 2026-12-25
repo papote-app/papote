@@ -1,8 +1,6 @@
 <script setup lang="ts">
 import { computed, nextTick, onMounted, ref, watch } from 'vue'
-import {
-  clearTranslationSession, loadTranslationSession, saveTranslationSession, TRANSLATIONS_PER_PACKET,
-} from '../lib/session'
+import { clearTranslationSession, loadTranslationSession, saveTranslationSession } from '../lib/session'
 import { isAndroid, vNoSuggestions } from '../lib/keyboard'
 import { progress, recordTranslation } from '../lib/store'
 import { evaluate, otherSolutions, pickTranslations, translations, type UnitResult } from '../lib/translate'
@@ -16,14 +14,24 @@ const ids = ref<string[]>([])
 const percents = ref<number[]>([])
 const value = ref('')
 const checked = ref(false)
+const previous = ref<string>()
+const reviewing = ref(false)
 const finished = ref(false)
 const input = ref<HTMLInputElement | HTMLTextAreaElement>()
 const overflows = ref(false)
 const nextBtn = ref<HTMLButtonElement>()
 
 const position = computed(() => percents.value.length - (checked.value ? 1 : 0))
-const current = computed(() => byId.get(ids.value[position.value]))
-const result = computed(() => (checked.value && current.value ? evaluate(value.value, current.value) : null))
+const index = computed(() => position.value - (reviewing.value ? 1 : 0))
+const current = computed(() => byId.get(ids.value[index.value]))
+const typed = computed({
+  get: () => (reviewing.value ? previous.value! : value.value),
+  set: (v) => {
+    if (!reviewing.value) value.value = v
+  },
+})
+const answered = computed(() => checked.value || reviewing.value)
+const result = computed(() => (answered.value && current.value ? evaluate(typed.value, current.value) : null))
 const others = computed(() => (result.value && current.value ? otherSolutions(current.value, result.value.solution) : []))
 const problems = computed(() => result.value?.units.filter((u) => u.earned < u.max) ?? [])
 const average = computed(() => Math.round(percents.value.reduce((a, b) => a + b, 0) / (percents.value.length || 1)))
@@ -32,7 +40,9 @@ const level = (u: UnitResult) => (u.earned === u.max ? 'ok' : u.earned > 0 ? 'ha
 const points = (n: number) => n.toLocaleString('fr-FR')
 
 function save() {
-  saveTranslationSession({ ids: ids.value, percents: percents.value, value: value.value, checked: checked.value })
+  saveTranslationSession({
+    ids: ids.value, percents: percents.value, value: value.value, checked: checked.value, previous: previous.value,
+  })
 }
 
 function focusInput() {
@@ -40,17 +50,18 @@ function focusInput() {
 }
 
 function start() {
-  ids.value = pickTranslations(progress.exercises, TRANSLATIONS_PER_PACKET)
+  ids.value = pickTranslations(progress.exercises, progress.settings.translationSize)
   percents.value = []
   value.value = ''
   checked.value = false
+  previous.value = undefined
   finished.value = false
   save()
   focusInput()
 }
 
 function check() {
-  if (checked.value || !current.value) return
+  if (answered.value || !current.value) return
   const evaluation = evaluate(value.value, current.value)
   recordTranslation(current.value.id, evaluation.rules)
   percents.value.push(evaluation.percent)
@@ -60,15 +71,35 @@ function check() {
 }
 
 function next() {
+  previous.value = value.value
+  value.value = ''
+  checked.value = false
   if (percents.value.length >= ids.value.length) {
     finished.value = true
     clearTranslationSession()
     return
   }
-  value.value = ''
-  checked.value = false
   save()
   focusInput()
+}
+
+function review() {
+  reviewing.value = true
+  nextTick(() => {
+    nextBtn.value?.focus({ preventScroll: true })
+    window.scrollTo(0, 0)
+  })
+}
+
+function resume() {
+  reviewing.value = false
+  nextTick(() => (nextBtn.value ?? input.value)?.focus())
+}
+
+function submit() {
+  if (reviewing.value) resume()
+  else if (checked.value) next()
+  else check()
 }
 
 function insert(char: string) {
@@ -88,6 +119,7 @@ if (saved && saved.ids.every((id) => byId.has(id))) {
   percents.value = saved.percents
   value.value = saved.value
   checked.value = saved.checked
+  previous.value = saved.previous
 } else start()
 
 watch(value, () => {
@@ -98,7 +130,7 @@ function measure() {
   const el = input.value
   overflows.value = isAndroid && !!el && el.scrollWidth > el.clientWidth
 }
-watch([value, input], measure, { flush: 'post' })
+watch([typed, input], measure, { flush: 'post' })
 onMounted(() => (checked.value ? nextBtn.value?.focus() : input.value?.focus()))
 </script>
 
@@ -106,19 +138,20 @@ onMounted(() => (checked.value ? nextBtn.value?.focus() : input.value?.focus()))
   <section class="practice">
     <div class="session-bar">
       <button class="ghost" @click="emit('exit')">← Thèmes</button>
-      <span class="muted">{{ Math.min(position + 1, ids.length) }} / {{ ids.length }}</span>
+      <span class="muted">{{ Math.min(index + 1, ids.length) }} / {{ ids.length }}</span>
     </div>
     <div class="session-progress" aria-hidden="true">
       <div :style="{ width: `${(percents.length / ids.length) * 100}%` }" />
     </div>
 
-    <article v-if="finished" class="card summary">
+    <article v-if="finished && !reviewing" class="card summary">
       <h2>Traductions terminées&nbsp;!</h2>
       <p class="score">{{ average }}&nbsp;% en moyenne</p>
       <StreakCard compact />
       <div class="actions">
+        <button type="button" class="ghost back" @click="review">← Précédent</button>
         <button type="button" class="ghost" @click="emit('exit')">Thèmes</button>
-        <button type="button" class="primary" @click="start">Encore {{ TRANSLATIONS_PER_PACKET }} phrases</button>
+        <button type="button" class="primary" @click="start">Encore {{ progress.settings.translationSize }} phrases</button>
       </div>
     </article>
 
@@ -127,7 +160,7 @@ onMounted(() => (checked.value ? nextBtn.value?.focus() : input.value?.focus()))
       <input
         v-if="isAndroid"
         ref="input"
-        v-model="value"
+        v-model="typed"
         v-no-suggestions
         type="text"
         class="translate-input"
@@ -139,13 +172,13 @@ onMounted(() => (checked.value ? nextBtn.value?.focus() : input.value?.focus()))
         autocapitalize="off"
         spellcheck="false"
         enterkeyhint="done"
-        :readonly="checked"
-        @keydown.enter.prevent="checked ? next() : check()"
+        :readonly="answered"
+        @keydown.enter.prevent="submit"
       />
       <textarea
         v-else
         ref="input"
-        v-model="value"
+        v-model="typed"
         class="translate-input"
         rows="3"
         lang="fr"
@@ -156,11 +189,11 @@ onMounted(() => (checked.value ? nextBtn.value?.focus() : input.value?.focus()))
         autocapitalize="off"
         spellcheck="false"
         enterkeyhint="done"
-        :readonly="checked"
-        @keydown.enter.prevent="checked ? next() : check()"
+        :readonly="answered"
+        @keydown.enter.prevent="submit"
       />
-      <p v-if="overflows" class="typed-preview" aria-hidden="true">{{ value }}</p>
-      <AccentBar v-if="!checked" @insert="insert" />
+      <p v-if="overflows" class="typed-preview" aria-hidden="true">{{ typed }}</p>
+      <AccentBar v-if="!answered" @insert="insert" />
 
       <div v-if="result" class="feedback">
         <p class="percent" :class="{ ok: result.percent === 100 }">
@@ -191,7 +224,9 @@ onMounted(() => (checked.value ? nextBtn.value?.focus() : input.value?.focus()))
       </div>
 
       <div class="actions">
-        <button v-if="!checked" type="button" class="primary" @click="check">Vérifier</button>
+        <button v-if="previous !== undefined && !reviewing" type="button" class="ghost back" @click="review">← Précédent</button>
+        <button v-if="reviewing" ref="nextBtn" type="button" class="primary" @click="resume">Revenir</button>
+        <button v-else-if="!checked" type="button" class="primary" @click="check">Vérifier</button>
         <button v-else ref="nextBtn" type="button" class="primary" @click="next">Suivant ↵</button>
       </div>
     </article>

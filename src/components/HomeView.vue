@@ -6,13 +6,14 @@ import { progress } from '../lib/store'
 import { buildPool, matchesFilters, ruleKey, selectedOptions } from '../lib/scheduler'
 import { MAX_BOX } from '../lib/srs'
 import { translations } from '../lib/translate'
-import { loadSession, loadTranslationSession, TRANSLATIONS_PER_PACKET } from '../lib/session'
+import { loadSession, loadTranslationSession } from '../lib/session'
 import StreakCard from './StreakCard.vue'
 
 const emit = defineEmits<{ start: []; translate: []; resume: []; resumeTranslation: [] }>()
 const sizes = [10, 20, 30, 50]
 const packet = loadSession()
 const translation = loadTranslationSession()
+const translationSizes = [5, 10, 20]
 
 function toggleTopic(id: string) {
   const i = progress.selectedTopics.indexOf(id)
@@ -115,7 +116,23 @@ const poolSize = computed(() => buildPool(topics, exercisesByTopic, progress).le
       <span class="muted small">
         De l'allemand au français · {{ translations.length }} phrases · des points même si tout n'est pas juste
       </span>
-      <button class="ghost" @click="emit('translate')">Traduire {{ TRANSLATIONS_PER_PACKET }} phrases</button>
+      <div class="filter">
+        <span class="filter-label">Phrases par paquet</span>
+        <div class="chips">
+          <button
+            v-for="n in translationSizes"
+            :key="n"
+            type="button"
+            class="chip"
+            :class="{ on: progress.settings.translationSize === n }"
+            :aria-pressed="progress.settings.translationSize === n"
+            @click="progress.settings.translationSize = n"
+          >
+            {{ n }}
+          </button>
+        </div>
+      </div>
+      <button class="ghost" @click="emit('translate')">Traduire {{ progress.settings.translationSize }} phrases</button>
     </div>
   </section>
 </template>

@@ -96,6 +96,7 @@ export type SyncedProgress = Pick<Progress, 'version' | 'resetAt' | 'rules' | 'e
 export interface Settings {
   explanationLang: Lang
   sessionSize: number
+  translationSize: number
   filters: Record<string, Record<string, string[]>>
   seenTopics: string[]
   showAccents: boolean
