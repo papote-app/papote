@@ -38,11 +38,19 @@ function countAnswer(id: string, now: number): void {
   progress.exercises[id] = { seen: st.seen + 1, lastSeen: now }
 }
 
-export function recordAnswer(ex: LoadedExercise, checks: GapCheck[], revealed = false, now = Date.now()): void {
+/** In a drill the rule is fresh in mind, so right answers leave the drilled rule untouched; mistakes still count. */
+export function recordAnswer(
+  ex: LoadedExercise,
+  checks: GapCheck[],
+  revealed = false,
+  now = Date.now(),
+  drilledRule?: string,
+): void {
   ex.gaps.forEach((gap, i) => {
     const { result, trap } = checks[i]
     const rules = new Set([result === 'trap' && trap ? trap.rule : gap.rule])
     if (result === 'correct' && !(revealed && hasTenseChoice(ex, i))) gap.traps?.forEach((t) => rules.add(t.rule))
+    if (result === 'correct' && drilledRule) rules.delete(drilledRule)
     for (const rule of rules) {
       const key = ruleKey(ex.topic, rule)
       progress.rules[key] = applyResult(progress.rules[key], result, ex.id, now)
