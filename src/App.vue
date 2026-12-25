@@ -40,7 +40,7 @@ startSync()
       <button :class="{ active: view === 'home' }" @click="leaveTo('home')">Thèmes</button>
       <button :class="{ active: view === 'progress' }" @click="leaveTo('progress')">Progrès</button>
     </nav>
-    <StreakBadge v-if="user.name && !access.needed" />
+    <StreakBadge v-if="user.name && !access.needed" @click="leaveTo('home')" />
     <UserAvatar v-if="user.name && !access.needed" :name="user.name" @click="leaveTo('progress')" />
   </header>
   <main>

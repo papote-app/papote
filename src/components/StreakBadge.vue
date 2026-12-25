@@ -15,9 +15,9 @@ onUnmounted(() => stop?.())
 </script>
 
 <template>
-  <span class="streak-badge" role="img" :aria-label="label" :title="label">
+  <button type="button" class="streak-badge" :aria-label="label" :title="label">
     <span class="flame" :class="{ off: !streak.todayDone }">🔥</span>
     <strong>{{ streak.count }}</strong>
     <span class="today-count">{{ streak.todayDone ? `✓ ${streak.todayCount}` : `${streak.todayCount}/${DAILY_GOAL}` }}</span>
-  </span>
+  </button>
 </template>
