@@ -106,3 +106,11 @@ Rules for writing exercises:
 - No traps in `determinants` and `pronoms-relatifs`: the trap message talks about tenses.
 - `determinants`: possessive and demonstrative gaps carry an uninflected German cue as `hint` (`sein`, `ihr`, `unser`, `dieser`). `des` before adjective + plural noun counts as wrong (rule `de-adjectif-pluriel`).
 - `pronoms-relatifs`: `à` and `de` belong in the gap (`à laquelle`, `duquel`), other prepositions stay in the text. List all valid forms, most natural first: persons `à qui` / `auquel`, places `où` / `dans lequel`, `dont` / `duquel` after verbs. Avoid `ce qui`/`ce que` with verbs that also allow `ce qu'il` (rester, se passer, plaire).
+
+## Question words conventions
+
+- No traps in `mots-interrogatifs` either. No `lequel` questions, they belong to `pronoms-relatifs`.
+- The question alone rarely forces one word, so the text contains the answer after a dash (`{0} as-tu arrêté de fumer ? — Il y a deux ans.`) or offers a choice. Never use a day, date, year, town or country as that answer: `quel jour`, `en quelle année`, `dans quelle ville` would be right too. For a clock time list `à quelle heure` next to `quand`.
+- Subject + verb after the gap (`{0} tu ris ?`) also allows `pourquoi est-ce que`: list both, or put `est-ce que` or an inversion into the text. Subject `qui` also allows `qui est-ce qui`. `que` / `qu'est-ce que` / `quoi` follows from the word order.
+- `qu'est-ce qui` with se passer, arriver, rester, manquer also allows `qu'est-ce qu'il`. The answer must be a thing, otherwise `qui` fits.
+- For `quel`, the text must show gender and number: a plural noun without audible or visible marking (`pays`, `prix`) leaves singular and plural open. Plural nouns need an answer that excludes `combien de`.
