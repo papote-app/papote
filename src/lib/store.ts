@@ -1,9 +1,9 @@
 import { reactive, ref, watch } from 'vue'
 import type { GapCheck, LoadedExercise, Localized, Progress, SyncedProgress } from '../types'
 import { emptyProgress, getDeviceId, loadProgress, saveProgress } from './storage'
-import { applyResult } from './srs'
-import { ruleKey } from './scheduler'
-import { hasTenseChoice } from './content'
+import { applyResult, newRuleState } from './srs'
+import { exerciseRules, ruleKey } from './scheduler'
+import { findExercise, hasTenseChoice } from './content'
 import { frenchSpacing } from './typography'
 import { dayKey } from './streak'
 import { clearSession } from './session'
@@ -46,6 +46,7 @@ export function recordAnswer(
   now = Date.now(),
   drilledRule?: string,
 ): void {
+  let retry = false
   ex.gaps.forEach((gap, i) => {
     const { result, trap } = checks[i]
     const rules = new Set([result === 'trap' && trap ? trap.rule : gap.rule])
@@ -54,8 +55,11 @@ export function recordAnswer(
     for (const rule of rules) {
       const key = ruleKey(ex.topic, rule)
       progress.rules[key] = applyResult(progress.rules[key], result, ex.id, now)
+      if (result !== 'correct' && progress.rules[key].box === 0) retry = true
     }
   })
+  progress.retry = progress.retry.filter((id) => id !== ex.id)
+  if (retry) progress.retry.push(ex.id)
   countAnswer(ex.id, now)
   progress.recent.push(ex.id)
   if (progress.recent.length > RECENT_KEEP) progress.recent.splice(0, progress.recent.length - RECENT_KEEP)
@@ -85,7 +89,21 @@ export function clearSynced(): void {
   const empty = emptyProgress()
   applySynced(empty)
   progress.recent = []
+  progress.retry = []
   clearSession()
+}
+
+export const isStarted = (key: string) => !!progress.rules[key] && progress.rules[key].correct + progress.rules[key].wrong > 0
+
+/** Keeps the rules as new ones with a fresh timestamp: deleted ones would come back with the next sync. */
+export function resetRules(keys: string[], now = Date.now()): void {
+  for (const key of keys) if (isStarted(key)) progress.rules[key] = { ...newRuleState(), updated: now }
+  const reset = new Set(keys)
+  progress.retry = progress.retry.filter((id) => {
+    const ex = findExercise(id)
+    return ex && !exerciseRules(ex).some((r) => reset.has(ruleKey(ex.topic, r)))
+  })
+  revision.value++
 }
 
 export function replaceProgress(p: Progress): void {
@@ -99,6 +117,7 @@ export function resetProgress(now = Date.now()): void {
   progress.rules = {}
   progress.exercises = {}
   progress.recent = []
+  progress.retry = []
   clearSession()
   revision.value++
 }

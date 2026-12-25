@@ -4,6 +4,9 @@ import { rulePriority } from './srs'
 
 export const RECENT_LIMIT = 25
 export const DRILL_SIZE = 5
+/** A missed exercise comes back after this many others, then with this chance per pick, so new ones still get a turn. */
+export const RETRY_GAP = 4
+export const RETRY_CHANCE = 0.5
 /** Whole sentences are selected like a topic, but have no rules or filters of their own. */
 export const TRANSLATION_TOPIC = 'traduction'
 
@@ -65,6 +68,15 @@ export function isTranslationTurn(scope: Scope, poolSize: number, random: () => 
   return poolSize === 0 || random() * scope.selectedTopics.length < 1
 }
 
+/** Missed exercises that may come back, longest waiting first, as long as one of their rules is still unlearned. */
+function missedExercises(pool: LoadedExercise[], progress: Progress): LoadedExercise[] {
+  const justSeen = progress.recent.slice(-RETRY_GAP)
+  return progress.retry
+    .filter((id) => !justSeen.includes(id))
+    .flatMap((id) => pool.find((ex) => ex.id === id) ?? [])
+    .filter((ex) => exerciseRules(ex).some((r) => !progress.rules[ruleKey(ex.topic, r)]?.box))
+}
+
 export function pickExercise(
   pool: LoadedExercise[],
   progress: Progress,
@@ -72,6 +84,8 @@ export function pickExercise(
   random: () => number = Math.random,
 ): LoadedExercise | undefined {
   if (pool.length === 0) return undefined
+  const missed = missedExercises(pool, progress)
+  if (missed.length > 0 && random() < RETRY_CHANCE) return missed[0]
   const ids = new Set(pool.map((ex) => ex.id))
   const window = Math.min(RECENT_LIMIT, Math.floor(pool.length / 2))
   const recentInPool = progress.recent.filter((id) => ids.has(id))

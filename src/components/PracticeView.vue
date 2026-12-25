@@ -1,7 +1,7 @@
 <script setup lang="ts">
 import { computed, nextTick, ref } from 'vue'
 import type { GapCheck, LoadedExercise } from '../types'
-import { exercisesByTopic, findRule, topics } from '../lib/content'
+import { exercisesByTopic, findExercise, findRule, topics } from '../lib/content'
 import {
   buildPool, copyScope, DRILL_SIZE, drillCandidates, drillRules, isTranslationTurn, pickDrill, pickExercise, ruleKey, type Scope,
 } from '../lib/scheduler'
@@ -39,9 +39,9 @@ const reviewing = ref(false)
 const queue = ref<DrillItem[]>([])
 const drill = ref<string>()
 
-function findExercise(id: string, gaps?: number) {
-  const ex = Object.values(exercisesByTopic).flat().find((e) => e.id === id)
-  return gaps === undefined || ex?.gaps.length === gaps ? ex : undefined
+function findFitting(id: string, gaps: number) {
+  const ex = findExercise(id)
+  return ex?.gaps.length === gaps ? ex : undefined
 }
 
 function save() {
@@ -95,7 +95,7 @@ function resume() {
   queue.value = s.queue ?? []
   only.value = s.only
   percents.value = s.percents ?? []
-  const ex = findExercise(s.exercise, s.values.length)
+  const ex = findFitting(s.exercise, s.values.length)
   const translation = findTranslation(s.exercise)
   if (ex || translation) {
     current.value = ex
@@ -189,7 +189,7 @@ function startDrill(rule: string) {
   next()
 }
 
-const reviewed = computed(() => previous.value && findExercise(previous.value.exercise, previous.value.values.length))
+const reviewed = computed(() => previous.value && findFitting(previous.value.exercise, previous.value.values.length))
 const reviewedSentence = computed(() => previous.value && findTranslation(previous.value.exercise))
 const reviewLabel = computed(() => (finished.value ? 'Retour au bilan' : "Retour à l'exercice"))
 const average = computed(() => Math.round(percents.value.reduce((a, b) => a + b, 0) / percents.value.length))

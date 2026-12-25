@@ -1,9 +1,10 @@
 <script setup lang="ts">
 import { ref } from 'vue'
+import type { Rule, Topic } from '../types'
 import { topics } from '../lib/content'
 import { ruleKey } from '../lib/scheduler'
 import { MAX_BOX } from '../lib/srs'
-import { progress, replaceProgress, resetProgress } from '../lib/store'
+import { isStarted, progress, replaceProgress, resetProgress, resetRules } from '../lib/store'
 import { parseProgress } from '../lib/storage'
 import { ruleText } from '../lib/store'
 import { hasPendingChanges, logout, syncNow, syncState, user } from '../lib/sync'
@@ -33,9 +34,9 @@ function switchUser() {
 
 const message = ref('')
 
-function dueLabel(due: number | undefined) {
-  if (due === undefined) return 'nouveau'
-  const diff = due - Date.now()
+function dueLabel(key: string) {
+  if (!isStarted(key)) return 'nouveau'
+  const diff = progress.rules[key].due - Date.now()
   if (diff <= 0) return 'à réviser'
   const h = Math.round(diff / 3600_000)
   return h < 48 ? `dans ${h} h` : `dans ${Math.round(h / 24)} jours`
@@ -61,6 +62,16 @@ async function importProgress(e: Event) {
   }
 }
 
+const topicKeys = (t: Topic) => t.rules.map((r) => ruleKey(t.id, r.id))
+
+function resetTopic(t: Topic) {
+  if (confirm(`Effacer tes progrès pour tout le thème «\u00a0${t.title}\u00a0»\u00a0?`)) resetRules(topicKeys(t))
+}
+
+function resetRule(t: Topic, r: Rule) {
+  if (confirm(`Effacer tes progrès pour «\u00a0${ruleText(r.label)}\u00a0»\u00a0?`)) resetRules([ruleKey(t.id, r.id)])
+}
+
 function reset() {
   if (confirm('Effacer tous tes progrès\u00a0?')) resetProgress()
 }
@@ -83,7 +94,18 @@ function reset() {
       <LangToggle />
     </div>
     <div v-for="t in topics" :key="t.id" class="progress-topic">
-      <h2>{{ t.title }}</h2>
+      <div class="progress-title">
+        <h2>{{ t.title }}</h2>
+        <button
+          v-if="topicKeys(t).some(isStarted)"
+          type="button"
+          class="reset"
+          :aria-label="`Réinitialiser le thème ${t.title}`"
+          @click="resetTopic(t)"
+        >
+          Réinitialiser
+        </button>
+      </div>
       <ul>
         <li v-for="r in t.rules" :key="r.id">
           <span class="rule-label">{{ ruleText(r.label) }}</span>
@@ -98,8 +120,17 @@ function reset() {
           <span class="muted small">
             {{ progress.rules[ruleKey(t.id, r.id)]?.correct ?? 0 }}✓
             {{ progress.rules[ruleKey(t.id, r.id)]?.wrong ?? 0 }}✗ ·
-            {{ dueLabel(progress.rules[ruleKey(t.id, r.id)]?.due) }}
+            {{ dueLabel(ruleKey(t.id, r.id)) }}
           </span>
+          <button
+            v-if="isStarted(ruleKey(t.id, r.id))"
+            type="button"
+            class="reset"
+            :aria-label="`Réinitialiser ${ruleText(r.label)}`"
+            @click="resetRule(t, r)"
+          >
+            Réinitialiser
+          </button>
         </li>
       </ul>
     </div>

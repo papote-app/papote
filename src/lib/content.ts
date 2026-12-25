@@ -53,3 +53,7 @@ export function parseText(text: string): Segment[] {
   if (last < text.length) out.push({ kind: 'text', value: frenchSpacing(text.slice(last)) })
   return out
 }
+
+export function findExercise(id: string): LoadedExercise | undefined {
+  return Object.values(exercisesByTopic).flat().find((e) => e.id === id)
+}
