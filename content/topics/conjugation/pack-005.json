@@ -461,7 +461,7 @@
           "answers": [
             "viendrait"
           ],
-          "rule": "conditionnel-irr",
+          "rule": "conditionnel-discours-indirect",
           "hint": "kommen",
           "tags": {
             "tense": "conditionnel-present",
@@ -472,7 +472,7 @@
               "answers": [
                 "viendra"
               ],
-              "rule": "choix-futur-conditionnel"
+              "rule": "conditionnel-discours-indirect"
             }
           ]
         }
@@ -490,7 +490,7 @@
           "answers": [
             "pourriez"
           ],
-          "rule": "conditionnel-irr",
+          "rule": "conditionnel-discours-indirect",
           "hint": "können",
           "tags": {
             "tense": "conditionnel-present",
@@ -501,7 +501,7 @@
               "answers": [
                 "pourrez"
               ],
-              "rule": "choix-futur-conditionnel"
+              "rule": "conditionnel-discours-indirect"
             }
           ]
         }
@@ -513,14 +513,14 @@
     },
     {
       "id": "conj-216",
-      "text": "L'année dernière, mes parents ont décidé qu'ils {0} vivre au Portugal après leur retraite.",
+      "text": "En 2015, mes parents ont décidé qu'ils {0} vivre au Portugal après leur retraite, mais finalement, ils sont restés à Lyon.",
       "gaps": [
         {
           "answers": [
             "iraient",
             "partiraient"
           ],
-          "rule": "conditionnel-irr",
+          "rule": "conditionnel-discours-indirect",
           "hint": "gehen",
           "tags": {
             "tense": "conditionnel-present",
@@ -532,12 +532,12 @@
                 "iront",
                 "partiront"
               ],
-              "rule": "choix-futur-conditionnel"
+              "rule": "conditionnel-discours-indirect"
             }
           ]
         }
       ],
-      "translation": "Letztes Jahr haben meine Eltern beschlossen, dass sie nach ihrer Pensionierung nach Portugal gehen, um dort zu leben."
+      "translation": "2015 haben meine Eltern beschlossen, dass sie nach ihrer Pensionierung nach Portugal gehen, um dort zu leben, aber am Ende sind sie in Lyon geblieben."
     },
     {
       "id": "conj-217",
@@ -697,7 +697,7 @@
           "answers": [
             "rappellerait"
           ],
-          "rule": "conditionnel-reg",
+          "rule": "conditionnel-discours-indirect",
           "hint": "zurückrufen",
           "tags": {
             "tense": "conditionnel-present",
@@ -708,7 +708,7 @@
               "answers": [
                 "rappellera"
               ],
-              "rule": "choix-futur-conditionnel"
+              "rule": "conditionnel-discours-indirect"
             }
           ]
         }
@@ -762,7 +762,7 @@
           "answers": [
             "rembourserait"
           ],
-          "rule": "conditionnel-reg",
+          "rule": "conditionnel-discours-indirect",
           "hint": "zurückzahlen",
           "tags": {
             "tense": "conditionnel-present",
@@ -773,7 +773,7 @@
               "answers": [
                 "remboursera"
               ],
-              "rule": "choix-futur-conditionnel"
+              "rule": "conditionnel-discours-indirect"
             }
           ]
         }
@@ -792,7 +792,7 @@
           "answers": [
             "trouverais"
           ],
-          "rule": "conditionnel-reg",
+          "rule": "conditionnel-discours-indirect",
           "hint": "finden",
           "tags": {
             "tense": "conditionnel-present",
@@ -803,7 +803,7 @@
               "answers": [
                 "trouveras"
               ],
-              "rule": "choix-futur-conditionnel"
+              "rule": "conditionnel-discours-indirect"
             }
           ]
         }

@@ -99,7 +99,7 @@
     },
     {
       "id": "conj-233",
-      "text": "La semaine dernière, Léa {0} : elle a dit qu'elle {1} d'abord un mois de repos.",
+      "text": "L'an dernier, Léa {0} : elle a dit qu'elle {1} d'abord un mois de repos, mais elle a retrouvé un emploi au bout de trois jours.",
       "gaps": [
         {
           "answers": [
@@ -124,7 +124,7 @@
           "answers": [
             "prendrait"
           ],
-          "rule": "conditionnel-reg",
+          "rule": "conditionnel-discours-indirect",
           "hint": "nehmen",
           "tags": {
             "tense": "conditionnel-present",
@@ -135,12 +135,12 @@
               "answers": [
                 "prendra"
               ],
-              "rule": "choix-futur-conditionnel"
+              "rule": "conditionnel-discours-indirect"
             }
           ]
         }
       ],
-      "translation": "Letzte Woche hat Léa gekündigt: Sie hat gesagt, dass sie sich zuerst einen Monat Erholung nimmt.",
+      "translation": "Letztes Jahr hat Léa gekündigt: Sie hat gesagt, dass sie sich zuerst einen Monat Erholung nimmt, aber sie hat nach drei Tagen wieder eine Stelle gefunden.",
       "vocab": [
         "démissionner",
         "d'abord"
@@ -310,7 +310,7 @@
             "vivraient",
             "habiteraient"
           ],
-          "rule": "conditionnel-reg",
+          "rule": "conditionnel-discours-indirect",
           "hint": "leben",
           "tags": {
             "tense": "conditionnel-present",
@@ -322,7 +322,7 @@
                 "vivront",
                 "habiteront"
               ],
-              "rule": "choix-futur-conditionnel"
+              "rule": "conditionnel-discours-indirect"
             }
           ]
         }
@@ -502,7 +502,7 @@
             "arrêterait",
             "cesserait"
           ],
-          "rule": "conditionnel-reg",
+          "rule": "conditionnel-discours-indirect",
           "hint": "aufhören",
           "tags": {
             "tense": "conditionnel-present",
@@ -514,7 +514,7 @@
                 "arrêtera",
                 "cessera"
               ],
-              "rule": "choix-futur-conditionnel"
+              "rule": "conditionnel-discours-indirect"
             }
           ]
         }
