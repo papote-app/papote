@@ -13,8 +13,9 @@ const { clearSession, hasSession, hasTranslationSession, loadSession, loadTransl
   await import('../src/lib/session')
 const { exercisesByTopic, topics } = await import('../src/lib/content')
 const { clearSynced, progress, replaceProgress, resetProgress, syncTopics } = await import('../src/lib/store')
-const { emptyProgress } = await import('../src/lib/storage')
+const { emptyProgress, parseProgress } = await import('../src/lib/storage')
 const PracticeView = (await import('../src/components/PracticeView.vue')).default
+const TranslateView = (await import('../src/components/TranslateView.vue')).default
 
 const KEY = 'papote:session'
 const ex = exercisesByTopic.conjugation.find((e) => e.gaps.length === 1)!
@@ -128,12 +129,29 @@ describe('PracticeView', () => {
 
 describe('translation session', () => {
   const packet = { ids: ['trad-001', 'trad-002'], percents: [80], value: 'je', checked: false }
+  const renderTranslate = () => renderToString(createSSRApp(TranslateView))
 
   it('round-trips and ends with the packet', () => {
     saveTranslationSession(packet)
     expect(loadTranslationSession()).toEqual(packet)
     clearSession()
     expect(hasTranslationSession()).toBe(false)
+  })
+
+  it('takes the size from the settings, a running packet keeps its own', async () => {
+    progress.settings.translationSize = 5
+    expect(await renderTranslate()).toContain('1 / 5')
+    progress.settings.translationSize = 20
+    expect(await renderTranslate()).toContain('1 / 5')
+    clearSession()
+    expect(await renderTranslate()).toContain('1 / 20')
+  })
+
+  it('defaults to 10 sentences in saves without the setting', () => {
+    const { translationSize, ...settings } = { ...emptyProgress().settings, sessionSize: 30 }
+    expect(translationSize).toBe(10)
+    const old = parseProgress(JSON.stringify({ ...emptyProgress(), settings }))
+    expect(old.settings).toMatchObject({ sessionSize: 30, translationSize: 10 })
   })
 
   it('ignores states that cannot exist', () => {

@@ -2,7 +2,6 @@ import type { GapCheck } from '../types'
 
 const KEY = 'papote:session'
 const TRANSLATION_KEY = 'papote:translation'
-export const TRANSLATIONS_PER_PACKET = 10
 const RESULTS = ['correct', 'accent', 'trap', 'wrong']
 
 export interface Session {

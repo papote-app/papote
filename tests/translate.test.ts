@@ -137,4 +137,20 @@ describe('progress', () => {
     const seen = Object.fromEntries(translations.slice(0, 25).map((t) => [t.id, { seen: 1, lastSeen: 1 }]))
     expect(pickTranslations(seen, 5).sort()).toEqual(translations.slice(25).map((t) => t.id).sort())
   })
+
+  it('fills packets of 20 with the sentences not seen for the longest time', () => {
+    const seen: Record<string, { seen: number; lastSeen: number }> = {}
+    let now = 0
+    const packet = () => {
+      const ids = pickTranslations(seen, 20)
+      for (const id of ids) seen[id] = { seen: (seen[id]?.seen ?? 0) + 1, lastSeen: ++now }
+      return ids
+    }
+    const first = packet()
+    const second = packet()
+    expect(new Set(first).size).toBe(20)
+    const fresh = Math.min(20, translations.length - 20)
+    expect(second.slice(0, fresh).some((id) => first.includes(id))).toBe(false)
+    expect(second.slice(fresh)).toEqual(first.slice(0, 20 - fresh))
+  })
 })

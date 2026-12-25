@@ -1,8 +1,6 @@
 <script setup lang="ts">
 import { computed, nextTick, onMounted, ref, watch } from 'vue'
-import {
-  clearSession, loadTranslationSession, saveTranslationSession, TRANSLATIONS_PER_PACKET,
-} from '../lib/session'
+import { clearSession, loadTranslationSession, saveTranslationSession } from '../lib/session'
 import { isAndroid, vNoSuggestions } from '../lib/keyboard'
 import { progress, recordTranslation } from '../lib/store'
 import { evaluate, otherSolutions, pickTranslations, translations, type UnitResult } from '../lib/translate'
@@ -40,7 +38,7 @@ function focusInput() {
 }
 
 function start() {
-  ids.value = pickTranslations(progress.exercises, TRANSLATIONS_PER_PACKET)
+  ids.value = pickTranslations(progress.exercises, progress.settings.translationSize)
   percents.value = []
   value.value = ''
   checked.value = false
@@ -118,7 +116,7 @@ onMounted(() => (checked.value ? nextBtn.value?.focus() : input.value?.focus()))
       <StreakCard compact />
       <div class="actions">
         <button type="button" class="ghost" @click="emit('exit')">Thèmes</button>
-        <button type="button" class="primary" @click="start">Encore {{ TRANSLATIONS_PER_PACKET }} phrases</button>
+        <button type="button" class="primary" @click="start">Encore {{ progress.settings.translationSize }} phrases</button>
       </div>
     </article>
 
