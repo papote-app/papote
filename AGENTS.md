@@ -116,3 +116,11 @@ Rules for writing exercises:
 - Subject + verb after the gap (`{0} tu ris ?`) also allows `pourquoi est-ce que`: list both, or put `est-ce que` or an inversion into the text. Subject `qui` also allows `qui est-ce qui`. `que` / `qu'est-ce que` / `quoi` follows from the word order.
 - `qu'est-ce qui` with se passer, arriver, rester, manquer also allows `qu'est-ce qu'il`. The answer must be a thing, otherwise `qui` fits.
 - For `quel`, the text must show gender and number: a plural noun without audible or visible marking (`pays`, `prix`) leaves singular and plural open. Plural nouns need an answer that excludes `combien de`.
+
+## Adverbs conventions
+
+- No traps in `adverbes`. One adverb or adjective per gap; periphrases (`de façon sérieuse`) are only accepted where the hint asks for them.
+- `hint` scheme: French base adjective in the masculine singular (`sérieux`, `bon` → bien or bon, `rapide` → `vite` and `rapidement`, always list both). Comparison: `+ rapide`, `− rapide`, `= rapide`, superlative `++ rapide`, `−− rapide` (U+2212 minus); words without an adjective stand as they are (`souvent`, `beaucoup`). `très / beaucoup` names the choice. `adjectif → façon` or `→ manière`: list `d'une` / `de` with both nouns, the asked one first.
+- Position gaps cover the whole verb group, hint = infinitive, adverb → form (`dormir, bien → passé composé`). Short adverbs (bien, mal, déjà, trop, beaucoup) have one order; manner adverbs in -ment have two, list both; avoid `vite` and `souvent`, whose place varies.
+- `adjectif-invariable`: check that the -ment form is wrong (`travailler durement` is accepted, `parler franc` / `franchement` are both right, so avoid it).
+- `+ mauvais` for a verb is `plus mal`; list `pis` only with aller, never `pire`.
