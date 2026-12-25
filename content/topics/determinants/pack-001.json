@@ -626,7 +626,7 @@
           "answers": [
             "du"
           ],
-          "rule": "de-negation",
+          "rule": "negation-etre",
           "tags": {
             "rubrique": "de"
           }
@@ -651,7 +651,7 @@
           "answers": [
             "de l'"
           ],
-          "rule": "de-negation",
+          "rule": "negation-etre",
           "tags": {
             "rubrique": "de"
           }
@@ -679,7 +679,7 @@
           "answers": [
             "un"
           ],
-          "rule": "de-negation",
+          "rule": "negation-etre",
           "tags": {
             "rubrique": "de"
           }
@@ -699,7 +699,7 @@
           "answers": [
             "des"
           ],
-          "rule": "de-negation",
+          "rule": "negation-etre",
           "tags": {
             "rubrique": "de"
           }
@@ -895,7 +895,7 @@
           "answers": [
             "des"
           ],
-          "rule": "de-quantite",
+          "rule": "quantite-article",
           "tags": {
             "rubrique": "de"
           }
@@ -917,7 +917,7 @@
           "answers": [
             "du"
           ],
-          "rule": "de-quantite",
+          "rule": "quantite-article",
           "tags": {
             "rubrique": "de"
           }

@@ -1,0 +1,1761 @@
+{
+  "topic": "determinants",
+  "exercises": [
+    {
+      "id": "det-113",
+      "text": "Je suis bien plus efficace {0} que {1}, alors je commence tôt.",
+      "gaps": [
+        {
+          "answers": [
+            "le matin"
+          ],
+          "rule": "article-temps",
+          "hint": "matin",
+          "tags": {
+            "rubrique": "zero"
+          }
+        },
+        {
+          "answers": [
+            "le soir"
+          ],
+          "rule": "article-temps",
+          "hint": "soir",
+          "tags": {
+            "rubrique": "zero"
+          }
+        }
+      ],
+      "translation": "Ich bin morgens viel produktiver als abends, deshalb fange ich früh an.",
+      "vocab": [
+        "efficace",
+        "tôt"
+      ]
+    },
+    {
+      "id": "det-114",
+      "text": "En général, pour faire les courses, {0} est plus calme que {1}.",
+      "gaps": [
+        {
+          "answers": [
+            "le mardi"
+          ],
+          "rule": "article-temps",
+          "hint": "mardi",
+          "tags": {
+            "rubrique": "zero"
+          }
+        },
+        {
+          "answers": [
+            "le samedi"
+          ],
+          "rule": "article-temps",
+          "hint": "samedi",
+          "tags": {
+            "rubrique": "zero"
+          }
+        }
+      ],
+      "translation": "Zum Einkaufen ist der Dienstag im Allgemeinen ruhiger als der Samstag.",
+      "vocab": [
+        "les courses"
+      ]
+    },
+    {
+      "id": "det-115",
+      "text": "{0} prochain, nous partons en randonnée avec les voisins.",
+      "gaps": [
+        {
+          "answers": [
+            "Samedi"
+          ],
+          "rule": "article-temps",
+          "hint": "samedi",
+          "tags": {
+            "rubrique": "zero"
+          }
+        }
+      ],
+      "translation": "Nächsten Samstag gehen wir mit den Nachbarn wandern.",
+      "vocab": [
+        "la randonnée",
+        "le voisin"
+      ]
+    },
+    {
+      "id": "det-116",
+      "text": "Ma nièce est née {0} 2019, en pleine canicule.",
+      "gaps": [
+        {
+          "answers": [
+            "le 25 juillet"
+          ],
+          "rule": "article-temps",
+          "hint": "25 juillet",
+          "tags": {
+            "rubrique": "zero"
+          }
+        }
+      ],
+      "translation": "Meine Nichte ist am 25. Juli 2019 geboren, mitten in der Hitzewelle.",
+      "vocab": [
+        "juillet",
+        "la canicule"
+      ]
+    },
+    {
+      "id": "det-117",
+      "text": "On se retrouve demain {0} devant la station-service ?",
+      "gaps": [
+        {
+          "answers": [
+            "matin"
+          ],
+          "rule": "article-temps",
+          "hint": "matin",
+          "tags": {
+            "rubrique": "zero"
+          }
+        }
+      ],
+      "translation": "Treffen wir uns morgen früh vor der Tankstelle?",
+      "vocab": [
+        "la station-service"
+      ]
+    },
+    {
+      "id": "det-118",
+      "text": "Hier {0}, la tempête a arraché une partie du toit.",
+      "gaps": [
+        {
+          "answers": [
+            "après-midi",
+            "dans l'après-midi"
+          ],
+          "rule": "article-temps",
+          "hint": "après-midi",
+          "tags": {
+            "rubrique": "zero"
+          }
+        }
+      ],
+      "translation": "Gestern Nachmittag hat der Sturm einen Teil des Daches abgerissen.",
+      "vocab": [
+        "la tempête",
+        "le toit"
+      ]
+    },
+    {
+      "id": "det-119",
+      "text": "Il fait encore trop froid la nuit, on plantera les tomates {0}.",
+      "gaps": [
+        {
+          "answers": [
+            "fin mai",
+            "à la fin mai"
+          ],
+          "rule": "article-temps",
+          "hint": "fin mai",
+          "tags": {
+            "rubrique": "zero"
+          }
+        }
+      ],
+      "translation": "Nachts ist es noch zu kalt, wir pflanzen die Tomaten Ende Mai.",
+      "vocab": [
+        "planter",
+        "froid"
+      ]
+    },
+    {
+      "id": "det-120",
+      "text": "Le téléphone a sonné à trois heures {0}, tout le monde dormait.",
+      "gaps": [
+        {
+          "answers": [
+            "du matin"
+          ],
+          "rule": "article-temps",
+          "hint": "matin",
+          "tags": {
+            "rubrique": "zero"
+          }
+        }
+      ],
+      "translation": "Um drei Uhr morgens hat das Telefon geklingelt, alle schliefen."
+    },
+    {
+      "id": "det-121",
+      "text": "Toute l'année, la piscine est fermée {0}, mais ouverte tous les autres jours.",
+      "gaps": [
+        {
+          "answers": [
+            "le lundi",
+            "les lundis",
+            "chaque lundi",
+            "tous les lundis"
+          ],
+          "rule": "article-temps",
+          "hint": "lundi",
+          "tags": {
+            "rubrique": "zero"
+          }
+        }
+      ],
+      "translation": "Das Schwimmbad ist das ganze Jahr über montags geschlossen, aber an allen anderen Tagen geöffnet."
+    },
+    {
+      "id": "det-122",
+      "text": "D'habitude, je travaille {0}, mais {1} prochain, j'ai un jour de congé.",
+      "gaps": [
+        {
+          "answers": [
+            "le vendredi",
+            "les vendredis",
+            "chaque vendredi",
+            "tous les vendredis"
+          ],
+          "rule": "article-temps",
+          "hint": "vendredi",
+          "tags": {
+            "rubrique": "zero"
+          }
+        },
+        {
+          "answers": [
+            "vendredi"
+          ],
+          "rule": "article-temps",
+          "hint": "vendredi",
+          "tags": {
+            "rubrique": "zero"
+          }
+        }
+      ],
+      "translation": "Normalerweise arbeite ich freitags, aber nächsten Freitag habe ich einen Tag frei."
+    },
+    {
+      "id": "det-123",
+      "text": "Mets des chaussettes, tu as {0} gelés !",
+      "gaps": [
+        {
+          "answers": [
+            "les pieds"
+          ],
+          "rule": "article-corps",
+          "hint": "pieds",
+          "tags": {
+            "rubrique": "zero"
+          }
+        }
+      ],
+      "translation": "Zieh Socken an, du hast eiskalte Füße!",
+      "vocab": [
+        "le pied"
+      ]
+    },
+    {
+      "id": "det-124",
+      "text": "Avant de passer à table, va te laver {0} !",
+      "gaps": [
+        {
+          "answers": [
+            "les mains"
+          ],
+          "rule": "article-corps",
+          "hint": "mains",
+          "tags": {
+            "rubrique": "zero"
+          }
+        }
+      ],
+      "translation": "Geh dir die Hände waschen, bevor wir essen!",
+      "vocab": [
+        "la main"
+      ]
+    },
+    {
+      "id": "det-125",
+      "text": "Le dentiste conseille de se brosser {0} pendant deux minutes.",
+      "gaps": [
+        {
+          "answers": [
+            "les dents"
+          ],
+          "rule": "article-corps",
+          "hint": "dents",
+          "tags": {
+            "rubrique": "zero"
+          }
+        }
+      ],
+      "translation": "Der Zahnarzt rät, sich zwei Minuten lang die Zähne zu putzen."
+    },
+    {
+      "id": "det-126",
+      "text": "Elle a {0} fermés, mais elle ne dort pas.",
+      "gaps": [
+        {
+          "answers": [
+            "les yeux"
+          ],
+          "rule": "article-corps",
+          "hint": "yeux",
+          "tags": {
+            "rubrique": "zero"
+          }
+        }
+      ],
+      "translation": "Sie hat die Augen geschlossen, aber sie schläft nicht.",
+      "vocab": [
+        "l'oeil"
+      ]
+    },
+    {
+      "id": "det-127",
+      "text": "À cause de son rhume, il a {0} bouché.",
+      "gaps": [
+        {
+          "answers": [
+            "le nez"
+          ],
+          "rule": "article-corps",
+          "hint": "nez",
+          "tags": {
+            "rubrique": "zero"
+          }
+        }
+      ],
+      "translation": "Wegen seines Schnupfens hat er eine verstopfte Nase.",
+      "vocab": [
+        "le rhume",
+        "le nez"
+      ]
+    },
+    {
+      "id": "det-128",
+      "text": "Depuis qu'il a porté cette armoire, il a {0} bloqué.",
+      "gaps": [
+        {
+          "answers": [
+            "le dos"
+          ],
+          "rule": "article-corps",
+          "hint": "dos",
+          "tags": {
+            "rubrique": "zero"
+          }
+        }
+      ],
+      "translation": "Seit er diesen Schrank getragen hat, ist sein Rücken blockiert.",
+      "vocab": [
+        "l'armoire",
+        "le dos"
+      ]
+    },
+    {
+      "id": "det-129",
+      "text": "Je me suis fait couper {0} hier : ça te plaît ?",
+      "gaps": [
+        {
+          "answers": [
+            "les cheveux"
+          ],
+          "rule": "article-corps",
+          "hint": "cheveux",
+          "tags": {
+            "rubrique": "zero"
+          }
+        }
+      ],
+      "translation": "Ich habe mir gestern die Haare schneiden lassen: Gefällt es dir?",
+      "vocab": [
+        "les cheveux"
+      ]
+    },
+    {
+      "id": "det-130",
+      "text": "Quand je lui ai demandé son avis, il a haussé {0} sans répondre.",
+      "gaps": [
+        {
+          "answers": [
+            "les épaules"
+          ],
+          "rule": "article-corps",
+          "hint": "épaules",
+          "tags": {
+            "rubrique": "zero"
+          }
+        }
+      ],
+      "translation": "Als ich ihn nach seiner Meinung fragte, zuckte er mit den Schultern, ohne zu antworten."
+    },
+    {
+      "id": "det-131",
+      "text": "Comme sa mère, elle a {0} bleus et {1} bruns.",
+      "gaps": [
+        {
+          "answers": [
+            "les yeux",
+            "des yeux"
+          ],
+          "rule": "article-corps",
+          "hint": "yeux",
+          "tags": {
+            "rubrique": "zero"
+          }
+        },
+        {
+          "answers": [
+            "les cheveux",
+            "des cheveux"
+          ],
+          "rule": "article-corps",
+          "hint": "cheveux",
+          "tags": {
+            "rubrique": "zero"
+          }
+        }
+      ],
+      "translation": "Wie ihre Mutter hat sie blaue Augen und braune Haare.",
+      "vocab": [
+        "l'oeil",
+        "les cheveux",
+        "brun"
+      ]
+    },
+    {
+      "id": "det-132",
+      "text": "Le dimanche, mes grands-parents jouent {0} cartes pendant des heures.",
+      "gaps": [
+        {
+          "answers": [
+            "aux"
+          ],
+          "rule": "contraction-a",
+          "tags": {
+            "rubrique": "contractions"
+          }
+        }
+      ],
+      "translation": "Sonntags spielen meine Großeltern stundenlang Karten.",
+      "vocab": [
+        "jouer"
+      ]
+    },
+    {
+      "id": "det-133",
+      "text": "J'ai mal {0} gorge, tu peux me préparer un thé {1} citron ?",
+      "gaps": [
+        {
+          "answers": [
+            "à la"
+          ],
+          "rule": "contraction-a",
+          "tags": {
+            "rubrique": "contractions"
+          }
+        },
+        {
+          "answers": [
+            "au"
+          ],
+          "rule": "contraction-a",
+          "tags": {
+            "rubrique": "contractions"
+          }
+        }
+      ],
+      "translation": "Ich habe Halsschmerzen, kannst du mir einen Tee mit Zitrone machen?"
+    },
+    {
+      "id": "det-134",
+      "text": "Elle joue {0} saxophone et son frère joue {1} échecs.",
+      "gaps": [
+        {
+          "answers": [
+            "du"
+          ],
+          "rule": "contraction-de",
+          "tags": {
+            "rubrique": "contractions"
+          }
+        },
+        {
+          "answers": [
+            "aux"
+          ],
+          "rule": "contraction-a",
+          "tags": {
+            "rubrique": "contractions"
+          }
+        }
+      ],
+      "translation": "Sie spielt Saxofon und ihr Bruder spielt Schach.",
+      "vocab": [
+        "jouer"
+      ]
+    },
+    {
+      "id": "det-135",
+      "text": "Après dix kilomètres de marche, j'avais mal {0} pieds et {1} genou gauche.",
+      "gaps": [
+        {
+          "answers": [
+            "aux"
+          ],
+          "rule": "contraction-a",
+          "tags": {
+            "rubrique": "contractions"
+          }
+        },
+        {
+          "answers": [
+            "au"
+          ],
+          "rule": "contraction-a",
+          "tags": {
+            "rubrique": "contractions"
+          }
+        }
+      ],
+      "translation": "Nach zehn Kilometern Fußmarsch taten mir die Füße und das linke Knie weh.",
+      "vocab": [
+        "le pied",
+        "le genou"
+      ]
+    },
+    {
+      "id": "det-136",
+      "text": "Pour mon anniversaire, il a préparé un gâteau {0} chocolat.",
+      "gaps": [
+        {
+          "answers": [
+            "au"
+          ],
+          "rule": "contraction-a",
+          "tags": {
+            "rubrique": "contractions"
+          }
+        }
+      ],
+      "translation": "Zu meinem Geburtstag hat er einen Schokoladenkuchen gebacken.",
+      "vocab": [
+        "le gâteau"
+      ]
+    },
+    {
+      "id": "det-137",
+      "text": "Deux glaces {0} vanille et une glace {1} café, s'il vous plaît !",
+      "gaps": [
+        {
+          "answers": [
+            "à la"
+          ],
+          "rule": "contraction-a",
+          "tags": {
+            "rubrique": "contractions"
+          }
+        },
+        {
+          "answers": [
+            "au"
+          ],
+          "rule": "contraction-a",
+          "tags": {
+            "rubrique": "contractions"
+          }
+        }
+      ],
+      "translation": "Zweimal Vanilleeis und einmal Kaffeeeis, bitte!"
+    },
+    {
+      "id": "det-138",
+      "text": "Ce soir, je fais des pâtes {0}ail et {1} basilic.",
+      "gaps": [
+        {
+          "answers": [
+            "à l'"
+          ],
+          "rule": "contraction-a",
+          "tags": {
+            "rubrique": "contractions"
+          }
+        },
+        {
+          "answers": [
+            "au"
+          ],
+          "rule": "contraction-a",
+          "tags": {
+            "rubrique": "contractions"
+          }
+        }
+      ],
+      "translation": "Heute Abend mache ich Nudeln mit Knoblauch und Basilikum.",
+      "vocab": [
+        "les pâtes"
+      ]
+    },
+    {
+      "id": "det-139",
+      "text": "Il a mal {0} dos parce qu'il dort sur un vieux matelas.",
+      "gaps": [
+        {
+          "answers": [
+            "au"
+          ],
+          "rule": "contraction-a",
+          "tags": {
+            "rubrique": "contractions"
+          }
+        }
+      ],
+      "translation": "Er hat Rückenschmerzen, weil er auf einer alten Matratze schläft.",
+      "vocab": [
+        "le dos",
+        "le matelas"
+      ]
+    },
+    {
+      "id": "det-140",
+      "text": "Tu préfères jouer {0} guitare ou jouer {1} jeux vidéo ?",
+      "gaps": [
+        {
+          "answers": [
+            "de la"
+          ],
+          "rule": "contraction-de",
+          "tags": {
+            "rubrique": "contractions"
+          }
+        },
+        {
+          "answers": [
+            "aux"
+          ],
+          "rule": "contraction-a",
+          "tags": {
+            "rubrique": "contractions"
+          }
+        }
+      ],
+      "translation": "Spielst du lieber Gitarre oder lieber Videospiele?",
+      "vocab": [
+        "le jeu"
+      ]
+    },
+    {
+      "id": "det-141",
+      "text": "Qui est cette fille {0} cheveux roux, là-bas, près de la fenêtre ?",
+      "gaps": [
+        {
+          "answers": [
+            "aux"
+          ],
+          "rule": "contraction-a",
+          "tags": {
+            "rubrique": "contractions"
+          }
+        }
+      ],
+      "translation": "Wer ist das Mädchen mit den roten Haaren dort drüben am Fenster?",
+      "vocab": [
+        "les cheveux",
+        "la fenêtre",
+        "la fille"
+      ]
+    },
+    {
+      "id": "det-142",
+      "text": "Ma voisine est {0} dans un hôpital de banlieue.",
+      "gaps": [
+        {
+          "answers": [
+            "infirmière"
+          ],
+          "rule": "sans-article-metier",
+          "hint": "infirmière",
+          "tags": {
+            "rubrique": "zero"
+          }
+        }
+      ],
+      "translation": "Meine Nachbarin ist Krankenschwester in einem Krankenhaus am Stadtrand.",
+      "vocab": [
+        "le voisin"
+      ]
+    },
+    {
+      "id": "det-143",
+      "text": "Après sa formation, mon cousin est devenu {0}.",
+      "gaps": [
+        {
+          "answers": [
+            "menuisier"
+          ],
+          "rule": "sans-article-metier",
+          "hint": "menuisier",
+          "tags": {
+            "rubrique": "zero"
+          }
+        }
+      ],
+      "translation": "Nach seiner Ausbildung ist mein Cousin Schreiner geworden.",
+      "vocab": [
+        "la formation",
+        "Devenir"
+      ]
+    },
+    {
+      "id": "det-144",
+      "text": "Tu connais le nouveau voisin ? — Oui, c'est {0} à la retraite.",
+      "gaps": [
+        {
+          "answers": [
+            "un professeur"
+          ],
+          "rule": "sans-article-metier",
+          "hint": "professeur",
+          "tags": {
+            "rubrique": "zero"
+          }
+        }
+      ],
+      "translation": "Kennst du den neuen Nachbarn? – Ja, das ist ein Lehrer im Ruhestand.",
+      "vocab": [
+        "le voisin"
+      ]
+    },
+    {
+      "id": "det-145",
+      "text": "Quand il était petit, il voulait devenir {0} pour sauver des gens.",
+      "gaps": [
+        {
+          "answers": [
+            "pompier"
+          ],
+          "rule": "sans-article-metier",
+          "hint": "pompier",
+          "tags": {
+            "rubrique": "zero"
+          }
+        }
+      ],
+      "translation": "Als er klein war, wollte er Feuerwehrmann werden, um Menschen zu retten.",
+      "vocab": [
+        "les pompiers",
+        "sauver",
+        "Devenir",
+        "les gens"
+      ]
+    },
+    {
+      "id": "det-146",
+      "text": "Prenez rendez-vous avec Mme Perrin : c'est {0} très patiente.",
+      "gaps": [
+        {
+          "answers": [
+            "une avocate"
+          ],
+          "rule": "sans-article-metier",
+          "hint": "avocate",
+          "tags": {
+            "rubrique": "zero"
+          }
+        }
+      ],
+      "translation": "Machen Sie einen Termin bei Frau Perrin: Sie ist eine sehr geduldige Anwältin."
+    },
+    {
+      "id": "det-147",
+      "text": "Pendant ses études, il a travaillé comme {0} dans un café.",
+      "gaps": [
+        {
+          "answers": [
+            "serveur"
+          ],
+          "rule": "sans-article-metier",
+          "hint": "serveur",
+          "tags": {
+            "rubrique": "zero"
+          }
+        }
+      ],
+      "translation": "Während seines Studiums hat er als Kellner in einem Café gearbeitet.",
+      "vocab": [
+        "l'étude"
+      ]
+    },
+    {
+      "id": "det-148",
+      "text": "Sa mère est {0}, et c'est {1} très respectée.",
+      "gaps": [
+        {
+          "answers": [
+            "juge"
+          ],
+          "rule": "sans-article-metier",
+          "hint": "juge",
+          "tags": {
+            "rubrique": "zero"
+          }
+        },
+        {
+          "answers": [
+            "une juge"
+          ],
+          "rule": "sans-article-metier",
+          "hint": "juge",
+          "tags": {
+            "rubrique": "zero"
+          }
+        }
+      ],
+      "translation": "Seine Mutter ist Richterin, und sie ist eine sehr angesehene Richterin.",
+      "vocab": [
+        "le/la juge"
+      ]
+    },
+    {
+      "id": "det-149",
+      "text": "Mon grand-père était {0} ; il élevait des moutons.",
+      "gaps": [
+        {
+          "answers": [
+            "agriculteur"
+          ],
+          "rule": "sans-article-metier",
+          "hint": "agriculteur",
+          "tags": {
+            "rubrique": "zero"
+          }
+        }
+      ],
+      "translation": "Mein Großvater war Landwirt; er züchtete Schafe.",
+      "vocab": [
+        "l'agriculteur",
+        "le mouton"
+      ]
+    },
+    {
+      "id": "det-150",
+      "text": "Elle explique tout avec {0}, même aux élèves les plus bavards.",
+      "gaps": [
+        {
+          "answers": [
+            "patience"
+          ],
+          "rule": "sans-article-expression",
+          "hint": "patience",
+          "tags": {
+            "rubrique": "zero"
+          }
+        }
+      ],
+      "translation": "Sie erklärt alles mit Geduld, sogar den geschwätzigsten Schülern.",
+      "vocab": [
+        "expliquer",
+        "l'élève",
+        "bavarde"
+      ]
+    },
+    {
+      "id": "det-151",
+      "text": "Il m'a écoutée avec {0} incroyable pendant deux heures.",
+      "gaps": [
+        {
+          "answers": [
+            "une patience"
+          ],
+          "rule": "sans-article-expression",
+          "hint": "patience",
+          "tags": {
+            "rubrique": "zero"
+          }
+        }
+      ],
+      "translation": "Er hat mir zwei Stunden lang mit unglaublicher Geduld zugehört."
+    },
+    {
+      "id": "det-152",
+      "text": "Je suis tombé sur cette vieille photo par {0}, en rangeant le grenier.",
+      "gaps": [
+        {
+          "answers": [
+            "hasard"
+          ],
+          "rule": "sans-article-expression",
+          "hint": "hasard",
+          "tags": {
+            "rubrique": "zero"
+          }
+        }
+      ],
+      "translation": "Ich bin zufällig auf dieses alte Foto gestoßen, als ich den Dachboden aufräumte.",
+      "vocab": [
+        "tomber sur qqc",
+        "le hasard",
+        "ranger",
+        "le grenier"
+      ]
+    },
+    {
+      "id": "det-153",
+      "text": "Tu avais {0} : c'était bien une arnaque.",
+      "gaps": [
+        {
+          "answers": [
+            "raison"
+          ],
+          "rule": "sans-article-expression",
+          "hint": "raison",
+          "tags": {
+            "rubrique": "zero"
+          }
+        }
+      ],
+      "translation": "Du hattest recht: Es war wirklich ein Betrug.",
+      "vocab": [
+        "la raison",
+        "l'arnaque"
+      ]
+    },
+    {
+      "id": "det-154",
+      "text": "Fais {0}, l'escalier est très glissant !",
+      "gaps": [
+        {
+          "answers": [
+            "attention"
+          ],
+          "rule": "sans-article-expression",
+          "hint": "attention",
+          "tags": {
+            "rubrique": "zero"
+          }
+        }
+      ],
+      "translation": "Pass auf, die Treppe ist sehr rutschig!",
+      "vocab": [
+        "l'escalier"
+      ]
+    },
+    {
+      "id": "det-155",
+      "text": "Je prends mon café sans {0}, mais avec un peu de lait.",
+      "gaps": [
+        {
+          "answers": [
+            "sucre"
+          ],
+          "rule": "sans-article-expression",
+          "hint": "sucre",
+          "tags": {
+            "rubrique": "zero"
+          }
+        }
+      ],
+      "translation": "Ich trinke meinen Kaffee ohne Zucker, aber mit etwas Milch."
+    },
+    {
+      "id": "det-156",
+      "text": "Attention à la bougie, le rideau va prendre {0} !",
+      "gaps": [
+        {
+          "answers": [
+            "feu"
+          ],
+          "rule": "sans-article-expression",
+          "hint": "feu",
+          "tags": {
+            "rubrique": "zero"
+          }
+        }
+      ],
+      "translation": "Vorsicht mit der Kerze, der Vorhang fängt gleich Feuer!",
+      "vocab": [
+        "le rideau"
+      ]
+    },
+    {
+      "id": "det-157",
+      "text": "Après cette longue randonnée, nous avions {0} de loup.",
+      "gaps": [
+        {
+          "answers": [
+            "une faim"
+          ],
+          "rule": "sans-article-expression",
+          "hint": "faim",
+          "tags": {
+            "rubrique": "zero"
+          }
+        }
+      ],
+      "translation": "Nach dieser langen Wanderung hatten wir einen Bärenhunger.",
+      "vocab": [
+        "la randonnée"
+      ]
+    },
+    {
+      "id": "det-158",
+      "text": "Au bout d'une heure au téléphone, j'ai perdu {0} et j'ai raccroché.",
+      "gaps": [
+        {
+          "answers": [
+            "patience"
+          ],
+          "rule": "sans-article-expression",
+          "hint": "patience",
+          "tags": {
+            "rubrique": "zero"
+          }
+        }
+      ],
+      "translation": "Nach einer Stunde am Telefon habe ich die Geduld verloren und aufgelegt.",
+      "vocab": [
+        "perdre",
+        "le bout"
+      ]
+    },
+    {
+      "id": "det-159",
+      "text": "Mon frère a {0} des araignées, et moi, j'ai {1} bleue des souris.",
+      "gaps": [
+        {
+          "answers": [
+            "peur"
+          ],
+          "rule": "sans-article-expression",
+          "hint": "peur",
+          "tags": {
+            "rubrique": "zero"
+          }
+        },
+        {
+          "answers": [
+            "une peur"
+          ],
+          "rule": "sans-article-expression",
+          "hint": "peur",
+          "tags": {
+            "rubrique": "zero"
+          }
+        }
+      ],
+      "translation": "Mein Bruder hat Angst vor Spinnen, und ich habe eine Heidenangst vor Mäusen.",
+      "vocab": [
+        "l'araignée"
+      ]
+    },
+    {
+      "id": "det-160",
+      "text": "La moitié {0} gâteau a disparu pendant la nuit.",
+      "gaps": [
+        {
+          "answers": [
+            "du"
+          ],
+          "rule": "quantite-article",
+          "tags": {
+            "rubrique": "de"
+          }
+        }
+      ],
+      "translation": "Die Hälfte des Kuchens ist über Nacht verschwunden.",
+      "vocab": [
+        "la moitié",
+        "le gâteau",
+        "Disparaître"
+      ]
+    },
+    {
+      "id": "det-161",
+      "text": "Bien {0} gens rêvent de vivre à la campagne, mais peu le font.",
+      "gaps": [
+        {
+          "answers": [
+            "des"
+          ],
+          "rule": "quantite-article",
+          "tags": {
+            "rubrique": "de"
+          }
+        }
+      ],
+      "translation": "Viele Leute träumen davon, auf dem Land zu leben, aber wenige tun es.",
+      "vocab": [
+        "les gens",
+        "la campagne"
+      ]
+    },
+    {
+      "id": "det-162",
+      "text": "Il a pris les plus gros morceaux et m'a laissé le reste {0} tarte.",
+      "gaps": [
+        {
+          "answers": [
+            "de la"
+          ],
+          "rule": "quantite-article",
+          "tags": {
+            "rubrique": "de"
+          }
+        }
+      ],
+      "translation": "Er hat die größten Stücke genommen und mir den Rest der Tarte übrig gelassen.",
+      "vocab": [
+        "gros"
+      ]
+    },
+    {
+      "id": "det-163",
+      "text": "La majorité {0} salariés a voté pour la grève.",
+      "gaps": [
+        {
+          "answers": [
+            "des"
+          ],
+          "rule": "quantite-article",
+          "tags": {
+            "rubrique": "de"
+          }
+        }
+      ],
+      "translation": "Die Mehrheit der Beschäftigten hat für den Streik gestimmt.",
+      "vocab": [
+        "le salarié",
+        "la grève"
+      ]
+    },
+    {
+      "id": "det-164",
+      "text": "Une bonne partie {0}eau s'écoule par cette fissure.",
+      "gaps": [
+        {
+          "answers": [
+            "de l'"
+          ],
+          "rule": "quantite-article",
+          "tags": {
+            "rubrique": "de"
+          }
+        }
+      ],
+      "translation": "Ein guter Teil des Wassers läuft durch diesen Riss ab.",
+      "vocab": [
+        "s'écouler",
+        "la fissure"
+      ]
+    },
+    {
+      "id": "det-165",
+      "text": "Beaucoup {0} touristes viennent en été, mais la plupart {1} restaurants ferment en hiver.",
+      "gaps": [
+        {
+          "answers": [
+            "de"
+          ],
+          "rule": "de-quantite",
+          "tags": {
+            "rubrique": "de"
+          }
+        },
+        {
+          "answers": [
+            "des"
+          ],
+          "rule": "quantite-article",
+          "tags": {
+            "rubrique": "de"
+          }
+        }
+      ],
+      "translation": "Im Sommer kommen viele Touristen, aber die meisten Restaurants schließen im Winter."
+    },
+    {
+      "id": "det-166",
+      "text": "Un tiers {0} récolte a été perdu à cause de la tempête.",
+      "gaps": [
+        {
+          "answers": [
+            "de la"
+          ],
+          "rule": "quantite-article",
+          "tags": {
+            "rubrique": "de"
+          }
+        }
+      ],
+      "translation": "Ein Drittel der Ernte ging durch den Sturm verloren.",
+      "vocab": [
+        "un tiers",
+        "la tempête",
+        "perdre"
+      ]
+    },
+    {
+      "id": "det-167",
+      "text": "Mon collègue a trop {0} travail, alors que moi, la moitié {1} temps, je m'ennuie.",
+      "gaps": [
+        {
+          "answers": [
+            "de"
+          ],
+          "rule": "de-quantite",
+          "tags": {
+            "rubrique": "de"
+          }
+        },
+        {
+          "answers": [
+            "du"
+          ],
+          "rule": "quantite-article",
+          "tags": {
+            "rubrique": "de"
+          }
+        }
+      ],
+      "translation": "Mein Kollege hat zu viel Arbeit, während ich mich die halbe Zeit langweile.",
+      "vocab": [
+        "la moitié",
+        "Je m'ennuie."
+      ]
+    },
+    {
+      "id": "det-168",
+      "text": "Ce n'est pas {0} beurre, c'est de la margarine.",
+      "gaps": [
+        {
+          "answers": [
+            "du"
+          ],
+          "rule": "negation-etre",
+          "tags": {
+            "rubrique": "de"
+          }
+        }
+      ],
+      "translation": "Das ist keine Butter, das ist Margarine."
+    },
+    {
+      "id": "det-169",
+      "text": "Sortir sans manteau en janvier, ce n'est pas {0} bonne idée.",
+      "gaps": [
+        {
+          "answers": [
+            "une"
+          ],
+          "rule": "negation-etre",
+          "tags": {
+            "rubrique": "de"
+          }
+        }
+      ],
+      "translation": "Im Januar ohne Mantel hinauszugehen, ist keine gute Idee.",
+      "vocab": [
+        "janvier",
+        "sortir"
+      ]
+    },
+    {
+      "id": "det-170",
+      "text": "N'y touche pas : ce ne sont pas {0} champignons comestibles !",
+      "gaps": [
+        {
+          "answers": [
+            "des"
+          ],
+          "rule": "negation-etre",
+          "tags": {
+            "rubrique": "de"
+          }
+        }
+      ],
+      "translation": "Fass die nicht an: Das sind keine essbaren Pilze!",
+      "vocab": [
+        "toucher"
+      ]
+    },
+    {
+      "id": "det-171",
+      "text": "Goûte ces boulettes : ce n'est pas {0} viande, c'est du tofu.",
+      "gaps": [
+        {
+          "answers": [
+            "de la"
+          ],
+          "rule": "negation-etre",
+          "tags": {
+            "rubrique": "de"
+          }
+        }
+      ],
+      "translation": "Probier diese Bällchen: Das ist kein Fleisch, das ist Tofu."
+    },
+    {
+      "id": "det-172",
+      "text": "Je n'ai pas {0} voiture, mais ce n'est pas {1} gros problème : je prends la navette.",
+      "gaps": [
+        {
+          "answers": [
+            "de"
+          ],
+          "rule": "de-negation",
+          "tags": {
+            "rubrique": "de"
+          }
+        },
+        {
+          "answers": [
+            "un"
+          ],
+          "rule": "negation-etre",
+          "tags": {
+            "rubrique": "de"
+          }
+        }
+      ],
+      "translation": "Ich habe kein Auto, aber das ist kein großes Problem: Ich nehme den Shuttlebus.",
+      "vocab": [
+        "la navette"
+      ]
+    },
+    {
+      "id": "det-173",
+      "text": "Son silence, ce n'est pas {0}orgueil, c'est de la timidité.",
+      "gaps": [
+        {
+          "answers": [
+            "de l'"
+          ],
+          "rule": "negation-etre",
+          "tags": {
+            "rubrique": "de"
+          }
+        }
+      ],
+      "translation": "Sein Schweigen ist kein Hochmut, es ist Schüchternheit.",
+      "vocab": [
+        "le silence",
+        "l'orgueil"
+      ]
+    },
+    {
+      "id": "det-174",
+      "text": "Ce ne sont pas {0} rumeurs : trois témoins ont tout vu.",
+      "gaps": [
+        {
+          "answers": [
+            "des"
+          ],
+          "rule": "negation-etre",
+          "tags": {
+            "rubrique": "de"
+          }
+        }
+      ],
+      "translation": "Das sind keine Gerüchte: Drei Zeugen haben alles gesehen.",
+      "vocab": [
+        "le témoin"
+      ]
+    },
+    {
+      "id": "det-175",
+      "text": "On n'a plus {0} farine : cette poudre blanche, ce n'est pas {1} farine, c'est du sucre glace.",
+      "gaps": [
+        {
+          "answers": [
+            "de"
+          ],
+          "rule": "de-negation",
+          "tags": {
+            "rubrique": "de"
+          }
+        },
+        {
+          "answers": [
+            "de la"
+          ],
+          "rule": "negation-etre",
+          "tags": {
+            "rubrique": "de"
+          }
+        }
+      ],
+      "translation": "Wir haben kein Mehl mehr: Dieses weiße Pulver ist kein Mehl, sondern Puderzucker.",
+      "vocab": [
+        "la farine"
+      ]
+    },
+    {
+      "id": "det-176",
+      "text": "Chez nous, c'est mon père qui fait {0} tous les soirs.",
+      "gaps": [
+        {
+          "answers": [
+            "la cuisine"
+          ],
+          "rule": "article-expression",
+          "hint": "cuisine",
+          "tags": {
+            "rubrique": "zero"
+          }
+        }
+      ],
+      "translation": "Bei uns kocht jeden Abend mein Vater."
+    },
+    {
+      "id": "det-177",
+      "text": "Tu as {0} de relire mon brouillon avant midi ?",
+      "gaps": [
+        {
+          "answers": [
+            "le temps"
+          ],
+          "rule": "article-expression",
+          "hint": "temps",
+          "tags": {
+            "rubrique": "zero"
+          }
+        }
+      ],
+      "translation": "Hast du Zeit, meinen Entwurf vor Mittag noch einmal zu lesen?",
+      "vocab": [
+        "le brouillon"
+      ]
+    },
+    {
+      "id": "det-178",
+      "text": "Elle apprend {0} depuis trois ans, mais les articles lui posent encore problème.",
+      "gaps": [
+        {
+          "answers": [
+            "le français"
+          ],
+          "rule": "article-expression",
+          "hint": "français",
+          "tags": {
+            "rubrique": "zero"
+          }
+        }
+      ],
+      "translation": "Sie lernt seit drei Jahren Französisch, aber die Artikel machen ihr noch immer Probleme.",
+      "vocab": [
+        "apprendre"
+      ]
+    },
+    {
+      "id": "det-179",
+      "text": "Je fais {0} pendant que tu passes l'aspirateur ?",
+      "gaps": [
+        {
+          "answers": [
+            "la vaisselle"
+          ],
+          "rule": "article-expression",
+          "hint": "vaisselle",
+          "tags": {
+            "rubrique": "zero"
+          }
+        }
+      ],
+      "translation": "Soll ich abwaschen, während du staubsaugst?",
+      "vocab": [
+        "faire la vaiselle",
+        "l'aspirateur"
+      ]
+    },
+    {
+      "id": "det-180",
+      "text": "Mon fils fait {0} parce que j'ai éteint l'ordinateur.",
+      "gaps": [
+        {
+          "answers": [
+            "la tête"
+          ],
+          "rule": "article-expression",
+          "hint": "tête",
+          "tags": {
+            "rubrique": "zero"
+          }
+        }
+      ],
+      "translation": "Mein Sohn schmollt, weil ich den Computer ausgemacht habe.",
+      "vocab": [
+        "le fils",
+        "l'ordinateur"
+      ]
+    },
+    {
+      "id": "det-181",
+      "text": "Il a fallu faire {0} pendant une heure devant la boulangerie.",
+      "gaps": [
+        {
+          "answers": [
+            "la queue"
+          ],
+          "rule": "article-expression",
+          "hint": "queue",
+          "tags": {
+            "rubrique": "zero"
+          }
+        }
+      ],
+      "translation": "Man musste eine Stunde lang vor der Bäckerei Schlange stehen."
+    },
+    {
+      "id": "det-182",
+      "text": "Vous n'avez pas {0} de fumer sur le quai.",
+      "gaps": [
+        {
+          "answers": [
+            "le droit"
+          ],
+          "rule": "article-expression",
+          "hint": "droit",
+          "tags": {
+            "rubrique": "zero"
+          }
+        }
+      ],
+      "translation": "Sie dürfen auf dem Bahnsteig nicht rauchen.",
+      "vocab": [
+        "le droit",
+        "le quai"
+      ]
+    },
+    {
+      "id": "det-183",
+      "text": "Pour son nouveau poste à Madrid, il doit apprendre {0} en six mois.",
+      "gaps": [
+        {
+          "answers": [
+            "l'espagnol"
+          ],
+          "rule": "article-expression",
+          "hint": "espagnol",
+          "tags": {
+            "rubrique": "zero"
+          }
+        }
+      ],
+      "translation": "Für seine neue Stelle in Madrid muss er in sechs Monaten Spanisch lernen.",
+      "vocab": [
+        "apprendre"
+      ]
+    },
+    {
+      "id": "det-184",
+      "text": "C'est ton tour de faire {0} : moi, j'ai déjà fait les courses.",
+      "gaps": [
+        {
+          "answers": [
+            "le ménage"
+          ],
+          "rule": "article-expression",
+          "hint": "ménage",
+          "tags": {
+            "rubrique": "zero"
+          }
+        }
+      ],
+      "translation": "Du bist dran mit Putzen: Ich habe schon eingekauft.",
+      "vocab": [
+        "le ménage",
+        "les courses"
+      ]
+    },
+    {
+      "id": "det-185",
+      "text": "Dans un couple, {0} confiance est plus importante que {1} passion.",
+      "gaps": [
+        {
+          "answers": [
+            "la"
+          ],
+          "rule": "article-general",
+          "tags": {
+            "rubrique": "quantite"
+          }
+        },
+        {
+          "answers": [
+            "la"
+          ],
+          "rule": "article-general",
+          "tags": {
+            "rubrique": "quantite"
+          }
+        }
+      ],
+      "translation": "In einer Beziehung ist Vertrauen wichtiger als Leidenschaft."
+    },
+    {
+      "id": "det-186",
+      "text": "Mon colocataire déteste {0} films d'horreur, mais il adore {1} vieilles comédies.",
+      "gaps": [
+        {
+          "answers": [
+            "les"
+          ],
+          "rule": "article-general",
+          "tags": {
+            "rubrique": "quantite"
+          }
+        },
+        {
+          "answers": [
+            "les"
+          ],
+          "rule": "article-general",
+          "tags": {
+            "rubrique": "quantite"
+          }
+        }
+      ],
+      "translation": "Mein Mitbewohner hasst Horrorfilme, aber er liebt alte Komödien.",
+      "vocab": [
+        "le/la colocataire"
+      ]
+    },
+    {
+      "id": "det-187",
+      "text": "Au petit déjeuner, il ne mange que {0} fruits.",
+      "gaps": [
+        {
+          "answers": [
+            "des"
+          ],
+          "rule": "partitif",
+          "tags": {
+            "rubrique": "quantite"
+          }
+        }
+      ],
+      "translation": "Zum Frühstück isst er nur Obst.",
+      "vocab": [
+        "ne ... que"
+      ]
+    },
+    {
+      "id": "det-188",
+      "text": "Peu {0}habitants connaissent l'histoire de ce hameau.",
+      "gaps": [
+        {
+          "answers": [
+            "d'"
+          ],
+          "rule": "de-quantite",
+          "tags": {
+            "rubrique": "de"
+          }
+        }
+      ],
+      "translation": "Wenige Einwohner kennen die Geschichte dieses Weilers.",
+      "vocab": [
+        "le hameau"
+      ]
+    },
+    {
+      "id": "det-189",
+      "text": "Une foule {0} curieux attendait devant l'entrée du tribunal.",
+      "gaps": [
+        {
+          "answers": [
+            "de"
+          ],
+          "rule": "de-quantite",
+          "tags": {
+            "rubrique": "de"
+          }
+        }
+      ],
+      "translation": "Eine Menge Schaulustiger wartete vor dem Eingang des Gerichts."
+    },
+    {
+      "id": "det-190",
+      "text": "Ils se sont rencontrés au début {0} printemps et se sont mariés à la fin {1}été.",
+      "gaps": [
+        {
+          "answers": [
+            "du"
+          ],
+          "rule": "contraction-de",
+          "tags": {
+            "rubrique": "contractions"
+          }
+        },
+        {
+          "answers": [
+            "de l'"
+          ],
+          "rule": "contraction-de",
+          "tags": {
+            "rubrique": "contractions"
+          }
+        }
+      ],
+      "translation": "Sie haben sich zu Beginn des Frühlings kennengelernt und am Ende des Sommers geheiratet.",
+      "vocab": [
+        "le printemps",
+        "le début",
+        "la fin",
+        "rencontrer"
+      ]
+    },
+    {
+      "id": "det-191",
+      "text": "Elle a toujours {0} bonnes idées et {1} projets originaux.",
+      "gaps": [
+        {
+          "answers": [
+            "de"
+          ],
+          "rule": "de-adjectif-pluriel",
+          "tags": {
+            "rubrique": "de"
+          }
+        },
+        {
+          "answers": [
+            "des"
+          ],
+          "rule": "partitif",
+          "tags": {
+            "rubrique": "quantite"
+          }
+        }
+      ],
+      "translation": "Sie hat immer gute Ideen und originelle Projekte."
+    },
+    {
+      "id": "det-192",
+      "text": "Il n'y avait plus {0} haricots, alors j'ai acheté {1} petits pois.",
+      "gaps": [
+        {
+          "answers": [
+            "de"
+          ],
+          "rule": "de-negation",
+          "tags": {
+            "rubrique": "de"
+          }
+        },
+        {
+          "answers": [
+            "des"
+          ],
+          "rule": "de-adjectif-pluriel",
+          "tags": {
+            "rubrique": "de"
+          }
+        }
+      ],
+      "translation": "Es gab keine Bohnen mehr, also habe ich Erbsen gekauft."
+    }
+  ]
+}

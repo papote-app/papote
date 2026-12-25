@@ -1,7 +1,7 @@
 {
   "id": "determinants",
-  "title": "Déterminants : du, de, des, son, leur, ce",
-  "description": "Articles, possessifs, démonstratifs et le pronom lui / leur",
+  "title": "Déterminants : le, du, de, son, leur, ce",
+  "description": "Articles, absence d'article, possessifs, démonstratifs et le pronom lui / leur",
   "filters": [
     {
       "id": "rubrique",
@@ -14,6 +14,10 @@
         {
           "id": "de",
           "label": "de ou des ?"
+        },
+        {
+          "id": "zero",
+          "label": "Avec ou sans article ?"
         },
         {
           "id": "contractions",
@@ -54,6 +58,61 @@
       }
     },
     {
+      "id": "article-temps",
+      "label": {
+        "fr": "le lundi ou lundi ? Jours, dates, moments",
+        "de": "le lundi oder lundi? Tage, Daten, Tageszeiten"
+      },
+      "explanation": {
+        "fr": "Avec article : ce qui se répète (le lundi = tous les lundis), les moments de la journée (le matin, à cinq heures du matin) et les dates (le 3 mars). Sans article : un seul jour, passé ou à venir (lundi, lundi dernier, lundi prochain), le moment après un jour (demain matin, lundi soir) et début, mi-, fin + mois (fin mars).\nÀ comparer : le lundi, je nage (chaque semaine), mais lundi, je vais chez le médecin (une seule fois).",
+        "de": "Mit Artikel: was sich wiederholt (le lundi = montags), Tageszeiten (le matin, à cinq heures du matin) und Daten (le 3 mars). Ohne Artikel: ein einzelner Tag, vergangen oder kommend (lundi, lundi dernier, lundi prochain), die Tageszeit nach einem Tag (demain matin, lundi soir) und début, mi-, fin + Monat (fin mars).\nZum Vergleich: le lundi, je nage (jede Woche), aber lundi, je vais chez le médecin (ein einziges Mal)."
+      }
+    },
+    {
+      "id": "article-corps",
+      "label": {
+        "fr": "le / la / les + partie du corps",
+        "de": "le / la / les + Körperteil"
+      },
+      "explanation": {
+        "fr": "Pour décrire le corps après avoir, on met l'article défini : avoir le visage pâle, avoir les jambes lourdes. De même après un verbe pronominal, où me, te, se indique déjà à qui est la partie du corps : se laver le visage, et non laver son visage. Pour les yeux et les cheveux, on trouve aussi des (des yeux noirs), mais les est plus courant.\nÀ comparer : avoir mal à la tête (à + article) ; elle a de beaux yeux (adjectif devant le nom).",
+        "de": "Beschreibt man den Körper mit avoir, steht der bestimmte Artikel, wo im Deutschen oft keiner steht: avoir le visage pâle, avoir les jambes lourdes. Ebenso nach reflexiven Verben, denn me, te, se sagt schon, wem der Körperteil gehört: se laver le visage. Bei Augen und Haaren kommt auch des vor (des yeux noirs), les ist aber üblicher.\nZum Vergleich: avoir mal à la tête (à + Artikel); elle a de beaux yeux (Adjektiv vor dem Nomen)."
+      }
+    },
+    {
+      "id": "article-expression",
+      "label": {
+        "fr": "faire la fête, apprendre l'anglais : expressions avec article",
+        "de": "faire la fête, apprendre l'anglais: Wendungen mit Artikel"
+      },
+      "explanation": {
+        "fr": "Ces expressions gardent l'article défini, souvent là où l'allemand n'en met pas : faire la cuisine, la vaisselle, le ménage, la queue, la tête, la fête ; avoir le temps, avoir le droit de ; les langues après apprendre : apprendre l'anglais. L'article reste aussi à la forme négative : je n'ai pas le temps.\nÀ comparer : avoir faim, faire attention (sans article) ; parler anglais (souvent sans article) ; faire du sport (activité, article partitif).",
+        "de": "Diese Wendungen haben den bestimmten Artikel, oft wo im Deutschen keiner steht: faire la cuisine, la vaisselle, le ménage, la queue, la tête, la fête; avoir le temps, avoir le droit de; Sprachen nach apprendre: apprendre l'anglais. Auch verneint bleibt der Artikel: je n'ai pas le temps.\nZum Vergleich: avoir faim, faire attention (ohne Artikel); parler anglais (meist ohne Artikel); faire du sport (Aktivität, Teilungsartikel)."
+      }
+    },
+    {
+      "id": "sans-article-metier",
+      "label": {
+        "fr": "être médecin : métier sans article",
+        "de": "être médecin: Beruf ohne Artikel"
+      },
+      "explanation": {
+        "fr": "Après être, devenir et travailler comme, le métier est sans article, comme en allemand : elle est médecin, il est devenu journaliste. Après c'est, il faut toujours un déterminant : c'est un médecin, c'est une journaliste connue.\nÀ comparer : il est journaliste, mais c'est un journaliste ; jamais « c'est journaliste ».",
+        "de": "Nach être, devenir und travailler comme steht der Beruf ohne Artikel, wie im Deutschen: elle est médecin, il est devenu journaliste. Nach c'est braucht er immer einen Artikel oder anderen Begleiter: c'est un médecin, c'est une journaliste connue.\nZum Vergleich: il est journaliste, aber c'est un journaliste; nie « c'est journaliste »."
+      }
+    },
+    {
+      "id": "sans-article-expression",
+      "label": {
+        "fr": "avoir soif, par chance, sans bruit : sans article",
+        "de": "avoir soif, par chance, sans bruit: ohne Artikel"
+      },
+      "explanation": {
+        "fr": "Pas d'article dans beaucoup d'expressions : avoir faim, soif, peur, raison, besoin de ; faire attention, plaisir ; perdre patience, prendre feu ; après par (par hasard, par chance), souvent après sans (sans bruit) et après avec + qualité (avec plaisir). Si un adjectif précise le nom, l'article revient souvent : avec un plaisir immense, avoir une soif terrible.\nÀ comparer : avoir le temps, faire la cuisine (avec article).",
+        "de": "Viele Wendungen stehen ohne Artikel: avoir faim, soif, peur, raison, besoin de; faire attention, plaisir; perdre patience, prendre feu; nach par (par hasard, par chance), oft nach sans (sans bruit) und nach avec + Eigenschaft (avec plaisir). Beschreibt ein Zusatz das Nomen näher, kommt der Artikel oft zurück: avec un plaisir immense, avoir une soif terrible.\nZum Vergleich: avoir le temps, faire la cuisine (mit Artikel)."
+      }
+    },
+    {
       "id": "de-negation",
       "label": {
         "fr": "de / d' après une négation",
@@ -65,6 +124,17 @@
       }
     },
     {
+      "id": "negation-etre",
+      "label": {
+        "fr": "ce n'est pas du / un / des : être garde l'article",
+        "de": "ce n'est pas du / un / des: être behält den Artikel"
+      },
+      "explanation": {
+        "fr": "Après être à la forme négative, l'article ne devient pas de : on ne nie pas une quantité, on dit que c'est autre chose. C'est du beurre → ce n'est pas du beurre ; ce n'est pas un secret ; ce ne sont pas des touristes.\nÀ comparer : je n'ai pas de beurre (il n'y en a pas), mais ce n'est pas du beurre (c'est autre chose).",
+        "de": "Nach verneintem être wird der Artikel nicht zu de: Man verneint keine Menge, sondern sagt, dass es etwas anderes ist. C'est du beurre → ce n'est pas du beurre; ce n'est pas un secret; ce ne sont pas des touristes.\nZum Vergleich: je n'ai pas de beurre (es ist keine da), aber ce n'est pas du beurre (es ist etwas anderes)."
+      }
+    },
+    {
       "id": "de-quantite",
       "label": {
         "fr": "de / d' après une quantité",
@@ -73,6 +143,17 @@
       "explanation": {
         "fr": "Après une expression de quantité, on met de sans article : beaucoup de temps, trop de bruit, assez de pâtes, un kilo de farine, une dizaine d'œufs. Exception : la plupart prend du ou des : la plupart des gens, la plupart du temps.\nÀ comparer : beaucoup de pain (quantité), mais j'achète du pain (sans précision), j'aime le pain (goût).",
         "de": "Nach Mengenangaben steht de ohne Artikel: beaucoup de temps, trop de bruit, assez de pâtes, un kilo de farine, une dizaine d'œufs. Ausnahme: la plupart steht mit du oder des: la plupart des gens, la plupart du temps.\nZum Vergleich: beaucoup de pain (Mengenangabe), aber j'achète du pain (ohne Angabe), j'aime le pain (Vorliebe)."
+      }
+    },
+    {
+      "id": "quantite-article",
+      "label": {
+        "fr": "la plupart des, la moitié du : quantité avec article",
+        "de": "la plupart des, la moitié du: Mengenangabe mit Artikel"
+      },
+      "explanation": {
+        "fr": "Quand on prend une partie d'un ensemble précis, l'article reste : la moitié du pain, un tiers de la classe, le reste de l'argent, une partie des clients, la majorité des Français. la plupart et bien (= beaucoup) prennent aussi des : la plupart des clients, bien des problèmes. Avec un possessif : la plupart de mes amis.\nÀ comparer : beaucoup de clients, trop de clients, un kilo de pain (de sans article).",
+        "de": "Nimmt man einen Teil von etwas Bestimmtem, bleibt der Artikel: la moitié du pain, un tiers de la classe, le reste de l'argent, une partie des clients, la majorité des Français. Auch la plupart und bien (= viele) stehen mit des: la plupart des clients, bien des problèmes. Mit Possessiv: la plupart de mes amis.\nZum Vergleich: beaucoup de clients, trop de clients, un kilo de pain (de ohne Artikel)."
       }
     },
     {
@@ -95,6 +176,17 @@
       "explanation": {
         "fr": "La préposition de se contracte avec le et les : de + le = du, de + les = des. de la et de l' ne changent pas. On la trouve pour l'appartenance (le toit du voisin) et après certains verbes et expressions : parler de, s'occuper de, avoir horreur de, jouer de (jouer du piano), à cause de.\nÀ comparer : jouer du piano (de, instrument), mais jouer au foot (à, sport) ; le toit du voisin (masculin), mais le toit de la voisine (féminin).",
         "de": "Die Präposition de verschmilzt mit le und les: de + le = du, de + les = des. de la und de l' bleiben. Sie steht bei Zugehörigkeit (le toit du voisin) und nach bestimmten Verben und Ausdrücken: parler de, s'occuper de, avoir horreur de, jouer de (jouer du piano), à cause de.\nZum Vergleich: jouer du piano (de, Instrument), aber jouer au foot (à, Sport); le toit du voisin (männlich), aber le toit de la voisine (weiblich)."
+      }
+    },
+    {
+      "id": "contraction-a",
+      "label": {
+        "fr": "au / à la / aux : jouer, avoir mal, goûts",
+        "de": "au / à la / aux: jouer, avoir mal, Zutaten"
+      },
+      "explanation": {
+        "fr": "à + le = au, à + les = aux ; à la et à l' ne changent pas. On trouve à + article pour un jeu ou un sport (jouer au tennis), une douleur (avoir mal à la tête), un ingrédient ou un parfum (une tarte aux pommes) et un signe particulier (l'homme au chapeau).\nÀ comparer : jouer au tennis (jeu, sport), mais jouer du violon (instrument) ; une tarte aux pommes (ingrédient), mais un kilo de pommes (quantité).",
+        "de": "à + le = au, à + les = aux; à la und à l' bleiben. à + Artikel steht bei Spiel und Sport (jouer au tennis), Schmerzen (avoir mal à la tête), Zutat oder Geschmack (une tarte aux pommes) und besonderen Merkmalen (l'homme au chapeau).\nZum Vergleich: jouer au tennis (Spiel, Sport), aber jouer du violon (Instrument); une tarte aux pommes (Zutat), aber un kilo de pommes (Menge)."
       }
     },
     {
