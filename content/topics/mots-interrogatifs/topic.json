@@ -1,0 +1,117 @@
+{
+  "id": "mots-interrogatifs",
+  "title": "Mots interrogatifs : qui, que, où, quand, comment",
+  "description": "Poser des questions simples : qu'est-ce que, qu'est-ce qui, quoi, d'où, pourquoi, combien, quel",
+  "rules": [
+    {
+      "id": "qui-personne",
+      "label": {
+        "fr": "qui : une personne",
+        "de": "qui: wer, wen, wem"
+      },
+      "explanation": {
+        "fr": "qui interroge sur une personne, sujet ou objet : Qui a appelé ? Qui as-tu invité ? Une préposition se place devant : À qui parles-tu ? Avec qui pars-tu ? qui ne s'élide jamais : Qui est là ?\nÀ comparer : Qui cherches-tu ? (une personne), mais Que cherches-tu ? (une chose).",
+        "de": "qui fragt nach Personen, egal ob „wer“ oder „wen“: Qui a appelé ? (wer) Qui as-tu invité ? (wen). Eine Präposition steht davor: À qui parles-tu ? (mit wem) Avec qui pars-tu ? qui wird nie verkürzt: Qui est là ?\nZum Vergleich: Qui cherches-tu ? (wen: Person), aber Que cherches-tu ? (was: Sache)."
+      }
+    },
+    {
+      "id": "que-objet",
+      "label": {
+        "fr": "que / qu'est-ce que / quoi : « was » objet",
+        "de": "que / qu'est-ce que / quoi: „was“ als Objekt"
+      },
+      "explanation": {
+        "fr": "Pour une chose, l'ordre des mots décide de la forme. Devant sujet + verbe : Qu'est-ce que tu fais ? (qu'est-ce qu' devant une voyelle). Devant verbe + sujet : Que fais-tu ? Après le verbe, à l'oral : Tu fais quoi ? C'est quoi ?\nÀ comparer : Qu'est-ce que tu vois ? (tu vois quelque chose : objet), mais Qu'est-ce qui brûle ? (quelque chose brûle : sujet).",
+        "de": "Bei Sachen entscheidet die Wortstellung über die Form. Vor Subjekt + Verb: Qu'est-ce que tu fais ? (vor Vokal qu'est-ce qu'). Vor Verb + Subjekt: Que fais-tu ? Nach dem Verb, gesprochen: Tu fais quoi ? C'est quoi ?\nZum Vergleich: Qu'est-ce que tu vois ? (du siehst etwas: Objekt), aber Qu'est-ce qui brûle ? (etwas brennt: Subjekt)."
+      }
+    },
+    {
+      "id": "quest-ce-qui-sujet",
+      "label": {
+        "fr": "qu'est-ce qui : « was » sujet",
+        "de": "qu'est-ce qui: „was“ als Subjekt"
+      },
+      "explanation": {
+        "fr": "Quand la chose est le sujet du verbe, on dit qu'est-ce qui. Signal : le verbe suit directement, sans autre sujet : Qu'est-ce qui brûle ? Qu'est-ce qui t'inquiète ? Le verbe est à la 3e personne du singulier. qui tout seul désigne une personne.\nÀ comparer : Qu'est-ce qui fait ce bruit ? (une chose), mais Qui fait ce bruit ? (une personne) ; Qu'est-ce que tu fais ? (objet).",
+        "de": "Ist die Sache Subjekt des Verbs, heißt „was“ qu'est-ce qui. Signal: Das Verb folgt direkt, ohne anderes Subjekt: Qu'est-ce qui brûle ? Qu'est-ce qui t'inquiète ? Das Verb steht in der 3. Person Singular. qui allein fragt nach einer Person.\nZum Vergleich: Qu'est-ce qui fait ce bruit ? (was: Sache), aber Qui fait ce bruit ? (wer: Person); Qu'est-ce que tu fais ? (Objekt)."
+      }
+    },
+    {
+      "id": "preposition-quoi",
+      "label": {
+        "fr": "préposition + quoi",
+        "de": "Präposition + quoi: woran, womit, worüber …"
+      },
+      "explanation": {
+        "fr": "Après une préposition, que devient quoi : À quoi penses-tu ? De quoi parlez-vous ? Avec quoi ? En quoi ? La préposition vient du verbe : penser à → à quoi, avoir besoin de → de quoi.\nÀ comparer : À quoi penses-tu ? (une chose), mais À qui penses-tu ? (une personne) ; Que veux-tu ? (sans préposition).",
+        "de": "Nach einer Präposition wird que zu quoi: À quoi penses-tu ? (woran) De quoi parlez-vous ? (worüber) Avec quoi ? (womit) En quoi ? (woraus). Die Präposition kommt vom französischen Verb: penser à → à quoi, avoir besoin de → de quoi.\nZum Vergleich: À quoi penses-tu ? (woran: Sache), aber À qui penses-tu ? (an wen: Person); Que veux-tu ? (ohne Präposition)."
+      }
+    },
+    {
+      "id": "ou-dou",
+      "label": {
+        "fr": "où / d'où : lieu et origine",
+        "de": "où / d'où: wo, wohin / woher"
+      },
+      "explanation": {
+        "fr": "où interroge sur le lieu, avec ou sans mouvement : Où es-tu ? Où vas-tu ? d'où interroge sur l'origine, avec venir, revenir, sortir ou partir : D'où viens-tu ? L'accent est obligatoire, car ou sans accent exprime un choix : thé ou café.\nÀ comparer : Où vas-tu ? (destination : à la gare), mais D'où viens-tu ? (origine : de la gare).",
+        "de": "où heißt „wo“ und „wohin“: Où es-tu ? Où vas-tu ? Nach der Herkunft („woher“) fragt d'où, bei venir, revenir, sortir oder partir: D'où viens-tu ? Der Akzent ist Pflicht, denn ou ohne Akzent heißt „oder“: thé ou café.\nZum Vergleich: Où vas-tu ? (wohin: à la gare), aber D'où viens-tu ? (woher: de la gare)."
+      }
+    },
+    {
+      "id": "quand-moment",
+      "label": {
+        "fr": "quand : le moment",
+        "de": "quand: wann"
+      },
+      "explanation": {
+        "fr": "quand interroge sur le moment : Quand pars-tu ? Aussi après une préposition : depuis quand, jusqu'à quand, pour quand. Pour une heure précise, on dit plutôt à quelle heure.\nÀ comparer : Quand commence le voyage ? (le moment : demain), mais Combien de temps dure le voyage ? (la durée : trois jours).",
+        "de": "quand fragt nach dem Zeitpunkt: Quand pars-tu ? Auch nach Präpositionen: depuis quand (seit wann), jusqu'à quand (bis wann), pour quand (für wann). Bei einer Uhrzeit sagt man eher à quelle heure.\nZum Vergleich: Quand commence le voyage ? (wann: demain), aber Combien de temps dure le voyage ? (wie lange: trois jours)."
+      }
+    },
+    {
+      "id": "comment-maniere",
+      "label": {
+        "fr": "comment : manière, nom, description",
+        "de": "comment: wie"
+      },
+      "explanation": {
+        "fr": "comment interroge sur la manière ou le moyen (Comment vas-tu au travail ? À vélo.), sur le nom avec s'appeler (Comment tu t'appelles ?) et sur l'aspect ou le caractère avec être (Comment est ta chambre ? Petite.).\nÀ comparer : Comment tu t'appelles ? (avec un verbe), mais Quel est ton nom ? (être + nom, jamais « comment »).",
+        "de": "comment fragt nach Art und Mittel (Comment vas-tu au travail ? À vélo.), bei s'appeler nach dem Namen (Comment tu t'appelles ?) und bei être nach Aussehen oder Charakter (Comment est ta chambre ? Petite.).\nZum Vergleich: Comment tu t'appelles ? (wie heißt du), aber Quel est ton nom ? (wie ist dein Name: nie « comment »)."
+      }
+    },
+    {
+      "id": "pourquoi-raison",
+      "label": {
+        "fr": "pourquoi : la raison",
+        "de": "pourquoi: warum"
+      },
+      "explanation": {
+        "fr": "pourquoi interroge sur la raison et s'écrit en un seul mot. La réponse commence souvent par parce que, à cause de ou pour. Pour proposer quelque chose : Pourquoi ne pas partir demain ?\nÀ comparer : Pourquoi tu pars ? — Parce que je suis fatigué. (la raison), mais Comment tu pars ? — En train. (le moyen).",
+        "de": "pourquoi fragt nach dem Grund und wird zusammengeschrieben. Die Antwort beginnt oft mit parce que, à cause de oder pour. Als Vorschlag: Pourquoi ne pas partir demain ?\nZum Vergleich: Pourquoi tu pars ? — Parce que je suis fatigué. (warum), aber Comment tu pars ? — En train. (wie, womit)."
+      }
+    },
+    {
+      "id": "combien-quantite",
+      "label": {
+        "fr": "combien / combien de : quantité et prix",
+        "de": "combien / combien de: wie viel, wie viele"
+      },
+      "explanation": {
+        "fr": "combien seul accompagne un verbe : Combien ça coûte ? Vous êtes combien ? Devant un nom, on ajoute de (d' devant une voyelle), sans article : combien de chaises, combien d'enfants, combien de temps, combien de fois.\nÀ comparer : Combien de livres as-tu ? (le nombre), mais Quels livres as-tu ? (les titres) ; pour l'âge : Quel âge as-tu ?",
+        "de": "combien allein steht beim Verb: Combien ça coûte ? Vous êtes combien ? Vor einem Nomen kommt de dazu (d' vor Vokal), ohne Artikel: combien de chaises, combien d'enfants, combien de temps (wie lange), combien de fois (wie oft).\nZum Vergleich: Combien de livres as-tu ? (wie viele), aber Quels livres as-tu ? (welche); beim Alter: Quel âge as-tu ? (wie alt)."
+      }
+    },
+    {
+      "id": "quel-accord",
+      "label": {
+        "fr": "quel / quelle / quels / quelles",
+        "de": "quel / quelle / quels / quelles: welcher, was für ein"
+      },
+      "explanation": {
+        "fr": "quel s'accorde avec le nom, qu'il soit juste après ou derrière être : quel jour, quelle valise, quels livres, quelles chaussures ; Quelle est ton adresse ? Les quatre formes se prononcent pareil, sauf en liaison.\nÀ comparer : Quelle est ton adresse ? (être + nom : on demande une information), mais Qu'est-ce que tu veux ? (avec un verbe), Comment est ta maison ? (description).",
+        "de": "quel richtet sich nach dem Nomen, egal ob es direkt folgt oder hinter être steht: quel jour, quelle valise, quels livres, quelles chaussures; Quelle est ton adresse ? Die vier Formen klingen gleich, außer bei der Bindung. Im Deutschen steht oft „wie“ oder „was“: wie ist deine Adresse, was ist dein Beruf.\nZum Vergleich: Quelle est ton adresse ? (être + Nomen: eine Angabe), aber Qu'est-ce que tu veux ? (mit Verb), Comment est ta maison ? (Beschreibung)."
+      }
+    }
+  ]
+}

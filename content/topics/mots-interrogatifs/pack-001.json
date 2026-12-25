@@ -1,0 +1,1522 @@
+{
+  "topic": "mots-interrogatifs",
+  "exercises": [
+    {
+      "id": "inter-001",
+      "text": "{0} t'a offert ce magnifique cadeau ? — Ma sœur.",
+      "gaps": [
+        {
+          "answers": [
+            "Qui",
+            "Qui est-ce qui"
+          ],
+          "rule": "qui-personne"
+        }
+      ],
+      "translation": "Wer hat dir dieses wunderbare Geschenk gemacht? – Meine Schwester.",
+      "vocab": [
+        "magnifique",
+        "le cadeau"
+      ]
+    },
+    {
+      "id": "inter-002",
+      "text": "{0} est-ce que tu as invité à ton anniversaire ? — Mes voisins et deux collègues.",
+      "gaps": [
+        {
+          "answers": [
+            "Qui"
+          ],
+          "rule": "qui-personne"
+        }
+      ],
+      "translation": "Wen hast du zu deinem Geburtstag eingeladen? – Meine Nachbarn und zwei Kollegen.",
+      "vocab": [
+        "le voisin"
+      ]
+    },
+    {
+      "id": "inter-003",
+      "text": "À {0} appartiennent ces lunettes ? — À Paul, je crois.",
+      "gaps": [
+        {
+          "answers": [
+            "qui"
+          ],
+          "rule": "qui-personne"
+        }
+      ],
+      "translation": "Wem gehört diese Brille? – Paul, glaube ich.",
+      "vocab": [
+        "appartenir",
+        "les lunettes",
+        "croire"
+      ]
+    },
+    {
+      "id": "inter-004",
+      "text": "Avec {0} tu pars en randonnée ? — Avec un ami d'enfance.",
+      "gaps": [
+        {
+          "answers": [
+            "qui"
+          ],
+          "rule": "qui-personne"
+        }
+      ],
+      "translation": "Mit wem gehst du wandern? – Mit einem Freund aus Kindertagen.",
+      "vocab": [
+        "la randonnée"
+      ]
+    },
+    {
+      "id": "inter-005",
+      "text": "C'est {0}, le mec sur la photo ? — Mon cousin.",
+      "gaps": [
+        {
+          "answers": [
+            "qui"
+          ],
+          "rule": "qui-personne"
+        }
+      ],
+      "translation": "Wer ist der Typ auf dem Foto? – Mein Cousin.",
+      "vocab": [
+        "le mec"
+      ]
+    },
+    {
+      "id": "inter-006",
+      "text": "{0} veut encore du gâteau ? — Moi !",
+      "gaps": [
+        {
+          "answers": [
+            "Qui",
+            "Qui est-ce qui"
+          ],
+          "rule": "qui-personne"
+        }
+      ],
+      "translation": "Wer will noch Kuchen? – Ich!",
+      "vocab": [
+        "encore",
+        "le gâteau"
+      ]
+    },
+    {
+      "id": "inter-007",
+      "text": "{0} as-tu rencontré à la brocante ? — Notre ancien prof de maths.",
+      "gaps": [
+        {
+          "answers": [
+            "Qui"
+          ],
+          "rule": "qui-personne"
+        }
+      ],
+      "translation": "Wen hast du auf dem Flohmarkt getroffen? – Unseren früheren Mathelehrer.",
+      "vocab": [
+        "rencontrer",
+        "la brocante",
+        "ancien"
+      ]
+    },
+    {
+      "id": "inter-008",
+      "text": "Vous cherchez {0} ? — Le vendeur, il était là il y a deux minutes.",
+      "gaps": [
+        {
+          "answers": [
+            "qui"
+          ],
+          "rule": "qui-personne"
+        }
+      ],
+      "translation": "Wen suchen Sie? – Den Verkäufer, vor zwei Minuten war er noch da.",
+      "vocab": [
+        "le vendeur"
+      ]
+    },
+    {
+      "id": "inter-009",
+      "text": "{0} tu veux manger ce soir ? — Des pâtes, comme hier.",
+      "gaps": [
+        {
+          "answers": [
+            "Qu'est-ce que"
+          ],
+          "rule": "que-objet"
+        }
+      ],
+      "translation": "Was willst du heute Abend essen? – Nudeln, wie gestern.",
+      "vocab": [
+        "les pâtes"
+      ]
+    },
+    {
+      "id": "inter-010",
+      "text": "{0} faites-vous dans la vie ? — Je suis infirmier.",
+      "gaps": [
+        {
+          "answers": [
+            "Que"
+          ],
+          "rule": "que-objet"
+        }
+      ],
+      "translation": "Was machen Sie beruflich? – Ich bin Krankenpfleger."
+    },
+    {
+      "id": "inter-011",
+      "text": "{0}il a répondu ? — Rien, il a préféré se taire.",
+      "gaps": [
+        {
+          "answers": [
+            "Qu'est-ce qu'"
+          ],
+          "rule": "que-objet"
+        }
+      ],
+      "translation": "Was hat er geantwortet? – Nichts, er hat lieber geschwiegen.",
+      "vocab": [
+        "se taire"
+      ]
+    },
+    {
+      "id": "inter-012",
+      "text": "Tu fais {0} ce week-end ? — Du bricolage, comme d'habitude.",
+      "gaps": [
+        {
+          "answers": [
+            "quoi"
+          ],
+          "rule": "que-objet"
+        }
+      ],
+      "translation": "Was machst du am Wochenende? – Heimwerken, wie immer.",
+      "vocab": [
+        "le bricolage"
+      ]
+    },
+    {
+      "id": "inter-013",
+      "text": "{0} penses-tu de ce logement ? — Il est joli, mais trop bruyant.",
+      "gaps": [
+        {
+          "answers": [
+            "Que"
+          ],
+          "rule": "que-objet"
+        }
+      ],
+      "translation": "Was hältst du von dieser Wohnung? – Sie ist hübsch, aber zu laut.",
+      "vocab": [
+        "le logement",
+        "joli",
+        "bruyant"
+      ]
+    },
+    {
+      "id": "inter-014",
+      "text": "C'est {0}, ce bruit ? — Rien, juste le frigo.",
+      "gaps": [
+        {
+          "answers": [
+            "quoi"
+          ],
+          "rule": "que-objet"
+        }
+      ],
+      "translation": "Was ist das für ein Geräusch? – Nichts, nur der Kühlschrank.",
+      "vocab": [
+        "le bruit",
+        "le frigo"
+      ]
+    },
+    {
+      "id": "inter-015",
+      "text": "{0} vous avez fait de la vieille armoire ? — On l'a donnée à des amis.",
+      "gaps": [
+        {
+          "answers": [
+            "Qu'est-ce que"
+          ],
+          "rule": "que-objet"
+        }
+      ],
+      "translation": "Was habt ihr mit dem alten Schrank gemacht? – Wir haben ihn Freunden gegeben.",
+      "vocab": [
+        "l'armoire"
+      ]
+    },
+    {
+      "id": "inter-016",
+      "text": "{0} tu racontes de beau ? — Pas grand-chose, je bosse beaucoup.",
+      "gaps": [
+        {
+          "answers": [
+            "Qu'est-ce que"
+          ],
+          "rule": "que-objet"
+        }
+      ],
+      "translation": "Was gibt's Neues bei dir? – Nicht viel, ich arbeite viel.",
+      "vocab": [
+        "raconter qqc",
+        "bosser"
+      ]
+    },
+    {
+      "id": "inter-017",
+      "text": "{0} sent si bon dans la cuisine ? — Le gâteau, il est encore au four.",
+      "gaps": [
+        {
+          "answers": [
+            "Qu'est-ce qui"
+          ],
+          "rule": "quest-ce-qui-sujet"
+        }
+      ],
+      "translation": "Was riecht in der Küche so gut? – Der Kuchen, er ist noch im Ofen.",
+      "vocab": [
+        "sentir (le nez)",
+        "le gâteau",
+        "le four"
+      ]
+    },
+    {
+      "id": "inter-018",
+      "text": "{0} se passe ici ? — On prépare la fête de l'école.",
+      "gaps": [
+        {
+          "answers": [
+            "Qu'est-ce qui",
+            "Qu'est-ce qu'il"
+          ],
+          "rule": "quest-ce-qui-sujet"
+        }
+      ],
+      "translation": "Was ist hier los? – Wir bereiten das Schulfest vor."
+    },
+    {
+      "id": "inter-019",
+      "text": "{0} est tombé de l'étagère ? — Un pot de confiture.",
+      "gaps": [
+        {
+          "answers": [
+            "Qu'est-ce qui"
+          ],
+          "rule": "quest-ce-qui-sujet"
+        }
+      ],
+      "translation": "Was ist aus dem Regal gefallen? – Ein Glas Marmelade.",
+      "vocab": [
+        "tomber",
+        "l'étagère",
+        "le pot"
+      ]
+    },
+    {
+      "id": "inter-020",
+      "text": "{0} a causé cette fissure dans le mur ? — L'humidité, sans doute.",
+      "gaps": [
+        {
+          "answers": [
+            "Qu'est-ce qui"
+          ],
+          "rule": "quest-ce-qui-sujet"
+        }
+      ],
+      "translation": "Was hat diesen Riss in der Wand verursacht? – Wahrscheinlich die Feuchtigkeit.",
+      "vocab": [
+        "causer qc.",
+        "la fissure",
+        "le mur",
+        "sans doute"
+      ]
+    },
+    {
+      "id": "inter-021",
+      "text": "{0} t'inquiète autant ? — Mon entretien d'embauche de demain.",
+      "gaps": [
+        {
+          "answers": [
+            "Qu'est-ce qui"
+          ],
+          "rule": "quest-ce-qui-sujet"
+        }
+      ],
+      "translation": "Was beunruhigt dich so sehr? – Mein Vorstellungsgespräch morgen.",
+      "vocab": [
+        "s'inquiéter",
+        "l'entretien d'embauche"
+      ]
+    },
+    {
+      "id": "inter-022",
+      "text": "{0} ne va pas ? — J'ai mal au ventre depuis ce matin.",
+      "gaps": [
+        {
+          "answers": [
+            "Qu'est-ce qui"
+          ],
+          "rule": "quest-ce-qui-sujet"
+        }
+      ],
+      "translation": "Was ist los mit dir? – Ich habe seit heute Morgen Bauchschmerzen.",
+      "vocab": [
+        "le ventre"
+      ]
+    },
+    {
+      "id": "inter-023",
+      "text": "{0} te ferait plaisir pour ton anniversaire ? — Un bon livre.",
+      "gaps": [
+        {
+          "answers": [
+            "Qu'est-ce qui"
+          ],
+          "rule": "quest-ce-qui-sujet"
+        }
+      ],
+      "translation": "Worüber würdest du dich zum Geburtstag freuen? – Über ein gutes Buch.",
+      "vocab": [
+        "le livre"
+      ]
+    },
+    {
+      "id": "inter-024",
+      "text": "{0} a changé dans le quartier ? — Il y a enfin une épicerie.",
+      "gaps": [
+        {
+          "answers": [
+            "Qu'est-ce qui"
+          ],
+          "rule": "quest-ce-qui-sujet"
+        }
+      ],
+      "translation": "Was hat sich im Viertel verändert? – Es gibt endlich ein Lebensmittelgeschäft.",
+      "vocab": [
+        "l'épicerie"
+      ]
+    },
+    {
+      "id": "inter-025",
+      "text": "À {0} est-ce que tu penses ? — À nos prochaines vacances.",
+      "gaps": [
+        {
+          "answers": [
+            "quoi"
+          ],
+          "rule": "preposition-quoi"
+        }
+      ],
+      "translation": "Woran denkst du? – An unseren nächsten Urlaub."
+    },
+    {
+      "id": "inter-026",
+      "text": "Ça sert à {0}, ce truc ? — À couper les œufs durs.",
+      "gaps": [
+        {
+          "answers": [
+            "quoi"
+          ],
+          "rule": "preposition-quoi"
+        }
+      ],
+      "translation": "Wozu dient das Ding da? – Zum Schneiden von hart gekochten Eiern."
+    },
+    {
+      "id": "inter-027",
+      "text": "De {0} avez-vous besoin pour planter les tomates ? — D'une petite pelle et d'un arrosoir.",
+      "gaps": [
+        {
+          "answers": [
+            "quoi"
+          ],
+          "rule": "preposition-quoi"
+        }
+      ],
+      "translation": "Was brauchen Sie, um die Tomaten zu pflanzen? – Eine kleine Schaufel und eine Gießkanne.",
+      "vocab": [
+        "avoir besoin de qqc",
+        "planter"
+      ]
+    },
+    {
+      "id": "inter-028",
+      "text": "En {0} est cette chaise ? — En bois.",
+      "gaps": [
+        {
+          "answers": [
+            "quoi"
+          ],
+          "rule": "preposition-quoi"
+        }
+      ],
+      "translation": "Woraus ist dieser Stuhl? – Aus Holz.",
+      "vocab": [
+        "la chaise",
+        "le bois"
+      ]
+    },
+    {
+      "id": "inter-029",
+      "text": "Vous avez parlé de {0} à la réunion ? — Surtout des délais.",
+      "gaps": [
+        {
+          "answers": [
+            "quoi"
+          ],
+          "rule": "preposition-quoi"
+        }
+      ],
+      "translation": "Worüber habt ihr in der Besprechung geredet? – Vor allem über die Fristen.",
+      "vocab": [
+        "surtout",
+        "le délai"
+      ]
+    },
+    {
+      "id": "inter-030",
+      "text": "Avec {0} as-tu nettoyé le canapé ? — Avec du savon et de l'eau tiède.",
+      "gaps": [
+        {
+          "answers": [
+            "quoi"
+          ],
+          "rule": "preposition-quoi"
+        }
+      ],
+      "translation": "Womit hast du das Sofa sauber gemacht? – Mit Seife und lauwarmem Wasser.",
+      "vocab": [
+        "nettoyer",
+        "le canapé"
+      ]
+    },
+    {
+      "id": "inter-031",
+      "text": "Sur {0} porte cette étude ? — Sur le sommeil des enfants.",
+      "gaps": [
+        {
+          "answers": [
+            "quoi"
+          ],
+          "rule": "preposition-quoi"
+        }
+      ],
+      "translation": "Worum geht es in dieser Studie? – Um den Schlaf von Kindern.",
+      "vocab": [
+        "l'étude",
+        "le sommeil",
+        "l'enfant"
+      ]
+    },
+    {
+      "id": "inter-032",
+      "text": "{0} as-tu peur ? — Des araignées, surtout des grosses.",
+      "gaps": [
+        {
+          "answers": [
+            "De quoi"
+          ],
+          "rule": "preposition-quoi"
+        }
+      ],
+      "translation": "Wovor hast du Angst? – Vor Spinnen, vor allem vor großen.",
+      "vocab": [
+        "l'araignée",
+        "surtout",
+        "gros"
+      ]
+    },
+    {
+      "id": "inter-033",
+      "text": "{0} vas-tu si vite ? — À la gare, mon train part dans dix minutes.",
+      "gaps": [
+        {
+          "answers": [
+            "Où"
+          ],
+          "rule": "ou-dou"
+        }
+      ],
+      "translation": "Wohin gehst du so schnell? – Zum Bahnhof, mein Zug fährt in zehn Minuten.",
+      "vocab": [
+        "partir"
+      ]
+    },
+    {
+      "id": "inter-034",
+      "text": "{0} viennent ces courgettes ? — De notre potager.",
+      "gaps": [
+        {
+          "answers": [
+            "D'où"
+          ],
+          "rule": "ou-dou"
+        }
+      ],
+      "translation": "Woher kommen diese Zucchini? – Aus unserem Gemüsegarten.",
+      "vocab": [
+        "le potager"
+      ]
+    },
+    {
+      "id": "inter-035",
+      "text": "{0} est-ce que tu as rangé les couteaux ? — Dans le tiroir du haut.",
+      "gaps": [
+        {
+          "answers": [
+            "Où"
+          ],
+          "rule": "ou-dou"
+        }
+      ],
+      "translation": "Wohin hast du die Messer geräumt? – In die oberste Schublade.",
+      "vocab": [
+        "ranger",
+        "le couteau"
+      ]
+    },
+    {
+      "id": "inter-036",
+      "text": "{0} est-ce que tu reviens, tout bronzé comme ça ? — De la plage !",
+      "gaps": [
+        {
+          "answers": [
+            "D'où"
+          ],
+          "rule": "ou-dou"
+        }
+      ],
+      "translation": "Woher kommst du denn so braun gebrannt zurück? – Vom Strand!",
+      "vocab": [
+        "Revenir"
+      ]
+    },
+    {
+      "id": "inter-037",
+      "text": "Ce fromage vient {0} ? — D'une petite ferme près d'Annecy.",
+      "gaps": [
+        {
+          "answers": [
+            "d'où"
+          ],
+          "rule": "ou-dou"
+        }
+      ],
+      "translation": "Woher kommt dieser Käse? – Von einem kleinen Bauernhof bei Annecy."
+    },
+    {
+      "id": "inter-038",
+      "text": "{0} se trouve la station-service la plus proche ? — Juste après le rond-point.",
+      "gaps": [
+        {
+          "answers": [
+            "Où"
+          ],
+          "rule": "ou-dou"
+        }
+      ],
+      "translation": "Wo ist die nächste Tankstelle? – Direkt hinter dem Kreisverkehr.",
+      "vocab": [
+        "la station-service",
+        "proche",
+        "le rond-point"
+      ]
+    },
+    {
+      "id": "inter-039",
+      "text": "{0} est-ce qu'on accroche le hamac ? — Entre les deux arbres, là-bas.",
+      "gaps": [
+        {
+          "answers": [
+            "Où"
+          ],
+          "rule": "ou-dou"
+        }
+      ],
+      "translation": "Wo hängen wir die Hängematte auf? – Zwischen den beiden Bäumen da drüben.",
+      "vocab": [
+        "le hamac",
+        "l'arbre"
+      ]
+    },
+    {
+      "id": "inter-040",
+      "text": "{0} vient ce courant d'air ? — De la fenêtre, elle ferme mal.",
+      "gaps": [
+        {
+          "answers": [
+            "D'où"
+          ],
+          "rule": "ou-dou"
+        }
+      ],
+      "translation": "Woher kommt dieser Luftzug? – Vom Fenster, es schließt schlecht.",
+      "vocab": [
+        "la fenêtre"
+      ]
+    },
+    {
+      "id": "inter-041",
+      "text": "Tu emmènes les enfants {0}, dimanche ? — À la piscine.",
+      "gaps": [
+        {
+          "answers": [
+            "où"
+          ],
+          "rule": "ou-dou"
+        }
+      ],
+      "translation": "Wohin gehst du am Sonntag mit den Kindern? – Ins Schwimmbad.",
+      "vocab": [
+        "emmener qqc./qqn.",
+        "l'enfant"
+      ]
+    },
+    {
+      "id": "inter-042",
+      "text": "{0} préfères-tu t'asseoir, près de la fenêtre ou au fond de la salle ?",
+      "gaps": [
+        {
+          "answers": [
+            "Où"
+          ],
+          "rule": "ou-dou"
+        }
+      ],
+      "translation": "Wo möchtest du lieber sitzen, am Fenster oder hinten im Raum?",
+      "vocab": [
+        "s'assoir",
+        "la fenêtre",
+        "le fond"
+      ]
+    },
+    {
+      "id": "inter-043",
+      "text": "{0} est-ce que les travaux seront finis ? — Au printemps, si tout va bien.",
+      "gaps": [
+        {
+          "answers": [
+            "Quand"
+          ],
+          "rule": "quand-moment"
+        }
+      ],
+      "translation": "Wann sind die Bauarbeiten fertig? – Im Frühling, wenn alles gut geht.",
+      "vocab": [
+        "le printemps"
+      ]
+    },
+    {
+      "id": "inter-044",
+      "text": "Tu passes ton examen {0} ? — Dans trois semaines.",
+      "gaps": [
+        {
+          "answers": [
+            "quand"
+          ],
+          "rule": "quand-moment"
+        }
+      ],
+      "translation": "Wann hast du deine Prüfung? – In drei Wochen."
+    },
+    {
+      "id": "inter-045",
+      "text": "{0} as-tu arrêté de fumer ? — Il y a deux ans.",
+      "gaps": [
+        {
+          "answers": [
+            "Quand"
+          ],
+          "rule": "quand-moment"
+        }
+      ],
+      "translation": "Wann hast du aufgehört zu rauchen? – Vor zwei Jahren."
+    },
+    {
+      "id": "inter-046",
+      "text": "Depuis {0} est-ce que tu as mal au genou ? — Depuis ma chute dans l'escalier.",
+      "gaps": [
+        {
+          "answers": [
+            "quand",
+            "combien de temps"
+          ],
+          "rule": "quand-moment"
+        }
+      ],
+      "translation": "Seit wann tut dir das Knie weh? – Seit meinem Sturz auf der Treppe.",
+      "vocab": [
+        "Depuis quand?",
+        "le genou",
+        "la chute",
+        "l'escalier"
+      ]
+    },
+    {
+      "id": "inter-047",
+      "text": "Jusqu'à {0} est-ce que tu restes chez tes parents ? — Jusqu'à la fin du mois.",
+      "gaps": [
+        {
+          "answers": [
+            "quand"
+          ],
+          "rule": "quand-moment"
+        }
+      ],
+      "translation": "Bis wann bleibst du bei deinen Eltern? – Bis Ende des Monats.",
+      "vocab": [
+        "Jusqu'à quand?",
+        "la fin",
+        "le mois"
+      ]
+    },
+    {
+      "id": "inter-048",
+      "text": "Vous partez {0} ? — Tout de suite, le taxi est en bas.",
+      "gaps": [
+        {
+          "answers": [
+            "quand",
+            "à quelle heure"
+          ],
+          "rule": "quand-moment"
+        }
+      ],
+      "translation": "Wann brecht ihr auf? – Sofort, das Taxi steht unten.",
+      "vocab": [
+        "partir",
+        "tout de suite",
+        "en bas"
+      ]
+    },
+    {
+      "id": "inter-049",
+      "text": "C'est pour {0}, l'accouchement ? — Pour début juillet.",
+      "gaps": [
+        {
+          "answers": [
+            "quand"
+          ],
+          "rule": "quand-moment"
+        }
+      ],
+      "translation": "Wann ist es so weit mit der Geburt? – Anfang Juli.",
+      "vocab": [
+        "l'accouchement",
+        "juillet"
+      ]
+    },
+    {
+      "id": "inter-050",
+      "text": "{0} est-ce que le film commence ? — À vingt heures trente.",
+      "gaps": [
+        {
+          "answers": [
+            "Quand",
+            "À quelle heure"
+          ],
+          "rule": "quand-moment"
+        }
+      ],
+      "translation": "Wann fängt der Film an? – Um halb neun abends."
+    },
+    {
+      "id": "inter-051",
+      "text": "{0} tu t'appelles ? — Malik, et toi ?",
+      "gaps": [
+        {
+          "answers": [
+            "Comment",
+            "Comment est-ce que"
+          ],
+          "rule": "comment-maniere"
+        }
+      ],
+      "translation": "Wie heißt du? – Malik, und du?"
+    },
+    {
+      "id": "inter-052",
+      "text": "{0} est ton nouveau colocataire ? — Timide, mais très gentil.",
+      "gaps": [
+        {
+          "answers": [
+            "Comment"
+          ],
+          "rule": "comment-maniere"
+        }
+      ],
+      "translation": "Wie ist dein neuer Mitbewohner? – Schüchtern, aber sehr nett.",
+      "vocab": [
+        "le/la colocataire",
+        "timide",
+        "gentil"
+      ]
+    },
+    {
+      "id": "inter-053",
+      "text": "{0} est-ce que tu vas au boulot ? — À vélo, sauf quand il pleut.",
+      "gaps": [
+        {
+          "answers": [
+            "Comment"
+          ],
+          "rule": "comment-maniere"
+        }
+      ],
+      "translation": "Wie kommst du zur Arbeit? – Mit dem Rad, außer wenn es regnet.",
+      "vocab": [
+        "le boulot",
+        "sauf"
+      ]
+    },
+    {
+      "id": "inter-054",
+      "text": "{0} s'est passé ton rendez-vous chez le dentiste ? — Plutôt bien, je n'ai rien senti.",
+      "gaps": [
+        {
+          "answers": [
+            "Comment"
+          ],
+          "rule": "comment-maniere"
+        }
+      ],
+      "translation": "Wie war dein Zahnarzttermin? – Ganz gut, ich habe nichts gespürt.",
+      "vocab": [
+        "plutôt"
+      ]
+    },
+    {
+      "id": "inter-055",
+      "text": "{0} dit-on « Brücke » en français ? — On dit « pont ».",
+      "gaps": [
+        {
+          "answers": [
+            "Comment"
+          ],
+          "rule": "comment-maniere"
+        }
+      ],
+      "translation": "Wie sagt man „Brücke“ auf Französisch? – Man sagt „pont“.",
+      "vocab": [
+        "le pont"
+      ]
+    },
+    {
+      "id": "inter-056",
+      "text": "{0} as-tu réussi à convaincre ton père ? — Avec beaucoup de patience.",
+      "gaps": [
+        {
+          "answers": [
+            "Comment"
+          ],
+          "rule": "comment-maniere"
+        }
+      ],
+      "translation": "Wie hast du es geschafft, deinen Vater zu überzeugen? – Mit viel Geduld.",
+      "vocab": [
+        "réussir",
+        "convaincre qn."
+      ]
+    },
+    {
+      "id": "inter-057",
+      "text": "Ça s'écrit {0}, « rhume » ? — R, H, U, M, E.",
+      "gaps": [
+        {
+          "answers": [
+            "comment"
+          ],
+          "rule": "comment-maniere"
+        }
+      ],
+      "translation": "Wie schreibt man „rhume“ (Erkältung)? – R, H, U, M, E.",
+      "vocab": [
+        "le rhume"
+      ]
+    },
+    {
+      "id": "inter-058",
+      "text": "Elle va {0}, ta grand-mère ? — Mieux, merci.",
+      "gaps": [
+        {
+          "answers": [
+            "comment"
+          ],
+          "rule": "comment-maniere"
+        }
+      ],
+      "translation": "Wie geht es deiner Großmutter? – Besser, danke."
+    },
+    {
+      "id": "inter-059",
+      "text": "{0} as-tu démissionné ? — Parce que j'étais épuisé.",
+      "gaps": [
+        {
+          "answers": [
+            "Pourquoi"
+          ],
+          "rule": "pourquoi-raison"
+        }
+      ],
+      "translation": "Warum hast du gekündigt? – Weil ich erschöpft war.",
+      "vocab": [
+        "démissionner",
+        "épuisé"
+      ]
+    },
+    {
+      "id": "inter-060",
+      "text": "{0} le train est-il en retard ? — À cause de la tempête.",
+      "gaps": [
+        {
+          "answers": [
+            "Pourquoi"
+          ],
+          "rule": "pourquoi-raison"
+        }
+      ],
+      "translation": "Warum hat der Zug Verspätung? – Wegen des Sturms.",
+      "vocab": [
+        "le retard",
+        "la tempête"
+      ]
+    },
+    {
+      "id": "inter-061",
+      "text": "{0} ne pas demander un coup de main aux voisins ? Ils sont très sympas.",
+      "gaps": [
+        {
+          "answers": [
+            "Pourquoi"
+          ],
+          "rule": "pourquoi-raison"
+        }
+      ],
+      "translation": "Warum nicht die Nachbarn um Hilfe bitten? Sie sind sehr nett.",
+      "vocab": [
+        "donner un coup de main à qn.",
+        "le voisin",
+        "sympa"
+      ]
+    },
+    {
+      "id": "inter-062",
+      "text": "Tu pleures ? Mais {0} ? — Parce que le film est trop triste.",
+      "gaps": [
+        {
+          "answers": [
+            "pourquoi"
+          ],
+          "rule": "pourquoi-raison"
+        }
+      ],
+      "translation": "Du weinst? Aber warum denn? – Weil der Film so traurig ist.",
+      "vocab": [
+        "Pleurer"
+      ]
+    },
+    {
+      "id": "inter-063",
+      "text": "{0} tu fais cette tête ? — Parce que j'ai encore perdu mes clés.",
+      "gaps": [
+        {
+          "answers": [
+            "Pourquoi",
+            "Pourquoi est-ce que"
+          ],
+          "rule": "pourquoi-raison"
+        }
+      ],
+      "translation": "Warum machst du so ein Gesicht? – Weil ich schon wieder meine Schlüssel verloren habe.",
+      "vocab": [
+        "encore",
+        "perdre"
+      ]
+    },
+    {
+      "id": "inter-064",
+      "text": "{0} est-ce que vous louez une voiture ? — Pour visiter les petits villages du littoral.",
+      "gaps": [
+        {
+          "answers": [
+            "Pourquoi"
+          ],
+          "rule": "pourquoi-raison"
+        }
+      ],
+      "translation": "Warum mietet ihr ein Auto? – Um die kleinen Dörfer an der Küste zu besuchen.",
+      "vocab": [
+        "louer",
+        "le littoral"
+      ]
+    },
+    {
+      "id": "inter-065",
+      "text": "{0} les gens font-ils la queue devant ce magasin ? — Parce que tout est à moitié prix.",
+      "gaps": [
+        {
+          "answers": [
+            "Pourquoi"
+          ],
+          "rule": "pourquoi-raison"
+        }
+      ],
+      "translation": "Warum stehen die Leute vor diesem Laden Schlange? – Weil alles zum halben Preis ist.",
+      "vocab": [
+        "les gens"
+      ]
+    },
+    {
+      "id": "inter-066",
+      "text": "{0} coûte cette lampe ? — Quinze euros.",
+      "gaps": [
+        {
+          "answers": [
+            "Combien"
+          ],
+          "rule": "combien-quantite"
+        }
+      ],
+      "translation": "Wie viel kostet diese Lampe? – Fünfzehn Euro."
+    },
+    {
+      "id": "inter-067",
+      "text": "Il reste {0} chaises dans la cave ? — Six, je crois.",
+      "gaps": [
+        {
+          "answers": [
+            "combien de"
+          ],
+          "rule": "combien-quantite"
+        }
+      ],
+      "translation": "Wie viele Stühle sind noch im Keller? – Sechs, glaube ich.",
+      "vocab": [
+        "la chaise",
+        "la cave",
+        "croire"
+      ]
+    },
+    {
+      "id": "inter-068",
+      "text": "{0}heures dors-tu par nuit ? — Sept, en général.",
+      "gaps": [
+        {
+          "answers": [
+            "Combien d'"
+          ],
+          "rule": "combien-quantite"
+        }
+      ],
+      "translation": "Wie viele Stunden schläfst du pro Nacht? – Sieben, normalerweise.",
+      "vocab": [
+        "l'heure"
+      ]
+    },
+    {
+      "id": "inter-069",
+      "text": "Vous serez {0} à table ? — Huit, avec les enfants.",
+      "gaps": [
+        {
+          "answers": [
+            "combien"
+          ],
+          "rule": "combien-quantite"
+        }
+      ],
+      "translation": "Wie viele seid ihr beim Essen? – Acht, mit den Kindern.",
+      "vocab": [
+        "l'enfant"
+      ]
+    },
+    {
+      "id": "inter-070",
+      "text": "{0} temps dure le trajet ? — Une petite heure, s'il n'y a pas de bouchon.",
+      "gaps": [
+        {
+          "answers": [
+            "Combien de"
+          ],
+          "rule": "combien-quantite"
+        }
+      ],
+      "translation": "Wie lange dauert die Fahrt? – Eine knappe Stunde, wenn kein Stau ist.",
+      "vocab": [
+        "durer",
+        "le trajet",
+        "le bouchon"
+      ]
+    },
+    {
+      "id": "inter-071",
+      "text": "{0} fois par semaine est-ce qu'elle s'entraîne ? — Trois fois, même en hiver.",
+      "gaps": [
+        {
+          "answers": [
+            "Combien de"
+          ],
+          "rule": "combien-quantite"
+        }
+      ],
+      "translation": "Wie oft pro Woche trainiert sie? – Dreimal, auch im Winter."
+    },
+    {
+      "id": "inter-072",
+      "text": "{0} est-ce que tu paies pour ta chambre ? — Quatre cents euros par mois.",
+      "gaps": [
+        {
+          "answers": [
+            "Combien"
+          ],
+          "rule": "combien-quantite"
+        }
+      ],
+      "translation": "Wie viel zahlst du für dein Zimmer? – Vierhundert Euro im Monat."
+    },
+    {
+      "id": "inter-073",
+      "text": "{0} est ton adresse ? — 12, rue des Lilas.",
+      "gaps": [
+        {
+          "answers": [
+            "Quelle"
+          ],
+          "rule": "quel-accord"
+        }
+      ],
+      "translation": "Wie ist deine Adresse? – Rue des Lilas 12."
+    },
+    {
+      "id": "inter-074",
+      "text": "{0} chaussures vas-tu mettre pour la randonnée ? — Les vieilles, elles sont plus confortables.",
+      "gaps": [
+        {
+          "answers": [
+            "Quelles"
+          ],
+          "rule": "quel-accord"
+        }
+      ],
+      "translation": "Welche Schuhe ziehst du zum Wandern an? – Die alten, die sind bequemer.",
+      "vocab": [
+        "les chaussures",
+        "la randonnée"
+      ]
+    },
+    {
+      "id": "inter-075",
+      "text": "Tu prends {0} valise, la grande ou la petite ?",
+      "gaps": [
+        {
+          "answers": [
+            "quelle"
+          ],
+          "rule": "quel-accord"
+        }
+      ],
+      "translation": "Welchen Koffer nimmst du, den großen oder den kleinen?",
+      "vocab": [
+        "la valise"
+      ]
+    },
+    {
+      "id": "inter-076",
+      "text": "{0} sont les frais de livraison ? — Cinq euros en France, dix à l'étranger.",
+      "gaps": [
+        {
+          "answers": [
+            "Quels"
+          ],
+          "rule": "quel-accord"
+        }
+      ],
+      "translation": "Wie hoch sind die Lieferkosten? – Fünf Euro innerhalb Frankreichs, zehn ins Ausland.",
+      "vocab": [
+        "les frais"
+      ]
+    },
+    {
+      "id": "inter-077",
+      "text": "De {0} couleur sont tes nouveaux rideaux ? — Gris clair.",
+      "gaps": [
+        {
+          "answers": [
+            "quelle"
+          ],
+          "rule": "quel-accord"
+        }
+      ],
+      "translation": "Welche Farbe haben deine neuen Vorhänge? – Hellgrau.",
+      "vocab": [
+        "le rideau",
+        "gris"
+      ]
+    },
+    {
+      "id": "inter-078",
+      "text": "À {0} étage habitez-vous ? — Au deuxième, et il n'y a pas d'ascenseur.",
+      "gaps": [
+        {
+          "answers": [
+            "quel"
+          ],
+          "rule": "quel-accord"
+        }
+      ],
+      "translation": "In welchem Stock wohnen Sie? – Im zweiten, und es gibt keinen Aufzug."
+    },
+    {
+      "id": "inter-079",
+      "text": "{0} est le métier de ton père ? — Il est agriculteur.",
+      "gaps": [
+        {
+          "answers": [
+            "Quel"
+          ],
+          "rule": "quel-accord"
+        }
+      ],
+      "translation": "Was ist dein Vater von Beruf? – Er ist Landwirt.",
+      "vocab": [
+        "l'agriculteur"
+      ]
+    },
+    {
+      "id": "inter-080",
+      "text": "{0} temps fait-il chez vous ? — Il y a du vent, mais il ne pleut pas.",
+      "gaps": [
+        {
+          "answers": [
+            "Quel"
+          ],
+          "rule": "quel-accord"
+        }
+      ],
+      "translation": "Wie ist das Wetter bei euch? – Es ist windig, aber es regnet nicht.",
+      "vocab": [
+        "le vent"
+      ]
+    },
+    {
+      "id": "inter-081",
+      "text": "{0} légumes est-ce que tu mets dans ta soupe ? — Des carottes et des poireaux.",
+      "gaps": [
+        {
+          "answers": [
+            "Quels"
+          ],
+          "rule": "quel-accord"
+        }
+      ],
+      "translation": "Welches Gemüse tust du in deine Suppe? – Karotten und Lauch."
+    },
+    {
+      "id": "inter-082",
+      "text": "{0} t'est arrivé ? — Je suis tombé de vélo. — Et {1} le médecin a dit ? — Que c'était une fracture.",
+      "gaps": [
+        {
+          "answers": [
+            "Qu'est-ce qui",
+            "Qu'est-ce qu'il"
+          ],
+          "rule": "quest-ce-qui-sujet"
+        },
+        {
+          "answers": [
+            "qu'est-ce que"
+          ],
+          "rule": "que-objet"
+        }
+      ],
+      "translation": "Was ist dir passiert? – Ich bin vom Rad gestürzt. – Und was hat der Arzt gesagt? – Dass es ein Bruch ist.",
+      "vocab": [
+        "tomber",
+        "la fracture"
+      ]
+    },
+    {
+      "id": "inter-083",
+      "text": "À {0} tu écris ? — À ma grand-mère. — Et tu lui parles de {1} ? — De mon nouveau boulot.",
+      "gaps": [
+        {
+          "answers": [
+            "qui"
+          ],
+          "rule": "qui-personne"
+        },
+        {
+          "answers": [
+            "quoi"
+          ],
+          "rule": "preposition-quoi"
+        }
+      ],
+      "translation": "Wem schreibst du? – Meiner Großmutter. – Und wovon erzählst du ihr? – Von meinem neuen Job.",
+      "vocab": [
+        "écrire",
+        "le boulot"
+      ]
+    },
+    {
+      "id": "inter-084",
+      "text": "{0} part la navette ? — De la place de la Mairie. — Et elle va {1} ? — À l'aéroport.",
+      "gaps": [
+        {
+          "answers": [
+            "D'où"
+          ],
+          "rule": "ou-dou"
+        },
+        {
+          "answers": [
+            "où"
+          ],
+          "rule": "ou-dou"
+        }
+      ],
+      "translation": "Wo fährt der Shuttle ab? – Am Rathausplatz. – Und wohin fährt er? – Zum Flughafen.",
+      "vocab": [
+        "la navette"
+      ]
+    },
+    {
+      "id": "inter-085",
+      "text": "{0} est-ce que vous déménagez ? — Dès que la maison sera prête. — Et vous allez {1} ? — À la campagne.",
+      "gaps": [
+        {
+          "answers": [
+            "Quand"
+          ],
+          "rule": "quand-moment"
+        },
+        {
+          "answers": [
+            "où"
+          ],
+          "rule": "ou-dou"
+        }
+      ],
+      "translation": "Wann zieht ihr um? – Sobald das Haus fertig ist. – Und wohin geht ihr? – Aufs Land.",
+      "vocab": [
+        "déménager",
+        "prêt",
+        "la campagne"
+      ]
+    },
+    {
+      "id": "inter-086",
+      "text": "{0} est-ce que tu rentres si tôt ? — Parce que la réunion est reportée. — À {1} ? — À la semaine prochaine.",
+      "gaps": [
+        {
+          "answers": [
+            "Pourquoi"
+          ],
+          "rule": "pourquoi-raison"
+        },
+        {
+          "answers": [
+            "quand"
+          ],
+          "rule": "quand-moment"
+        }
+      ],
+      "translation": "Warum kommst du so früh nach Hause? – Weil die Besprechung verschoben ist. – Auf wann? – Auf nächste Woche.",
+      "vocab": [
+        "rentrer",
+        "tôt"
+      ]
+    },
+    {
+      "id": "inter-087",
+      "text": "Vous avez {0}enfants ? — Deux. — Et ils ont {1} âge ? — Cinq et huit ans.",
+      "gaps": [
+        {
+          "answers": [
+            "combien d'"
+          ],
+          "rule": "combien-quantite"
+        },
+        {
+          "answers": [
+            "quel"
+          ],
+          "rule": "quel-accord"
+        }
+      ],
+      "translation": "Wie viele Kinder haben Sie? – Zwei. – Und wie alt sind sie? – Fünf und acht.",
+      "vocab": [
+        "l'enfant"
+      ]
+    },
+    {
+      "id": "inter-088",
+      "text": "{0} est votre nom ? — Lefèvre. — Et ça s'écrit {1} ? — Avec un accent grave.",
+      "gaps": [
+        {
+          "answers": [
+            "Quel"
+          ],
+          "rule": "quel-accord"
+        },
+        {
+          "answers": [
+            "comment"
+          ],
+          "rule": "comment-maniere"
+        }
+      ],
+      "translation": "Wie ist Ihr Name? – Lefèvre. – Und wie schreibt man das? – Mit einem Accent grave.",
+      "vocab": [
+        "écrire"
+      ]
+    },
+    {
+      "id": "inter-089",
+      "text": "{0} as-tu croisé au marché ? — Ta tante. — Et {1} faisait-elle ? — Ses courses, comme tout le monde.",
+      "gaps": [
+        {
+          "answers": [
+            "Qui"
+          ],
+          "rule": "qui-personne"
+        },
+        {
+          "answers": [
+            "que"
+          ],
+          "rule": "que-objet"
+        }
+      ],
+      "translation": "Wen hast du auf dem Markt getroffen? – Deine Tante. – Und was hat sie gemacht? – Ihre Einkäufe, wie alle.",
+      "vocab": [
+        "les courses"
+      ]
+    },
+    {
+      "id": "inter-090",
+      "text": "{0} as-tu payé ce vélo ? — Cent euros. — Et {1} est-il si bon marché ? — Parce qu'il est d'occasion.",
+      "gaps": [
+        {
+          "answers": [
+            "Combien"
+          ],
+          "rule": "combien-quantite"
+        },
+        {
+          "answers": [
+            "pourquoi"
+          ],
+          "rule": "pourquoi-raison"
+        }
+      ],
+      "translation": "Wie viel hast du für dieses Fahrrad bezahlt? – Hundert Euro. – Und warum ist es so günstig? – Weil es gebraucht ist.",
+      "vocab": [
+        "d'occassion"
+      ]
+    }
+  ]
+}
