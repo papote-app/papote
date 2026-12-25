@@ -9,8 +9,7 @@ import HomeView from './components/HomeView.vue'
 import PracticeView from './components/PracticeView.vue'
 import TranslateView from './components/TranslateView.vue'
 import ProgressView from './components/ProgressView.vue'
-import StreakBadge from './components/StreakBadge.vue'
-import UserAvatar from './components/UserAvatar.vue'
+import UserMenu from './components/UserMenu.vue'
 
 const view = ref<View>(initialView())
 watch(view, saveView)
@@ -40,8 +39,7 @@ startSync()
       <button :class="{ active: view === 'home' }" @click="leaveTo('home')">Thèmes</button>
       <button :class="{ active: view === 'progress' }" @click="leaveTo('progress')">Progrès</button>
     </nav>
-    <StreakBadge v-if="user.name && !access.needed" @click="leaveTo('home')" />
-    <UserAvatar v-if="user.name && !access.needed" :name="user.name" @click="leaveTo('progress')" />
+    <UserMenu v-if="user.name && !access.needed" :name="user.name" />
   </header>
   <main>
     <NameView v-if="!user.name || access.needed" />

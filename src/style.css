@@ -56,23 +56,29 @@ button { cursor: pointer; }
 .topbar nav { display: flex; gap: 0.25rem; margin-left: auto; }
 .topbar nav button { background: none; border: 0; color: #fff; opacity: 0.7; padding: 0.5rem 0.75rem; border-radius: 8px; }
 .topbar nav button.active { opacity: 1; background: rgba(255, 255, 255, 0.12); }
-.streak-badge {
-  padding: 0.25rem 0; border: 0; background: none; color: inherit; text-align: left; touch-action: manipulation;
-  flex: none; display: grid; grid-template-columns: auto auto; align-items: center; column-gap: 0.25rem;
-  line-height: 1.1; white-space: nowrap; font-variant-numeric: tabular-nums;
+.user-menu { position: relative; flex: none; }
+.user-button {
+  display: flex; align-items: center; gap: 0.35rem; padding: 0.25rem 0.25rem 0.25rem 0.5rem;
+  border: 0; border-radius: 999px; background: rgba(255, 255, 255, 0.12); color: inherit; touch-action: manipulation;
 }
-.streak-badge .flame { grid-row: span 2; font-size: 1.35rem; }
-.streak-badge .flame.off { opacity: 0.6; }
-.streak-badge strong { font-size: 1rem; }
-.streak-badge .today-count { font-size: 0.7rem; opacity: 0.85; }
+.user-button:focus-visible { outline: 2px solid #fff; outline-offset: 2px; }
+.user-button .flame { font-size: 1.35rem; }
+.user-button .flame.off { opacity: 0.6; }
 .avatar {
-  position: relative; flex: none; width: 2.1rem; height: 2.1rem; padding: 0;
-  display: grid; place-items: center;
-  border: 0; border-radius: 50%; background: #f6f4ef; color: #1d3557;
+  width: 2.1rem; height: 2.1rem; display: grid; place-items: center;
+  border-radius: 50%; background: #f6f4ef; color: #1d3557;
   font-size: 0.85rem; font-weight: 700; line-height: 1;
 }
-.avatar::after { content: ''; position: absolute; inset: -0.35rem; }
-.avatar:focus-visible { outline: 2px solid #fff; outline-offset: 2px; }
+.popover {
+  position: absolute; top: calc(100% + 0.75rem); right: 0;
+  display: grid; gap: 0.15rem; padding: 0.75rem 1rem; white-space: nowrap;
+  background: var(--card); color: var(--ink); border: 1px solid var(--line); border-radius: 12px;
+  box-shadow: 0 6px 20px rgba(0, 0, 0, 0.2);
+}
+.popover strong { font-size: 1.2rem; }
+.popover-enter-active, .popover-leave-active { transition: opacity 0.15s, transform 0.15s; }
+.popover-enter-from, .popover-leave-to { opacity: 0; transform: translateY(-0.4rem); }
+@media (prefers-reduced-motion: reduce) { .popover-enter-active, .popover-leave-active { transition: none; } }
 @media (max-width: 400px) {
   .topbar { padding-left: 0.75rem; padding-right: 0.75rem; }
   .topbar nav { gap: 0; }
@@ -82,7 +88,8 @@ button { cursor: pointer; }
   .topbar { gap: 0.4rem; padding-left: 0.6rem; padding-right: 0.6rem; }
   .topbar .brand { font-size: 1.15rem; }
   .topbar nav button { padding: 0.5rem 0.25rem; font-size: 0.85rem; }
-  .streak-badge .flame { font-size: 1.1rem; }
+  .user-button { padding-left: 0.4rem; }
+  .user-button .flame { font-size: 1.1rem; }
 }
 
 main { max-width: 760px; margin: 0 auto; padding: 1rem 1rem calc(env(safe-area-inset-bottom) + 2rem); }

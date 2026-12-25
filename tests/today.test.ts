@@ -17,11 +17,11 @@ const { exercisesByTopic } = await import('../src/lib/content')
 const { progress, recordAnswer, recordTranslation } = await import('../src/lib/store')
 const { DAILY_GOAL } = await import('../src/lib/streak')
 const { startDayClock, streak } = await import('../src/lib/today')
-const StreakBadge = (await import('../src/components/StreakBadge.vue')).default
+const UserMenu = (await import('../src/components/UserMenu.vue')).default
 
 const ex = exercisesByTopic.conjugation.find((e) => e.gaps.length === 1)!
 const answer = () => recordAnswer(ex, [{ result: 'wrong' }])
-const render = () => renderToString(createSSRApp(StreakBadge))
+const render = () => renderToString(createSSRApp(UserMenu, { name: 'Test' }))
 vi.stubGlobal('document', documentStub)
 let stop = () => {}
 
@@ -69,19 +69,21 @@ describe('midnight', () => {
   })
 })
 
-describe('StreakBadge', () => {
-  it('greys the flame and shows the goal while it is pending', async () => {
+describe('UserMenu', () => {
+  it('greys the flame and names the missing exercises while the goal is pending', async () => {
     progress.days['2026-12-23'] = { phone: 6 }
     const html = await render()
     expect(html).toContain('class="off flame"')
-    expect(html).toContain('6/10')
-    expect(html).toContain('Série : 1 jour de suite.')
+    expect(html).toContain('Série : 1 jour. Encore 4 exercices')
   })
-  it('colours the flame and shows only the count once the goal is reached', async () => {
+  it('uses the singular for the last missing exercise', async () => {
+    progress.days['2026-12-23'] = { phone: 9 }
+    expect(await render()).toContain('Encore 1 exercice aujourd')
+  })
+  it('colours the flame once the goal is reached', async () => {
     progress.days['2026-12-23'] = { phone: 12 }
     const html = await render()
     expect(html).toContain('class="flame"')
-    expect(html).toContain('✓ 12')
-    expect(html).toContain('Série : 2 jours de suite.')
+    expect(html).toContain('Série : 2 jours. Objectif du jour atteint')
   })
 })
