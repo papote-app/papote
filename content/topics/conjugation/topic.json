@@ -232,8 +232,19 @@
         "de": "Conditionnel présent: Bildung"
       },
       "explanation": {
-        "fr": "Radical du futur + terminaisons de l'imparfait -ais, -ais, -ait, -ions, -iez, -aient : je parlerais, tu finirais, il prendrait, nous achèterions. On l'emploie pour un conseil (à ta place, je refuserais), un souhait, une demande polie, une information non confirmée ou le futur vu du passé (il a dit qu'il appellerait).\nÀ comparer : je parlerais (conditionnel), mais je parlerai (futur), je parlais (imparfait, sans -r-).",
-        "de": "Futurstamm + Endungen des imparfait -ais, -ais, -ait, -ions, -iez, -aient: je parlerais, tu finirais, il prendrait, nous achèterions. Man braucht es für Ratschläge (à ta place, je refuserais), Wünsche, höfliche Bitten, unbestätigte Nachrichten und die Zukunft aus Sicht der Vergangenheit (il a dit qu'il appellerait).\nZum Vergleich: je parlerais (conditionnel), aber je parlerai (Futur), je parlais (imparfait, ohne -r-)."
+        "fr": "Radical du futur + terminaisons de l'imparfait -ais, -ais, -ait, -ions, -iez, -aient : je parlerais, tu finirais, il prendrait, nous choisirions. On l'emploie pour un conseil (à ta place, je refuserais), un souhait, une demande polie, une information non confirmée ou le futur vu du passé (il a dit qu'il téléphonerait).\nÀ comparer : je parlerais (conditionnel), mais je parlerai (futur), je parlais (imparfait, sans -r-).",
+        "de": "Futurstamm + Endungen des imparfait -ais, -ais, -ait, -ions, -iez, -aient: je parlerais, tu finirais, il prendrait, nous choisirions. Man braucht es für Ratschläge (à ta place, je refuserais), Wünsche, höfliche Bitten, unbestätigte Nachrichten und die Zukunft aus Sicht der Vergangenheit (il a dit qu'il téléphonerait).\nZum Vergleich: je parlerais (conditionnel), aber je parlerai (Futur), je parlais (imparfait, ohne -r-)."
+      }
+    },
+    {
+      "id": "conditionnel-orth",
+      "label": {
+        "fr": "Conditionnel présent : -er avec changement d'orthographe",
+        "de": "Conditionnel présent: -er-Verben mit Schreibänderung"
+      },
+      "explanation": {
+        "fr": "Même radical qu'au futur, avec le changement à toutes les personnes : acheter → j'achèterais, se lever → il se lèverait, appeler → nous appellerions, jeter → je jetterais, nettoyer → vous nettoieriez, s'ennuyer → il s'ennuierait, payer → je paierais (ou payerais). Préférer et répéter gardent é (je préférerais) ; l'orthographe de 1990 admet aussi è. Manger et commencer sont réguliers : je mangerais, je commencerais.\nÀ comparer : nous achèterions (conditionnel), mais nous achetions (imparfait, sans changement) ; envoyer a un radical irrégulier : j'enverrais.",
+        "de": "Derselbe Stamm wie im Futur, mit der Schreibänderung in allen Personen: acheter → j'achèterais, se lever → il se lèverait, appeler → nous appellerions, jeter → je jetterais, nettoyer → vous nettoieriez, s'ennuyer → il s'ennuierait, payer → je paierais (oder payerais). Préférer und répéter behalten é (je préférerais); nach der Reform von 1990 geht auch è. Manger und commencer sind regelmäßig: je mangerais, je commencerais.\nZum Vergleich: nous achèterions (conditionnel), aber nous achetions (imparfait, ohne Änderung); envoyer hat einen unregelmäßigen Stamm: j'enverrais."
       }
     },
     {
@@ -243,8 +254,8 @@
         "de": "Conditionnel présent: unregelmäßige Stämme"
       },
       "explanation": {
-        "fr": "Mêmes radicaux irréguliers qu'au futur, avec les terminaisons de l'imparfait : je serais, tu aurais, il irait, nous ferions, vous pourriez, ils voudraient, je devrais, je saurais, je verrais, je viendrais, il faudrait, il vaudrait mieux.\nÀ comparer : je serais (conditionnel), mais je serai (futur), j'étais (imparfait).",
-        "de": "Dieselben unregelmäßigen Stämme wie im Futur, mit den Endungen des imparfait: je serais, tu aurais, il irait, nous ferions, vous pourriez, ils voudraient, je devrais, je saurais, je verrais, je viendrais, il faudrait, il vaudrait mieux.\nZum Vergleich: je serais (conditionnel), aber je serai (Futur), j'étais (imparfait)."
+        "fr": "Mêmes radicaux irréguliers qu'au futur, avec les terminaisons de l'imparfait : je serais, tu aurais, il irait, nous ferions, vous pourriez, ils voudraient, je devrais, je saurais, je verrais, je viendrais, je tiendrais, j'enverrais, je courrais, je mourrais, je recevrais, il faudrait, il pleuvrait, il vaudrait mieux.\nÀ comparer : je serais (conditionnel), mais je serai (futur), j'étais (imparfait) ; vous courriez (conditionnel, deux r), mais vous couriez (imparfait).",
+        "de": "Dieselben unregelmäßigen Stämme wie im Futur, mit den Endungen des imparfait: je serais, tu aurais, il irait, nous ferions, vous pourriez, ils voudraient, je devrais, je saurais, je verrais, je viendrais, je tiendrais, j'enverrais, je courrais, je mourrais, je recevrais, il faudrait, il pleuvrait, il vaudrait mieux.\nZum Vergleich: je serais (conditionnel), aber je serai (Futur), j'étais (imparfait); vous courriez (conditionnel, zwei r), aber vous couriez (imparfait)."
       }
     },
     {
@@ -254,8 +265,19 @@
         "de": "Hypothese: si + imparfait → conditionnel"
       },
       "explanation": {
-        "fr": "Pour une situation imaginaire ou peu probable : si + imparfait, puis conditionnel présent dans l'autre partie : Si j'avais le temps, je viendrais. Jamais de conditionnel juste après ce si. Avec si + présent, on emploie le futur : Si j'ai le temps, je viendrai.",
-        "de": "Für eine nur gedachte oder unwahrscheinliche Situation: si + imparfait, im anderen Satzteil conditionnel présent: Si j'avais le temps, je viendrais. Direkt nach diesem si steht nie das conditionnel (anders als deutsch „wenn ich hätte“). Nach si + présent folgt das Futur: Si j'ai le temps, je viendrai."
+        "fr": "Pour une situation imaginaire ou peu probable : si + imparfait, puis conditionnel présent dans l'autre partie : Si j'avais le temps, je viendrais. L'ordre est libre : Je viendrais si j'avais le temps. Jamais de conditionnel juste après ce si. Avec si + présent, on emploie le futur : Si j'ai le temps, je viendrai.",
+        "de": "Für eine nur gedachte oder unwahrscheinliche Situation: si + imparfait, im anderen Satzteil conditionnel présent: Si j'avais le temps, je viendrais. Die Reihenfolge ist frei: Je viendrais si j'avais le temps. Direkt nach diesem si steht nie das conditionnel (anders als deutsch „wenn ich hätte“). Nach si + présent folgt das Futur: Si j'ai le temps, je viendrai."
+      }
+    },
+    {
+      "id": "conditionnel-discours-indirect",
+      "label": {
+        "fr": "Discours indirect au passé : il a dit qu'il viendrait",
+        "de": "Indirekte Rede in der Vergangenheit: il a dit qu'il viendrait"
+      },
+      "explanation": {
+        "fr": "Après un verbe au passé (il a dit, elle pensait, on a promis), ce qui était encore à venir se met au conditionnel présent : c'est le futur vu du passé. « Je viendrai » → Il dit qu'il viendra (verbe au présent : futur), mais Il a dit qu'il viendrait (verbe au passé : conditionnel). Le futur ne reste possible que si l'action est encore à venir aujourd'hui.\nÀ comparer : « Je suis malade » → il a dit qu'il était malade (situation du moment : imparfait), mais « Je serai en retard » → il a dit qu'il serait en retard (avenir : conditionnel).",
+        "de": "Nach einem Verb in der Vergangenheit (il a dit, elle pensait, on a promis) steht das, was damals noch bevorstand, im conditionnel présent: Zukunft aus Sicht der Vergangenheit. „Je viendrai“ → Il dit qu'il viendra (Verb im Präsens: Futur), aber Il a dit qu'il viendrait (Verb in der Vergangenheit: conditionnel). Im Deutschen steht hier oft einfach das Präsens: „Er hat gesagt, dass er kommt.“ Das Futur bleibt nur möglich, wenn die Handlung auch heute noch bevorsteht.\nZum Vergleich: „Je suis malade“ → il a dit qu'il était malade (damaliger Zustand: imparfait), aber „Je serai en retard“ → il a dit qu'il serait en retard (Zukunft: conditionnel)."
       }
     },
     {

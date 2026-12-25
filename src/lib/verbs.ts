@@ -150,7 +150,7 @@ export function rulesFor(lemma: string, tense: Tense): string[] {
     case 'futur-simple':
       return [regularFutur ? 'futur-simple-reg' : er ? 'futur-simple-orth' : 'futur-simple-irr']
     case 'conditionnel-present':
-      return [regularFutur || er ? 'conditionnel-reg' : 'conditionnel-irr']
+      return [regularFutur ? 'conditionnel-reg' : er ? 'conditionnel-orth' : 'conditionnel-irr']
     case 'infinitif':
       return []
   }
