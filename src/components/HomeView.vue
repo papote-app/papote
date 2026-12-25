@@ -55,6 +55,26 @@ const isEmpty = computed(
       </button>
     </div>
     <h1>On révise quoi aujourd'hui&nbsp;?</h1>
+    <div class="filter session-size">
+      <span class="filter-label">Exercices par paquet</span>
+      <div class="chips">
+        <button
+          v-for="n in sizes"
+          :key="n"
+          type="button"
+          class="chip"
+          :class="{ on: progress.settings.sessionSize === n }"
+          :aria-pressed="progress.settings.sessionSize === n"
+          @click="progress.settings.sessionSize = n"
+        >
+          {{ n }}
+        </button>
+      </div>
+    </div>
+
+    <p v-if="isEmpty" class="warn-text">Aucun exercice ne correspond à cette sélection.</p>
+    <button class="primary big" :disabled="isEmpty" @click="emit('start')">C'est parti&nbsp;!</button>
+
     <ul class="topics">
       <li v-for="t in topics" :key="t.id" class="topic" :class="{ selected: isSelected(t.id) }">
         <label class="topic-head">
@@ -115,25 +135,5 @@ const isEmpty = computed(
         </button>
       </li>
     </ul>
-
-    <div class="filter session-size">
-      <span class="filter-label">Exercices par paquet</span>
-      <div class="chips">
-        <button
-          v-for="n in sizes"
-          :key="n"
-          type="button"
-          class="chip"
-          :class="{ on: progress.settings.sessionSize === n }"
-          :aria-pressed="progress.settings.sessionSize === n"
-          @click="progress.settings.sessionSize = n"
-        >
-          {{ n }}
-        </button>
-      </div>
-    </div>
-
-    <p v-if="isEmpty" class="warn-text">Aucun exercice ne correspond à cette sélection.</p>
-    <button class="primary big" :disabled="isEmpty" @click="emit('start')">C'est parti&nbsp;!</button>
   </section>
 </template>

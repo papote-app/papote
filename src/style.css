@@ -123,7 +123,7 @@ button.primary.big { width: 100%; padding: 0.9rem; font-size: 1.1rem; margin-top
 .small-chip.on { background: color-mix(in srgb, var(--navy) 12%, transparent); color: var(--navy); }
 button.only { margin: 0.7rem 0 0 1.95rem; }
 button.only:disabled { opacity: 0.4; cursor: default; }
-.session-size { margin-top: 1.25rem; }
+.home .primary.big { margin-bottom: 1.25rem; }
 .warn-text { color: var(--warn); margin: 1rem 0 0; }
 .topic-body { display: grid; gap: 0.25rem; }
 .topic-stats { font-size: 0.85rem; color: var(--muted); }
