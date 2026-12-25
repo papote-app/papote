@@ -84,3 +84,5 @@ export function computeStreak(days: Record<string, number>, today: string): Stre
     week,
   }
 }
+
+export const plural = (n: number, word: string) => (n < 2 ? word : `${word}s`)
