@@ -9,12 +9,13 @@ const props = defineProps<{ name: string }>()
 const open = ref(false)
 const root = ref<HTMLElement>()
 const days = computed(() => `${streak.value.count} ${plural(streak.value.count, 'jour')}`)
-const today = computed(() => {
-  if (streak.value.todayDone) return 'Objectif du jour atteint\u00a0!'
-  const missing = DAILY_GOAL - streak.value.todayCount
-  return `Encore ${missing} ${plural(missing, 'exercice')} aujourd'hui`
-})
-const label = computed(() => `Compte de ${props.name}. Série : ${days.value}. ${today.value}`)
+const today = computed(() => `${streak.value.todayCount} ${plural(streak.value.todayCount, 'exercice')} aujourd'hui`)
+const goal = computed(() =>
+  streak.value.todayDone
+    ? 'Objectif du jour atteint\u00a0!'
+    : `Encore ${DAILY_GOAL - streak.value.todayCount} pour l'objectif du jour`,
+)
+const label = computed(() => `Compte de ${props.name}. Série : ${days.value}. ${today.value}. ${goal.value}`)
 
 function onPointerDown(e: PointerEvent) {
   if (!root.value?.contains(e.target as Node)) open.value = false
@@ -45,7 +46,8 @@ onUnmounted(() => {
     <Transition name="popover">
       <div v-if="open" class="popover" role="status">
         <strong>{{ days }}</strong>
-        <span class="muted">{{ today }}</span>
+        <span>{{ today }}</span>
+        <span class="muted">{{ goal }}</span>
       </div>
     </Transition>
   </div>

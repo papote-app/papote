@@ -74,16 +74,16 @@ describe('UserMenu', () => {
     progress.days['2026-12-23'] = { phone: 6 }
     const html = await render()
     expect(html).toContain('class="off flame"')
-    expect(html).toContain('Série : 1 jour. Encore 4 exercices')
+    expect(html).toMatch(/Série : 1 jour\. 6 exercices aujourd.+hui\. Encore 4 pour/)
   })
-  it('uses the singular for the last missing exercise', async () => {
-    progress.days['2026-12-23'] = { phone: 9 }
-    expect(await render()).toContain('Encore 1 exercice aujourd')
+  it('uses the singular for a single exercise', async () => {
+    progress.days['2026-12-23'] = { phone: 1 }
+    expect(await render()).toContain('1 exercice aujourd')
   })
   it('colours the flame once the goal is reached', async () => {
     progress.days['2026-12-23'] = { phone: 12 }
     const html = await render()
     expect(html).toContain('class="flame"')
-    expect(html).toContain('Série : 2 jours. Objectif du jour atteint')
+    expect(html).toMatch(/Série : 2 jours\. 12 exercices aujourd.+hui\. Objectif du jour atteint/)
   })
 })
