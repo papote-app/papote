@@ -1,0 +1,1038 @@
+{
+  "topic": "adverbes",
+  "exercises": [
+    {
+      "id": "adv-053",
+      "text": "Les billets d'avion coûtent {0} en août.",
+      "gaps": [
+        {
+          "answers": [
+            "cher"
+          ],
+          "rule": "adjectif-invariable",
+          "hint": "cher"
+        }
+      ],
+      "translation": "Flugtickets sind im August teuer.",
+      "vocab": [
+        "l'avion"
+      ]
+    },
+    {
+      "id": "adv-054",
+      "text": "Ces lampes sont trop {0} : elles coûtent trois fois plus {1} que les autres.",
+      "gaps": [
+        {
+          "answers": [
+            "chères"
+          ],
+          "rule": "adjectif-ou-adverbe",
+          "hint": "cher"
+        },
+        {
+          "answers": [
+            "cher"
+          ],
+          "rule": "adjectif-invariable",
+          "hint": "cher"
+        }
+      ],
+      "translation": "Diese Lampen sind zu teuer: Sie kosten dreimal so viel wie die anderen."
+    },
+    {
+      "id": "adv-055",
+      "text": "Parle plus {0}, il y a trop de bruit ici.",
+      "gaps": [
+        {
+          "answers": [
+            "fort"
+          ],
+          "rule": "adjectif-invariable",
+          "hint": "fort"
+        }
+      ],
+      "translation": "Sprich lauter, hier ist zu viel Lärm.",
+      "vocab": [
+        "le bruit"
+      ]
+    },
+    {
+      "id": "adv-056",
+      "text": "Tes pâtes sentent {0}, j'ai faim !",
+      "gaps": [
+        {
+          "answers": [
+            "bon"
+          ],
+          "rule": "adjectif-invariable",
+          "hint": "bon"
+        }
+      ],
+      "translation": "Deine Nudeln riechen gut, ich habe Hunger!",
+      "vocab": [
+        "les pâtes"
+      ]
+    },
+    {
+      "id": "adv-057",
+      "text": "Les poubelles sentent {0} avec cette chaleur.",
+      "gaps": [
+        {
+          "answers": [
+            "mauvais"
+          ],
+          "rule": "adjectif-invariable",
+          "hint": "mauvais"
+        }
+      ],
+      "translation": "Bei dieser Hitze riechen die Mülltonnen schlecht.",
+      "vocab": [
+        "la chaleur"
+      ]
+    },
+    {
+      "id": "adv-058",
+      "text": "Mes filles chantent {0}, mais elles adorent ça.",
+      "gaps": [
+        {
+          "answers": [
+            "faux"
+          ],
+          "rule": "adjectif-invariable",
+          "hint": "faux"
+        }
+      ],
+      "translation": "Meine Töchter singen falsch, aber sie lieben es.",
+      "vocab": [
+        "la fille",
+        "faux"
+      ]
+    },
+    {
+      "id": "adv-059",
+      "text": "Ils ont travaillé {0} pour rembourser leurs dettes.",
+      "gaps": [
+        {
+          "answers": [
+            "dur",
+            "durement"
+          ],
+          "rule": "adjectif-invariable",
+          "hint": "dur"
+        }
+      ],
+      "translation": "Sie haben hart gearbeitet, um ihre Schulden zurückzuzahlen.",
+      "vocab": [
+        "rembourser",
+        "la dette"
+      ]
+    },
+    {
+      "id": "adv-060",
+      "text": "À la bibliothèque, les gens parlent {0}.",
+      "gaps": [
+        {
+          "answers": [
+            "bas"
+          ],
+          "rule": "adjectif-invariable",
+          "hint": "bas"
+        }
+      ],
+      "translation": "In der Bibliothek sprechen die Leute leise.",
+      "vocab": [
+        "les gens"
+      ]
+    },
+    {
+      "id": "adv-061",
+      "text": "Sans mes lunettes, je n'y vois pas {0}.",
+      "gaps": [
+        {
+          "answers": [
+            "clair"
+          ],
+          "rule": "adjectif-invariable",
+          "hint": "clair"
+        }
+      ],
+      "translation": "Ohne meine Brille sehe ich nicht richtig.",
+      "vocab": [
+        "les lunettes"
+      ]
+    },
+    {
+      "id": "adv-062",
+      "text": "Continuez tout {0} jusqu'au rond-point.",
+      "gaps": [
+        {
+          "answers": [
+            "droit"
+          ],
+          "rule": "adjectif-invariable",
+          "hint": "droit"
+        }
+      ],
+      "translation": "Fahren Sie immer geradeaus bis zum Kreisverkehr.",
+      "vocab": [
+        "le rond-point"
+      ]
+    },
+    {
+      "id": "adv-063",
+      "text": "Tes valises pèsent {0}, qu'est-ce que tu as mis dedans ?",
+      "gaps": [
+        {
+          "answers": [
+            "lourd"
+          ],
+          "rule": "adjectif-invariable",
+          "hint": "lourd"
+        }
+      ],
+      "translation": "Deine Koffer sind schwer, was hast du da reingetan?",
+      "vocab": [
+        "la valise",
+        "lourd"
+      ]
+    },
+    {
+      "id": "adv-064",
+      "text": "J'ai {0} soif, tu as quelque chose à boire ?",
+      "gaps": [
+        {
+          "answers": [
+            "très"
+          ],
+          "rule": "tres-beaucoup",
+          "hint": "très / beaucoup"
+        }
+      ],
+      "translation": "Ich habe großen Durst, hast du etwas zu trinken?",
+      "vocab": [
+        "avoir soif"
+      ]
+    },
+    {
+      "id": "adv-065",
+      "text": "Ce mur est {0} trop haut pour moi.",
+      "gaps": [
+        {
+          "answers": [
+            "beaucoup"
+          ],
+          "rule": "tres-beaucoup",
+          "hint": "très / beaucoup"
+        }
+      ],
+      "translation": "Diese Mauer ist viel zu hoch für mich.",
+      "vocab": [
+        "le mur"
+      ]
+    },
+    {
+      "id": "adv-066",
+      "text": "Elle s'inquiète {0} pour son fils.",
+      "gaps": [
+        {
+          "answers": [
+            "beaucoup"
+          ],
+          "rule": "tres-beaucoup",
+          "hint": "très / beaucoup"
+        }
+      ],
+      "translation": "Sie macht sich große Sorgen um ihren Sohn.",
+      "vocab": [
+        "s'inquiéter",
+        "le fils"
+      ]
+    },
+    {
+      "id": "adv-067",
+      "text": "Il a {0} plu cette semaine et la cave est {1} humide.",
+      "gaps": [
+        {
+          "answers": [
+            "beaucoup"
+          ],
+          "rule": "tres-beaucoup",
+          "hint": "très / beaucoup"
+        },
+        {
+          "answers": [
+            "très"
+          ],
+          "rule": "tres-beaucoup",
+          "hint": "très / beaucoup"
+        }
+      ],
+      "translation": "Es hat diese Woche viel geregnet, und der Keller ist sehr feucht.",
+      "vocab": [
+        "la cave"
+      ]
+    },
+    {
+      "id": "adv-068",
+      "text": "On s'est {0} amusés, mais on est rentrés {1} tard.",
+      "gaps": [
+        {
+          "answers": [
+            "beaucoup"
+          ],
+          "rule": "tres-beaucoup",
+          "hint": "très / beaucoup"
+        },
+        {
+          "answers": [
+            "très"
+          ],
+          "rule": "tres-beaucoup",
+          "hint": "très / beaucoup"
+        }
+      ],
+      "translation": "Wir hatten viel Spaß, sind aber sehr spät nach Hause gekommen.",
+      "vocab": [
+        "rentrer"
+      ]
+    },
+    {
+      "id": "adv-069",
+      "text": "J'ai {0} peur des araignées, mais ma sœur aime {1} ces petites bêtes.",
+      "gaps": [
+        {
+          "answers": [
+            "très"
+          ],
+          "rule": "tres-beaucoup",
+          "hint": "très / beaucoup"
+        },
+        {
+          "answers": [
+            "beaucoup"
+          ],
+          "rule": "tres-beaucoup",
+          "hint": "très / beaucoup"
+        }
+      ],
+      "translation": "Ich habe große Angst vor Spinnen, aber meine Schwester mag diese Tierchen sehr.",
+      "vocab": [
+        "l'araignée"
+      ]
+    },
+    {
+      "id": "adv-070",
+      "text": "Ma nouvelle chambre est {0} plus grande que l'ancienne.",
+      "gaps": [
+        {
+          "answers": [
+            "beaucoup"
+          ],
+          "rule": "tres-beaucoup",
+          "hint": "très / beaucoup"
+        }
+      ],
+      "translation": "Mein neues Zimmer ist viel größer als das alte.",
+      "vocab": [
+        "ancien"
+      ]
+    },
+    {
+      "id": "adv-071",
+      "text": "Merci {0} pour le coup de main !",
+      "gaps": [
+        {
+          "answers": [
+            "beaucoup"
+          ],
+          "rule": "tres-beaucoup",
+          "hint": "très / beaucoup"
+        }
+      ],
+      "translation": "Vielen Dank für die Hilfe!",
+      "vocab": [
+        "donner un coup de main à qn."
+      ]
+    },
+    {
+      "id": "adv-072",
+      "text": "Mon rhume est fini, je vais {0} mieux.",
+      "gaps": [
+        {
+          "answers": [
+            "beaucoup"
+          ],
+          "rule": "tres-beaucoup",
+          "hint": "très / beaucoup"
+        }
+      ],
+      "translation": "Mein Schnupfen ist vorbei, es geht mir viel besser.",
+      "vocab": [
+        "le rhume"
+      ]
+    },
+    {
+      "id": "adv-073",
+      "text": "Après cette longue randonnée, nous {0}.",
+      "gaps": [
+        {
+          "answers": [
+            "avons bien dormi"
+          ],
+          "rule": "place-adverbe",
+          "hint": "dormir, bien → passé composé"
+        }
+      ],
+      "translation": "Nach dieser langen Wanderung haben wir gut geschlafen.",
+      "vocab": [
+        "la randonnée"
+      ]
+    },
+    {
+      "id": "adv-074",
+      "text": "Si tu continues à mentir, ça {0}.",
+      "gaps": [
+        {
+          "answers": [
+            "va mal finir"
+          ],
+          "rule": "place-adverbe",
+          "hint": "finir, mal → futur proche"
+        }
+      ],
+      "translation": "Wenn du weiter lügst, wird das böse enden.",
+      "vocab": [
+        "mentir"
+      ]
+    },
+    {
+      "id": "adv-075",
+      "text": "Je crois que tu {0} ma question.",
+      "gaps": [
+        {
+          "answers": [
+            "as mal compris"
+          ],
+          "rule": "place-adverbe",
+          "hint": "comprendre, mal → passé composé"
+        }
+      ],
+      "translation": "Ich glaube, du hast meine Frage falsch verstanden.",
+      "vocab": [
+        "croire"
+      ]
+    },
+    {
+      "id": "adv-076",
+      "text": "Merci pour l'invitation, mais nous {0}.",
+      "gaps": [
+        {
+          "answers": [
+            "avons déjà mangé"
+          ],
+          "rule": "place-adverbe",
+          "hint": "manger, déjà → passé composé"
+        }
+      ],
+      "translation": "Danke für die Einladung, aber wir haben schon gegessen.",
+      "vocab": [
+        "déjà"
+      ]
+    },
+    {
+      "id": "adv-077",
+      "text": "Il a mal au ventre parce qu'il {0} à midi.",
+      "gaps": [
+        {
+          "answers": [
+            "a trop mangé"
+          ],
+          "rule": "place-adverbe",
+          "hint": "manger, trop → passé composé"
+        }
+      ],
+      "translation": "Er hat Bauchschmerzen, weil er mittags zu viel gegessen hat.",
+      "vocab": [
+        "le ventre"
+      ]
+    },
+    {
+      "id": "adv-078",
+      "text": "Avant de signer le contrat, il faut {0}.",
+      "gaps": [
+        {
+          "answers": [
+            "bien réfléchir"
+          ],
+          "rule": "place-adverbe",
+          "hint": "réfléchir, bien → infinitif"
+        }
+      ],
+      "translation": "Bevor man den Vertrag unterschreibt, muss man gut nachdenken."
+    },
+    {
+      "id": "adv-079",
+      "text": "Pour {0}, il me faut du silence et un bon matelas.",
+      "gaps": [
+        {
+          "answers": [
+            "bien dormir"
+          ],
+          "rule": "place-adverbe",
+          "hint": "dormir, bien → infinitif"
+        }
+      ],
+      "translation": "Um gut zu schlafen, brauche ich Ruhe und eine gute Matratze.",
+      "vocab": [
+        "le silence",
+        "le matelas"
+      ]
+    },
+    {
+      "id": "adv-080",
+      "text": "Le dernier train avait du retard, alors elle {0}.",
+      "gaps": [
+        {
+          "answers": [
+            "est rentrée tard"
+          ],
+          "rule": "place-adverbe",
+          "hint": "rentrer, tard → passé composé"
+        }
+      ],
+      "translation": "Der letzte Zug hatte Verspätung, deshalb ist sie spät nach Hause gekommen.",
+      "vocab": [
+        "le retard",
+        "rentrer"
+      ]
+    },
+    {
+      "id": "adv-081",
+      "text": "Le témoin {0} aux questions de la juge.",
+      "gaps": [
+        {
+          "answers": [
+            "a répondu calmement",
+            "a calmement répondu"
+          ],
+          "rule": "place-adverbe",
+          "hint": "répondre, calmement → passé composé"
+        }
+      ],
+      "translation": "Der Zeuge hat ruhig auf die Fragen der Richterin geantwortet.",
+      "vocab": [
+        "le témoin",
+        "le/la juge"
+      ]
+    },
+    {
+      "id": "adv-082",
+      "text": "Paul {0} la réunion pour aller chercher ses enfants.",
+      "gaps": [
+        {
+          "answers": [
+            "a quitté discrètement",
+            "a discrètement quitté"
+          ],
+          "rule": "place-adverbe",
+          "hint": "quitter, discrètement → passé composé"
+        }
+      ],
+      "translation": "Paul hat die Besprechung unauffällig verlassen, um seine Kinder abzuholen.",
+      "vocab": [
+        "l'enfant",
+        "aller chercher qqn/qqc"
+      ]
+    },
+    {
+      "id": "adv-083",
+      "text": "Vous {0} cette année, profitez de vos vacances !",
+      "gaps": [
+        {
+          "answers": [
+            "avez beaucoup travaillé"
+          ],
+          "rule": "place-adverbe",
+          "hint": "travailler, beaucoup → passé composé"
+        }
+      ],
+      "translation": "Ihr habt dieses Jahr viel gearbeitet, genießt euren Urlaub!"
+    },
+    {
+      "id": "adv-084",
+      "text": "Nous {0}, mais le chat reste introuvable.",
+      "gaps": [
+        {
+          "answers": [
+            "avons cherché partout"
+          ],
+          "rule": "place-adverbe",
+          "hint": "chercher, partout → passé composé"
+        }
+      ],
+      "translation": "Wir haben überall gesucht, aber die Katze bleibt unauffindbar."
+    },
+    {
+      "id": "adv-085",
+      "text": "En ville, on se déplace {0} à vélo qu'en voiture.",
+      "gaps": [
+        {
+          "answers": [
+            "plus vite",
+            "plus rapidement"
+          ],
+          "rule": "comparaison-adverbe",
+          "hint": "+ rapide"
+        }
+      ],
+      "translation": "In der Stadt kommt man mit dem Fahrrad schneller voran als mit dem Auto.",
+      "vocab": [
+        "se déplacer"
+      ]
+    },
+    {
+      "id": "adv-086",
+      "text": "Depuis son accident, elle conduit {0} qu'avant.",
+      "gaps": [
+        {
+          "answers": [
+            "plus prudemment"
+          ],
+          "rule": "comparaison-adverbe",
+          "hint": "+ prudent"
+        }
+      ],
+      "translation": "Seit ihrem Unfall fährt sie vorsichtiger als früher.",
+      "vocab": [
+        "prudent"
+      ]
+    },
+    {
+      "id": "adv-087",
+      "text": "Les nouveaux voisins ferment la porte {0} que les anciens.",
+      "gaps": [
+        {
+          "answers": [
+            "moins bruyamment"
+          ],
+          "rule": "comparaison-adverbe",
+          "hint": "− bruyant"
+        }
+      ],
+      "translation": "Die neuen Nachbarn schließen die Tür weniger laut als die alten.",
+      "vocab": [
+        "le voisin",
+        "la porte",
+        "ancien",
+        "bruyant",
+        "moins"
+      ]
+    },
+    {
+      "id": "adv-088",
+      "text": "Son mari est allemand, mais il parle français {0} qu'elle.",
+      "gaps": [
+        {
+          "answers": [
+            "aussi couramment"
+          ],
+          "rule": "comparaison-adverbe",
+          "hint": "= courant"
+        }
+      ],
+      "translation": "Ihr Mann ist Deutscher, aber er spricht genauso fließend Französisch wie sie."
+    },
+    {
+      "id": "adv-089",
+      "text": "On se voit {0} qu'avant, mais on s'appelle chaque semaine.",
+      "gaps": [
+        {
+          "answers": [
+            "moins souvent"
+          ],
+          "rule": "comparaison-adverbe",
+          "hint": "− souvent"
+        }
+      ],
+      "translation": "Wir sehen uns seltener als früher, aber wir telefonieren jede Woche.",
+      "vocab": [
+        "souvent",
+        "moins"
+      ]
+    },
+    {
+      "id": "adv-090",
+      "text": "De tous les serveurs, c'est Léa qui travaille {0}.",
+      "gaps": [
+        {
+          "answers": [
+            "le plus vite",
+            "le plus rapidement"
+          ],
+          "rule": "comparaison-adverbe",
+          "hint": "++ rapide"
+        }
+      ],
+      "translation": "Von allen Bedienungen arbeitet Léa am schnellsten."
+    },
+    {
+      "id": "adv-091",
+      "text": "Parmi tous les témoins, c'est elle qui a répondu {0}.",
+      "gaps": [
+        {
+          "answers": [
+            "le plus précisément"
+          ],
+          "rule": "comparaison-adverbe",
+          "hint": "++ précis"
+        }
+      ],
+      "translation": "Von allen Zeugen hat sie am genauesten geantwortet.",
+      "vocab": [
+        "le témoin"
+      ]
+    },
+    {
+      "id": "adv-092",
+      "text": "De tous mes collègues, c'est Marc qui se plaint {0}.",
+      "gaps": [
+        {
+          "answers": [
+            "le moins souvent"
+          ],
+          "rule": "comparaison-adverbe",
+          "hint": "−− souvent"
+        }
+      ],
+      "translation": "Von all meinen Kollegen beschwert sich Marc am seltensten.",
+      "vocab": [
+        "se plaindre",
+        "souvent"
+      ]
+    },
+    {
+      "id": "adv-093",
+      "text": "Si tu parles {0}, je comprendrai {1}.",
+      "gaps": [
+        {
+          "answers": [
+            "plus lentement"
+          ],
+          "rule": "comparaison-adverbe",
+          "hint": "+ lent"
+        },
+        {
+          "answers": [
+            "mieux"
+          ],
+          "rule": "mieux-plus",
+          "hint": "+ bon"
+        }
+      ],
+      "translation": "Wenn du langsamer sprichst, verstehe ich besser."
+    },
+    {
+      "id": "adv-094",
+      "text": "Je travaille {0} le matin que le soir.",
+      "gaps": [
+        {
+          "answers": [
+            "mieux"
+          ],
+          "rule": "mieux-plus",
+          "hint": "+ bon"
+        }
+      ],
+      "translation": "Morgens arbeite ich besser als abends."
+    },
+    {
+      "id": "adv-095",
+      "text": "C'est dans mon hamac que je me détends {0}.",
+      "gaps": [
+        {
+          "answers": [
+            "le mieux"
+          ],
+          "rule": "mieux-plus",
+          "hint": "++ bon"
+        }
+      ],
+      "translation": "In meiner Hängematte entspanne ich mich am besten.",
+      "vocab": [
+        "le hamac",
+        "se détendre"
+      ]
+    },
+    {
+      "id": "adv-096",
+      "text": "Des trois frères, c'est l'aîné qui cuisine {0}.",
+      "gaps": [
+        {
+          "answers": [
+            "le mieux"
+          ],
+          "rule": "mieux-plus",
+          "hint": "++ bon"
+        }
+      ],
+      "translation": "Von den drei Brüdern kocht der älteste am besten.",
+      "vocab": [
+        "l'aîné"
+      ]
+    },
+    {
+      "id": "adv-097",
+      "text": "Depuis la naissance du bébé, ils dorment {0} qu'avant.",
+      "gaps": [
+        {
+          "answers": [
+            "plus mal"
+          ],
+          "rule": "mieux-plus",
+          "hint": "+ mauvais"
+        }
+      ],
+      "translation": "Seit der Geburt des Babys schlafen sie schlechter als vorher."
+    },
+    {
+      "id": "adv-098",
+      "text": "Le malade va {0} que la semaine dernière, sa famille est inquiète.",
+      "gaps": [
+        {
+          "answers": [
+            "plus mal",
+            "pis"
+          ],
+          "rule": "mieux-plus",
+          "hint": "+ mauvais"
+        }
+      ],
+      "translation": "Dem Kranken geht es schlechter als letzte Woche, seine Familie macht sich Sorgen."
+    },
+    {
+      "id": "adv-099",
+      "text": "C'est dans l'avion que je dors {0}.",
+      "gaps": [
+        {
+          "answers": [
+            "le plus mal"
+          ],
+          "rule": "mieux-plus",
+          "hint": "++ mauvais"
+        }
+      ],
+      "translation": "Im Flugzeug schlafe ich am schlechtesten.",
+      "vocab": [
+        "l'avion"
+      ]
+    },
+    {
+      "id": "adv-100",
+      "text": "Elle gagne {0} que son mari, alors c'est lui qui garde les enfants.",
+      "gaps": [
+        {
+          "answers": [
+            "plus",
+            "davantage"
+          ],
+          "rule": "mieux-plus",
+          "hint": "+ beaucoup"
+        }
+      ],
+      "translation": "Sie verdient mehr als ihr Mann, deshalb kümmert er sich um die Kinder.",
+      "vocab": [
+        "gagner",
+        "Garder",
+        "l'enfant"
+      ]
+    },
+    {
+      "id": "adv-101",
+      "text": "Ce qui me manque {0}, c'est le silence de la campagne.",
+      "gaps": [
+        {
+          "answers": [
+            "le plus"
+          ],
+          "rule": "mieux-plus",
+          "hint": "++ beaucoup"
+        }
+      ],
+      "translation": "Am meisten fehlt mir die Stille auf dem Land.",
+      "vocab": [
+        "manquer",
+        "le silence",
+        "la campagne"
+      ]
+    },
+    {
+      "id": "adv-102",
+      "text": "Tu chantes {0} que lui, n'aie pas peur !",
+      "gaps": [
+        {
+          "answers": [
+            "aussi bien"
+          ],
+          "rule": "mieux-plus",
+          "hint": "= bon"
+        }
+      ],
+      "translation": "Du singst genauso gut wie er, hab keine Angst!"
+    },
+    {
+      "id": "adv-103",
+      "text": "Il raconte toujours ses voyages {0}.",
+      "gaps": [
+        {
+          "answers": [
+            "d'une façon amusante",
+            "de façon amusante",
+            "d'une manière amusante",
+            "de manière amusante"
+          ],
+          "rule": "d-une-facon",
+          "hint": "amusant → façon"
+        }
+      ],
+      "translation": "Er erzählt immer auf lustige Weise von seinen Reisen.",
+      "vocab": [
+        "raconter qqc"
+      ]
+    },
+    {
+      "id": "adv-104",
+      "text": "Elle nous a expliqué cette loi {0}.",
+      "gaps": [
+        {
+          "answers": [
+            "d'une manière compréhensible",
+            "de manière compréhensible",
+            "d'une façon compréhensible",
+            "de façon compréhensible"
+          ],
+          "rule": "d-une-facon",
+          "hint": "compréhensible → manière"
+        }
+      ],
+      "translation": "Sie hat uns dieses Gesetz verständlich erklärt.",
+      "vocab": [
+        "expliquer",
+        "la loi"
+      ]
+    },
+    {
+      "id": "adv-105",
+      "text": "Le film se termine {0}.",
+      "gaps": [
+        {
+          "answers": [
+            "d'une façon surprenante",
+            "de façon surprenante",
+            "d'une manière surprenante",
+            "de manière surprenante"
+          ],
+          "rule": "d-une-facon",
+          "hint": "surprenant → façon"
+        }
+      ],
+      "translation": "Der Film endet überraschend."
+    },
+    {
+      "id": "adv-106",
+      "text": "Ils ont décoré les murs {0}.",
+      "gaps": [
+        {
+          "answers": [
+            "d'une manière originale",
+            "de manière originale",
+            "d'une façon originale",
+            "de façon originale"
+          ],
+          "rule": "d-une-facon",
+          "hint": "original → manière"
+        }
+      ],
+      "translation": "Sie haben die Wände originell dekoriert.",
+      "vocab": [
+        "le mur"
+      ]
+    },
+    {
+      "id": "adv-107",
+      "text": "L'arbitre lui a parlé {0}.",
+      "gaps": [
+        {
+          "answers": [
+            "d'une façon vexante",
+            "de façon vexante",
+            "d'une manière vexante",
+            "de manière vexante"
+          ],
+          "rule": "d-une-facon",
+          "hint": "vexant → façon"
+        }
+      ],
+      "translation": "Der Schiedsrichter hat auf verletzende Weise mit ihm gesprochen.",
+      "vocab": [
+        "l'arbitre"
+      ]
+    },
+    {
+      "id": "adv-108",
+      "text": "Elle défend son projet {0}.",
+      "gaps": [
+        {
+          "answers": [
+            "d'une manière convaincante",
+            "de manière convaincante",
+            "d'une façon convaincante",
+            "de façon convaincante"
+          ],
+          "rule": "d-une-facon",
+          "hint": "convaincant → manière"
+        }
+      ],
+      "translation": "Sie vertritt ihr Projekt überzeugend.",
+      "vocab": [
+        "défendre"
+      ]
+    },
+    {
+      "id": "adv-109",
+      "text": "Il parle {0} de son enfance.",
+      "gaps": [
+        {
+          "answers": [
+            "d'une façon touchante",
+            "de façon touchante",
+            "d'une manière touchante",
+            "de manière touchante"
+          ],
+          "rule": "d-une-facon",
+          "hint": "touchant → façon"
+        }
+      ],
+      "translation": "Er spricht auf rührende Weise von seiner Kindheit."
+    },
+    {
+      "id": "adv-110",
+      "text": "Ils se sont rencontrés {0} : dans un ascenseur en panne.",
+      "gaps": [
+        {
+          "answers": [
+            "d'une manière inattendue",
+            "de manière inattendue",
+            "d'une façon inattendue",
+            "de façon inattendue"
+          ],
+          "rule": "d-une-facon",
+          "hint": "inattendu → manière"
+        }
+      ],
+      "translation": "Sie haben sich auf unerwartete Weise kennengelernt: in einem steckengebliebenen Aufzug.",
+      "vocab": [
+        "rencontrer"
+      ]
+    }
+  ]
+}
