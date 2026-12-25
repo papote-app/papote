@@ -1,7 +1,7 @@
 <script setup lang="ts">
 import { computed, nextTick, onMounted, ref, watch } from 'vue'
 import {
-  clearSession, loadTranslationSession, saveTranslationSession, TRANSLATIONS_PER_PACKET,
+  clearTranslationSession, loadTranslationSession, saveTranslationSession, TRANSLATIONS_PER_PACKET,
 } from '../lib/session'
 import { isAndroid, vNoSuggestions } from '../lib/keyboard'
 import { progress, recordTranslation } from '../lib/store'
@@ -62,7 +62,7 @@ function check() {
 function next() {
   if (percents.value.length >= ids.value.length) {
     finished.value = true
-    clearSession()
+    clearTranslationSession()
     return
   }
   value.value = ''

@@ -1,9 +1,26 @@
 import type { GapCheck } from '../types'
+import type { Scope } from './scheduler'
 
 const KEY = 'papote:session'
 const TRANSLATION_KEY = 'papote:translation'
+const VIEW_KEY = 'papote:view'
 export const TRANSLATIONS_PER_PACKET = 10
 const RESULTS = ['correct', 'accent', 'trap', 'wrong']
+
+const VIEWS = ['home', 'practice', 'translate', 'progress'] as const
+export type View = (typeof VIEWS)[number]
+
+export interface Answered {
+  exercise: string
+  values: string[]
+  checks: GapCheck[]
+  revealed?: boolean
+}
+
+export interface DrillItem {
+  exercise: string
+  rule: string
+}
 
 export interface Session {
   size: number
@@ -16,9 +33,17 @@ export interface Session {
   values: string[]
   checks: GapCheck[] | null
   revealed?: boolean
+  /** selection the packet was started with */
+  scope?: Scope
+  previous?: Answered
+  /** drill exercises that come before the packet continues */
+  queue?: DrillItem[]
+  /** drilled rule, if the current exercise belongs to a drill */
+  drill?: string
 }
 
 const isObject = (v: unknown): v is Record<string, unknown> => typeof v === 'object' && v !== null && !Array.isArray(v)
+const isStrings = (v: unknown): v is string[] => Array.isArray(v) && v.every((s) => typeof s === 'string')
 const isCount = (v: unknown): v is number => Number.isInteger(v) && (v as number) >= 0
 
 function isCheck(v: unknown): boolean {
@@ -26,16 +51,30 @@ function isCheck(v: unknown): boolean {
   return v.result !== 'trap' || (isObject(v.trap) && typeof v.trap.rule === 'string')
 }
 
+function isAnswer(s: Record<string, unknown>): boolean {
+  if (typeof s.exercise !== 'string' || !isStrings(s.values)) return false
+  if (s.revealed !== undefined && typeof s.revealed !== 'boolean') return false
+  return s.checks === null || (Array.isArray(s.checks) && s.checks.length === s.values.length && s.checks.every(isCheck))
+}
+
+function isScope(v: unknown): boolean {
+  if (!isObject(v) || !isStrings(v.selectedTopics) || !isObject(v.settings) || !isObject(v.settings.filters)) return false
+  return Object.values(v.settings.filters).every((f) => isObject(f) && Object.values(f).every(isStrings))
+}
+
+const isDrillItem = (v: unknown) => isObject(v) && typeof v.exercise === 'string' && typeof v.rule === 'string'
+
 function isSession(s: unknown): s is Session {
   if (!isObject(s)) return false
   if (![s.size, s.done, s.shown, s.gapsTotal, s.gapsCorrect].every(isCount)) return false
-  if (typeof s.exercise !== 'string') return false
-  if (s.revealed !== undefined && typeof s.revealed !== 'boolean') return false
+  if (!isAnswer(s)) return false
+  if (s.scope !== undefined && !isScope(s.scope)) return false
+  if (s.previous !== undefined && !(isObject(s.previous) && s.previous.checks !== null && isAnswer(s.previous))) return false
+  if (s.queue !== undefined && !(Array.isArray(s.queue) && s.queue.every(isDrillItem))) return false
+  if (s.drill !== undefined && typeof s.drill !== 'string') return false
   if (!isObject(s.missed) || !Object.values(s.missed).every(isCount)) return false
-  if (!Array.isArray(s.values) || !s.values.every((v) => typeof v === 'string')) return false
   const [size, done] = [s.size as number, s.done as number]
-  if (s.checks === null) return done < size
-  return Array.isArray(s.checks) && s.checks.length === s.values.length && s.checks.every(isCheck) && done <= size
+  return s.checks === null ? done < size : done <= size
 }
 
 export interface TranslationSession {
@@ -83,11 +122,30 @@ export function hasTranslationSession(): boolean {
   return loadTranslationSession() !== null
 }
 
-export function clearSession(): void {
+function remove(key: string): void {
   try {
-    localStorage.removeItem(KEY)
-    localStorage.removeItem(TRANSLATION_KEY)
+    localStorage.removeItem(key)
   } catch {
     // storage blocked: nothing was saved
   }
+}
+
+export const clearPracticeSession = () => remove(KEY)
+export const clearTranslationSession = () => remove(TRANSLATION_KEY)
+
+export function clearSession(): void {
+  clearPracticeSession()
+  clearTranslationSession()
+}
+
+const isView = (v: unknown): v is View => VIEWS.includes(v as View)
+
+export const saveView = (view: View) => save(VIEW_KEY, view)
+
+/** A packet is only reopened if the user was in it. Without a stored view (older versions) a stored packet means that. */
+export function initialView(): View {
+  const view = load(VIEW_KEY, isView)
+  if ((view ?? 'practice') === 'practice' && hasSession()) return 'practice'
+  if ((view ?? 'translate') === 'translate' && hasTranslationSession()) return 'translate'
+  return 'home'
 }

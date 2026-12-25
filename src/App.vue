@@ -1,7 +1,7 @@
 <script setup lang="ts">
-import { ref } from 'vue'
+import { ref, watch } from 'vue'
 import { topics } from './lib/content'
-import { clearSession, hasSession, hasTranslationSession } from './lib/session'
+import { clearPracticeSession, clearTranslationSession, initialView, saveView, type View } from './lib/session'
 import { syncTopics } from './lib/store'
 import { access, startSync, user } from './lib/sync'
 import NameView from './components/NameView.vue'
@@ -11,12 +11,21 @@ import TranslateView from './components/TranslateView.vue'
 import ProgressView from './components/ProgressView.vue'
 import UserAvatar from './components/UserAvatar.vue'
 
-type View = 'home' | 'practice' | 'translate' | 'progress'
-const view = ref<View>(hasSession() ? 'practice' : hasTranslationSession() ? 'translate' : 'home')
+const view = ref<View>(initialView())
+watch(view, saveView)
 
 function leaveTo(target: View) {
-  clearSession()
   view.value = target
+}
+
+function startPractice() {
+  clearPracticeSession()
+  view.value = 'practice'
+}
+
+function startTranslation() {
+  clearTranslationSession()
+  view.value = 'translate'
 }
 
 syncTopics(topics.map((t) => t.id))
@@ -34,7 +43,13 @@ startSync()
   </header>
   <main>
     <NameView v-if="!user.name || access.needed" />
-    <HomeView v-else-if="view === 'home'" @start="view = 'practice'" @translate="view = 'translate'" />
+    <HomeView
+      v-else-if="view === 'home'"
+      @start="startPractice"
+      @translate="startTranslation"
+      @resume="view = 'practice'"
+      @resume-translation="view = 'translate'"
+    />
     <PracticeView v-else-if="view === 'practice'" @exit="leaveTo('home')" />
     <TranslateView v-else-if="view === 'translate'" @exit="leaveTo('home')" />
     <ProgressView v-else />

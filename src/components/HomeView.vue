@@ -6,11 +6,13 @@ import { progress } from '../lib/store'
 import { buildPool, matchesFilters, ruleKey, selectedOptions } from '../lib/scheduler'
 import { MAX_BOX } from '../lib/srs'
 import { translations } from '../lib/translate'
-import { TRANSLATIONS_PER_PACKET } from '../lib/session'
+import { loadSession, loadTranslationSession, TRANSLATIONS_PER_PACKET } from '../lib/session'
 import StreakCard from './StreakCard.vue'
 
-const emit = defineEmits<{ start: []; translate: [] }>()
+const emit = defineEmits<{ start: []; translate: []; resume: []; resumeTranslation: [] }>()
 const sizes = [10, 20, 30, 50]
+const packet = loadSession()
+const translation = loadTranslationSession()
 
 function toggleTopic(id: string) {
   const i = progress.selectedTopics.indexOf(id)
@@ -43,6 +45,16 @@ const poolSize = computed(() => buildPool(topics, exercisesByTopic, progress).le
 <template>
   <section class="home">
     <StreakCard />
+    <div v-if="packet || translation" class="resume">
+      <button v-if="packet" type="button" @click="emit('resume')">
+        <strong>Continuer le paquet</strong>
+        <span class="muted">{{ packet.shown }} / {{ packet.size }}</span>
+      </button>
+      <button v-if="translation" type="button" @click="emit('resumeTranslation')">
+        <strong>Continuer les traductions</strong>
+        <span class="muted">{{ translation.percents.length + (translation.checked ? 0 : 1) }} / {{ translation.ids.length }}</span>
+      </button>
+    </div>
     <h1>On révise quoi aujourd'hui&nbsp;?</h1>
     <ul class="topics">
       <li v-for="t in topics" :key="t.id" class="topic" :class="{ selected: progress.selectedTopics.includes(t.id) }">
