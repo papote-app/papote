@@ -2,17 +2,20 @@
 import { computed, ref } from 'vue'
 import type { GapCheck, LoadedExercise } from '../types'
 import { exercisesByTopic, findRule, topics } from '../lib/content'
-import { buildPool, pickExercise, ruleKey } from '../lib/scheduler'
+import {
+  buildPool, copyScope, DRILL_SIZE, drillCandidates, drillRules, pickDrill, pickExercise, ruleKey, type Scope,
+} from '../lib/scheduler'
 import { progress, recordAnswer, ruleText } from '../lib/store'
 import { COMPOUND_RULES, ruleToReview } from '../lib/checker'
-import { clearSession, loadSession, saveSession } from '../lib/session'
+import { clearPracticeSession, loadSession, saveSession, type Answered, type DrillItem } from '../lib/session'
 import ExerciseCard from './ExerciseCard.vue'
 import StreakCard from './StreakCard.vue'
 
 const emit = defineEmits<{ exit: [] }>()
 
 const size = ref(progress.settings.sessionSize)
-const pool = buildPool(topics, exercisesByTopic, progress)
+const scope = ref<Scope>(copyScope(progress))
+const pool = computed(() => buildPool(topics, exercisesByTopic, scope.value))
 const current = ref<LoadedExercise | undefined>()
 const values = ref<string[]>([])
 const checks = ref<GapCheck[] | null>(null)
@@ -24,9 +27,18 @@ const gapsTotal = ref(0)
 const gapsCorrect = ref(0)
 const missed = ref<Record<string, number>>({})
 const finished = ref(false)
+const previous = ref<Answered>()
+const reviewing = ref(false)
+const queue = ref<DrillItem[]>([])
+const drill = ref<string>()
+
+function findExercise(id: string, gaps?: number) {
+  const ex = Object.values(exercisesByTopic).flat().find((e) => e.id === id)
+  return gaps === undefined || ex?.gaps.length === gaps ? ex : undefined
+}
 
 function save() {
-  if (!current.value) return clearSession()
+  if (!current.value) return clearPracticeSession()
   saveSession({
     size: size.value,
     exercise: current.value.id,
@@ -38,18 +50,25 @@ function save() {
     values: values.value,
     checks: checks.value,
     revealed: revealed.value,
+    scope: scope.value,
+    previous: previous.value,
+    queue: queue.value,
+    drill: drill.value,
   })
 }
 
 function start() {
+  scope.value = copyScope(progress)
   size.value = progress.settings.sessionSize
   done.value = 0
-  shown.value = 0
+  shown.value = 1
   gapsTotal.value = 0
   gapsCorrect.value = 0
   missed.value = {}
   finished.value = false
-  next()
+  previous.value = undefined
+  queue.value = []
+  pick()
 }
 
 function resume() {
@@ -61,12 +80,16 @@ function resume() {
   gapsTotal.value = s.gapsTotal
   gapsCorrect.value = s.gapsCorrect
   missed.value = s.missed
-  const ex = Object.values(exercisesByTopic).flat().find((e) => e.id === s.exercise)
-  if (ex && ex.gaps.length === s.values.length) {
+  if (s.scope) scope.value = s.scope
+  previous.value = s.previous
+  queue.value = s.queue ?? []
+  const ex = findExercise(s.exercise, s.values.length)
+  if (ex) {
     current.value = ex
     values.value = s.values
     checks.value = s.checks
     revealed.value = s.revealed ?? false
+    drill.value = s.drill
   } else if (s.checks) next()
   else pick()
 }
@@ -84,7 +107,7 @@ function onReveal() {
 function onAnswered(answered: GapCheck[]) {
   const ex = current.value
   if (!ex) return
-  recordAnswer(ex, answered, revealed.value)
+  recordAnswer(ex, answered, revealed.value, Date.now(), drill.value)
   checks.value = answered
   done.value++
   gapsTotal.value += answered.length
@@ -98,9 +121,12 @@ function onAnswered(answered: GapCheck[]) {
 }
 
 function next() {
+  if (current.value && checks.value) {
+    previous.value = { exercise: current.value.id, values: values.value, checks: checks.value, revealed: revealed.value }
+  }
   if (done.value >= size.value) {
     finished.value = true
-    clearSession()
+    clearPracticeSession()
     return
   }
   shown.value++
@@ -108,13 +134,37 @@ function next() {
 }
 
 function pick() {
-  current.value = pickExercise(pool, progress, Date.now())
+  const item = queue.value.shift()
+  const drilled = item && findExercise(item.exercise)
+  drill.value = drilled && item.rule
+  current.value = drilled ?? pickExercise(pool.value, progress, Date.now())
   values.value = current.value?.gaps.map(() => '') ?? []
   checks.value = null
   revealed.value = false
   round.value++
   save()
 }
+
+const candidates = (ex: LoadedExercise, rule: string) =>
+  drillCandidates(exercisesByTopic[ex.topic] ?? [], rule, [ex.id, ...queue.value.map((q) => q.exercise)])
+
+const drills = computed(() => {
+  const ex = current.value
+  if (!ex || !checks.value) return []
+  return drillRules(ex, values.value, checks.value)
+    .map((rule) => ({ rule, count: Math.min(DRILL_SIZE, candidates(ex, rule).length) }))
+    .filter((d) => d.count > 0)
+})
+
+function startDrill(rule: string) {
+  if (!current.value) return
+  const picked = pickDrill(candidates(current.value, rule), progress, Date.now())
+  queue.value.unshift(...picked.map((ex) => ({ exercise: ex.id, rule })))
+  size.value += picked.length
+  next()
+}
+
+const reviewed = computed(() => previous.value && findExercise(previous.value.exercise, previous.value.values.length))
 
 const missedList = computed(() =>
   Object.entries(missed.value)
@@ -132,13 +182,25 @@ resume()
   <section class="practice">
     <div class="session-bar">
       <button class="ghost" @click="emit('exit')">← Thèmes</button>
+      <button v-if="reviewed && !reviewing" class="ghost" @click="reviewing = true">Revoir la dernière</button>
       <span class="muted">{{ shown }} / {{ size }}</span>
     </div>
     <div class="session-progress" aria-hidden="true">
       <div :style="{ width: `${(done / size) * 100}%` }" />
     </div>
 
-    <article v-if="finished" class="card summary">
+    <template v-if="reviewing && reviewed && previous">
+      <p class="muted review-note">Exercice précédent, en lecture seule</p>
+      <ExerciseCard
+        :exercise="reviewed"
+        :initial-values="previous.values"
+        :initial-checks="previous.checks"
+        :revealed="previous.revealed ?? false"
+        :next-label="finished ? 'Retour au bilan' : 'Retour à l\'exercice'"
+        @next="reviewing = false"
+      />
+    </template>
+    <article v-else-if="finished" class="card summary">
       <h2>Paquet terminé&nbsp;!</h2>
       <div class="tally">
         <div class="right"><strong>{{ gapsCorrect }}</strong><span>réponses justes</span></div>
@@ -167,10 +229,12 @@ resume()
       :initial-values="values"
       :initial-checks="checks"
       :revealed="revealed"
+      :drills="drills"
       @typed="onTyped"
       @reveal="onReveal"
       @answered="onAnswered"
       @next="next"
+      @drill="startDrill"
     />
     <p v-else>Aucun exercice pour les thèmes choisis.</p>
   </section>

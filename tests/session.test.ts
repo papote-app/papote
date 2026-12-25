@@ -9,8 +9,11 @@ vi.stubGlobal('localStorage', {
   removeItem: (k: string) => void data.delete(k),
 })
 
-const { clearSession, hasSession, hasTranslationSession, loadSession, loadTranslationSession, saveSession, saveTranslationSession } =
-  await import('../src/lib/session')
+const {
+  clearPracticeSession, clearSession, clearTranslationSession, hasSession, hasTranslationSession, initialView,
+  loadSession, loadTranslationSession, saveSession, saveTranslationSession, saveView,
+} = await import('../src/lib/session')
+const { copyScope } = await import('../src/lib/scheduler')
 const { exercisesByTopic, topics } = await import('../src/lib/content')
 const { clearSynced, progress, replaceProgress, resetProgress, syncTopics } = await import('../src/lib/store')
 const { emptyProgress } = await import('../src/lib/storage')
@@ -58,6 +61,12 @@ describe('session storage', () => {
         { checks: [] },
         { checks: [{ result: 'nope' }] },
         { checks: [{ result: 'trap' }] },
+        { scope: { selectedTopics: ['x'] } },
+        { scope: { selectedTopics: [], settings: { filters: { x: { y: 'z' } } } } },
+        { previous: { exercise: 'x', values: ['a'], checks: null } },
+        { previous: { exercise: 'x', values: ['a'], checks: [] } },
+        { queue: ['x'] },
+        { drill: 1 },
       ].map((patch) => JSON.stringify({ ...session, ...patch })),
     ]
     for (const raw of bad) {
@@ -123,6 +132,73 @@ describe('PracticeView', () => {
     saveSession({ ...session, exercise: 'gone', done: 10, shown: 10, checks })
     expect(await render()).toContain('Paquet terminé')
     expect(hasSession()).toBe(false)
+  })
+  it('keeps the selection the packet was started with', async () => {
+    const scope = { selectedTopics: ['pronoms-relatifs'], settings: { filters: {} } }
+    for (let i = 0; i < 5; i++) {
+      saveSession({ ...session, exercise: 'gone', scope })
+      await render()
+      expect(exercisesByTopic['pronoms-relatifs'].map((e) => e.id)).toContain(loadSession()!.exercise)
+      expect(loadSession()!.scope).toEqual(scope)
+    }
+  })
+  it('offers the previous exercise only while it exists', async () => {
+    const previous = { exercise: ex.id, values: ['x'], checks: [{ result: 'wrong' as const }], revealed: true }
+    saveSession({ ...session, previous })
+    expect(await render()).toContain('Revoir la dernière')
+    expect(loadSession()!.previous).toEqual(previous)
+    saveSession({ ...session, previous: { ...previous, exercise: 'gone' } })
+    expect(await render()).not.toContain('Revoir la dernière')
+  })
+  it('continues a drill after a reload, then the packet', async () => {
+    const [a, b] = exercisesByTopic.determinants
+    const queue = [a, b].map((e) => ({ exercise: e.id, rule: 'partitif' }))
+    const gone = { exercise: 'gone', done: 4, checks: [{ result: 'correct' as const }] }
+    saveSession({ ...session, ...gone, queue })
+    await render()
+    expect(loadSession()).toMatchObject({ exercise: a.id, drill: 'partitif', queue: [queue[1]] })
+    await render()
+    expect(loadSession()).toMatchObject({ exercise: a.id, drill: 'partitif', queue: [queue[1]] })
+    saveSession({ ...loadSession()!, ...gone, queue: [] })
+    await render()
+    expect(loadSession()!.drill).toBeUndefined()
+  })
+})
+
+describe('pending packets', () => {
+  const translation = { ids: ['trad-001'], percents: [], value: '', checked: false }
+
+  it('are cleared separately', () => {
+    saveSession(session)
+    saveTranslationSession(translation)
+    clearPracticeSession()
+    expect([hasSession(), hasTranslationSession()]).toEqual([false, true])
+    saveSession(session)
+    clearTranslationSession()
+    expect([hasSession(), hasTranslationSession()]).toEqual([true, false])
+  })
+  it('reopen only if the user was in them', () => {
+    expect(initialView()).toBe('home')
+    saveSession(session)
+    saveTranslationSession(translation)
+    expect(initialView()).toBe('practice')
+    for (const [stored, expected] of [
+      ['home', 'home'],
+      ['progress', 'home'],
+      ['practice', 'practice'],
+      ['translate', 'translate'],
+    ] as const) {
+      saveView(stored)
+      expect(initialView()).toBe(expected)
+    }
+    clearTranslationSession()
+    expect(initialView()).toBe('home')
+  })
+  it('do not follow later changes of the selection', () => {
+    const scope = copyScope(progress)
+    progress.selectedTopics.push('later')
+    expect(scope.selectedTopics).not.toContain('later')
+    progress.selectedTopics.pop()
   })
 })
 

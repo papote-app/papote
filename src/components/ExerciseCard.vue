@@ -9,8 +9,15 @@ import { vNoSuggestions } from '../lib/keyboard'
 import AccentBar from './AccentBar.vue'
 import LangToggle from './LangToggle.vue'
 
-const props = defineProps<{ exercise: LoadedExercise; initialValues: string[]; initialChecks: GapCheck[] | null; revealed: boolean }>()
-const emit = defineEmits<{ typed: [values: string[]]; reveal: []; answered: [checks: GapCheck[]]; next: [] }>()
+const props = defineProps<{
+  exercise: LoadedExercise
+  initialValues: string[]
+  initialChecks: GapCheck[] | null
+  revealed: boolean
+  drills?: { rule: string; count: number }[]
+  nextLabel?: string
+}>()
+const emit = defineEmits<{ typed: [values: string[]]; reveal: []; answered: [checks: GapCheck[]]; next: []; drill: [rule: string] }>()
 
 const segments = computed(() => parseText(props.exercise.text))
 const hints = computed(() => props.exercise.gaps.map((_, i) => gapHint(props.exercise, i, props.revealed)))
@@ -154,6 +161,13 @@ const hasTrap = computed(() => results.value?.includes('trap') ?? false)
       </template>
     </div>
 
+    <div v-if="results && drills?.length" class="drills">
+      <button v-for="d in drills" :key="d.rule" type="button" @click="emit('drill', d.rule)">
+        Encore {{ d.count }} {{ d.count === 1 ? 'phrase' : 'phrases' }}&nbsp;:
+        {{ ruleText(findRule(exercise.topic, d.rule)?.label) || d.rule }}
+      </button>
+    </div>
+
     <div class="actions">
       <template v-if="!results">
         <button type="button" class="ghost" @click="showTranslation = !showTranslation">
@@ -161,7 +175,7 @@ const hasTrap = computed(() => results.value?.includes('trap') ?? false)
         </button>
         <button type="button" class="primary" @click="check(true)">Vérifier</button>
       </template>
-      <button v-else ref="nextBtn" type="button" class="primary" @click="emit('next')">Suivant ↵</button>
+      <button v-else ref="nextBtn" type="button" class="primary" @click="emit('next')">{{ nextLabel ?? 'Suivant ↵' }}</button>
     </div>
   </article>
 </template>
