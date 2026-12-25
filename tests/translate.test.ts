@@ -134,8 +134,8 @@ describe('progress', () => {
   })
 
   it('prefers sentences not seen yet', () => {
-    const seen = Object.fromEntries(translations.slice(0, 25).map((t) => [t.id, { seen: 1, lastSeen: 1 }]))
-    expect(pickTranslations(seen, 5).sort()).toEqual(translations.slice(25).map((t) => t.id).sort())
+    const seen = Object.fromEntries(translations.slice(0, -5).map((t) => [t.id, { seen: 1, lastSeen: 1 }]))
+    expect(pickTranslations(seen, 5).sort()).toEqual(translations.slice(-5).map((t) => t.id).sort())
   })
 
   it('fills packets of 20 with the sentences not seen for the longest time', () => {
