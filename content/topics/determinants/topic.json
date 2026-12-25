@@ -2,6 +2,34 @@
   "id": "determinants",
   "title": "Déterminants : du, de, des, son, leur, ce",
   "description": "Articles, possessifs, démonstratifs et le pronom lui / leur",
+  "filters": [
+    {
+      "id": "rubrique",
+      "label": "Rubriques",
+      "options": [
+        {
+          "id": "quantite",
+          "label": "le ou du ?"
+        },
+        {
+          "id": "de",
+          "label": "de ou des ?"
+        },
+        {
+          "id": "contractions",
+          "label": "au, du, aux, des"
+        },
+        {
+          "id": "possessifs",
+          "label": "Possessifs, lui / leur"
+        },
+        {
+          "id": "demonstratifs",
+          "label": "Démonstratifs"
+        }
+      ]
+    }
+  ],
   "rules": [
     {
       "id": "partitif",

@@ -9,13 +9,19 @@
           "answers": [
             "de la"
           ],
-          "rule": "contraction-de"
+          "rule": "contraction-de",
+          "tags": {
+            "rubrique": "contractions"
+          }
         },
         {
           "answers": [
             "des"
           ],
-          "rule": "contraction-de"
+          "rule": "contraction-de",
+          "tags": {
+            "rubrique": "contractions"
+          }
         }
       ],
       "translation": "Ich bin mitten in der Nacht wegen der Mücken aufgewacht.",
@@ -32,13 +38,19 @@
           "answers": [
             "du"
           ],
-          "rule": "contraction-de"
+          "rule": "contraction-de",
+          "tags": {
+            "rubrique": "contractions"
+          }
         },
         {
           "answers": [
             "des"
           ],
-          "rule": "contraction-de"
+          "rule": "contraction-de",
+          "tags": {
+            "rubrique": "contractions"
+          }
         }
       ],
       "translation": "Zu Hause kümmert er sich um den Haushalt und sie sich um die Einkäufe.",
@@ -55,13 +67,19 @@
           "answers": [
             "du"
           ],
-          "rule": "contraction-de"
+          "rule": "contraction-de",
+          "tags": {
+            "rubrique": "contractions"
+          }
         },
         {
           "answers": [
             "de la"
           ],
-          "rule": "contraction-de"
+          "rule": "contraction-de",
+          "tags": {
+            "rubrique": "contractions"
+          }
         }
       ],
       "translation": "Der Schlüssel zum Dachboden hängt neben der Tür.",
@@ -78,7 +96,10 @@
           "answers": [
             "des"
           ],
-          "rule": "contraction-de"
+          "rule": "contraction-de",
+          "tags": {
+            "rubrique": "contractions"
+          }
         }
       ],
       "translation": "Ihm ist die Meinung der anderen völlig egal.",
@@ -95,14 +116,20 @@
             "son"
           ],
           "rule": "son-sa-ses",
-          "hint": "ihr"
+          "hint": "ihr",
+          "tags": {
+            "rubrique": "possessifs"
+          }
         },
         {
           "answers": [
             "sa"
           ],
           "rule": "son-sa-ses",
-          "hint": "ihr"
+          "hint": "ihr",
+          "tags": {
+            "rubrique": "possessifs"
+          }
         }
       ],
       "translation": "Marie hat ihre Tasche und ihre Jacke im Zug vergessen."
@@ -116,14 +143,20 @@
             "sa"
           ],
           "rule": "son-sa-ses",
-          "hint": "sein"
+          "hint": "sein",
+          "tags": {
+            "rubrique": "possessifs"
+          }
         },
         {
           "answers": [
             "ses"
           ],
           "rule": "son-sa-ses",
-          "hint": "sein"
+          "hint": "sein",
+          "tags": {
+            "rubrique": "possessifs"
+          }
         }
       ],
       "translation": "Paul ist mit seiner Frau und seinen drei Kindern zum Fest gekommen.",
@@ -140,14 +173,20 @@
             "son"
           ],
           "rule": "son-sa-ses",
-          "hint": "ihr"
+          "hint": "ihr",
+          "tags": {
+            "rubrique": "possessifs"
+          }
         },
         {
           "answers": [
             "ses"
           ],
           "rule": "son-sa-ses",
-          "hint": "ihr"
+          "hint": "ihr",
+          "tags": {
+            "rubrique": "possessifs"
+          }
         }
       ],
       "translation": "Sie hat ihren Lieblingsstift und ihre Brille verloren.",
@@ -166,14 +205,20 @@
             "sa"
           ],
           "rule": "son-sa-ses",
-          "hint": "sein"
+          "hint": "sein",
+          "tags": {
+            "rubrique": "possessifs"
+          }
         },
         {
           "answers": [
             "son"
           ],
           "rule": "son-sa-ses",
-          "hint": "ihr"
+          "hint": "ihr",
+          "tags": {
+            "rubrique": "possessifs"
+          }
         }
       ],
       "translation": "Julien sucht sein Handtuch, aber Claire hat es für ihren Schwimmkurs genommen.",
@@ -190,14 +235,20 @@
             "son"
           ],
           "rule": "son-sa-ses",
-          "hint": "ihr"
+          "hint": "ihr",
+          "tags": {
+            "rubrique": "possessifs"
+          }
         },
         {
           "answers": [
             "son"
           ],
           "rule": "son-sa-ses",
-          "hint": "ihr"
+          "hint": "ihr",
+          "tags": {
+            "rubrique": "possessifs"
+          }
         }
       ],
       "translation": "Anne hat ihr Fahrrad ohne die Hilfe ihres Bruders repariert."
@@ -211,7 +262,10 @@
             "sa"
           ],
           "rule": "son-sa-ses",
-          "hint": "sein"
+          "hint": "sein",
+          "tags": {
+            "rubrique": "possessifs"
+          }
         }
       ],
       "translation": "Der Zeuge hat seine Version der Ereignisse geschildert.",
@@ -228,14 +282,20 @@
             "sa"
           ],
           "rule": "son-sa-ses",
-          "hint": "sein"
+          "hint": "sein",
+          "tags": {
+            "rubrique": "possessifs"
+          }
         },
         {
           "answers": [
             "ses"
           ],
           "rule": "son-sa-ses",
-          "hint": "sein"
+          "hint": "sein",
+          "tags": {
+            "rubrique": "possessifs"
+          }
         }
       ],
       "translation": "Er hat sein Haus auf dem Land verkauft, um seine Schulden zurückzuzahlen.",
@@ -254,14 +314,20 @@
             "son"
           ],
           "rule": "son-sa-ses",
-          "hint": "ihr"
+          "hint": "ihr",
+          "tags": {
+            "rubrique": "possessifs"
+          }
         },
         {
           "answers": [
             "sa"
           ],
           "rule": "son-sa-ses",
-          "hint": "ihr"
+          "hint": "ihr",
+          "tags": {
+            "rubrique": "possessifs"
+          }
         }
       ],
       "translation": "Sie liebt ihren Job, aber ihre Kollegin Julie ist unerträglich.",
@@ -278,7 +344,10 @@
             "Mon"
           ],
           "rule": "mon-ton-son-voyelle",
-          "hint": "mein"
+          "hint": "mein",
+          "tags": {
+            "rubrique": "possessifs"
+          }
         }
       ],
       "translation": "Mein Schrank ist zu klein für all meine Kleider.",
@@ -296,14 +365,20 @@
             "son"
           ],
           "rule": "mon-ton-son-voyelle",
-          "hint": "ihr"
+          "hint": "ihr",
+          "tags": {
+            "rubrique": "possessifs"
+          }
         },
         {
           "answers": [
             "sa"
           ],
           "rule": "son-sa-ses",
-          "hint": "ihr"
+          "hint": "ihr",
+          "tags": {
+            "rubrique": "possessifs"
+          }
         }
       ],
       "translation": "Sie ist mit ihrer Freundin Claire und ihrer Cousine Léa gekommen."
@@ -317,7 +392,10 @@
             "ton"
           ],
           "rule": "mon-ton-son-voyelle",
-          "hint": "dein"
+          "hint": "dein",
+          "tags": {
+            "rubrique": "possessifs"
+          }
         }
       ],
       "translation": "Ist das dein Schal oder meiner?"
@@ -331,7 +409,10 @@
             "mon"
           ],
           "rule": "mon-ton-son-voyelle",
-          "hint": "mein"
+          "hint": "mein",
+          "tags": {
+            "rubrique": "possessifs"
+          }
         }
       ],
       "translation": "Ich habe meine ganze Kindheit auf dem Land verbracht.",
@@ -348,14 +429,20 @@
             "ma"
           ],
           "rule": "mon-ton-son-voyelle",
-          "hint": "mein"
+          "hint": "mein",
+          "tags": {
+            "rubrique": "possessifs"
+          }
         },
         {
           "answers": [
             "mon"
           ],
           "rule": "mon-ton-son-voyelle",
-          "hint": "mein"
+          "hint": "mein",
+          "tags": {
+            "rubrique": "possessifs"
+          }
         }
       ],
       "translation": "Ich gebe dir meine neue Adresse, denn meine alte Adresse ist nicht mehr gültig.",
@@ -373,14 +460,20 @@
             "son"
           ],
           "rule": "mon-ton-son-voyelle",
-          "hint": "ihr"
+          "hint": "ihr",
+          "tags": {
+            "rubrique": "possessifs"
+          }
         },
         {
           "answers": [
             "sa"
           ],
           "rule": "son-sa-ses",
-          "hint": "ihr"
+          "hint": "ihr",
+          "tags": {
+            "rubrique": "possessifs"
+          }
         }
       ],
       "translation": "Sie hat ihre Firma gegründet, ohne ihre Familie um einen Euro zu bitten.",
@@ -398,7 +491,10 @@
             "ton"
           ],
           "rule": "mon-ton-son-voyelle",
-          "hint": "dein"
+          "hint": "dein",
+          "tags": {
+            "rubrique": "possessifs"
+          }
         }
       ],
       "translation": "Mal ehrlich, was ist deine Meinung zu diesem Gesetz?",
@@ -416,7 +512,10 @@
             "ton"
           ],
           "rule": "mon-ton-son-voyelle",
-          "hint": "dein"
+          "hint": "dein",
+          "tags": {
+            "rubrique": "possessifs"
+          }
         }
       ],
       "translation": "Ich gebe dir deine Leiter zurück, sie war mir beim Reparieren des Dachs sehr nützlich.",
@@ -434,14 +533,20 @@
             "leur"
           ],
           "rule": "notre-votre-leur",
-          "hint": "ihr"
+          "hint": "ihr",
+          "tags": {
+            "rubrique": "possessifs"
+          }
         },
         {
           "answers": [
             "leurs"
           ],
           "rule": "notre-votre-leur",
-          "hint": "ihr"
+          "hint": "ihr",
+          "tags": {
+            "rubrique": "possessifs"
+          }
         }
       ],
       "translation": "Die Nachbarn haben ihr Haus und ihre beiden Autos verkauft.",
@@ -458,14 +563,20 @@
             "nos"
           ],
           "rule": "notre-votre-leur",
-          "hint": "unser"
+          "hint": "unser",
+          "tags": {
+            "rubrique": "possessifs"
+          }
         },
         {
           "answers": [
             "notre"
           ],
           "rule": "notre-votre-leur",
-          "hint": "unser"
+          "hint": "unser",
+          "tags": {
+            "rubrique": "possessifs"
+          }
         }
       ],
       "translation": "Wir haben unsere Koffer in unserem Hotelzimmer gelassen.",
@@ -482,14 +593,20 @@
             "vos"
           ],
           "rule": "notre-votre-leur",
-          "hint": "Ihr"
+          "hint": "Ihr",
+          "tags": {
+            "rubrique": "possessifs"
+          }
         },
         {
           "answers": [
             "votre"
           ],
           "rule": "notre-votre-leur",
-          "hint": "Ihr"
+          "hint": "Ihr",
+          "tags": {
+            "rubrique": "possessifs"
+          }
         }
       ],
       "translation": "Vergessen Sie Ihre Schlüssel und Ihren Regenschirm nicht, Madame!"
@@ -503,14 +620,20 @@
             "leur"
           ],
           "rule": "notre-votre-leur",
-          "hint": "ihr"
+          "hint": "ihr",
+          "tags": {
+            "rubrique": "possessifs"
+          }
         },
         {
           "answers": [
             "leurs"
           ],
           "rule": "notre-votre-leur",
-          "hint": "ihr"
+          "hint": "ihr",
+          "tags": {
+            "rubrique": "possessifs"
+          }
         }
       ],
       "translation": "Meine Eltern lieben ihren Hund, aber ihre beiden Katzen sind unerträglich."
@@ -524,7 +647,10 @@
             "leur"
           ],
           "rule": "notre-votre-leur",
-          "hint": "ihr"
+          "hint": "ihr",
+          "tags": {
+            "rubrique": "possessifs"
+          }
         }
       ],
       "translation": "Nach einem langen Streik haben die Angestellten endlich ihre Gehaltserhöhung bekommen.",
@@ -543,14 +669,20 @@
             "votre"
           ],
           "rule": "notre-votre-leur",
-          "hint": "Ihr / euer"
+          "hint": "Ihr / euer",
+          "tags": {
+            "rubrique": "possessifs"
+          }
         },
         {
           "answers": [
             "vos"
           ],
           "rule": "notre-votre-leur",
-          "hint": "Ihr / euer"
+          "hint": "Ihr / euer",
+          "tags": {
+            "rubrique": "possessifs"
+          }
         }
       ],
       "translation": "Danke für Ihre Nachricht und für all Ihre Anmerkungen.",
@@ -567,7 +699,10 @@
             "leur"
           ],
           "rule": "notre-votre-leur",
-          "hint": "ihr"
+          "hint": "ihr",
+          "tags": {
+            "rubrique": "possessifs"
+          }
         }
       ],
       "translation": "Die Feuerwehrleute haben ihr Leben riskiert, um Unbekannte zu retten.",
@@ -586,14 +721,20 @@
             "leur"
           ],
           "rule": "notre-votre-leur",
-          "hint": "ihr"
+          "hint": "ihr",
+          "tags": {
+            "rubrique": "possessifs"
+          }
         },
         {
           "answers": [
             "leurs"
           ],
           "rule": "notre-votre-leur",
-          "hint": "ihr"
+          "hint": "ihr",
+          "tags": {
+            "rubrique": "possessifs"
+          }
         }
       ],
       "translation": "Unsere Freunde haben uns ihren Wohnwagen und sogar ihre Schlafsäcke geliehen.",
@@ -610,7 +751,10 @@
           "answers": [
             "leur"
           ],
-          "rule": "lui-leur"
+          "rule": "lui-leur",
+          "tags": {
+            "rubrique": "possessifs"
+          }
         }
       ],
       "translation": "Ich habe gestern meine Eltern gesehen und ihnen die Neuigkeit mitgeteilt."
@@ -623,7 +767,10 @@
           "answers": [
             "lui"
           ],
-          "rule": "lui-leur"
+          "rule": "lui-leur",
+          "tags": {
+            "rubrique": "possessifs"
+          }
         }
       ],
       "translation": "Wenn du Sophie siehst, sag ihr, dass ich mich verspäten werde.",
@@ -640,14 +787,20 @@
             "leur"
           ],
           "rule": "lui-leur",
-          "hint": "ihnen"
+          "hint": "ihnen",
+          "tags": {
+            "rubrique": "possessifs"
+          }
         },
         {
           "answers": [
             "leurs"
           ],
           "rule": "notre-votre-leur",
-          "hint": "ihr"
+          "hint": "ihr",
+          "tags": {
+            "rubrique": "possessifs"
+          }
         }
       ],
       "translation": "Die Nachbarn kommen heute Abend zurück, ich werde ihnen ihre Schlüssel zurückgeben.",
@@ -664,7 +817,10 @@
           "answers": [
             "lui"
           ],
-          "rule": "lui-leur"
+          "rule": "lui-leur",
+          "tags": {
+            "rubrique": "possessifs"
+          }
         }
       ],
       "translation": "Paul war beunruhigt, deshalb habe ich ihm versprochen, ihn jeden Tag anzurufen.",
@@ -680,7 +836,10 @@
           "answers": [
             "leur"
           ],
-          "rule": "lui-leur"
+          "rule": "lui-leur",
+          "tags": {
+            "rubrique": "possessifs"
+          }
         }
       ],
       "translation": "Die Kinder haben Durst, gib ihnen etwas zu trinken.",
@@ -697,7 +856,10 @@
           "answers": [
             "leur"
           ],
-          "rule": "lui-leur"
+          "rule": "lui-leur",
+          "tags": {
+            "rubrique": "possessifs"
+          }
         }
       ],
       "translation": "Meine Großeltern fühlen sich einsam, deshalb rufe ich sie oft an.",
@@ -713,7 +875,10 @@
           "answers": [
             "lui"
           ],
-          "rule": "lui-leur"
+          "rule": "lui-leur",
+          "tags": {
+            "rubrique": "possessifs"
+          }
         }
       ],
       "translation": "Um sich bei ihrem Mitbewohner zu bedanken, haben sie ihm eine Hängematte geschenkt.",
@@ -730,7 +895,10 @@
           "answers": [
             "lui"
           ],
-          "rule": "lui-leur"
+          "rule": "lui-leur",
+          "tags": {
+            "rubrique": "possessifs"
+          }
         }
       ],
       "translation": "Meine Schwester zieht am Samstag um, ich habe ihr meine Hilfe angeboten.",
@@ -746,7 +914,10 @@
           "answers": [
             "leur"
           ],
-          "rule": "lui-leur"
+          "rule": "lui-leur",
+          "tags": {
+            "rubrique": "possessifs"
+          }
         }
       ],
       "translation": "Die Zeugen sind da, der Richter wird ihnen einige Fragen stellen.",
@@ -764,14 +935,20 @@
             "leurs"
           ],
           "rule": "notre-votre-leur",
-          "hint": "ihr"
+          "hint": "ihr",
+          "tags": {
+            "rubrique": "possessifs"
+          }
         },
         {
           "answers": [
             "leur"
           ],
           "rule": "lui-leur",
-          "hint": "ihnen"
+          "hint": "ihnen",
+          "tags": {
+            "rubrique": "possessifs"
+          }
         }
       ],
       "translation": "Die Schüler haben der Lehrerin ihre Zeichnungen gezeigt, und sie hat ihnen eine gute Note gegeben.",
@@ -789,14 +966,20 @@
             "Cet"
           ],
           "rule": "ce-cet-cette-ces",
-          "hint": "dieser"
+          "hint": "dieser",
+          "tags": {
+            "rubrique": "demonstratifs"
+          }
         },
         {
           "answers": [
             "cette"
           ],
           "rule": "ce-cet-cette-ces",
-          "hint": "dieser"
+          "hint": "dieser",
+          "tags": {
+            "rubrique": "demonstratifs"
+          }
         }
       ],
       "translation": "Dieses Hotel ist ausgebucht, aber dieser Gasthof hat noch freie Zimmer.",
@@ -813,7 +996,10 @@
             "cette"
           ],
           "rule": "ce-cet-cette-ces",
-          "hint": "dieser"
+          "hint": "dieser",
+          "tags": {
+            "rubrique": "demonstratifs"
+          }
         }
       ],
       "translation": "Wie viel kostet dieser Schrank?",
@@ -830,7 +1016,10 @@
             "cet"
           ],
           "rule": "ce-cet-cette-ces",
-          "hint": "dieser"
+          "hint": "dieser",
+          "tags": {
+            "rubrique": "demonstratifs"
+          }
         }
       ],
       "translation": "Ich verstehe diese Übung nicht, sie ist zu schwierig.",
@@ -847,7 +1036,10 @@
             "Cet"
           ],
           "rule": "ce-cet-cette-ces",
-          "hint": "dieser"
+          "hint": "dieser",
+          "tags": {
+            "rubrique": "demonstratifs"
+          }
         }
       ],
       "translation": "Dieser Staubsauger ist kaputt.",
@@ -865,7 +1057,10 @@
             "cette"
           ],
           "rule": "ce-cet-cette-ces",
-          "hint": "dieser"
+          "hint": "dieser",
+          "tags": {
+            "rubrique": "demonstratifs"
+          }
         }
       ],
       "translation": "Kennst du diesen Witz? Er ist wirklich lustig.",
@@ -883,7 +1078,10 @@
             "Ce"
           ],
           "rule": "ce-cet-cette-ces",
-          "hint": "dieser"
+          "hint": "dieser",
+          "tags": {
+            "rubrique": "demonstratifs"
+          }
         }
       ],
       "translation": "Diese Matratze ist zu hart, ich habe Rückenschmerzen.",
@@ -901,14 +1099,20 @@
             "ces"
           ],
           "rule": "ce-cet-cette-ces",
-          "hint": "dieser"
+          "hint": "dieser",
+          "tags": {
+            "rubrique": "demonstratifs"
+          }
         },
         {
           "answers": [
             "ce"
           ],
           "rule": "ce-cet-cette-ces",
-          "hint": "dieser"
+          "hint": "dieser",
+          "tags": {
+            "rubrique": "demonstratifs"
+          }
         }
       ],
       "translation": "Wer hat diese Artikel und diesen Kommentar geschrieben?",
@@ -926,14 +1130,20 @@
             "Cet"
           ],
           "rule": "ce-cet-cette-ces",
-          "hint": "dieser"
+          "hint": "dieser",
+          "tags": {
+            "rubrique": "demonstratifs"
+          }
         },
         {
           "answers": [
             "ce"
           ],
           "rule": "ce-cet-cette-ces",
-          "hint": "dieser"
+          "hint": "dieser",
+          "tags": {
+            "rubrique": "demonstratifs"
+          }
         }
       ],
       "translation": "Dieser Baum ist über hundert Jahre alt, und diese alte Treppe auch.",
@@ -951,7 +1161,10 @@
             "Ce"
           ],
           "rule": "ce-cet-cette-ces",
-          "hint": "dieser"
+          "hint": "dieser",
+          "tags": {
+            "rubrique": "demonstratifs"
+          }
         }
       ],
       "translation": "Dieser Lautsprecher funktioniert schlecht, der Klang ist schrecklich.",
@@ -969,7 +1182,10 @@
             "ces"
           ],
           "rule": "ces-ses",
-          "hint": "dieser"
+          "hint": "dieser",
+          "tags": {
+            "rubrique": "demonstratifs"
+          }
         }
       ],
       "translation": "Schau dir diese Wolken da drüben an: Ein Sturm zieht auf.",
@@ -987,7 +1203,10 @@
             "ses"
           ],
           "rule": "ces-ses",
-          "hint": "ihr"
+          "hint": "ihr",
+          "tags": {
+            "rubrique": "demonstratifs"
+          }
         }
       ],
       "translation": "Léa sucht überall ihre Handschuhe, vielleicht hat sie sie im Büro gelassen.",
@@ -1004,7 +1223,10 @@
             "ces"
           ],
           "rule": "ces-ses",
-          "hint": "dieser"
+          "hint": "dieser",
+          "tags": {
+            "rubrique": "demonstratifs"
+          }
         }
       ],
       "translation": "Wer sind diese Leute dort vor der Tür?",
@@ -1023,7 +1245,10 @@
             "ses"
           ],
           "rule": "ces-ses",
-          "hint": "sein"
+          "hint": "sein",
+          "tags": {
+            "rubrique": "demonstratifs"
+          }
         }
       ],
       "translation": "Mein Bruder hat schon wieder seine Schlüssel verloren.",
@@ -1041,7 +1266,10 @@
             "ses"
           ],
           "rule": "ces-ses",
-          "hint": "sein"
+          "hint": "sein",
+          "tags": {
+            "rubrique": "demonstratifs"
+          }
         }
       ],
       "translation": "Der Verdächtige hat sein Geständnis widerrufen.",
@@ -1057,7 +1285,10 @@
           "answers": [
             "ces"
           ],
-          "rule": "ces-ses"
+          "rule": "ces-ses",
+          "tags": {
+            "rubrique": "demonstratifs"
+          }
         }
       ],
       "translation": "Ich würde gern die Brille da anprobieren, bitte.",
@@ -1074,14 +1305,20 @@
             "ses"
           ],
           "rule": "ces-ses",
-          "hint": "ihr"
+          "hint": "ihr",
+          "tags": {
+            "rubrique": "demonstratifs"
+          }
         },
         {
           "answers": [
             "ces"
           ],
           "rule": "ces-ses",
-          "hint": "dieser"
+          "hint": "dieser",
+          "tags": {
+            "rubrique": "demonstratifs"
+          }
         }
       ],
       "translation": "Sie hat ihre Brille vergessen, deshalb kann sie diese kleine Schrift nicht lesen.",
@@ -1098,7 +1335,10 @@
           "answers": [
             "Ces"
           ],
-          "rule": "ces-ses"
+          "rule": "ces-ses",
+          "tags": {
+            "rubrique": "demonstratifs"
+          }
         }
       ],
       "translation": "In diesen Tagen bin ich völlig überarbeitet.",
@@ -1115,14 +1355,20 @@
             "ces"
           ],
           "rule": "ces-ses",
-          "hint": "dieser"
+          "hint": "dieser",
+          "tags": {
+            "rubrique": "demonstratifs"
+          }
         },
         {
           "answers": [
             "ses"
           ],
           "rule": "ces-ses",
-          "hint": "ihr"
+          "hint": "ihr",
+          "tags": {
+            "rubrique": "demonstratifs"
+          }
         }
       ],
       "translation": "All diese Kartons da gehören Marie, darin bewahrt sie ihre alten Bücher auf.",

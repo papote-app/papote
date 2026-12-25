@@ -9,7 +9,10 @@
           "answers": [
             "de la"
           ],
-          "rule": "partitif"
+          "rule": "partitif",
+          "tags": {
+            "rubrique": "quantite"
+          }
         }
       ],
       "translation": "Du hast Glück gehabt: Die Feuerwehr war in fünf Minuten da.",
@@ -25,7 +28,10 @@
           "answers": [
             "de l'"
           ],
-          "rule": "partitif"
+          "rule": "partitif",
+          "tags": {
+            "rubrique": "quantite"
+          }
         }
       ],
       "translation": "Um Geld zu verdienen, arbeitet er am Wochenende in einem Lebensmittelladen.",
@@ -42,7 +48,10 @@
           "answers": [
             "du"
           ],
-          "rule": "partitif"
+          "rule": "partitif",
+          "tags": {
+            "rubrique": "quantite"
+          }
         }
       ],
       "translation": "Sobald ich Lärm mache, bellt der Hund des Nachbarn.",
@@ -59,7 +68,10 @@
           "answers": [
             "des"
           ],
-          "rule": "partitif"
+          "rule": "partitif",
+          "tags": {
+            "rubrique": "quantite"
+          }
         }
       ],
       "translation": "Es gibt Leute, die lügen, ohne es überhaupt zu merken.",
@@ -77,7 +89,10 @@
           "answers": [
             "du"
           ],
-          "rule": "partitif"
+          "rule": "partitif",
+          "tags": {
+            "rubrique": "quantite"
+          }
         }
       ],
       "translation": "Man braucht Mut, um zu kündigen, ohne eine andere Arbeit gefunden zu haben.",
@@ -93,13 +108,19 @@
           "answers": [
             "de l'"
           ],
-          "rule": "partitif"
+          "rule": "partitif",
+          "tags": {
+            "rubrique": "quantite"
+          }
         },
         {
           "answers": [
             "d'"
           ],
-          "rule": "de-quantite"
+          "rule": "de-quantite",
+          "tags": {
+            "rubrique": "de"
+          }
         }
       ],
       "translation": "Er hat Humor und viel Selbstironie, deshalb mögen ihn alle.",
@@ -115,19 +136,28 @@
           "answers": [
             "de la"
           ],
-          "rule": "partitif"
+          "rule": "partitif",
+          "tags": {
+            "rubrique": "quantite"
+          }
         },
         {
           "answers": [
             "de l'"
           ],
-          "rule": "partitif"
+          "rule": "partitif",
+          "tags": {
+            "rubrique": "quantite"
+          }
         },
         {
           "answers": [
             "du"
           ],
-          "rule": "partitif"
+          "rule": "partitif",
+          "tags": {
+            "rubrique": "quantite"
+          }
         }
       ],
       "translation": "Um Brot zu backen, braucht man Mehl, Wasser, Salz und ein bisschen Hefe.",
@@ -144,7 +174,10 @@
           "answers": [
             "du"
           ],
-          "rule": "partitif"
+          "rule": "partitif",
+          "tags": {
+            "rubrique": "quantite"
+          }
         }
       ],
       "translation": "Wenn viele Leute auf dem Bahnsteig sind, warte ich lieber auf die nächste U-Bahn.",
@@ -160,13 +193,19 @@
           "answers": [
             "du"
           ],
-          "rule": "partitif"
+          "rule": "partitif",
+          "tags": {
+            "rubrique": "quantite"
+          }
         },
         {
           "answers": [
             "de la"
           ],
-          "rule": "partitif"
+          "rule": "partitif",
+          "tags": {
+            "rubrique": "quantite"
+          }
         }
       ],
       "translation": "Am Wochenende werkelt mein Nachbar im Haus, und ich gehe schwimmen.",
@@ -183,7 +222,10 @@
           "answers": [
             "de la"
           ],
-          "rule": "partitif"
+          "rule": "partitif",
+          "tags": {
+            "rubrique": "quantite"
+          }
         }
       ],
       "translation": "Du hast Mehl auf der Nase!",
@@ -200,13 +242,19 @@
           "answers": [
             "les"
           ],
-          "rule": "article-general"
+          "rule": "article-general",
+          "tags": {
+            "rubrique": "quantite"
+          }
         },
         {
           "answers": [
             "la"
           ],
-          "rule": "article-general"
+          "rule": "article-general",
+          "tags": {
+            "rubrique": "quantite"
+          }
         }
       ],
       "translation": "Das ist allgemein bekannt: Mücken werden von Wärme angezogen.",
@@ -223,13 +271,19 @@
           "answers": [
             "le"
           ],
-          "rule": "article-general"
+          "rule": "article-general",
+          "tags": {
+            "rubrique": "quantite"
+          }
         },
         {
           "answers": [
             "du"
           ],
-          "rule": "partitif"
+          "rule": "partitif",
+          "tags": {
+            "rubrique": "quantite"
+          }
         }
       ],
       "translation": "Ich habe Kaffee nie gemocht: Morgens trinke ich nur Tee.",
@@ -245,19 +299,28 @@
           "answers": [
             "d'"
           ],
-          "rule": "de-negation"
+          "rule": "de-negation",
+          "tags": {
+            "rubrique": "de"
+          }
         },
         {
           "answers": [
             "la"
           ],
-          "rule": "article-general"
+          "rule": "article-general",
+          "tags": {
+            "rubrique": "quantite"
+          }
         },
         {
           "answers": [
             "le"
           ],
-          "rule": "article-general"
+          "rule": "article-general",
+          "tags": {
+            "rubrique": "quantite"
+          }
         }
       ],
       "translation": "Wir trinken nie Alkohol: Wir mögen weder Bier noch Wein."
@@ -270,13 +333,19 @@
           "answers": [
             "L'"
           ],
-          "rule": "article-general"
+          "rule": "article-general",
+          "tags": {
+            "rubrique": "quantite"
+          }
         },
         {
           "answers": [
             "le"
           ],
-          "rule": "article-general"
+          "rule": "article-general",
+          "tags": {
+            "rubrique": "quantite"
+          }
         }
       ],
       "translation": "Geld allein macht nicht glücklich.",
@@ -292,19 +361,28 @@
           "answers": [
             "de"
           ],
-          "rule": "de-negation"
+          "rule": "de-negation",
+          "tags": {
+            "rubrique": "de"
+          }
         },
         {
           "answers": [
             "les"
           ],
-          "rule": "article-general"
+          "rule": "article-general",
+          "tags": {
+            "rubrique": "quantite"
+          }
         },
         {
           "answers": [
             "le"
           ],
-          "rule": "article-general"
+          "rule": "article-general",
+          "tags": {
+            "rubrique": "quantite"
+          }
         }
       ],
       "translation": "Mein Sohn isst fast nie Gemüse, er mag vor allem Nudeln und Käse.",
@@ -323,7 +401,10 @@
           "answers": [
             "les"
           ],
-          "rule": "article-general"
+          "rule": "article-general",
+          "tags": {
+            "rubrique": "quantite"
+          }
         }
       ],
       "translation": "Im Allgemeinen beschweren sich die Leute nicht gern in der Öffentlichkeit.",
@@ -340,13 +421,19 @@
           "answers": [
             "l'"
           ],
-          "rule": "article-general"
+          "rule": "article-general",
+          "tags": {
+            "rubrique": "quantite"
+          }
         },
         {
           "answers": [
             "la"
           ],
-          "rule": "article-general"
+          "rule": "article-general",
+          "tags": {
+            "rubrique": "quantite"
+          }
         }
       ],
       "translation": "Im Gymnasium begeistert sich meine Tochter für Geschichte und Geografie.",
@@ -362,7 +449,10 @@
           "answers": [
             "le"
           ],
-          "rule": "article-general"
+          "rule": "article-general",
+          "tags": {
+            "rubrique": "quantite"
+          }
         }
       ],
       "translation": "Laut einer neuen Studie ist dunkle Schokolade gut für die Gesundheit.",
@@ -379,13 +469,19 @@
           "answers": [
             "les"
           ],
-          "rule": "article-general"
+          "rule": "article-general",
+          "tags": {
+            "rubrique": "quantite"
+          }
         },
         {
           "answers": [
             "les"
           ],
-          "rule": "article-general"
+          "rule": "article-general",
+          "tags": {
+            "rubrique": "quantite"
+          }
         }
       ],
       "translation": "Im Allgemeinen schlafen Katzen mehr als Hunde."
@@ -398,7 +494,10 @@
           "answers": [
             "de"
           ],
-          "rule": "de-negation"
+          "rule": "de-negation",
+          "tags": {
+            "rubrique": "de"
+          }
         }
       ],
       "translation": "Wir haben kein Mehl mehr, wir müssen beim Lebensmittelladen vorbei.",
@@ -415,7 +514,10 @@
           "answers": [
             "d'"
           ],
-          "rule": "de-negation"
+          "rule": "de-negation",
+          "tags": {
+            "rubrique": "de"
+          }
         }
       ],
       "translation": "Es gibt keinen Aufzug im Haus, man muss die Treppe nehmen.",
@@ -431,7 +533,10 @@
           "answers": [
             "de"
           ],
-          "rule": "de-negation"
+          "rule": "de-negation",
+          "tags": {
+            "rubrique": "de"
+          }
         }
       ],
       "translation": "Im Schrank ist kein Platz mehr, deshalb habe ich die Handtücher in den Keller gebracht.",
@@ -449,13 +554,19 @@
           "answers": [
             "de"
           ],
-          "rule": "de-negation"
+          "rule": "de-negation",
+          "tags": {
+            "rubrique": "de"
+          }
         },
         {
           "answers": [
             "du"
           ],
-          "rule": "partitif"
+          "rule": "partitif",
+          "tags": {
+            "rubrique": "quantite"
+          }
         }
       ],
       "translation": "Sie isst nie Fleisch, aber sie isst oft Fisch.",
@@ -471,13 +582,19 @@
           "answers": [
             "d'"
           ],
-          "rule": "de-negation"
+          "rule": "de-negation",
+          "tags": {
+            "rubrique": "de"
+          }
         },
         {
           "answers": [
             "des"
           ],
-          "rule": "partitif"
+          "rule": "partitif",
+          "tags": {
+            "rubrique": "quantite"
+          }
         }
       ],
       "translation": "Sie haben keine Kinder, aber sie haben Tiere: zwei Ziegen und ein Schaf.",
@@ -493,7 +610,10 @@
           "answers": [
             "de"
           ],
-          "rule": "de-negation"
+          "rule": "de-negation",
+          "tags": {
+            "rubrique": "de"
+          }
         }
       ],
       "translation": "Seit seinem Umzug haben wir nichts mehr von ihm gehört."
@@ -506,13 +626,19 @@
           "answers": [
             "du"
           ],
-          "rule": "de-negation"
+          "rule": "de-negation",
+          "tags": {
+            "rubrique": "de"
+          }
         },
         {
           "answers": [
             "du"
           ],
-          "rule": "partitif"
+          "rule": "partitif",
+          "tags": {
+            "rubrique": "quantite"
+          }
         }
       ],
       "translation": "Igitt! Das ist kein Zucker, was du in meinen Kaffee getan hast, das ist Salz!"
@@ -525,13 +651,19 @@
           "answers": [
             "de l'"
           ],
-          "rule": "de-negation"
+          "rule": "de-negation",
+          "tags": {
+            "rubrique": "de"
+          }
         },
         {
           "answers": [
             "du"
           ],
-          "rule": "partitif"
+          "rule": "partitif",
+          "tags": {
+            "rubrique": "quantite"
+          }
         }
       ],
       "translation": "Dieser Ring ist unecht: Das ist kein Gold, das ist bemaltes Plastik.",
@@ -547,7 +679,10 @@
           "answers": [
             "un"
           ],
-          "rule": "de-negation"
+          "rule": "de-negation",
+          "tags": {
+            "rubrique": "de"
+          }
         }
       ],
       "translation": "Das ist keine Falle, du kannst ehrlich antworten.",
@@ -564,13 +699,19 @@
           "answers": [
             "des"
           ],
-          "rule": "de-negation"
+          "rule": "de-negation",
+          "tags": {
+            "rubrique": "de"
+          }
         },
         {
           "answers": [
             "des"
           ],
-          "rule": "partitif"
+          "rule": "partitif",
+          "tags": {
+            "rubrique": "quantite"
+          }
         }
       ],
       "translation": "Die Leute, die den Getränkestand betreiben, sind keine Angestellten, sondern Ehrenamtliche.",
@@ -589,13 +730,19 @@
           "answers": [
             "de"
           ],
-          "rule": "de-quantite"
+          "rule": "de-quantite",
+          "tags": {
+            "rubrique": "de"
+          }
         },
         {
           "answers": [
             "de"
           ],
-          "rule": "de-quantite"
+          "rule": "de-quantite",
+          "tags": {
+            "rubrique": "de"
+          }
         }
       ],
       "translation": "Es sind noch ein Kilo Mehl und zwei Liter Milch da, das reicht für die Crêpes.",
@@ -612,7 +759,10 @@
           "answers": [
             "de"
           ],
-          "rule": "de-quantite"
+          "rule": "de-quantite",
+          "tags": {
+            "rubrique": "de"
+          }
         }
       ],
       "translation": "Wir haben heute Morgen viel Zeit im Stau verloren.",
@@ -629,7 +779,10 @@
           "answers": [
             "de"
           ],
-          "rule": "de-quantite"
+          "rule": "de-quantite",
+          "tags": {
+            "rubrique": "de"
+          }
         }
       ],
       "translation": "Es waren zu viele Leute im Shuttle, ich bin zu Fuß gekommen.",
@@ -645,13 +798,19 @@
           "answers": [
             "de"
           ],
-          "rule": "de-quantite"
+          "rule": "de-quantite",
+          "tags": {
+            "rubrique": "de"
+          }
         },
         {
           "answers": [
             "d'"
           ],
-          "rule": "de-quantite"
+          "rule": "de-quantite",
+          "tags": {
+            "rubrique": "de"
+          }
         }
       ],
       "translation": "Ich möchte nur eine Scheibe Brot und ein bisschen Wasser.",
@@ -667,7 +826,10 @@
           "answers": [
             "de"
           ],
-          "rule": "de-quantite"
+          "rule": "de-quantite",
+          "tags": {
+            "rubrique": "de"
+          }
         }
       ],
       "translation": "Glaubst du, wir haben genug Nudeln für sechs Personen?",
@@ -685,7 +847,10 @@
           "answers": [
             "d'"
           ],
-          "rule": "de-quantite"
+          "rule": "de-quantite",
+          "tags": {
+            "rubrique": "de"
+          }
         }
       ],
       "translation": "Wie viele Eier braucht man für diesen Kuchen?",
@@ -701,13 +866,19 @@
           "answers": [
             "de"
           ],
-          "rule": "de-quantite"
+          "rule": "de-quantite",
+          "tags": {
+            "rubrique": "de"
+          }
         },
         {
           "answers": [
             "de"
           ],
-          "rule": "de-quantite"
+          "rule": "de-quantite",
+          "tags": {
+            "rubrique": "de"
+          }
         }
       ],
       "translation": "Zum Fest hat sie einen Kasten Bier und eine Flasche Wein mitgebracht.",
@@ -724,7 +895,10 @@
           "answers": [
             "des"
           ],
-          "rule": "de-quantite"
+          "rule": "de-quantite",
+          "tags": {
+            "rubrique": "de"
+          }
         }
       ],
       "translation": "Die meisten Leute leben lieber auf dem Land als in einer lauten Stadt.",
@@ -743,7 +917,10 @@
           "answers": [
             "du"
           ],
-          "rule": "de-quantite"
+          "rule": "de-quantite",
+          "tags": {
+            "rubrique": "de"
+          }
         }
       ],
       "translation": "Die meiste Zeit arbeite ich zu Hause, im Erdgeschoss.",
@@ -760,7 +937,10 @@
           "answers": [
             "de"
           ],
-          "rule": "de-quantite"
+          "rule": "de-quantite",
+          "tags": {
+            "rubrique": "de"
+          }
         }
       ],
       "translation": "Die Angestellten fordern mehr Freizeit.",
@@ -777,13 +957,19 @@
           "answers": [
             "de"
           ],
-          "rule": "de-quantite"
+          "rule": "de-quantite",
+          "tags": {
+            "rubrique": "de"
+          }
         },
         {
           "answers": [
             "d'"
           ],
-          "rule": "de-quantite"
+          "rule": "de-quantite",
+          "tags": {
+            "rubrique": "de"
+          }
         }
       ],
       "translation": "Ich brauche eine Dose Bohnen und ein Dutzend Eier.",
@@ -799,7 +985,10 @@
           "answers": [
             "de"
           ],
-          "rule": "de-adjectif-pluriel"
+          "rule": "de-adjectif-pluriel",
+          "tags": {
+            "rubrique": "de"
+          }
         }
       ],
       "translation": "In diesem Viertel gibt es schöne Häuser mit Innenhöfen.",
@@ -815,7 +1004,10 @@
           "answers": [
             "de"
           ],
-          "rule": "de-adjectif-pluriel"
+          "rule": "de-adjectif-pluriel",
+          "tags": {
+            "rubrique": "de"
+          }
         }
       ],
       "translation": "Auf dem Flohmarkt findet man immer alte Möbel zu niedrigen Preisen.",
@@ -831,7 +1023,10 @@
           "answers": [
             "d'"
           ],
-          "rule": "de-adjectif-pluriel"
+          "rule": "de-adjectif-pluriel",
+          "tags": {
+            "rubrique": "de"
+          }
         }
       ],
       "translation": "Tut mir leid, ich kann nicht kommen, ich habe andere Pläne für dieses Wochenende."
@@ -844,7 +1039,10 @@
           "answers": [
             "de"
           ],
-          "rule": "de-adjectif-pluriel"
+          "rule": "de-adjectif-pluriel",
+          "tags": {
+            "rubrique": "de"
+          }
         }
       ],
       "translation": "Ihr Baby hat schöne blaue Augen.",
@@ -860,13 +1058,19 @@
           "answers": [
             "de"
           ],
-          "rule": "de-adjectif-pluriel"
+          "rule": "de-adjectif-pluriel",
+          "tags": {
+            "rubrique": "de"
+          }
         },
         {
           "answers": [
             "des"
           ],
-          "rule": "partitif"
+          "rule": "partitif",
+          "tags": {
+            "rubrique": "quantite"
+          }
         }
       ],
       "translation": "Die Firma hat ernste finanzielle Schwierigkeiten und entlässt Hunderte von Angestellten.",
@@ -884,7 +1088,10 @@
           "answers": [
             "de"
           ],
-          "rule": "de-adjectif-pluriel"
+          "rule": "de-adjectif-pluriel",
+          "tags": {
+            "rubrique": "de"
+          }
         }
       ],
       "translation": "Wir hatten trotz der Hitzewelle einen schönen Urlaub.",
@@ -900,13 +1107,19 @@
           "answers": [
             "de"
           ],
-          "rule": "de-adjectif-pluriel"
+          "rule": "de-adjectif-pluriel",
+          "tags": {
+            "rubrique": "de"
+          }
         },
         {
           "answers": [
             "des"
           ],
-          "rule": "partitif"
+          "rule": "partitif",
+          "tags": {
+            "rubrique": "quantite"
+          }
         }
       ],
       "translation": "In dieser Gegend gibt es kleine Dörfer und wunderschöne Landschaften.",
@@ -922,7 +1135,10 @@
           "answers": [
             "de"
           ],
-          "rule": "de-adjectif-pluriel"
+          "rule": "de-adjectif-pluriel",
+          "tags": {
+            "rubrique": "de"
+          }
         }
       ],
       "translation": "Er gibt sich große Mühe, mit seinen Mitbewohnern auszukommen.",
@@ -939,7 +1155,10 @@
           "answers": [
             "de"
           ],
-          "rule": "de-adjectif-pluriel"
+          "rule": "de-adjectif-pluriel",
+          "tags": {
+            "rubrique": "de"
+          }
         }
       ],
       "translation": "Es waren lange Diskussionen nötig, um zu einem Konsens zu kommen.",
@@ -956,7 +1175,10 @@
           "answers": [
             "du"
           ],
-          "rule": "contraction-de"
+          "rule": "contraction-de",
+          "tags": {
+            "rubrique": "contractions"
+          }
         }
       ],
       "translation": "Wir haben lange über den Tod seines Vaters gesprochen.",
@@ -972,7 +1194,10 @@
           "answers": [
             "des"
           ],
-          "rule": "contraction-de"
+          "rule": "contraction-de",
+          "tags": {
+            "rubrique": "contractions"
+          }
         }
       ],
       "translation": "Der Preis der Wohnungen ist dieses Jahr wieder gestiegen.",
@@ -989,13 +1214,19 @@
           "answers": [
             "du"
           ],
-          "rule": "contraction-de"
+          "rule": "contraction-de",
+          "tags": {
+            "rubrique": "contractions"
+          }
         },
         {
           "answers": [
             "de l'"
           ],
-          "rule": "contraction-de"
+          "rule": "contraction-de",
+          "tags": {
+            "rubrique": "contractions"
+          }
         }
       ],
       "translation": "Sie verabscheut Lügen und Heuchelei.",
@@ -1011,13 +1242,19 @@
           "answers": [
             "du"
           ],
-          "rule": "contraction-de"
+          "rule": "contraction-de",
+          "tags": {
+            "rubrique": "contractions"
+          }
         },
         {
           "answers": [
             "du"
           ],
-          "rule": "contraction-de"
+          "rule": "contraction-de",
+          "tags": {
+            "rubrique": "contractions"
+          }
         }
       ],
       "translation": "Das Büro des Direktors ist am Ende des Flurs links.",
@@ -1033,7 +1270,10 @@
           "answers": [
             "du"
           ],
-          "rule": "contraction-de"
+          "rule": "contraction-de",
+          "tags": {
+            "rubrique": "contractions"
+          }
         }
       ],
       "translation": "Erinnerst du dich an den Namen dieses Weilers?",
@@ -1050,13 +1290,19 @@
           "answers": [
             "du"
           ],
-          "rule": "contraction-de"
+          "rule": "contraction-de",
+          "tags": {
+            "rubrique": "contractions"
+          }
         },
         {
           "answers": [
             "de la"
           ],
-          "rule": "contraction-de"
+          "rule": "contraction-de",
+          "tags": {
+            "rubrique": "contractions"
+          }
         }
       ],
       "translation": "In ihrer Band spielt sie Klavier und ihr Bruder Gitarre.",
@@ -1072,7 +1318,10 @@
           "answers": [
             "du"
           ],
-          "rule": "contraction-de"
+          "rule": "contraction-de",
+          "tags": {
+            "rubrique": "contractions"
+          }
         }
       ],
       "translation": "Mit der Ankunft des Frühlings kann man endlich im Gemüsegarten arbeiten.",
