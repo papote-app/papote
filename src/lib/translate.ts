@@ -199,7 +199,9 @@ function distance(a: string, b: string): number {
 function isTypo(given: string, expected: string): boolean {
   if (lexicon().has(given)) return false
   if (stripAccents(given) === stripAccents(expected)) return true
-  return expected.length >= 4 && distance(given, expected) <= (expected.length >= 8 ? 2 : 1)
+  const limit = expected.length >= 8 ? 2 : 1
+  const slips = Math.min(distance(given, expected), distance(stripAccents(given), stripAccents(expected)))
+  return expected.length >= 4 && slips <= limit
 }
 
 const adjectiveStem = (s: string) =>

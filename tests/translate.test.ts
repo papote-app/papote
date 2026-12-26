@@ -3,7 +3,7 @@ import { describe, expect, it, vi } from 'vitest'
 vi.stubGlobal('localStorage', { getItem: () => null, setItem: () => {}, removeItem: () => {} })
 
 const { topics } = await import('../src/lib/content')
-const { display, evaluate, expand, otherSolutions, pickTranslations, translations } = await import('../src/lib/translate')
+const { display, evaluate, expand, findTranslation, otherSolutions, pickTranslations, translations } = await import('../src/lib/translate')
 const { conjugate, isKnownVerb, rulesFor } = await import('../src/lib/verbs')
 const { progress, recordTranslation, resetProgress } = await import('../src/lib/store')
 
@@ -68,6 +68,11 @@ describe('partial points', () => {
   it('halves typos but treats another real form as a grammar mistake', () => {
     expect(note("J'ai oublié ma clé dans le trian")).toBe('orthographe')
     expect(note("J'ai oublie ma clé dans le train")).toContain('participe est faux')
+  })
+
+  it('allows a missing accent on top of a typo', () => {
+    const e = evaluate("Il n'a dit la veritée à personne.", findTranslation('trad-040')!)
+    expect(e.units.find((u) => u.text === 'vérité')).toMatchObject({ given: 'veritée', earned: 1, note: 'orthographe' })
   })
 
   it('names the wrong half of a verb form', () => {
