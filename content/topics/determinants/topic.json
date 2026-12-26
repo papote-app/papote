@@ -114,6 +114,7 @@
     },
     {
       "id": "de-negation",
+      "contrast": ["partitif", "negation-etre"],
       "label": {
         "fr": "de / d' après une négation",
         "de": "de / d' nach einer Verneinung"
@@ -136,6 +137,7 @@
     },
     {
       "id": "de-quantite",
+      "contrast": ["quantite-article", "partitif"],
       "label": {
         "fr": "de / d' après une quantité",
         "de": "de / d' nach einer Mengenangabe"
@@ -158,6 +160,7 @@
     },
     {
       "id": "de-adjectif-pluriel",
+      "contrast": ["partitif", "article-general"],
       "label": {
         "fr": "de + adjectif + nom au pluriel",
         "de": "de + Adjektiv + Nomen im Plural"

@@ -5,6 +5,7 @@
   "rules": [
     {
       "id": "qui-personne",
+      "contrast": ["quest-ce-qui-sujet", "que-objet"],
       "label": {
         "fr": "qui : une personne",
         "de": "qui: wer, wen, wem"
@@ -16,6 +17,7 @@
     },
     {
       "id": "que-objet",
+      "contrast": ["quest-ce-qui-sujet", "qui-personne"],
       "label": {
         "fr": "que / qu'est-ce que / quoi : « was » objet",
         "de": "que / qu'est-ce que / quoi: „was“ als Objekt"
@@ -27,6 +29,7 @@
     },
     {
       "id": "quest-ce-qui-sujet",
+      "contrast": ["que-objet", "qui-personne"],
       "label": {
         "fr": "qu'est-ce qui : « was » sujet",
         "de": "qu'est-ce qui: „was“ als Subjekt"
@@ -38,6 +41,7 @@
     },
     {
       "id": "preposition-quoi",
+      "contrast": ["que-objet", "qui-personne"],
       "label": {
         "fr": "préposition + quoi",
         "de": "Präposition + quoi: woran, womit, worüber …"
@@ -60,6 +64,7 @@
     },
     {
       "id": "quand-moment",
+      "contrast": ["ou-dou", "comment-maniere", "pourquoi-raison"],
       "label": {
         "fr": "quand : le moment",
         "de": "quand: wann"
@@ -71,6 +76,7 @@
     },
     {
       "id": "comment-maniere",
+      "contrast": ["pourquoi-raison", "quand-moment", "combien-quantite"],
       "label": {
         "fr": "comment : manière, nom, description",
         "de": "comment: wie"
@@ -82,6 +88,7 @@
     },
     {
       "id": "pourquoi-raison",
+      "contrast": ["comment-maniere", "quand-moment"],
       "label": {
         "fr": "pourquoi : la raison",
         "de": "pourquoi: warum"
@@ -93,6 +100,7 @@
     },
     {
       "id": "combien-quantite",
+      "contrast": ["quel-accord", "comment-maniere"],
       "label": {
         "fr": "combien / combien de : quantité et prix",
         "de": "combien / combien de: wie viel, wie viele"

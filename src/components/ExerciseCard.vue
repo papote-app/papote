@@ -14,7 +14,7 @@ const props = defineProps<{
   initialValues: string[]
   initialChecks: GapCheck[] | null
   revealed: boolean
-  drills?: { rule: string; count: number }[]
+  drills?: { rule: string; count: number; mixed: boolean }[]
   nextLabel?: string
 }>()
 const emit = defineEmits<{ typed: [values: string[]]; reveal: []; answered: [checks: GapCheck[]]; next: []; drill: [rule: string] }>()
@@ -164,7 +164,7 @@ const hasTrap = computed(() => results.value?.includes('trap') ?? false)
 
     <div v-if="results && drills?.length" class="drills">
       <button v-for="d in drills" :key="d.rule" type="button" @click="emit('drill', d.rule)">
-        Encore {{ d.count }} {{ d.count === 1 ? 'phrase' : 'phrases' }}&nbsp;:
+        Encore {{ d.count }} {{ d.count === 1 ? 'phrase' : 'phrases' }}{{ d.mixed ? ' mélangées' : '' }}&nbsp;:
         {{ ruleText(findRule(exercise.topic, d.rule)?.label) || d.rule }}
       </button>
     </div>

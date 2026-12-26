@@ -20,7 +20,7 @@ func write(t *testing.T, path, data string) {
 func TestValidateFindsErrors(t *testing.T) {
 	root := t.TempDir()
 	write(t, filepath.Join(root, "topics/t/topic.json"),
-		`{"id":"t","title":"T","description":"D","rules":[{"id":"r","label":{"fr":"L","de":"L"},"explanation":{"fr":"E","de":""}}]}`)
+		`{"id":"t","title":"T","description":"D","rules":[{"id":"r","contrast":["gone"],"label":{"fr":"L","de":"L"},"explanation":{"fr":"E","de":""}}]}`)
 	write(t, filepath.Join(root, "topics/t/pack-001.json"), `{"topic":"t","exercises":[
 		{"id":"a","text":"{0} et {2}","gaps":[{"answers":["x"],"rule":"r"},{"answers":[""],"rule":"nope"}],"translation":"x"},
 		{"id":"a","text":"{0}","gaps":[{"answers":["x"],"rule":"r"}],"translation":""}
@@ -32,7 +32,7 @@ func TestValidateFindsErrors(t *testing.T) {
 		t.Fatal(err)
 	}
 	all := strings.Join(rep.Errors, "\n")
-	for _, want := range []string{"unvollständig", "platzhalter", "answers leer", "unbekannte regel", "id doppelt", "translation fehlt", "unknown field"} {
+	for _, want := range []string{"unvollständig", "platzhalter", "answers leer", "unbekannte regel", "id doppelt", "translation fehlt", "unknown field", "contrast"} {
 		if !strings.Contains(all, want) {
 			t.Errorf("missing error %q in:\n%s", want, all)
 		}

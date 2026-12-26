@@ -3,7 +3,7 @@ import { computed, nextTick, ref } from 'vue'
 import type { GapCheck, LoadedExercise } from '../types'
 import { exercisesByTopic, findExercise, findRule, topics } from '../lib/content'
 import {
-  buildPool, copyScope, DRILL_SIZE, drillCandidates, drillRules, isTranslationTurn, pickDrill, pickExercise, pickMissed,
+  buildDrill, buildPool, copyScope, drillRules, isTranslationTurn, pickExercise, pickMissed,
   ruleKey, TRANSLATION_TOPIC, type Scope,
 } from '../lib/scheduler'
 import { progress, recordAnswer, recordTranslation, ruleText } from '../lib/store'
@@ -179,20 +179,29 @@ function pick() {
   save()
 }
 
-const candidates = (ex: LoadedExercise, rule: string) =>
-  drillCandidates(exercisesByTopic[ex.topic] ?? [], rule, [ex.id, ...queue.value.map((q) => q.exercise)])
+const contrastOf = (topic: string, rule: string) => findRule(topic, rule)?.contrast ?? []
+
+const drillFor = (ex: LoadedExercise, rule: string) =>
+  buildDrill(
+    exercisesByTopic[ex.topic] ?? [],
+    rule,
+    contrastOf(ex.topic, rule),
+    [ex.id, ...queue.value.map((q) => q.exercise)],
+    progress,
+    Date.now(),
+  )
 
 const drills = computed(() => {
   const ex = current.value
   if (!ex || !checks.value) return []
   return drillRules(ex, values.value, checks.value)
-    .map((rule) => ({ rule, count: Math.min(DRILL_SIZE, candidates(ex, rule).length) }))
+    .map((rule) => ({ rule, count: drillFor(ex, rule).length, mixed: contrastOf(ex.topic, rule).length > 0 }))
     .filter((d) => d.count > 0)
 })
 
 function startDrill(rule: string) {
   if (!current.value) return
-  const picked = pickDrill(candidates(current.value, rule), progress, Date.now())
+  const picked = drillFor(current.value, rule)
   queue.value.unshift(...picked.map((ex) => ({ exercise: ex.id, rule })))
   size.value += picked.length
   next()

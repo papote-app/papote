@@ -6,6 +6,8 @@ export interface Rule {
   id: string
   label: Localized
   explanation: Localized
+  /** neighbouring rules mixed into a drill, because this rule alone nearly always has the same answer */
+  contrast?: string[]
 }
 
 export interface FilterOption {

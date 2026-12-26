@@ -29,6 +29,7 @@ type Rule struct {
 	ID          string    `json:"id"`
 	Label       Localized `json:"label"`
 	Explanation Localized `json:"explanation"`
+	Contrast    []string  `json:"contrast,omitempty"`
 }
 
 type FilterOption struct {
@@ -192,6 +193,13 @@ func Validate(root string) (Report, error) {
 			}
 			ruleCount[r.ID] = 0
 			ruleKeys[topic.ID+":"+r.ID] = true
+		}
+		for _, r := range topic.Rules {
+			for _, c := range r.Contrast {
+				if _, known := ruleCount[c]; !known || c == r.ID {
+					errf(topicFile, "regel %s: ungültige contrast-regel %q", r.ID, c)
+				}
+			}
 		}
 
 		packs, _ := filepath.Glob(filepath.Join(base, "pack-*.json"))

@@ -5,6 +5,7 @@
   "rules": [
     {
       "id": "a-ville",
+      "contrast": ["en-pays-fem", "au-pays-masc", "aux-pays-pl"],
       "label": {
         "fr": "à + ville",
         "de": "à + Stadt"
@@ -16,6 +17,7 @@
     },
     {
       "id": "en-pays-fem",
+      "contrast": ["au-pays-masc", "aux-pays-pl", "a-ville"],
       "label": {
         "fr": "en + pays féminin / région / continent",
         "de": "en + weibliches Land / Region / Kontinent"
@@ -27,6 +29,7 @@
     },
     {
       "id": "au-pays-masc",
+      "contrast": ["en-pays-fem", "aux-pays-pl", "a-ville"],
       "label": {
         "fr": "au + pays masculin",
         "de": "au + männliches Land"
@@ -38,6 +41,7 @@
     },
     {
       "id": "aux-pays-pl",
+      "contrast": ["en-pays-fem", "au-pays-masc", "a-ville"],
       "label": {
         "fr": "aux + pays au pluriel",
         "de": "aux + Land im Plural"
@@ -60,6 +64,7 @@
     },
     {
       "id": "en-transport",
+      "contrast": ["a-transport"],
       "label": {
         "fr": "en + véhicule (on est dedans)",
         "de": "en + Fahrzeug (man sitzt drin)"
@@ -71,6 +76,7 @@
     },
     {
       "id": "a-transport",
+      "contrast": ["en-transport"],
       "label": {
         "fr": "à + déplacement sans habitacle",
         "de": "à + Fortbewegung ohne Kabine"
@@ -82,6 +88,7 @@
     },
     {
       "id": "en-moment",
+      "contrast": ["au-printemps-siecle", "a-heure", "dans-annees"],
       "label": {
         "fr": "en + mois / année / saison",
         "de": "en + Monat / Jahr / Jahreszeit"
@@ -93,6 +100,7 @@
     },
     {
       "id": "au-printemps-siecle",
+      "contrast": ["en-moment", "dans-annees"],
       "label": {
         "fr": "au + printemps / siècle",
         "de": "au + printemps / Jahrhundert"
@@ -104,6 +112,7 @@
     },
     {
       "id": "dans-annees",
+      "contrast": ["en-moment", "au-printemps-siecle"],
       "label": {
         "fr": "dans les années + décennie",
         "de": "dans les années + Jahrzehnt"
@@ -115,6 +124,7 @@
     },
     {
       "id": "a-heure",
+      "contrast": ["en-moment", "dans-delai"],
       "label": {
         "fr": "à + heure",
         "de": "à + Uhrzeit"
@@ -126,6 +136,7 @@
     },
     {
       "id": "dans-delai",
+      "contrast": ["en-duree", "a-heure"],
       "label": {
         "fr": "dans + durée = à partir de maintenant",
         "de": "dans + Zeitspanne = in (ab jetzt)"
@@ -137,6 +148,7 @@
     },
     {
       "id": "en-duree",
+      "contrast": ["dans-delai"],
       "label": {
         "fr": "en + durée = temps nécessaire",
         "de": "en + Zeitspanne = innerhalb von"
@@ -148,6 +160,7 @@
     },
     {
       "id": "dans-interieur",
+      "contrast": ["sur-surface", "a-lieu"],
       "label": {
         "fr": "dans + article = à l'intérieur",
         "de": "dans + Artikel = in etwas drin"
@@ -170,6 +183,7 @@
     },
     {
       "id": "sur-surface",
+      "contrast": ["dans-interieur", "a-lieu"],
       "label": {
         "fr": "sur = surface / en ligne / sujet",
         "de": "sur = auf / im Netz / über (Thema)"
@@ -181,6 +195,7 @@
     },
     {
       "id": "chez-personne",
+      "contrast": ["a-lieu", "dans-interieur"],
       "label": {
         "fr": "chez + personne",
         "de": "chez + Person"
@@ -192,6 +207,7 @@
     },
     {
       "id": "en-expression",
+      "contrast": ["dans-interieur", "a-lieu"],
       "label": {
         "fr": "en dans les expressions figées",
         "de": "en in festen Wendungen"

@@ -2,8 +2,8 @@ import { beforeEach, describe, expect, it, vi } from 'vitest'
 
 vi.stubGlobal('localStorage', { getItem: () => null, setItem: () => {}, removeItem: () => {} })
 
-const { exercisesByTopic } = await import('../src/lib/content')
-const { drillCandidates, drillRules, exerciseRules, pickDrill } = await import('../src/lib/scheduler')
+const { exercisesByTopic, topics } = await import('../src/lib/content')
+const { buildDrill, drillCandidates, drillRules, exerciseRules, pickDrill } = await import('../src/lib/scheduler')
 const { progress, recordAnswer, resetProgress } = await import('../src/lib/store')
 const { dailyTotals } = await import('../src/lib/streak')
 
@@ -42,6 +42,32 @@ describe('choosing drill exercises', () => {
     const few = drillCandidates(determinants, 'de-negation', []).slice(0, 3)
     expect(pickDrill(few, progress, 0)).toHaveLength(3)
     expect(pickDrill([], progress, 0)).toEqual([])
+  })
+})
+
+describe('mixing in neighbouring rules', () => {
+  const questions = exercisesByTopic['mots-interrogatifs']
+  const rule = 'quest-ce-qui-sujet'
+  it('asks for other question words too', () => {
+    for (let i = 0; i < 20; i++) {
+      const picked = buildDrill(questions, rule, ['que-objet', 'qui-personne'], [], progress, 0)
+      expect(new Set(picked.map((e) => e.id)).size).toBe(5)
+      const has = (r: string) => picked.filter((e) => exerciseRules(e).includes(r)).length
+      expect(has(rule)).toBe(3)
+      expect(Math.min(has('que-objet'), has('qui-personne'))).toBeGreaterThanOrEqual(1)
+    }
+  })
+  it('stays with the rule itself without neighbours', () => {
+    const picked = buildDrill(determinants, 'partitif', [], [], progress, 0)
+    expect(picked).toHaveLength(5)
+    expect(picked.every((e) => exerciseRules(e).includes('partitif'))).toBe(true)
+  })
+  it('is set up for every rule with a single answer', () => {
+    for (const t of topics) for (const r of t.rules) {
+      const gaps = exercisesByTopic[t.id].flatMap((e) => e.gaps).filter((g) => g.rule === r.id)
+      const answers = new Set(gaps.map((g) => g.answers[0].toLowerCase()))
+      if (gaps.length && answers.size === 1) expect(r.contrast?.length, `${t.id}:${r.id}`).toBeGreaterThan(0)
+    }
   })
 })
 

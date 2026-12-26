@@ -5,6 +5,7 @@
   "rules": [
     {
       "id": "qui-sujet",
+      "contrast": ["que-objet", "dont-verbe"],
       "label": {
         "fr": "qui : sujet",
         "de": "qui: Subjekt"
@@ -16,6 +17,7 @@
     },
     {
       "id": "que-objet",
+      "contrast": ["qui-sujet", "dont-verbe"],
       "label": {
         "fr": "que / qu' : objet direct",
         "de": "que / qu': direktes Objekt"
@@ -27,6 +29,7 @@
     },
     {
       "id": "ou-lieu-temps",
+      "contrast": ["que-objet", "dont-nom"],
       "label": {
         "fr": "où : lieu et moment",
         "de": "où: Ort und Zeitpunkt"
@@ -38,6 +41,7 @@
     },
     {
       "id": "dont-verbe",
+      "contrast": ["que-objet", "qui-sujet"],
       "label": {
         "fr": "dont : verbe ou adjectif + de",
         "de": "dont: Verb oder Adjektiv + de"
@@ -49,6 +53,7 @@
     },
     {
       "id": "dont-nom",
+      "contrast": ["qui-sujet", "que-objet"],
       "label": {
         "fr": "dont : nom + de (dessen, deren)",
         "de": "dont: Nomen + de (dessen, deren)"
@@ -93,6 +98,7 @@
     },
     {
       "id": "prep-qui",
+      "contrast": ["prep-lequel", "auquel"],
       "label": {
         "fr": "préposition + qui : personnes",
         "de": "Präposition + qui: Personen"
@@ -104,6 +110,7 @@
     },
     {
       "id": "ce-qui-ce-que",
+      "contrast": ["ce-dont-ce-a-quoi"],
       "label": {
         "fr": "ce qui, ce que : « was »",
         "de": "ce qui, ce que: „was“"
@@ -115,6 +122,7 @@
     },
     {
       "id": "ce-dont-ce-a-quoi",
+      "contrast": ["ce-qui-ce-que"],
       "label": {
         "fr": "ce dont, ce à quoi : « was » avec de / à",
         "de": "ce dont, ce à quoi: „was“ bei Verben mit de / à"

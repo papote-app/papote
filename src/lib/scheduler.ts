@@ -4,6 +4,8 @@ import { rulePriority } from './srs'
 
 export const RECENT_LIMIT = 25
 export const DRILL_SIZE = 5
+/** Exercises of neighbouring rules in a drill whose own rule nearly always has the same answer. */
+export const DRILL_CONTRAST = 2
 /** A missed exercise comes back after this many others, then with this chance per pick, so new ones still get a turn. */
 export const RETRY_GAP = 4
 export const RETRY_CHANCE = 0.5
@@ -123,12 +125,43 @@ export function pickDrill(
   progress: Progress,
   now: number,
   random: () => number = Math.random,
+  size = DRILL_SIZE,
 ): LoadedExercise[] {
   const picked: LoadedExercise[] = []
-  while (picked.length < DRILL_SIZE) {
+  while (picked.length < size) {
     const ex = pickExercise(candidates.filter((c) => !picked.includes(c)), progress, now, random)
     if (!ex) break
     picked.push(ex)
   }
   return picked
+}
+
+function shuffle<T>(list: T[], random: () => number): T[] {
+  const out = [...list]
+  for (let i = out.length - 1; i > 0; i--) {
+    const j = Math.floor(random() * (i + 1))
+    ;[out[i], out[j]] = [out[j], out[i]]
+  }
+  return out
+}
+
+/** Exercises of the rule, mixed with one each of up to DRILL_CONTRAST neighbouring rules. */
+export function buildDrill(
+  topicExercises: LoadedExercise[],
+  rule: string,
+  contrast: string[],
+  excluded: string[],
+  progress: Progress,
+  now: number,
+  random: () => number = Math.random,
+): LoadedExercise[] {
+  const mixed: LoadedExercise[] = []
+  for (const other of shuffle(contrast, random)) {
+    if (mixed.length === DRILL_CONTRAST) break
+    const candidates = drillCandidates(topicExercises, other, [...excluded, ...mixed.map((ex) => ex.id)])
+      .filter((ex) => !exerciseRules(ex).includes(rule))
+    mixed.push(...pickDrill(candidates, progress, now, random, 1))
+  }
+  const own = pickDrill(drillCandidates(topicExercises, rule, excluded), progress, now, random, DRILL_SIZE - mixed.length)
+  return own.length ? shuffle([...own, ...mixed], random) : []
 }
