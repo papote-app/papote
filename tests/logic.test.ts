@@ -7,6 +7,12 @@ import { emptyProgress } from '../src/lib/storage'
 import type { LoadedExercise, Topic } from '../src/types'
 
 describe('checkAnswer', () => {
+  it('ignores punctuation around the answer', () => {
+    for (const typed of ['avion.', 'avion !', '« avion »', ' avion, ', 'avion…']) expect(checkAnswer(typed, ['avion']), typed).toBe('correct')
+    expect(checkAnswer("à l'", ["à l'"])).toBe('correct')
+    expect(checkAnswer('été.', ['ete'])).toBe('accent')
+    expect(checkAnswer('.', ['avion'])).toBe('wrong')
+  })
   it('accepts case, spacing and apostrophe variants', () => {
     expect(checkAnswer('  AU ', ['au'])).toBe('correct')
     expect(checkAnswer('à l’', ["à l'"])).toBe('correct')
