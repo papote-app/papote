@@ -33,6 +33,9 @@ export interface Session {
   revealed?: boolean
   /** selection the packet was started with */
   scope?: Scope
+  /** answered exercises of the packet, oldest first */
+  history?: Answered[]
+  /** only in packets saved by older versions, which kept just the last answer */
   previous?: Answered
   /** drill exercises that come before the packet continues */
   queue?: DrillItem[]
@@ -64,6 +67,8 @@ function isScope(v: unknown): boolean {
   return Object.values(v.settings.filters).every((f) => isObject(f) && Object.values(f).every(isStrings))
 }
 
+const isAnswered = (v: unknown) => isObject(v) && v.checks !== null && isAnswer(v)
+
 const isDrillItem = (v: unknown) => isObject(v) && typeof v.exercise === 'string' && typeof v.rule === 'string'
 
 function isSession(s: unknown): s is Session {
@@ -71,7 +76,8 @@ function isSession(s: unknown): s is Session {
   if (![s.size, s.done, s.shown, s.gapsTotal, s.gapsCorrect].every(isCount)) return false
   if (!isAnswer(s)) return false
   if (s.scope !== undefined && !isScope(s.scope)) return false
-  if (s.previous !== undefined && !(isObject(s.previous) && s.previous.checks !== null && isAnswer(s.previous))) return false
+  if (s.previous !== undefined && !isAnswered(s.previous)) return false
+  if (s.history !== undefined && !(Array.isArray(s.history) && s.history.every(isAnswered))) return false
   if (s.queue !== undefined && !(Array.isArray(s.queue) && s.queue.every(isDrillItem))) return false
   if (s.drill !== undefined && typeof s.drill !== 'string') return false
   if (s.only !== undefined && typeof s.only !== 'string') return false

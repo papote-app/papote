@@ -35,8 +35,8 @@ const gapsCorrect = ref(0)
 const missed = ref<Record<string, number>>({})
 const percents = ref<number[]>([])
 const finished = ref(false)
-const previous = ref<Answered>()
-const reviewing = ref(false)
+const history = ref<Answered[]>([])
+const reviewAt = ref<number>()
 const queue = ref<DrillItem[]>([])
 const drill = ref<string>()
 
@@ -59,7 +59,7 @@ function save() {
     checks: checks.value,
     revealed: revealed.value,
     scope: scope.value,
-    previous: previous.value,
+    history: history.value,
     queue: queue.value,
     drill: drill.value,
     only: only.value,
@@ -77,7 +77,7 @@ function start() {
   missed.value = {}
   percents.value = []
   finished.value = false
-  previous.value = undefined
+  history.value = []
   queue.value = []
   pick()
 }
@@ -92,7 +92,9 @@ function resume() {
   gapsCorrect.value = s.gapsCorrect
   missed.value = s.missed
   if (s.scope) scope.value = s.scope
-  previous.value = s.previous
+  history.value = (s.history ?? (s.previous ? [s.previous] : [])).filter(
+    (a) => findFitting(a.exercise, a.values.length) || findTranslation(a.exercise),
+  )
   queue.value = s.queue ?? []
   only.value = s.only
   percents.value = s.percents ?? []
@@ -119,15 +121,15 @@ function onReveal() {
   save()
 }
 
-function onAnswered(answered: GapCheck[]) {
+function onAnswered(results: GapCheck[]) {
   const ex = current.value
   if (!ex) return
-  recordAnswer(ex, answered, revealed.value, Date.now(), drill.value)
-  checks.value = answered
+  recordAnswer(ex, results, revealed.value, Date.now(), drill.value)
+  checks.value = results
   done.value++
-  gapsTotal.value += answered.length
-  gapsCorrect.value += answered.filter((c) => c.result === 'correct').length
-  answered.forEach((c, i) => {
+  gapsTotal.value += results.length
+  gapsCorrect.value += results.filter((c) => c.result === 'correct').length
+  results.forEach((c, i) => {
     if (c.result === 'correct') return
     const key = ruleKey(ex.topic, ruleToReview(values.value[i], ex.gaps[i], c))
     missed.value[key] = (missed.value[key] ?? 0) + 1
@@ -146,7 +148,7 @@ function onTranslated(evaluation: Evaluation) {
 
 function next() {
   if (currentId.value && checks.value) {
-    previous.value = { exercise: currentId.value, values: values.value, checks: checks.value, revealed: revealed.value }
+    history.value.push({ exercise: currentId.value, values: values.value, checks: checks.value, revealed: revealed.value })
   }
   if (done.value >= size.value) {
     finished.value = true
@@ -207,14 +209,21 @@ function startDrill(rule: string) {
   next()
 }
 
-const reviewed = computed(() => previous.value && findFitting(previous.value.exercise, previous.value.values.length))
-const reviewedSentence = computed(() => previous.value && findTranslation(previous.value.exercise))
+const answered = computed(() => (reviewAt.value === undefined ? undefined : history.value[reviewAt.value]))
+const reviewed = computed(() => answered.value && findFitting(answered.value.exercise, answered.value.values.length))
+const reviewedSentence = computed(() => answered.value && findTranslation(answered.value.exercise))
+const position = computed(() => {
+  if (reviewAt.value === undefined) return shown.value
+  const last = finished.value ? shown.value : shown.value - 1
+  return last - (history.value.length - 1 - reviewAt.value)
+})
 const reviewLabel = computed(() => (finished.value ? 'Retour au bilan' : "Retour à l'exercice"))
 const average = computed(() => Math.round(percents.value.reduce((a, b) => a + b, 0) / percents.value.length))
 const flawless = computed(() => !missedList.value.length && percents.value.every((p) => p === 100))
 
-function review() {
-  reviewing.value = true
+function browse(step: 1 | -1) {
+  const at = (reviewAt.value ?? history.value.length) + step
+  reviewAt.value = at < history.value.length ? Math.max(0, at) : undefined
   nextTick(() => window.scrollTo(0, 0))
 }
 
@@ -234,31 +243,54 @@ resume()
   <section class="practice">
     <div class="session-bar">
       <button class="ghost" @click="emit('exit')">← Thèmes</button>
-      <button v-if="(reviewed || reviewedSentence) && !reviewing" class="ghost" @click="review">Précédent</button>
-      <span class="muted">{{ shown }} / {{ size }}</span>
+      <div class="session-nav">
+        <button
+          v-if="history.length"
+          type="button"
+          class="ghost"
+          aria-label="Exercice précédent"
+          :disabled="reviewAt === 0"
+          @click="browse(-1)"
+        >
+          ‹
+        </button>
+        <span class="muted">{{ position }} / {{ size }}</span>
+        <button
+          v-if="history.length"
+          type="button"
+          class="ghost"
+          aria-label="Exercice suivant"
+          :disabled="reviewAt === undefined"
+          @click="browse(1)"
+        >
+          ›
+        </button>
+      </div>
     </div>
     <div class="session-progress" aria-hidden="true">
       <div :style="{ width: `${(done / size) * 100}%` }" />
     </div>
 
-    <template v-if="reviewing && previous">
-      <p class="muted review-note">Exercice précédent, en lecture seule</p>
+    <template v-if="answered">
+      <p class="muted review-note">Exercice déjà fait, en lecture seule</p>
       <TranslationCard
         v-if="reviewedSentence"
+        :key="`t${reviewAt}`"
         :translation="reviewedSentence"
-        :initial-value="previous.values[0]"
+        :initial-value="answered.values[0]"
         initial-checked
         :next-label="reviewLabel"
-        @next="reviewing = false"
+        @next="reviewAt = undefined"
       />
       <ExerciseCard
         v-else-if="reviewed"
+        :key="`e${reviewAt}`"
         :exercise="reviewed"
-        :initial-values="previous.values"
-        :initial-checks="previous.checks"
-        :revealed="previous.revealed ?? false"
+        :initial-values="answered.values"
+        :initial-checks="answered.checks"
+        :revealed="answered.revealed ?? false"
         :next-label="reviewLabel"
-        @next="reviewing = false"
+        @next="reviewAt = undefined"
       />
     </template>
     <article v-else-if="finished" class="card summary">

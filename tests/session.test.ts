@@ -64,6 +64,8 @@ describe('session storage', () => {
         { scope: { selectedTopics: [], settings: { filters: { x: { y: 'z' } } } } },
         { previous: { exercise: 'x', values: ['a'], checks: null } },
         { previous: { exercise: 'x', values: ['a'], checks: [] } },
+        { history: {} },
+        { history: [{ exercise: 'x', values: ['a'], checks: null }] },
         { queue: ['x'] },
         { drill: 1 },
         { only: 1 },
@@ -143,13 +145,18 @@ describe('PracticeView', () => {
       expect(loadSession()!.scope).toEqual(scope)
     }
   })
-  it('offers the previous exercise only while it exists', async () => {
-    const previous = { exercise: ex.id, values: ['x'], checks: [{ result: 'wrong' as const }], revealed: true }
-    saveSession({ ...session, previous })
-    expect(await render()).toContain('Précédent')
-    expect(loadSession()!.previous).toEqual(previous)
-    saveSession({ ...session, previous: { ...previous, exercise: 'gone' } })
-    expect(await render()).not.toContain('Précédent')
+  it('lets the user browse the answered exercises that still exist', async () => {
+    const done = { exercise: ex.id, values: ['x'], checks: [{ result: 'wrong' as const }], revealed: true }
+    expect(await render()).not.toContain('Exercice précédent')
+    saveSession({ ...session, history: [done, done] })
+    expect(await render()).toContain('Exercice précédent')
+    expect(loadSession()!.history).toEqual([done, done])
+    saveSession({ ...session, history: [{ ...done, exercise: 'gone' }] })
+    expect(await render()).not.toContain('Exercice précédent')
+  })
+  it('takes over the last answer of packets from older versions', async () => {
+    saveSession({ ...session, previous: { exercise: ex.id, values: ['x'], checks: [{ result: 'wrong' }] } })
+    expect(await render()).toContain('Exercice précédent')
   })
   it('continues a drill after a reload, then the packet', async () => {
     const [a, b] = exercisesByTopic.determinants
@@ -214,8 +221,8 @@ describe('translations in a packet', () => {
     expect(loadSession()).toEqual(checked)
   })
   it('can be looked at again', async () => {
-    saveSession({ ...session, previous: { exercise: 'trad-001', values: ['x'], checks: [{ result: 'wrong' }] } })
-    expect(await render()).toContain('Précédent')
+    saveSession({ ...session, history: [{ exercise: 'trad-001', values: ['x'], checks: [{ result: 'wrong' }] }] })
+    expect(await render()).toContain('Exercice précédent')
   })
   it('show their average instead of a gap tally', async () => {
     saveSession({ ...packet, exercise: 'gone', done: 10, shown: 10, checks: [{ result: 'wrong' }] })
