@@ -87,6 +87,7 @@ Rules for writing exercises:
 ## Commits
 
 - Commit finished changes directly, without asking, once `npm test` and `npm run build` pass. Small thematic commits on `main`, short messages, no `Co-Authored-By` line. Push only when the user asks for it.
+- To bring a branch up to date with its base branch, always rebase it (`git rebase origin/main`), never merge the base into it (user's decision). If the branch is already on the remote, this needs `git push --force-with-lease`: tell the user.
 
 ## Translation conventions
 
