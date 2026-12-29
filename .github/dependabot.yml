@@ -11,6 +11,10 @@ updates:
     groups:
       npm-minor-patch:
         update-types: [minor, patch]
+    ignore:
+      # vue-tsc cannot run on TypeScript 7, its successor @vue/content-mapper is still alpha.
+      - dependency-name: typescript
+        versions: ['>= 7']
 
   # Go stays at 1.24 (Debian package): x/text >= 0.35 and newer golang images need a newer Go.
   - package-ecosystem: gomod

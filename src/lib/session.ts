@@ -30,6 +30,8 @@ export interface Session {
   missed: Record<string, number>
   values: string[]
   checks: GapCheck[] | null
+  /** gaps checked so far, while others are still open (`checks` is null until all are done) */
+  partial?: (GapCheck | null)[]
   revealed?: boolean
   /** selection the packet was started with */
   scope?: Scope
@@ -67,6 +69,10 @@ function isScope(v: unknown): boolean {
   return Object.values(v.settings.filters).every((f) => isObject(f) && Object.values(f).every(isStrings))
 }
 
+function isPartial(v: unknown, gaps: number): boolean {
+  return Array.isArray(v) && v.length === gaps && v.includes(null) && v.every((c) => c === null || isCheck(c))
+}
+
 const isAnswered = (v: unknown) => isObject(v) && v.checks !== null && isAnswer(v)
 
 const isDrillItem = (v: unknown) => isObject(v) && typeof v.exercise === 'string' && typeof v.rule === 'string'
@@ -75,6 +81,7 @@ function isSession(s: unknown): s is Session {
   if (!isObject(s)) return false
   if (![s.size, s.done, s.shown, s.gapsTotal, s.gapsCorrect].every(isCount)) return false
   if (!isAnswer(s)) return false
+  if (s.partial !== undefined && !isPartial(s.partial, (s.values as string[]).length)) return false
   if (s.scope !== undefined && !isScope(s.scope)) return false
   if (s.previous !== undefined && !isAnswered(s.previous)) return false
   if (s.history !== undefined && !(Array.isArray(s.history) && s.history.every(isAnswered))) return false

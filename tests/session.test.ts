@@ -46,6 +46,16 @@ describe('session storage', () => {
     clearSession()
     expect(hasSession()).toBe(false)
   })
+  it('keeps partly checked gaps and rejects broken ones', () => {
+    const two = { ...session, values: ['a', ''] }
+    const partial = [{ result: 'correct' as const }, null]
+    saveSession({ ...two, partial })
+    expect(loadSession()?.partial).toEqual(partial)
+    for (const bad of [[null], [partial[0], partial[0]], [{ result: 'x' }, null], 'x']) {
+      saveSession({ ...two, partial: bad as never })
+      expect(loadSession()).toBeNull()
+    }
+  })
   it('ignores corrupt data', () => {
     const bad = [
       '{',

@@ -1,10 +1,22 @@
 import { describe, expect, it } from 'vitest'
-import { checkAnswer, checkGap } from '../src/lib/checker'
+import { checkAnswer, checkGap, gapsToCheck } from '../src/lib/checker'
 import { applyResult, BOX_INTERVALS, rulePriority } from '../src/lib/srs'
 import { buildPool, matchesFilters, pickExercise } from '../src/lib/scheduler'
 import { parseText } from '../src/lib/content'
 import { emptyProgress } from '../src/lib/storage'
 import type { LoadedExercise, Topic } from '../src/types'
+
+describe('gapsToCheck', () => {
+  const ok = { result: 'correct' as const }
+  it('takes the filled open gaps and leaves the empty focused one', () => {
+    expect(gapsToCheck(['au', '', 'en'], [null, null, null], 1)).toEqual([0, 2])
+    expect(gapsToCheck(['au', 'en'], [ok, null], 1)).toEqual([1])
+  })
+  it('gives up on the focused gap only if nothing is filled', () => {
+    expect(gapsToCheck(['', ' '], [null, null], 1)).toEqual([1])
+    expect(gapsToCheck(['au', ''], [ok, null], 0)).toEqual([])
+  })
+})
 
 describe('checkAnswer', () => {
   it('ignores punctuation around the answer', () => {
