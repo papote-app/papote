@@ -89,6 +89,13 @@ const feedback = computed(() => {
     .map(({ result, rule }) => ({ result, rule: COMPOUND_RULES[rule] ?? findRule(props.exercise.topic, rule) }))
 })
 
+const correctRules = computed(() => {
+  if (!checks.value) return []
+  const explained = new Set(feedback.value.map((f) => f.rule?.id))
+  const ids = props.exercise.gaps.filter((_, i) => results.value?.[i] === 'correct').map((g) => g.rule)
+  return [...new Set(ids)].filter((id) => !explained.has(id)).flatMap((id) => findRule(props.exercise.topic, id) ?? [])
+})
+
 const compoundMessages = computed(() => {
   if (!checks.value) return []
   const messages = checks.value.flatMap((c, i) => {
@@ -153,13 +160,15 @@ const hasTrap = computed(() => results.value?.includes('trap') ?? false)
       <p v-if="hasTrap" class="warn">Bonne forme, mais pas le bon temps. Ça compte comme une erreur.</p>
       <p v-if="hasAccentIssue" class="warn">Presque&nbsp;: seuls les accents sont faux. Ça compte quand même comme une erreur.</p>
       <p v-for="m in compoundMessages" :key="m" class="warn">{{ m }}</p>
-      <template v-if="feedback.length">
-        <LangToggle />
-        <div v-for="(f, i) in feedback" :key="i" class="rule" :class="f.result">
-          <strong>{{ ruleText(f.rule?.label) || '?' }}</strong>
-          <p>{{ ruleText(f.rule?.explanation) }}</p>
-        </div>
-      </template>
+      <LangToggle />
+      <div v-for="(f, i) in feedback" :key="i" class="rule" :class="f.result">
+        <strong>{{ ruleText(f.rule?.label) || '?' }}</strong>
+        <p>{{ ruleText(f.rule?.explanation) }}</p>
+      </div>
+      <details v-for="r in correctRules" :key="r.id" class="rule correct">
+        <summary>{{ ruleText(r.label) }}</summary>
+        <p>{{ ruleText(r.explanation) }}</p>
+      </details>
     </div>
 
     <div v-if="results && drills?.length" class="drills">
