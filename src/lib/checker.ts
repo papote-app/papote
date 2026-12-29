@@ -19,6 +19,13 @@ export function stripAccents(s: string): string {
     .replace(/æ/g, 'ae')
 }
 
+/** Open gaps to check now: the filled ones, or the active one if none is filled (giving up on it). */
+export function gapsToCheck(values: string[], checks: (GapCheck | null)[], active: number): number[] {
+  const open = checks.flatMap((c, i) => (c ? [] : [i]))
+  const filled = open.filter((i) => values[i].trim() !== '')
+  return filled.length ? filled : open.filter((i) => i === active)
+}
+
 export function checkAnswer(input: string, answers: string[]): GapResult {
   const given = normalize(input)
   if (given === '') return 'wrong'

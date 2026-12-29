@@ -2,7 +2,7 @@
 import { computed, nextTick, onMounted, ref, watch } from 'vue'
 import type { GapCheck, LoadedExercise } from '../types'
 import { exerciseNotes, findRule, gapHint, hasTenseChoice, parseText } from '../lib/content'
-import { checkGap, COMPOUND_RULES, compoundMessage, diagnoseCompound, ruleToReview } from '../lib/checker'
+import { checkGap, COMPOUND_RULES, compoundMessage, diagnoseCompound, gapsToCheck, ruleToReview } from '../lib/checker'
 import { ruleText } from '../lib/store'
 import { frenchSpacing } from '../lib/typography'
 import { vNoSuggestions } from '../lib/keyboard'
@@ -12,19 +12,31 @@ import LangToggle from './LangToggle.vue'
 const props = defineProps<{
   exercise: LoadedExercise
   initialValues: string[]
-  initialChecks: GapCheck[] | null
+  initialChecks: (GapCheck | null)[] | null
   revealed: boolean
   drills?: { rule: string; count: number; mixed: boolean }[]
   nextLabel?: string
 }>()
-const emit = defineEmits<{ typed: [values: string[]]; reveal: []; answered: [checks: GapCheck[]]; next: []; drill: [rule: string] }>()
+const emit = defineEmits<{
+  typed: [values: string[]]
+  reveal: []
+  checked: [checks: (GapCheck | null)[]]
+  answered: [checks: GapCheck[]]
+  next: []
+  drill: [rule: string]
+}>()
 
 const segments = computed(() => parseText(props.exercise.text))
 const hints = computed(() => props.exercise.gaps.map((_, i) => gapHint(props.exercise, i, props.revealed)))
 const notes = computed(() => exerciseNotes(props.exercise))
-const tenseChoice = computed(() => props.exercise.gaps.some((_, i) => hasTenseChoice(props.exercise, i)))
+const tenseChoice = computed(() => gapChecks.value.some((c, i) => !c && hasTenseChoice(props.exercise, i)))
 const values = ref<string[]>([...props.initialValues])
-const checks = ref<GapCheck[] | null>(props.initialChecks)
+const gapChecks = ref<(GapCheck | null)[]>(props.initialChecks ?? props.exercise.gaps.map(() => null))
+/** Only set once every gap is checked: translation and rules could give away the open gaps. */
+const checks = computed(() => {
+  const all = gapChecks.value.filter((c) => c !== null)
+  return all.length === gapChecks.value.length ? all : null
+})
 const results = computed(() => checks.value?.map((c) => c.result) ?? null)
 const showTranslation = ref(false)
 const inputs = ref<HTMLInputElement[]>([])
@@ -39,21 +51,35 @@ function focusGap(index: number) {
   inputFor(index)?.focus()
 }
 
-onMounted(() => nextTick(() => (checks.value ? nextBtn.value?.focus({ preventScroll: !!props.nextLabel }) : focusGap(0))))
+/** Next open gap after the given one, starting over at the end; -1 if there is no other. */
+function nextOpen(index: number) {
+  const open = gapChecks.value.flatMap((c, i) => (c || i === index ? [] : [i]))
+  return open.find((i) => i > index) ?? open[0] ?? -1
+}
+
+onMounted(() => nextTick(() => (checks.value ? nextBtn.value?.focus({ preventScroll: !!props.nextLabel }) : focusGap(nextOpen(-1)))))
 
 watch(values, (v) => emit('typed', [...v]), { deep: true, flush: 'sync' })
 
 function check() {
   if (checks.value) return
-  checks.value = props.exercise.gaps.map((g, i) => checkGap(values.value[i], g))
+  const targets = gapsToCheck(values.value, gapChecks.value, active.value)
+  gapChecks.value = gapChecks.value.map((c, i) => (targets.includes(i) ? checkGap(values.value[i], props.exercise.gaps[i]) : c))
+  if (!checks.value) {
+    if (targets.length) emit('checked', [...gapChecks.value])
+    return focusGap(gapChecks.value[active.value] ? nextOpen(active.value) : active.value)
+  }
   emit('answered', checks.value)
   // iOS keeps the keyboard open for a focused input that turns readonly, it would cover the explanation.
   nextTick(() => nextBtn.value?.focus())
 }
 
-function onEnter(index: number) {
+function onEnter(index: number, e: KeyboardEvent) {
+  // The focus moves on after a check, so a held key would give up on the next gap.
+  if (e.repeat) return
   if (results.value) return emit('next')
-  if (index < props.exercise.gaps.length - 1) focusGap(index + 1)
+  const other = nextOpen(index)
+  if (values.value[index].trim() === '' && other >= 0) focusGap(other)
   else check()
 }
 
@@ -63,8 +89,8 @@ function reveal() {
 }
 
 function insert(char: string) {
-  if (results.value) return
   const i = active.value
+  if (gapChecks.value[i]) return
   const el = inputFor(i)
   const v = values.value[i]
   const start = el?.selectionStart ?? v.length
@@ -124,21 +150,21 @@ const hasTrap = computed(() => results.value?.includes('trap') ?? false)
               v-no-suggestions
               :data-gap="seg.index"
               class="gap"
-              :class="results ? results[seg.index] : ''"
-              :readonly="!!results"
+              :class="gapChecks[seg.index]?.result"
+              :readonly="!!gapChecks[seg.index]"
               type="text"
               inputmode="text"
               autocomplete="off"
               autocorrect="off"
               autocapitalize="off"
               spellcheck="false"
-              :enterkeyhint="seg.index < exercise.gaps.length - 1 ? 'next' : 'done'"
+              :enterkeyhint="nextOpen(seg.index) >= 0 ? 'next' : 'done'"
               :aria-label="`Trou ${seg.index + 1}`"
               @focus="active = seg.index"
-              @keydown.enter.prevent="onEnter(seg.index)"
+              @keydown.enter.prevent="onEnter(seg.index, $event)"
             />
           </span>
-          <span v-if="results && results[seg.index] !== 'correct'" class="solution">
+          <span v-if="gapChecks[seg.index] && gapChecks[seg.index]?.result !== 'correct'" class="solution">
             {{ exercise.gaps[seg.index].answers.join(' / ') }}
           </span>
         </span>

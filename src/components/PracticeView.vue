@@ -26,6 +26,7 @@ const sentence = ref<Translation | undefined>()
 const currentId = computed(() => (sentence.value ?? current.value)?.id)
 const values = ref<string[]>([])
 const checks = ref<GapCheck[] | null>(null)
+const partial = ref<(GapCheck | null)[]>()
 const revealed = ref(false)
 const round = ref(0)
 const done = ref(0)
@@ -57,6 +58,7 @@ function save() {
     missed: missed.value,
     values: values.value,
     checks: checks.value,
+    partial: partial.value,
     revealed: revealed.value,
     scope: scope.value,
     history: history.value,
@@ -105,6 +107,7 @@ function resume() {
     sentence.value = translation
     values.value = s.values
     checks.value = s.checks
+    partial.value = s.partial
     revealed.value = s.revealed ?? false
     drill.value = s.drill
   } else if (s.checks) next()
@@ -113,6 +116,11 @@ function resume() {
 
 function onTyped(typed: string[]) {
   values.value = typed
+  save()
+}
+
+function onChecked(results: (GapCheck | null)[]) {
+  partial.value = results
   save()
 }
 
@@ -126,6 +134,7 @@ function onAnswered(results: GapCheck[]) {
   if (!ex) return
   recordAnswer(ex, results, revealed.value, Date.now(), drill.value)
   checks.value = results
+  partial.value = undefined
   done.value++
   gapsTotal.value += results.length
   gapsCorrect.value += results.filter((c) => c.result === 'correct').length
@@ -176,6 +185,7 @@ function pick() {
   current.value = id ? findExercise(id) : undefined
   values.value = sentence.value ? [''] : (current.value?.gaps.map(() => '') ?? [])
   checks.value = null
+  partial.value = undefined
   revealed.value = false
   round.value++
   save()
@@ -331,11 +341,12 @@ resume()
       :key="`${current.id}-${round}`"
       :exercise="current"
       :initial-values="values"
-      :initial-checks="checks"
+      :initial-checks="checks ?? partial ?? null"
       :revealed="revealed"
       :drills="drills"
       @typed="onTyped"
       @reveal="onReveal"
+      @checked="onChecked"
       @answered="onAnswered"
       @next="next"
       @drill="startDrill"
