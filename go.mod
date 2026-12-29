@@ -1,7 +1,5 @@
 module papote
 
-go 1.24.0
+go 1.27.0
 
-toolchain go1.24.4
-
-require golang.org/x/text v0.34.0
+require golang.org/x/text v0.45.0

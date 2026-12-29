@@ -25,7 +25,7 @@ The app is protected by an access code shared by all users of an instance (`PAPO
 There are no personal passwords: anyone with the access code who knows a user name can use that profile. Without `PAPOTE_ACCESS_CODE`, app and sync are open to everyone (the server logs a warning).
 Changing the code locks out every device: a device that has the app cached for offline use still opens it, but asks for the new code before it syncs again.
 
-Requirements: Node 24, Go 1.24.
+Requirements: Node 24, Go 1.27.
 
 ```sh
 npm install

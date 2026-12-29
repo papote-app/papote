@@ -26,7 +26,7 @@ func TestStatic(t *testing.T) {
 		{"GET", "/assets/app-abc.js", 200, "public, max-age=31536000, immutable", "text/javascript; charset=utf-8"},
 		{"GET", "/manifest.webmanifest", 200, "no-cache", "application/manifest+json"},
 		{"GET", "/assets/", 404, "", ""},
-		{"GET", "/../../etc/passwd", 301, "", ""},
+		{"GET", "/../../etc/passwd", 307, "", ""},
 		{"GET", "/etc/passwd", 404, "", ""},
 		{"POST", "/", 405, "", ""},
 		{"GET", "/api/sync", 404, "no-store", "application/json"},

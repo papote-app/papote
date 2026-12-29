@@ -16,7 +16,6 @@ updates:
       - dependency-name: typescript
         versions: ['>= 7']
 
-  # Go stays at 1.24 (Debian package): x/text >= 0.35 and newer golang images need a newer Go.
   - package-ecosystem: gomod
     directory: /
     schedule:
@@ -24,9 +23,6 @@ updates:
       day: sunday
     cooldown:
       default-days: 7
-    ignore:
-      - dependency-name: golang.org/x/text
-        versions: ['>= 0.35.0']
 
   - package-ecosystem: docker
     directory: /
@@ -35,9 +31,6 @@ updates:
       day: sunday
     cooldown:
       default-days: 7
-    ignore:
-      - dependency-name: golang
-        versions: ['>= 1.25']
 
   - package-ecosystem: github-actions
     directory: /
