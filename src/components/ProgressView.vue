@@ -9,6 +9,7 @@ import { parseProgress } from '../lib/storage'
 import { ruleText } from '../lib/store'
 import { hasPendingChanges, logout, syncNow, syncState, user } from '../lib/sync'
 import LangToggle from './LangToggle.vue'
+import RuleDialog from './RuleDialog.vue'
 
 function syncLabel() {
   switch (syncState.status) {
@@ -33,6 +34,7 @@ function switchUser() {
 }
 
 const message = ref('')
+const openRule = ref<Rule>()
 
 function dueLabel(key: string) {
   if (!isStarted(key)) return 'nouveau'
@@ -107,8 +109,8 @@ function reset() {
         </button>
       </div>
       <ul>
-        <li v-for="r in t.rules" :key="r.id">
-          <span class="rule-label">{{ ruleText(r.label) }}</span>
+        <li v-for="r in t.rules" :key="r.id" @click="openRule = r">
+          <button type="button" class="rule-label" aria-haspopup="dialog">{{ ruleText(r.label) }}</button>
           <span class="boxes" :title="`Boîte ${progress.rules[ruleKey(t.id, r.id)]?.box ?? 0} sur ${MAX_BOX}`">
             <span
               v-for="b in MAX_BOX"
@@ -127,7 +129,7 @@ function reset() {
             type="button"
             class="reset"
             :aria-label="`Réinitialiser ${ruleText(r.label)}`"
-            @click="resetRule(t, r)"
+            @click.stop="resetRule(t, r)"
           >
             Réinitialiser
           </button>
@@ -143,5 +145,6 @@ function reset() {
       <button class="ghost danger" @click="reset">Réinitialiser</button>
     </div>
     <p v-if="message" class="muted">{{ message }}</p>
+    <RuleDialog v-if="openRule" :rule="openRule" @close="openRule = undefined" />
   </section>
 </template>
